@@ -1,0 +1,89 @@
+{
+  "id": "mathematics-g12-u1-t2",
+  "unitId": "mathematics-g12-u1",
+  "title": "Fibonacci, Mulatu, and Recursive Sequences",
+  "description": "Explores two textbook examples of recursively defined sequences and explains how a term can be determined from preceding terms.",
+  "learningObjectives": [
+    "Describe how a recursive sequence is defined",
+    "Write the Fibonacci sequence rule",
+    "Generate terms of the Fibonacci sequence",
+    "Identify the initial values and recurrence rule of the Mulatu sequence"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "rec-h1",
+        "level": 2,
+        "content": "Recursive definition"
+      },
+      {
+        "type": "definition",
+        "id": "rec-d1",
+        "title": "Recursive sequence",
+        "content": "A sequence is defined recursively when its general term is related to one or more terms that come before it. The textbook notes that the domain of a recursive sequence can be the set of whole numbers."
+      },
+      {
+        "type": "heading",
+        "id": "rec-h2",
+        "level": 2,
+        "content": "Fibonacci sequence"
+      },
+      {
+        "type": "paragraph",
+        "id": "rec-p1",
+        "content": "The textbook introduces the Fibonacci sequence through a rabbit-pair problem. Each number in the sequence is the sum of the two numbers that came before it."
+      },
+      {
+        "type": "formula",
+        "id": "rec-f1",
+        "content": "F_0 = 1,  F_1 = 1,  F_n = F_{n−1} + F_{n−2} for n ≥ 2"
+      },
+      {
+        "type": "example",
+        "id": "rec-e1",
+        "title": "Generating Fibonacci terms",
+        "content": "Starting with the initial values 1 and 1, repeatedly add the two preceding terms: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, …. The textbook's table lists values from n = 0 through n = 9."
+      },
+      {
+        "type": "callout",
+        "id": "rec-c1",
+        "title": "Original visuals: Figures 1.2–1.4",
+        "variant": "info",
+        "content": "Figure 1.2 (textbook page 5; PDF page 9) presents adjoining squares with side lengths 1, 1, 2, 3, 5, and 8. Figure 1.3 (textbook page 6; PDF page 10) illustrates the rabbit-pair stages associated with the Fibonacci sequence. Figure 1.4 (textbook page 7; PDF page 11) plots Fibonacci values against n."
+      },
+      {
+        "type": "heading",
+        "id": "rec-h3",
+        "level": 2,
+        "content": "Mulatu sequence"
+      },
+      {
+        "type": "paragraph",
+        "id": "rec-p2",
+        "content": "The textbook presents the Mulatu sequence introduced by Professor Mulatu Lemma, an Ethiopian mathematician."
+      },
+      {
+        "type": "formula",
+        "id": "rec-f2",
+        "content": "M_0 = 4,  M_1 = 1,  M_n = M_{n−1} + M_{n−2} for n ≥ 2"
+      },
+      {
+        "type": "paragraph",
+        "id": "rec-p3",
+        "content": "The initial values and recurrence relation distinguish the Mulatu sequence from the Fibonacci sequence in this unit."
+      },
+      {
+        "type": "list",
+        "id": "rec-l1",
+        "ordered": false,
+        "items": [
+          "Find the 12th term of the Fibonacci sequence {1, 1, 2, 3, 5, 8, …}.",
+          "List the first eight terms of the Mulatu sequence and draw its graph."
+        ],
+        "content": "Exercise 1.2 asks students to find the 12th term of the Fibonacci sequence and to list the first eight terms of the Mulatu sequence and draw its graph."
+      }
+    ]
+  },
+  "questions": []
+}
