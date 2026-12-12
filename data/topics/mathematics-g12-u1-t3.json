@@ -1,0 +1,55 @@
+{
+  "id": "mathematics-g12-u1-t3",
+  "unitId": "mathematics-g12-u1",
+  "title": "Arithmetic Sequences and Common Difference",
+  "description": "Defines arithmetic sequences and develops the idea of a constant difference between consecutive terms.",
+  "learningObjectives": [
+    "Recognize an arithmetic sequence",
+    "Calculate the common difference",
+    "Generate later terms by repeatedly adding the common difference"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "definition",
+        "id": "ar-d1",
+        "title": "Arithmetic sequence or arithmetic progression",
+        "content": "An arithmetic sequence or arithmetic progression is a sequence in which each term except the first is obtained by adding a fixed number, positive or negative, to the preceding term. The fixed number is called the common difference."
+      },
+      {
+        "type": "formula",
+        "id": "ar-f1",
+        "content": "d = A_{n+1} − A_n"
+      },
+      {
+        "type": "example",
+        "id": "ar-e1",
+        "title": "Finding the common difference",
+        "content": "For 2, 5, 8, 11, 14, …, the first term is 2, the third term is 8, and the common difference is 3. The sixth term is 17 because the term after 14 is 14 + 3."
+      },
+      {
+        "type": "example",
+        "id": "ar-e2",
+        "title": "A negative common difference",
+        "content": "If the first term is 10 and the common difference is −4, then the next four terms are 6, 2, −2, and −6."
+      },
+      {
+        "type": "paragraph",
+        "id": "ar-p1",
+        "content": "Activity 1.3 asks students to find the differences between consecutive terms in sequences such as 3, 7, 11, 15, … and 3, −1, −5, −9, … . A constant difference is the identifying feature of an arithmetic sequence."
+      },
+      {
+        "type": "list",
+        "id": "ar-l1",
+        "ordered": false,
+        "items": [
+          "For each sequence shown in Exercise 1.3, identify the first term, third term, and common difference, then find the sixth term.",
+          "Find the terms from the second through fifth for an arithmetic sequence with first term 1 and common difference 5.",
+          "Find the terms from the second through fifth for an arithmetic sequence with first term 2 and common difference −1/2."
+        ],
+        "content": "Exercise 1.3 asks students to identify the first term, third term, and common difference, find the sixth term, and generate terms from a specified first term and common difference."
+      }
+    ]
+  },
+  "questions": []
+}
