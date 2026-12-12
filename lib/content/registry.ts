@@ -1,23 +1,19 @@
+
 import { z, type ZodType } from "zod";
+
 import catalogData from "@/data/catalog.json";
-import biologyG9U1T1 from "@/data/topics/biology-g9-u1-t1.json";
-import biologyG10U1T1 from "@/data/topics/biology-g10-u1-t1.json";
-import biologyG11U1T1 from "@/data/topics/biology-g11-u1-t1.json";
-import biologyG12U1T1 from "@/data/topics/biology-g12-u1-t1.json";
-import chemistryG9U1T1 from "@/data/topics/chemistry-g9-u1-t1.json";
-import chemistryG10U1T1 from "@/data/topics/chemistry-g10-u1-t1.json";
-import chemistryG11U1T1 from "@/data/topics/chemistry-g11-u1-t1.json";
-import chemistryG12U1T1 from "@/data/topics/chemistry-g12-u1-t1.json";
-import englishG9U1T1 from "@/data/topics/english-g9-u1-t1.json";
-import englishG10U1T1 from "@/data/topics/english-g10-u1-t1.json";
-import englishG11U1T1 from "@/data/topics/english-g11-u1-t1.json";
-import englishG12U1T1 from "@/data/topics/english-g12-u1-t1.json";
+
+// ============================================
+// MATHEMATICS TOPICS
+// ============================================
+
 import mathematicsG9U1T1 from "@/data/topics/mathematics-g9-u1-t1.json";
 import mathematicsG9U1T2 from "@/data/topics/mathematics-g9-u1-t2.json";
-
 import mathematicsG9U2T1 from "@/data/topics/mathematics-g9-u2-t1.json";
+
 import mathematicsG10U1T1 from "@/data/topics/mathematics-g10-u1-t1.json";
 import mathematicsG11U1T1 from "@/data/topics/mathematics-g11-u1-t1.json";
+
 import mathematicsG12U1T1 from "@/data/topics/mathematics-g12-u1-t1.json";
 import mathematicsG12U1T2 from "@/data/topics/mathematics-g12-u1-t2.json";
 import mathematicsG12U1T3 from "@/data/topics/mathematics-g12-u1-t3.json";
@@ -36,44 +32,137 @@ import mathematicsG12U1T15 from "@/data/topics/mathematics-g12-u1-t15.json";
 import mathematicsG12U1T16 from "@/data/topics/mathematics-g12-u1-t16.json";
 import mathematicsG12U1T17 from "@/data/topics/mathematics-g12-u1-t17.json";
 import mathematicsG12U1T18 from "@/data/topics/mathematics-g12-u1-t18.json";
+
+// ============================================
+// BIOLOGY TOPICS
+// ============================================
+
+import biologyG9U1T1 from "@/data/topics/biology-g9-u1-t1.json";
+import biologyG10U1T1 from "@/data/topics/biology-g10-u1-t1.json";
+import biologyG11U1T1 from "@/data/topics/biology-g11-u1-t1.json";
+import biologyG12U1T1 from "@/data/topics/biology-g12-u1-t1.json";
+
+// ============================================
+// CHEMISTRY TOPICS
+// ============================================
+
+import chemistryG9U1T1 from "@/data/topics/chemistry-g9-u1-t1.json";
+import chemistryG10U1T1 from "@/data/topics/chemistry-g10-u1-t1.json";
+import chemistryG11U1T1 from "@/data/topics/chemistry-g11-u1-t1.json";
+import chemistryG12U1T1 from "@/data/topics/chemistry-g12-u1-t1.json";
+
+// ============================================
+// PHYSICS TOPICS
+// ============================================
+
 import physicsG9U1T1 from "@/data/topics/physics-g9-u1-t1.json";
 import physicsG10U1T1 from "@/data/topics/physics-g10-u1-t1.json";
 import physicsG11U1T1 from "@/data/topics/physics-g11-u1-t1.json";
 import physicsG12U1T1 from "@/data/topics/physics-g12-u1-t1.json";
+
+// ============================================
+// ENGLISH TOPICS
+// ============================================
+
+import englishG9U1T1 from "@/data/topics/english-g9-u1-t1.json";
+import englishG10U1T1 from "@/data/topics/english-g10-u1-t1.json";
+import englishG11U1T1 from "@/data/topics/english-g11-u1-t1.json";
+import englishG12U1T1 from "@/data/topics/english-g12-u1-t1.json";
+
+// ============================================
+// EXAMS
+// ============================================
+
 import biologyExam from "@/data/exams/biology-sample-exam.json";
 import chemistryExam from "@/data/exams/chemistry-sample-exam.json";
 import englishExam from "@/data/exams/english-sample-exam.json";
 import mathematicsExam from "@/data/exams/mathematics-sample-exam.json";
 import physicsExam from "@/data/exams/physics-sample-exam.json";
-import { catalogSchema, examSchema, topicSchema } from "@/lib/validation/schemas";
+
+// ============================================
+// VALIDATION & TYPES
+// ============================================
+
+import {
+  catalogSchema,
+  examSchema,
+  topicSchema,
+} from "@/lib/validation/schemas";
+
 import type { Exam } from "@/types/exam";
-import type { Grade, GradeNumber, Subject, Unit } from "@/types/subject";
+import type {
+  Grade,
+  GradeNumber,
+  Subject,
+  Unit,
+} from "@/types/subject";
 import type { Topic } from "@/types/topic";
 
+// ============================================
+// TOPIC SOURCES
+// Register every topic JSON here.
+// ============================================
+
 const topicSources: unknown[] = [
+  // Mathematics Grade 9
   mathematicsG9U1T1,
   mathematicsG9U1T2,
   mathematicsG9U2T1,
+
+  // Mathematics Grade 10
   mathematicsG10U1T1,
+
+  // Mathematics Grade 11
   mathematicsG11U1T1,
+
+  // Mathematics Grade 12 - Unit 1
   mathematicsG12U1T1,
+  mathematicsG12U1T2,
+  mathematicsG12U1T3,
+  mathematicsG12U1T4,
+  mathematicsG12U1T5,
+  mathematicsG12U1T6,
+  mathematicsG12U1T7,
+  mathematicsG12U1T8,
+  mathematicsG12U1T9,
+  mathematicsG12U1T10,
+  mathematicsG12U1T11,
+  mathematicsG12U1T12,
+  mathematicsG12U1T13,
+  mathematicsG12U1T14,
+  mathematicsG12U1T15,
+  mathematicsG12U1T16,
+  mathematicsG12U1T17,
+  mathematicsG12U1T18,
+
+  // Biology
   biologyG9U1T1,
   biologyG10U1T1,
   biologyG11U1T1,
   biologyG12U1T1,
+
+  // Chemistry
   chemistryG9U1T1,
   chemistryG10U1T1,
   chemistryG11U1T1,
   chemistryG12U1T1,
+
+  // Physics
   physicsG9U1T1,
   physicsG10U1T1,
   physicsG11U1T1,
   physicsG12U1T1,
+
+  // English
   englishG9U1T1,
   englishG10U1T1,
   englishG11U1T1,
   englishG12U1T1,
 ];
+
+// ============================================
+// EXAM SOURCES
+// ============================================
 
 const examSources: unknown[] = [
   mathematicsExam,
@@ -83,7 +172,14 @@ const examSources: unknown[] = [
   englishExam,
 ];
 
-export type ContentIssue = { source: string; message: string };
+// ============================================
+// EXPORTED TYPES
+// ============================================
+
+export type ContentIssue = {
+  source: string;
+  message: string;
+};
 
 export type SubjectSummary = {
   subject: Subject;
@@ -101,19 +197,32 @@ export type SearchEntry = {
   subjectName: string;
 };
 
-function parseSources<S extends ZodType>(schema: S, sources: unknown[], label: string) {
+// ============================================
+// SOURCE PARSING
+// ============================================
+
+function parseSources<S extends ZodType>(
+  schema: S,
+  sources: unknown[],
+  label: string,
+) {
   const records: z.output<S>[] = [];
   const issues: ContentIssue[] = [];
 
   for (const source of sources) {
     const result = schema.safeParse(source);
+
     if (result.success) {
       records.push(result.data as z.output<S>);
     } else {
-      const sourceId = String((source as { id?: unknown }).id ?? "unknown");
+      const sourceId = String(
+        (source as { id?: unknown }).id ?? "unknown",
+      );
+
       issues.push({
         source: `${label} ${sourceId}`,
-        message: result.error.issues[0]?.message ?? "Invalid content",
+        message:
+          result.error.issues[0]?.message ?? "Invalid content",
       });
     }
   }
@@ -121,54 +230,130 @@ function parseSources<S extends ZodType>(schema: S, sources: unknown[], label: s
   return { records, issues };
 }
 
-const catalog = catalogSchema.parse(catalogData);
-const parsedTopics = parseSources(topicSchema, topicSources, "topic");
-const parsedExams = parseSources(examSchema, examSources, "exam");
+// ============================================
+// PARSE AND VALIDATE CATALOG
+// ============================================
 
-const topicsById = new Map<string, Topic>(parsedTopics.records.map((topic) => [topic.id, topic]));
-const examsById = new Map<string, Exam>(parsedExams.records.map((exam) => [exam.id, exam]));
-const unitsById = new Map<string, Unit>(catalog.units.map((unit) => [unit.id, unit]));
-const gradesById = new Map<string, Grade>(catalog.grades.map((grade) => [grade.id, grade]));
+const catalog = catalogSchema.parse(catalogData);
+
+const parsedTopics = parseSources(
+  topicSchema,
+  topicSources,
+  "topic",
+);
+
+const parsedExams = parseSources(
+  examSchema,
+  examSources,
+  "exam",
+);
+
+// ============================================
+// CONTENT MAPS
+// ============================================
+
+const topicsById = new Map<string, Topic>(
+  parsedTopics.records.map((topic) => [
+    topic.id,
+    topic,
+  ]),
+);
+
+const examsById = new Map<string, Exam>(
+  parsedExams.records.map((exam) => [
+    exam.id,
+    exam,
+  ]),
+);
+
+const unitsById = new Map<string, Unit>(
+  catalog.units.map((unit) => [
+    unit.id,
+    unit,
+  ]),
+);
+
+const gradesById = new Map<string, Grade>(
+  catalog.grades.map((grade) => [
+    grade.id,
+    grade,
+  ]),
+);
+
+// ============================================
+// CONTENT INTEGRITY VALIDATION
+// ============================================
 
 function collectContentIssues(): ContentIssue[] {
-  const issues: ContentIssue[] = [...parsedTopics.issues, ...parsedExams.issues];
+  const issues: ContentIssue[] = [
+    ...parsedTopics.issues,
+    ...parsedExams.issues,
+  ];
 
+  // Check grade -> unit relationships
   for (const grade of catalog.grades) {
     for (const unitId of grade.unitIds) {
       if (!unitsById.has(unitId)) {
-        issues.push({ source: `grade ${grade.id}`, message: `References missing unit ${unitId}` });
+        issues.push({
+          source: `grade ${grade.id}`,
+          message: `References missing unit ${unitId}`,
+        });
       }
     }
   }
 
+  // Check unit -> grade and unit -> topic relationships
   for (const unit of catalog.units) {
     if (!gradesById.has(unit.gradeId)) {
-      issues.push({ source: `unit ${unit.id}`, message: `References missing grade ${unit.gradeId}` });
+      issues.push({
+        source: `unit ${unit.id}`,
+        message: `References missing grade ${unit.gradeId}`,
+      });
     }
+
     for (const topicId of unit.topicIds) {
       const topic = topicsById.get(topicId);
+
       if (!topic) {
-        issues.push({ source: `unit ${unit.id}`, message: `References missing topic ${topicId}` });
+        issues.push({
+          source: `unit ${unit.id}`,
+          message: `References missing topic ${topicId}`,
+        });
       } else if (topic.unitId !== unit.id) {
-        issues.push({ source: `topic ${topicId}`, message: `Belongs to ${topic.unitId}, not ${unit.id}` });
+        issues.push({
+          source: `topic ${topicId}`,
+          message: `Belongs to ${topic.unitId}, not ${unit.id}`,
+        });
       }
     }
   }
 
+  // Check duplicate question IDs across topics and exams
   const questionOwners = new Map<string, string>();
+
   const contentRecords = [
-    ...parsedTopics.records.map((topic) => ({ owner: topic.id, questions: topic.questions })),
-    ...parsedExams.records.map((exam) => ({ owner: exam.id, questions: exam.questions })),
+    ...parsedTopics.records.map((topic) => ({
+      owner: topic.id,
+      questions: topic.questions,
+    })),
+
+    ...parsedExams.records.map((exam) => ({
+      owner: exam.id,
+      questions: exam.questions,
+    })),
   ];
+
   for (const { owner, questions } of contentRecords) {
     for (const question of questions) {
       const previousOwner = questionOwners.get(question.id);
+
       if (previousOwner) {
         issues.push({
           source: owner,
           message: `Question ID ${question.id} is also used by ${previousOwner}`,
         });
       }
+
       questionOwners.set(question.id, owner);
     }
   }
@@ -178,9 +363,19 @@ function collectContentIssues(): ContentIssue[] {
 
 const contentIssues = collectContentIssues();
 
+// ============================================
+// INTERNAL HELPERS
+// ============================================
+
 function visibleTopicIds(unit: Unit): string[] {
-  return unit.topicIds.filter((topicId) => topicsById.has(topicId));
+  return unit.topicIds.filter((topicId) =>
+    topicsById.has(topicId),
+  );
 }
+
+// ============================================
+// PUBLIC CONTENT FUNCTIONS
+// ============================================
 
 export function getContentIssues(): ContentIssue[] {
   return contentIssues;
@@ -190,54 +385,87 @@ export function getSubjects(): Subject[] {
   return catalog.subjects;
 }
 
-export function getSubject(subjectId: string): Subject | undefined {
-  return catalog.subjects.find((subject) => subject.id === subjectId);
-}
-
-export function getGradesForSubject(subjectId: string): Grade[] {
-  return catalog.grades
-    .filter((grade) => grade.subjectId === subjectId)
-    .sort((a, b) => a.gradeNumber - b.gradeNumber);
-}
-
-export function getGrade(subjectId: string, gradeNumber: number): Grade | undefined {
-  return catalog.grades.find(
-    (grade) => grade.subjectId === subjectId && grade.gradeNumber === gradeNumber,
+export function getSubject(
+  subjectId: string,
+): Subject | undefined {
+  return catalog.subjects.find(
+    (subject) => subject.id === subjectId,
   );
 }
 
-export function getGradeById(gradeId: string): Grade | undefined {
+export function getGradesForSubject(
+  subjectId: string,
+): Grade[] {
+  return catalog.grades
+    .filter((grade) => grade.subjectId === subjectId)
+    .sort(
+      (a, b) => a.gradeNumber - b.gradeNumber,
+    );
+}
+
+export function getGrade(
+  subjectId: string,
+  gradeNumber: number,
+): Grade | undefined {
+  return catalog.grades.find(
+    (grade) =>
+      grade.subjectId === subjectId &&
+      grade.gradeNumber === gradeNumber,
+  );
+}
+
+export function getGradeById(
+  gradeId: string,
+): Grade | undefined {
   return gradesById.get(gradeId);
 }
 
-export function getUnitsForGrade(gradeId: string): Unit[] {
+export function getUnitsForGrade(
+  gradeId: string,
+): Unit[] {
   return catalog.units
     .filter((unit) => unit.gradeId === gradeId)
     .sort((a, b) => a.order - b.order);
 }
 
-export function getUnit(unitId: string): Unit | undefined {
+export function getUnit(
+  unitId: string,
+): Unit | undefined {
   return unitsById.get(unitId);
 }
 
-export function getTopicsForUnit(unitId: string): Topic[] {
+export function getTopicsForUnit(
+  unitId: string,
+): Topic[] {
   const unit = unitsById.get(unitId);
+
   if (!unit) return [];
+
   return visibleTopicIds(unit)
     .map((topicId) => topicsById.get(topicId))
-    .filter((topic): topic is Topic => topic !== undefined);
+    .filter(
+      (topic): topic is Topic => topic !== undefined,
+    );
 }
 
-export function getTopic(topicId: string): Topic | undefined {
+export function getTopic(
+  topicId: string,
+): Topic | undefined {
   return topicsById.get(topicId);
 }
 
-export function getExam(examId: string): Exam | undefined {
+export function getExam(
+  examId: string,
+): Exam | undefined {
   return examsById.get(examId);
 }
 
-export function getExamsForSubject(subjectId: string): Exam[] {
-  return parsedExams.records.filter((exam) => exam.subjectId === subjectId);
+export function getExamsForSubject(
+  subjectId: string,
+): Exam[] {
+  return parsedExams.records.filter(
+    (exam) => exam.subjectId === subjectId,
+  );
 }
 
 export function getAllExams(): Exam[] {
@@ -248,22 +476,47 @@ export function getTotalTopicCount(): number {
   return parsedTopics.records.length;
 }
 
-export function getTopicCountsBySubject(): Record<string, number> {
+export function getTopicCountsBySubject(): Record<
+  string,
+  number
+> {
   const counts: Record<string, number> = {};
+
   for (const unit of catalog.units) {
     const grade = gradesById.get(unit.gradeId);
+
     if (!grade) continue;
-    counts[grade.subjectId] = (counts[grade.subjectId] ?? 0) + visibleTopicIds(unit).length;
+
+    counts[grade.subjectId] =
+      (counts[grade.subjectId] ?? 0) +
+      visibleTopicIds(unit).length;
   }
+
   return counts;
 }
+
+// ============================================
+// SUBJECT SUMMARIES
+// ============================================
 
 export function getSubjectSummaries(): SubjectSummary[] {
   return catalog.subjects.map((subject) => {
     const grades = getGradesForSubject(subject.id);
-    const gradeIds = new Set(grades.map((grade) => grade.id));
-    const units = catalog.units.filter((unit) => gradeIds.has(unit.gradeId));
-    const topicCount = units.reduce((total, unit) => total + visibleTopicIds(unit).length, 0);
+
+    const gradeIds = new Set(
+      grades.map((grade) => grade.id),
+    );
+
+    const units = catalog.units.filter((unit) =>
+      gradeIds.has(unit.gradeId),
+    );
+
+    const topicCount = units.reduce(
+      (total, unit) =>
+        total + visibleTopicIds(unit).length,
+      0,
+    );
+
     return {
       subject,
       gradeCount: grades.length,
@@ -274,47 +527,94 @@ export function getSubjectSummaries(): SubjectSummary[] {
   });
 }
 
+// ============================================
+// SEARCH
+// ============================================
+
 export function getSearchEntries(): SearchEntry[] {
-  const subjectName = (subjectId: string) => getSubject(subjectId)?.name ?? subjectId;
+  const subjectName = (subjectId: string) =>
+    getSubject(subjectId)?.name ?? subjectId;
 
-  const topicEntries: SearchEntry[] = parsedTopics.records.flatMap((topic) => {
-    const unit = unitsById.get(topic.unitId);
-    const grade = unit ? gradesById.get(unit.gradeId) : undefined;
-    if (!unit || !grade) return [];
-    return [
-      {
-        kind: "topic" as const,
-        title: topic.title,
-        description: `${grade.title} · ${unit.title}`,
-        href: `/study/${grade.subjectId}/topic/${topic.id}`,
-        subjectName: subjectName(grade.subjectId),
-      },
-    ];
-  });
+  const topicEntries: SearchEntry[] =
+    parsedTopics.records.flatMap((topic) => {
+      const unit = unitsById.get(topic.unitId);
 
-  const examEntries: SearchEntry[] = parsedExams.records.map((exam) => ({
-    kind: "exam" as const,
-    title: exam.title,
-    description: exam.description,
-    href: `/exam-practice/${exam.subjectId}/${exam.id}`,
-    subjectName: subjectName(exam.subjectId),
-  }));
+      const grade = unit
+        ? gradesById.get(unit.gradeId)
+        : undefined;
 
-  return [...topicEntries, ...examEntries];
+      if (!unit || !grade) return [];
+
+      return [
+        {
+          kind: "topic" as const,
+          title: topic.title,
+          description: `${grade.title} · ${unit.title}`,
+          href: `/study/${grade.subjectId}/topic/${topic.id}`,
+          subjectName: subjectName(grade.subjectId),
+        },
+      ];
+    });
+
+  const examEntries: SearchEntry[] =
+    parsedExams.records.map((exam) => ({
+      kind: "exam" as const,
+      title: exam.title,
+      description: exam.description,
+      href: `/exam-practice/${exam.subjectId}/${exam.id}`,
+      subjectName: subjectName(exam.subjectId),
+    }));
+
+  return [
+    ...topicEntries,
+    ...examEntries,
+  ];
 }
 
-export function isGradeNumber(value: number): value is GradeNumber {
-  return value === 9 || value === 10 || value === 11 || value === 12;
+// ============================================
+// GRADE VALIDATION
+// ============================================
+
+export function isGradeNumber(
+  value: number,
+): value is GradeNumber {
+  return (
+    value === 9 ||
+    value === 10 ||
+    value === 11 ||
+    value === 12
+  );
 }
 
-export function getGradableContent(contentId: string):
-  | { kind: "topic"; title: string; subjectId: string; questions: Topic["questions"] }
-  | { kind: "exam"; title: string; subjectId: string; questions: Exam["questions"] }
+// ============================================
+// GRADABLE CONTENT
+// ============================================
+
+export function getGradableContent(
+  contentId: string,
+):
+  | {
+      kind: "topic";
+      title: string;
+      subjectId: string;
+      questions: Topic["questions"];
+    }
+  | {
+      kind: "exam";
+      title: string;
+      subjectId: string;
+      questions: Exam["questions"];
+    }
   | undefined {
   const topic = topicsById.get(contentId);
+
   if (topic) {
     const unit = unitsById.get(topic.unitId);
-    const grade = unit ? gradesById.get(unit.gradeId) : undefined;
+
+    const grade = unit
+      ? gradesById.get(unit.gradeId)
+      : undefined;
+
     return {
       kind: "topic",
       title: topic.title,
@@ -322,9 +622,17 @@ export function getGradableContent(contentId: string):
       questions: topic.questions,
     };
   }
+
   const exam = examsById.get(contentId);
+
   if (exam) {
-    return { kind: "exam", title: exam.title, subjectId: exam.subjectId, questions: exam.questions };
+    return {
+      kind: "exam",
+      title: exam.title,
+      subjectId: exam.subjectId,
+      questions: exam.questions,
+    };
   }
+
   return undefined;
 }
