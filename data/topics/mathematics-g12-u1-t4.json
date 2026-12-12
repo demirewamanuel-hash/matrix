@@ -1,0 +1,225 @@
+  {
+    "id": "mathematics-g12-u1-t4",
+    "unitId": "mathematics-g12-u1",
+    "title": "General Term of an Arithmetic Sequence",
+    "description": "Derives and applies the nth-term formula for an arithmetic sequence, including cases where terms are given instead of the first term and difference.",
+    "learningObjectives": [
+      "Derive the nth-term formula for an arithmetic sequences",
+      "Find a specified term from the first term and common difference",
+      "Determine the first term and common difference from known terms",
+      "Test whether a sequence is arithmetic by checking successive differences"
+    ],
+    "notes": {
+      "sections": [
+        {
+          "type": "heading",
+          "id": "art-h1",
+          "level": 2,
+          "content": "Deriving the general term"
+        },
+        {
+          "type": "paragraph",
+          "id": "art-p1",
+          "content": "Let A_1 be the first term and d the common difference. Then A_2 = A_1 + d, A_3 = A_1 + 2d, A_4 = A_1 + 3d, and continuing in this way gives the nth term."
+        },
+        {
+          "type": "formula",
+          "id": "art-f1",
+          "content": "A_n = A_1 + (n − 1)d"
+        },
+        {
+          "type": "callout",
+          "id": "art-c1",
+          "title": "Theorem 1.1",
+          "variant": "important",
+          "content": "Theorem 1.1 states: If {A_n} is an arithmetic sequence with first term A_1 and common difference d, then A_n = A_1 + (n − 1)d."
+        },
+        {
+          "type": "example",
+          "id": "art-e1",
+          "title": "Finding a general term",
+          "content": "If A_1 = 5 and d = 4, then A_n = 5 + (n − 1)4 = 4n + 1."
+        },
+        {
+          "type": "example",
+          "id": "art-e2",
+          "title": "Finding a specified term",
+          "content": "For 1, 4, 7, 10, …, A_1 = 1 and d = 3. Thus A_n = 1 + 3(n − 1) = 3n − 2, and A_31 = 91."
+        },
+        {
+          "type": "heading",
+          "id": "art-h2",
+          "level": 2,
+          "content": "When two terms are known"
+        },
+        {
+          "type": "example",
+          "id": "art-e3",
+          "title": "Using two known terms",
+          "content": "If the third term is 10 and the sixth term is 1, use A_3 = A_1 + 2d = 10 and A_6 = A_1 + 5d = 1. Subtracting gives 3d = −9, so d = −3 and A_1 = 16. Therefore A_n = 16 + (n − 1)(−3) = 19 − 3n; A_8 = −5."
+        },
+        {
+          "type": "heading",
+          "id": "art-h3",
+          "level": 2,
+          "content": "Testing whether a sequence is arithmetic"
+        },
+        {
+          "type": "paragraph",
+          "id": "art-p2",
+          "content": "A sequence is arithmetic if the difference between successive terms is constant. For a_n = 3n − 2, a_{n+1} − a_n = 3, so it is arithmetic. For a_n = 3n² − 2, the successive difference depends on n (6n + 3), so it is not arithmetic."
+        },
+        {
+          "type": "list",
+          "id": "art-l1",
+          "ordered": false,
+          "items": [
+            "Exercise 1.4: find the general term when A_1 = 2, d = 3 and when A_1 = 10, d = −5.",
+            "Exercise 1.4: find the tenth term of 10, 6, 2, −2, … .",
+            "Exercise 1.5: find a general term from the given pairs of known terms.",
+            "Exercise 1.5: given A_2 = 3 and A_5 = 24, find A_n and A_11.",
+            "Exercise 1.5: determine whether each of the four given general-term sequences is arithmetic."
+          ],
+          "content": "Exercises 1.4 and 1.5 cover finding a general term from A_1 and d, finding a specified term, finding a general term from two known terms, and testing whether a sequence is arithmetic."
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "mathematics-g12-u1-t4-q1",
+        "type": "single_choice",
+        "text": "What is the nth-term formula for an arithmetic sequence with first term $A_1$ and common difference d?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t4-q1-a",
+            "text": "$A_n=A_1+nd$"
+          },
+          {
+            "id": "mathematics-g12-u1-t4-q1-b",
+            "text": "$A_n=A_1+(n-1)d$"
+          },
+          {
+            "id": "mathematics-g12-u1-t4-q1-c",
+            "text": "$A_n=A_1d^{n-1}$"
+          },
+          {
+            "id": "mathematics-g12-u1-t4-q1-d",
+            "text": "$A_n=nd-A_1$"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t4-q1-b",
+        "explanation": "There are n − 1 equal steps from the first term to the nth term.",
+        "difficulty": "easy",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t4-q2",
+        "type": "single_choice",
+        "text": "An arithmetic sequence has $A_1=5$ and $d=4$. Find $A_n$.",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t4-q2-a",
+            "text": "$4n+1$"
+          },
+          {
+            "id": "mathematics-g12-u1-t4-q2-b",
+            "text": "$5n+4$"
+          },
+          {
+            "id": "mathematics-g12-u1-t4-q2-c",
+            "text": "$4n+5$"
+          },
+          {
+            "id": "mathematics-g12-u1-t4-q2-d",
+            "text": "$5+4n$"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t4-q2-a",
+        "explanation": "$A_n=5+4(n-1)=4n+1$.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t4-q3",
+        "type": "single_choice",
+        "text": "Find the tenth term of 10, 6, 2, −2, ...",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t4-q3-a",
+            "text": "−22"
+          },
+          {
+            "id": "mathematics-g12-u1-t4-q3-b",
+            "text": "−26"
+          },
+          {
+            "id": "mathematics-g12-u1-t4-q3-c",
+            "text": "−30"
+          },
+          {
+            "id": "mathematics-g12-u1-t4-q3-d",
+            "text": "−34"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t4-q3-b",
+        "explanation": "Here $A_1=10$ and d = −4. Thus $A_{10}=10+9(-4)=-26$.",
+        "difficulty": "hard",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t4-q4",
+        "type": "single_choice",
+        "text": "An arithmetic sequence has $A_3=10$ and $A_6=1$. What is its common difference?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t4-q4-a",
+            "text": "−9"
+          },
+          {
+            "id": "mathematics-g12-u1-t4-q4-b",
+            "text": "−3"
+          },
+          {
+            "id": "mathematics-g12-u1-t4-q4-c",
+            "text": "3"
+          },
+          {
+            "id": "mathematics-g12-u1-t4-q4-d",
+            "text": "9"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t4-q4-b",
+        "explanation": "From term 3 to term 6 are three steps: $3d=1-10=-9$, so d = −3.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t4-q5",
+        "type": "single_choice",
+        "text": "Which sequence is not arithmetic?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t4-q5-a",
+            "text": "2, 5, 8, 11"
+          },
+          {
+            "id": "mathematics-g12-u1-t4-q5-b",
+            "text": "10, 6, 2, −2"
+          },
+          {
+            "id": "mathematics-g12-u1-t4-q5-c",
+            "text": "1, 4, 9, 16"
+          },
+          {
+            "id": "mathematics-g12-u1-t4-q5-d",
+            "text": "7, 7, 7, 7"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t4-q5-c",
+        "explanation": "The differences in 1, 4, 9, 16 are 3, 5, 7, not constant.",
+        "difficulty": "medium",
+        "marks": 1
+      }
+    ]
+  }
+  
