@@ -2,16 +2,16 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import { BookOpen, ClipboardList, GraduationCap, History, LayoutDashboard, Menu, Settings, TrendingUp, X } from "lucide-react";
 import { cn } from "@/lib/utils/cn";
 
 const navItems = [
   { href: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
-  { href: "/study", label: "Study and practice", icon: BookOpen },
-  { href: "/exam-practice", label: "Exam practice", icon: ClipboardList },
-  { href: "/progress", label: "My progress", icon: TrendingUp },
-  { href: "/history", label: "Exam history", icon: History },
+  { href: "/study", label: "Study & Practice", icon: BookOpen },
+  { href: "/exam-practice", label: "Exam Practice", icon: ClipboardList },
+  { href: "/progress", label: "My Progress", icon: TrendingUp },
+  { href: "/history", label: "Exam History", icon: History },
   { href: "/settings", label: "Settings", icon: Settings },
 ] as const;
 
@@ -37,20 +37,23 @@ function NavList({ pathname, onNavigate }: { pathname: string; onNavigate?: () =
         const Icon = item.icon;
         const active = isActivePath(pathname, item.href);
         return (
-          <li key={item.href}>
-            <Link
-              href={item.href}
-              onClick={onNavigate}
-              aria-current={active ? "page" : undefined}
-              className={cn(
-                "flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
-                active ? "bg-primary/10 text-primary" : "text-muted hover:bg-background hover:text-foreground",
-              )}
-            >
-              <Icon aria-hidden className="size-4 shrink-0" />
-              {item.label}
-            </Link>
-          </li>
+          <Fragment key={item.href}>
+            {item.href === "/settings" ? <li aria-hidden="true" className="my-3 border-t border-border" /> : null}
+            <li>
+              <Link
+                href={item.href}
+                onClick={onNavigate}
+                aria-current={active ? "page" : undefined}
+                className={cn(
+                  "flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
+                  active ? "bg-primary/10 text-primary" : "text-muted hover:bg-background hover:text-foreground",
+                )}
+              >
+                <Icon aria-hidden className="size-4 shrink-0" />
+                {item.label}
+              </Link>
+            </li>
+          </Fragment>
         );
       })}
     </ul>
