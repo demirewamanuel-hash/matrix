@@ -1,182 +1,182 @@
-  {
-    "id": "mathematics-g12-u1-t5",
-    "unitId": "mathematics-g12-u1",
-    "title": "Arithmetic Mean Between Two Numbers",
-    "description": "Explains arithmetic means as terms inserted between two given values so that the resulting sequence has a constant difference.",
-    "learningObjectives": [
-      "Define an arithmetic mean",
-      "Find one arithmetic mean between two numbers",
-      "Insert several arithmetic means to form an arithmetic sequence"
-    ],
-    "notes": {
-      "sections": [
-        {
-          "type": "definition",
-          "id": "am-d1",
-          "title": "Arithmetic mean",
-          "content": "The term or terms of an arithmetic sequence that lie between two given terms are called arithmetic means."
-        },
-        {
-          "type": "example",
-          "id": "am-e1",
-          "title": "One arithmetic mean",
-          "content": "If 1, x, 8 is an arithmetic sequence, the consecutive differences are equal: x − 1 = 8 − x. Thus 2x = 9 and x = 9/2."
-        },
-        {
-          "type": "example",
-          "id": "am-e2",
-          "title": "Several arithmetic means",
-          "content": "If the first and sixth terms are 4 and 29, there are four terms between them. Since 29 = 4 + 5d, d = 5. The sequence is 4, 9, 14, 19, 24, 29; the four arithmetic means are 9, 14, 19, and 24."
-        },
-        {
-          "type": "list",
-          "id": "am-l1",
-          "ordered": false,
-          "items": [
-            "Given 3, x, 7 as an arithmetic sequence, find x.",
-            "Find x in the second three-term arithmetic sequence in Exercise 1.6.",
-            "Find the arithmetic mean of 4 and 14.",
-            "Insert four arithmetic means between 4 and 14 to create an arithmetic sequence."
-          ],
-          "content": "Exercise 1.6 asks students to find x when three terms form an arithmetic sequence, find the arithmetic mean of 4 and 14, and insert four arithmetic means between 4 and 14."
-        }
-      ]
-    },
-    "questions": [
+{
+  "id": "mathematics-g12-u1-t5",
+  "unitId": "mathematics-g12-u1",
+  "title": "Arithmetic Mean Between Two Numbers",
+  "description": "Explains arithmetic means as terms inserted between two given values so that the resulting sequence has a constant difference.",
+  "learningObjectives": [
+    "Define an arithmetic mean",
+    "Find one arithmetic mean between two numbers",
+    "Insert several arithmetic means to form an arithmetic sequence"
+  ],
+  "notes": {
+    "sections": [
       {
-        "id": "mathematics-g12-u1-t5-q1",
-        "type": "single_choice",
-        "text": "If 1, x, 8 are consecutive terms of an arithmetic sequence, what is x?",
-        "options": [
-          {
-            "id": "mathematics-g12-u1-t5-q1-a",
-            "text": "3"
-          },
-          {
-            "id": "mathematics-g12-u1-t5-q1-b",
-            "text": "4"
-          },
-          {
-            "id": "mathematics-g12-u1-t5-q1-c",
-            "text": "$\\frac92$"
-          },
-          {
-            "id": "mathematics-g12-u1-t5-q1-d",
-            "text": "5"
-          }
-        ],
-        "correctOptionId": "mathematics-g12-u1-t5-q1-c",
-        "explanation": "Equal differences give x − 1 = 8 − x, so 2x = 9.",
-        "difficulty": "easy",
-        "marks": 1
+        "type": "definition",
+        "id": "am-d1",
+        "title": "Arithmetic mean",
+        "content": "The term or terms of an arithmetic sequence that lie between two given terms are called arithmetic means."
       },
       {
-        "id": "mathematics-g12-u1-t5-q2",
-        "type": "single_choice",
-        "text": "What is the arithmetic mean of 4 and 14?",
-        "options": [
-          {
-            "id": "mathematics-g12-u1-t5-q2-a",
-            "text": "8"
-          },
-          {
-            "id": "mathematics-g12-u1-t5-q2-b",
-            "text": "9"
-          },
-          {
-            "id": "mathematics-g12-u1-t5-q2-c",
-            "text": "10"
-          },
-          {
-            "id": "mathematics-g12-u1-t5-q2-d",
-            "text": "11"
-          }
-        ],
-        "correctOptionId": "mathematics-g12-u1-t5-q2-b",
-        "explanation": "The arithmetic mean is (4 + 14)/2 = 9.",
-        "difficulty": "medium",
-        "marks": 1
+        "type": "example",
+        "id": "am-e1",
+        "title": "One arithmetic mean",
+        "content": "If 1, x, 8 is an arithmetic sequence, the consecutive differences are equal: x − 1 = 8 − x. Thus 2x = 9 and x = 9/2."
       },
       {
-        "id": "mathematics-g12-u1-t5-q3",
-        "type": "single_choice",
-        "text": "Four arithmetic means are inserted between 4 and 29. What is the common difference?",
-        "options": [
-          {
-            "id": "mathematics-g12-u1-t5-q3-a",
-            "text": "4"
-          },
-          {
-            "id": "mathematics-g12-u1-t5-q3-b",
-            "text": "5"
-          },
-          {
-            "id": "mathematics-g12-u1-t5-q3-c",
-            "text": "6"
-          },
-          {
-            "id": "mathematics-g12-u1-t5-q3-d",
-            "text": "25"
-          }
-        ],
-        "correctOptionId": "mathematics-g12-u1-t5-q3-b",
-        "explanation": "There are five equal intervals: d = (29 − 4)/5 = 5.",
-        "difficulty": "hard",
-        "marks": 1
+        "type": "example",
+        "id": "am-e2",
+        "title": "Several arithmetic means",
+        "content": "If the first and sixth terms are 4 and 29, there are four terms between them. Since 29 = 4 + 5d, d = 5. The sequence is 4, 9, 14, 19, 24, 29; the four arithmetic means are 9, 14, 19, and 24."
       },
       {
-        "id": "mathematics-g12-u1-t5-q4",
-        "type": "single_choice",
-        "text": "Which list correctly inserts four arithmetic means between 4 and 29?",
-        "options": [
-          {
-            "id": "mathematics-g12-u1-t5-q4-a",
-            "text": "4, 8, 12, 16, 20, 29"
-          },
-          {
-            "id": "mathematics-g12-u1-t5-q4-b",
-            "text": "4, 9, 14, 19, 24, 29"
-          },
-          {
-            "id": "mathematics-g12-u1-t5-q4-c",
-            "text": "4, 10, 15, 20, 25, 29"
-          },
-          {
-            "id": "mathematics-g12-u1-t5-q4-d",
-            "text": "4, 5, 10, 20, 25, 29"
-          }
+        "type": "list",
+        "id": "am-l1",
+        "ordered": false,
+        "items": [
+          "Given 3, x, 7 as an arithmetic sequence, find x.",
+          "Find x in the second three-term arithmetic sequence in Exercise 1.6.",
+          "Find the arithmetic mean of 4 and 14.",
+          "Insert four arithmetic means between 4 and 14 to create an arithmetic sequence."
         ],
-        "correctOptionId": "mathematics-g12-u1-t5-q4-b",
-        "explanation": "The common difference is 5, giving 4, 9, 14, 19, 24, 29.",
-        "difficulty": "medium",
-        "marks": 1
-      },
-      {
-        "id": "mathematics-g12-u1-t5-q5",
-        "type": "single_choice",
-        "text": "If 3, x, 7 form an arithmetic sequence, what is x?",
-        "options": [
-          {
-            "id": "mathematics-g12-u1-t5-q5-a",
-            "text": "4"
-          },
-          {
-            "id": "mathematics-g12-u1-t5-q5-b",
-            "text": "5"
-          },
-          {
-            "id": "mathematics-g12-u1-t5-q5-c",
-            "text": "6"
-          },
-          {
-            "id": "mathematics-g12-u1-t5-q5-d",
-            "text": "10"
-          }
-        ],
-        "correctOptionId": "mathematics-g12-u1-t5-q5-b",
-        "explanation": "The middle term is the arithmetic mean: (3 + 7)/2 = 5.",
-        "difficulty": "medium",
-        "marks": 1
+        "content": "Exercise 1.6 asks students to find x when three terms form an arithmetic sequence, find the arithmetic mean of 4 and 14, and insert four arithmetic means between 4 and 14."
       }
     ]
-  }
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u1-t5-q1",
+      "type": "single_choice",
+      "text": "If 1, x, 8 are consecutive terms of an arithmetic sequence, what is x?",
+      "options": [
+        {
+          "id": "mathematics-g12-u1-t5-q1-a",
+          "text": "3"
+        },
+        {
+          "id": "mathematics-g12-u1-t5-q1-b",
+          "text": "4"
+        },
+        {
+          "id": "mathematics-g12-u1-t5-q1-c",
+          "text": "$\\frac92$"
+        },
+        {
+          "id": "mathematics-g12-u1-t5-q1-d",
+          "text": "5"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u1-t5-q1-c",
+      "explanation": "Equal differences give x − 1 = 8 − x, so 2x = 9.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u1-t5-q2",
+      "type": "single_choice",
+      "text": "What is the arithmetic mean of 4 and 14?",
+      "options": [
+        {
+          "id": "mathematics-g12-u1-t5-q2-a",
+          "text": "8"
+        },
+        {
+          "id": "mathematics-g12-u1-t5-q2-b",
+          "text": "9"
+        },
+        {
+          "id": "mathematics-g12-u1-t5-q2-c",
+          "text": "10"
+        },
+        {
+          "id": "mathematics-g12-u1-t5-q2-d",
+          "text": "11"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u1-t5-q2-b",
+      "explanation": "The arithmetic mean is (4 + 14)/2 = 9.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u1-t5-q3",
+      "type": "single_choice",
+      "text": "Four arithmetic means are inserted between 4 and 29. What is the common difference?",
+      "options": [
+        {
+          "id": "mathematics-g12-u1-t5-q3-a",
+          "text": "4"
+        },
+        {
+          "id": "mathematics-g12-u1-t5-q3-b",
+          "text": "5"
+        },
+        {
+          "id": "mathematics-g12-u1-t5-q3-c",
+          "text": "6"
+        },
+        {
+          "id": "mathematics-g12-u1-t5-q3-d",
+          "text": "25"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u1-t5-q3-b",
+      "explanation": "There are five equal intervals: d = (29 − 4)/5 = 5.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u1-t5-q4",
+      "type": "single_choice",
+      "text": "Which list correctly inserts four arithmetic means between 4 and 29?",
+      "options": [
+        {
+          "id": "mathematics-g12-u1-t5-q4-a",
+          "text": "4, 8, 12, 16, 20, 29"
+        },
+        {
+          "id": "mathematics-g12-u1-t5-q4-b",
+          "text": "4, 9, 14, 19, 24, 29"
+        },
+        {
+          "id": "mathematics-g12-u1-t5-q4-c",
+          "text": "4, 10, 15, 20, 25, 29"
+        },
+        {
+          "id": "mathematics-g12-u1-t5-q4-d",
+          "text": "4, 5, 10, 20, 25, 29"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u1-t5-q4-b",
+      "explanation": "The common difference is 5, giving 4, 9, 14, 19, 24, 29.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u1-t5-q5",
+      "type": "single_choice",
+      "text": "If 3, x, 7 form an arithmetic sequence, what is x?",
+      "options": [
+        {
+          "id": "mathematics-g12-u1-t5-q5-a",
+          "text": "4"
+        },
+        {
+          "id": "mathematics-g12-u1-t5-q5-b",
+          "text": "5"
+        },
+        {
+          "id": "mathematics-g12-u1-t5-q5-c",
+          "text": "6"
+        },
+        {
+          "id": "mathematics-g12-u1-t5-q5-d",
+          "text": "10"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u1-t5-q5-b",
+      "explanation": "The middle term is the arithmetic mean: (3 + 7)/2 = 5.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}
