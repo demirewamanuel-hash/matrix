@@ -1,0 +1,94 @@
+{
+  "id": "biology-sample-exam",
+  "subjectId": "biology",
+  "title": "Biology Sample Examination",
+  "description": "A short demonstration paper covering cells, circulation, reproduction, and photosynthesis.",
+  "year": null,
+  "sourceType": "demo",
+  "sourceLabel": "Demonstration content. Not an official previous examination.",
+  "durationMinutes": 20,
+  "instructions": [
+    "Read each question carefully before selecting an answer.",
+    "Select one answer for each question.",
+    "You may mark questions for review and return to them at any time.",
+    "The exam is submitted automatically when the timer ends."
+  ],
+  "settings": { "shuffleQuestions": true, "shuffleOptions": true },
+  "questions": [
+    {
+      "id": "biology-sample-exam-q1",
+      "type": "single_choice",
+      "text": "Which organelle is the site of photosynthesis in plant cells?",
+      "options": [
+        { "id": "biology-sample-exam-q1-a", "text": "Mitochondrion" },
+        { "id": "biology-sample-exam-q1-b", "text": "Chloroplast" },
+        { "id": "biology-sample-exam-q1-c", "text": "Nucleus" },
+        { "id": "biology-sample-exam-q1-d", "text": "Vacuole" }
+      ],
+      "correctOptionId": "biology-sample-exam-q1-b",
+      "explanation": "Chloroplasts contain chlorophyll, which captures light energy for photosynthesis.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "biology-sample-exam-q2",
+      "type": "single_choice",
+      "text": "Which blood vessels carry blood away from the heart?",
+      "options": [
+        { "id": "biology-sample-exam-q2-a", "text": "Veins" },
+        { "id": "biology-sample-exam-q2-b", "text": "Capillaries" },
+        { "id": "biology-sample-exam-q2-c", "text": "Arteries" },
+        { "id": "biology-sample-exam-q2-d", "text": "Venules" }
+      ],
+      "correctOptionId": "biology-sample-exam-q2-c",
+      "explanation": "Arteries carry blood away from the heart. Veins carry blood back to the heart.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "biology-sample-exam-q3",
+      "type": "single_choice",
+      "text": "Which process produces gametes with half the chromosome number of the parent cell?",
+      "options": [
+        { "id": "biology-sample-exam-q3-a", "text": "Mitosis" },
+        { "id": "biology-sample-exam-q3-b", "text": "Meiosis" },
+        { "id": "biology-sample-exam-q3-c", "text": "Binary fission" },
+        { "id": "biology-sample-exam-q3-d", "text": "Budding" }
+      ],
+      "correctOptionId": "biology-sample-exam-q3-b",
+      "explanation": "Meiosis reduces the chromosome number by half to form gametes. Mitosis produces identical diploid cells.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "biology-sample-exam-q4",
+      "type": "single_choice",
+      "text": "Which molecule carries the genetic information in most organisms?",
+      "options": [
+        { "id": "biology-sample-exam-q4-a", "text": "Protein" },
+        { "id": "biology-sample-exam-q4-b", "text": "DNA" },
+        { "id": "biology-sample-exam-q4-c", "text": "Lipid" },
+        { "id": "biology-sample-exam-q4-d", "text": "Glucose" }
+      ],
+      "correctOptionId": "biology-sample-exam-q4-b",
+      "explanation": "DNA stores the genetic information that is passed on to offspring.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "biology-sample-exam-q5",
+      "type": "single_choice",
+      "text": "Which gas do plants take in during photosynthesis?",
+      "options": [
+        { "id": "biology-sample-exam-q5-a", "text": "Oxygen" },
+        { "id": "biology-sample-exam-q5-b", "text": "Nitrogen" },
+        { "id": "biology-sample-exam-q5-c", "text": "Carbon dioxide" },
+        { "id": "biology-sample-exam-q5-d", "text": "Hydrogen" }
+      ],
+      "correctOptionId": "biology-sample-exam-q5-c",
+      "explanation": "Plants absorb carbon dioxide and release oxygen during photosynthesis.",
+      "difficulty": "easy",
+      "marks": 2
+    }
+  ]
+}

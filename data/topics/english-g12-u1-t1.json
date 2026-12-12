@@ -1,0 +1,71 @@
+{
+  "id": "english-g12-u1-t1",
+  "unitId": "english-g12-u1",
+  "title": "Advanced Grammar and Comprehension",
+  "description": "Work with third conditionals, reported speech, and the passive voice to read and write more precise sentences.",
+  "learningObjectives": [
+    "Form the third conditional to describe unreal past situations",
+    "Change direct speech into reported speech",
+    "Form and recognise the passive voice"
+  ],
+  "notes": {
+    "sections": [
+      { "type": "heading", "id": "ag-h1", "level": 2, "content": "Third conditional" },
+      { "type": "formula", "id": "ag-f1", "content": "\\text{If} + \\text{past perfect}, \\text{ would have} + \\text{past participle}" },
+      { "type": "paragraph", "id": "ag-p1", "content": "The third conditional describes a past situation that did not happen and its imagined result. For example: If I had left earlier, I would have caught the bus." },
+      { "type": "heading", "id": "ag-h2", "level": 3, "content": "Reported speech" },
+      { "type": "paragraph", "id": "ag-p2", "content": "When reporting speech in the past, present tenses usually move back one step. For example, am becomes was: 'I am tired' becomes 'she said that she was tired'." },
+      { "type": "heading", "id": "ag-h3", "level": 3, "content": "Passive voice" },
+      { "type": "formula", "id": "ag-f2", "content": "\\text{Subject} + \\text{be} + \\text{past participle} + \\text{by} + \\text{agent}" },
+      { "type": "example", "id": "ag-e1", "title": "Active and passive", "content": "Active: Amina wrote the letter. Passive: The letter was written by Amina." },
+      { "type": "callout", "id": "ag-c1", "title": "Tense of be in the passive", "content": "The passive uses the correct form of be for the tense: is written, was written, has been written.", "variant": "info" }
+    ]
+  },
+  "questions": [
+    {
+      "id": "english-g12-u1-t1-q1",
+      "type": "single_choice",
+      "text": "Choose the correct third conditional: If I ___ earlier, I would have caught the bus.",
+      "options": [
+        { "id": "english-g12-u1-t1-q1-a", "text": "leave" },
+        { "id": "english-g12-u1-t1-q1-b", "text": "left" },
+        { "id": "english-g12-u1-t1-q1-c", "text": "have left" },
+        { "id": "english-g12-u1-t1-q1-d", "text": "had left" }
+      ],
+      "correctOptionId": "english-g12-u1-t1-q1-d",
+      "explanation": "The third conditional uses the past perfect in the if-clause: 'If I had left earlier, I would have caught the bus.'",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "english-g12-u1-t1-q2",
+      "type": "single_choice",
+      "text": "Direct speech: She said, 'I am tired.' Reported speech: She said that she ___ tired.",
+      "options": [
+        { "id": "english-g12-u1-t1-q2-a", "text": "is" },
+        { "id": "english-g12-u1-t1-q2-b", "text": "was" },
+        { "id": "english-g12-u1-t1-q2-c", "text": "will be" },
+        { "id": "english-g12-u1-t1-q2-d", "text": "be" }
+      ],
+      "correctOptionId": "english-g12-u1-t1-q2-b",
+      "explanation": "When reporting speech in the past, the present simple am moves back to was.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "english-g12-u1-t1-q3",
+      "type": "single_choice",
+      "text": "Which sentence uses the passive voice correctly?",
+      "options": [
+        { "id": "english-g12-u1-t1-q3-a", "text": "The letter was written by Amina." },
+        { "id": "english-g12-u1-t1-q3-b", "text": "The letter wrote by Amina." },
+        { "id": "english-g12-u1-t1-q3-c", "text": "The letter is writing by Amina." },
+        { "id": "english-g12-u1-t1-q3-d", "text": "Amina was write the letter." }
+      ],
+      "correctOptionId": "english-g12-u1-t1-q3-a",
+      "explanation": "The passive is formed with be plus the past participle: was written. The other sentences use the wrong verb form.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

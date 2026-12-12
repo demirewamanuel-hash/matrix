@@ -1,0 +1,69 @@
+{
+  "id": "english-g11-u1-t1",
+  "unitId": "english-g11-u1",
+  "title": "Vocabulary and Reading",
+  "description": "Build vocabulary by finding synonyms and antonyms, and use context clues to work out the meaning of unfamiliar words.",
+  "learningObjectives": [
+    "Choose synonyms for common academic words",
+    "Identify antonyms",
+    "Use context clues to infer word meaning"
+  ],
+  "notes": {
+    "sections": [
+      { "type": "heading", "id": "vr-h1", "level": 2, "content": "Synonyms and antonyms" },
+      { "type": "definition", "id": "vr-d1", "title": "Synonym", "content": "A word with the same or nearly the same meaning as another word." },
+      { "type": "definition", "id": "vr-d2", "title": "Antonym", "content": "A word with the opposite meaning of another word." },
+      { "type": "heading", "id": "vr-h2", "level": 3, "content": "Using context clues" },
+      { "type": "paragraph", "id": "vr-p1", "content": "Context clues are words or sentences near an unfamiliar word that help reveal its meaning. Look for definitions, examples, contrasts (such as but or however), and descriptions of the situation." },
+      { "type": "example", "id": "vr-e1", "title": "A contrast clue", "content": "In 'The shop was usually crowded, but today it was almost empty', the word 'empty' is a contrast to 'crowded', which helps reveal its meaning." },
+      { "type": "callout", "id": "vr-c1", "title": "Check the whole sentence", "content": "Test your chosen meaning by replacing the word in the sentence. If the sentence still makes sense, the meaning is likely correct.", "variant": "info" }
+    ]
+  },
+  "questions": [
+    {
+      "id": "english-g11-u1-t1-q1",
+      "type": "single_choice",
+      "text": "Choose the word closest in meaning to 'rapid'.",
+      "options": [
+        { "id": "english-g11-u1-t1-q1-a", "text": "slow" },
+        { "id": "english-g11-u1-t1-q1-b", "text": "quiet" },
+        { "id": "english-g11-u1-t1-q1-c", "text": "quick" },
+        { "id": "english-g11-u1-t1-q1-d", "text": "heavy" }
+      ],
+      "correctOptionId": "english-g11-u1-t1-q1-c",
+      "explanation": "Rapid and quick both mean moving or happening at high speed.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "english-g11-u1-t1-q2",
+      "type": "single_choice",
+      "text": "What does 'benevolent' most nearly mean?",
+      "options": [
+        { "id": "english-g11-u1-t1-q2-a", "text": "cruel" },
+        { "id": "english-g11-u1-t1-q2-b", "text": "kind" },
+        { "id": "english-g11-u1-t1-q2-c", "text": "lazy" },
+        { "id": "english-g11-u1-t1-q2-d", "text": "curious" }
+      ],
+      "correctOptionId": "english-g11-u1-t1-q2-b",
+      "explanation": "Benevolent describes someone who is well-meaning and kind. Cruel is its opposite.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "english-g11-u1-t1-q3",
+      "type": "single_choice",
+      "text": "Which word is an antonym of 'scarce'?",
+      "options": [
+        { "id": "english-g11-u1-t1-q3-a", "text": "rare" },
+        { "id": "english-g11-u1-t1-q3-b", "text": "valuable" },
+        { "id": "english-g11-u1-t1-q3-c", "text": "plentiful" },
+        { "id": "english-g11-u1-t1-q3-d", "text": "empty" }
+      ],
+      "correctOptionId": "english-g11-u1-t1-q3-c",
+      "explanation": "Scarce means in short supply, so its opposite is plentiful. Rare is a synonym of scarce.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

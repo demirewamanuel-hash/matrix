@@ -1,0 +1,94 @@
+{
+  "id": "physics-sample-exam",
+  "subjectId": "physics",
+  "title": "Physics Sample Examination",
+  "description": "A short demonstration paper covering units, energy, waves, and electric motors.",
+  "year": null,
+  "sourceType": "demo",
+  "sourceLabel": "Demonstration content. Not an official previous examination.",
+  "durationMinutes": 20,
+  "instructions": [
+    "Read each question carefully before selecting an answer.",
+    "Select one answer for each question.",
+    "You may mark questions for review and return to them at any time.",
+    "The exam is submitted automatically when the timer ends."
+  ],
+  "settings": { "shuffleQuestions": true, "shuffleOptions": true },
+  "questions": [
+    {
+      "id": "physics-sample-exam-q1",
+      "type": "single_choice",
+      "text": "What is the SI unit of force?",
+      "options": [
+        { "id": "physics-sample-exam-q1-a", "text": "Joule" },
+        { "id": "physics-sample-exam-q1-b", "text": "Newton" },
+        { "id": "physics-sample-exam-q1-c", "text": "Watt" },
+        { "id": "physics-sample-exam-q1-d", "text": "Pascal" }
+      ],
+      "correctOptionId": "physics-sample-exam-q1-b",
+      "explanation": "Force is measured in newtons. Joules measure energy, watts measure power, and pascals measure pressure.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "physics-sample-exam-q2",
+      "type": "single_choice",
+      "text": "A 2 kg object moves at 5 m/s. What is its kinetic energy?",
+      "options": [
+        { "id": "physics-sample-exam-q2-a", "text": "5 J" },
+        { "id": "physics-sample-exam-q2-b", "text": "10 J" },
+        { "id": "physics-sample-exam-q2-c", "text": "25 J" },
+        { "id": "physics-sample-exam-q2-d", "text": "50 J" }
+      ],
+      "correctOptionId": "physics-sample-exam-q2-c",
+      "explanation": "$KE = \\frac{1}{2}mv^2 = \\frac{1}{2}(2)(5)^2 = 25$ J.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "physics-sample-exam-q3",
+      "type": "single_choice",
+      "text": "Which quantity is measured in hertz?",
+      "options": [
+        { "id": "physics-sample-exam-q3-a", "text": "Period" },
+        { "id": "physics-sample-exam-q3-b", "text": "Frequency" },
+        { "id": "physics-sample-exam-q3-c", "text": "Wavelength" },
+        { "id": "physics-sample-exam-q3-d", "text": "Amplitude" }
+      ],
+      "correctOptionId": "physics-sample-exam-q3-b",
+      "explanation": "Hertz measures the number of cycles per second, which is frequency.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "physics-sample-exam-q4",
+      "type": "single_choice",
+      "text": "What is the approximate speed of light in a vacuum?",
+      "options": [
+        { "id": "physics-sample-exam-q4-a", "text": "$3 \\times 10^{8}$ m/s" },
+        { "id": "physics-sample-exam-q4-b", "text": "$3 \\times 10^{6}$ m/s" },
+        { "id": "physics-sample-exam-q4-c", "text": "$3 \\times 10^{5}$ m/s" },
+        { "id": "physics-sample-exam-q4-d", "text": "$3 \\times 10^{2}$ m/s" }
+      ],
+      "correctOptionId": "physics-sample-exam-q4-a",
+      "explanation": "The speed of light in a vacuum is approximately $3 \\times 10^{8}$ metres per second.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "physics-sample-exam-q5",
+      "type": "single_choice",
+      "text": "Which device converts electrical energy into kinetic energy?",
+      "options": [
+        { "id": "physics-sample-exam-q5-a", "text": "Generator" },
+        { "id": "physics-sample-exam-q5-b", "text": "Electric motor" },
+        { "id": "physics-sample-exam-q5-c", "text": "Transformer" },
+        { "id": "physics-sample-exam-q5-d", "text": "Battery" }
+      ],
+      "correctOptionId": "physics-sample-exam-q5-b",
+      "explanation": "An electric motor converts electrical energy into mechanical (kinetic) energy. A generator does the reverse.",
+      "difficulty": "medium",
+      "marks": 2
+    }
+  ]
+}

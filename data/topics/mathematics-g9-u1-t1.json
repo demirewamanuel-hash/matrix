@@ -1,0 +1,77 @@
+{
+  "id": "mathematics-g9-u1-t1",
+  "unitId": "mathematics-g9-u1",
+  "title": "Introduction to Number Systems",
+  "description": "Explore the main sets of numbers and how each set extends the one before it. This demonstration topic introduces the vocabulary used throughout the number systems unit.",
+  "learningObjectives": [
+    "Identify natural numbers, whole numbers, integers, and rational numbers",
+    "Describe how each number set extends the previous one",
+    "Place integers on a number line"
+  ],
+  "notes": {
+    "sections": [
+      { "type": "heading", "id": "ns-h1", "level": 2, "content": "Sets of numbers" },
+      { "type": "paragraph", "id": "ns-p1", "content": "Numbers are grouped into sets. Each set contains the one before it, so every natural number is a whole number, every whole number is an integer, and every integer is a rational number." },
+      { "type": "definition", "id": "ns-d1", "title": "Natural numbers", "content": "The counting numbers 1, 2, 3, 4, and so on. Zero and negative numbers are not natural numbers." },
+      { "type": "definition", "id": "ns-d2", "title": "Whole numbers", "content": "The natural numbers together with zero: 0, 1, 2, 3, and so on." },
+      { "type": "definition", "id": "ns-d3", "title": "Integers", "content": "The whole numbers and their negatives: ..., -2, -1, 0, 1, 2, and so on." },
+      { "type": "heading", "id": "ns-h2", "level": 3, "content": "How the sets relate" },
+      { "type": "formula", "id": "ns-f1", "content": "\\mathbb{N} \\subset \\mathbb{W} \\subset \\mathbb{Z} \\subset \\mathbb{Q}" },
+      { "type": "list", "id": "ns-l1", "ordered": false, "items": [
+        "$\\mathbb{N}$: natural numbers",
+        "$\\mathbb{W}$: whole numbers",
+        "$\\mathbb{Z}$: integers",
+        "$\\mathbb{Q}$: rational numbers"
+      ] },
+      { "type": "example", "id": "ns-e1", "title": "Classifying 7", "content": "The number 7 is a natural number, a whole number, an integer, and a rational number, because $7 = \\frac{7}{1}$." },
+      { "type": "callout", "id": "ns-c1", "title": "Zero is not natural", "content": "Zero belongs to the whole numbers and the integers, but it is not a natural number in this course.", "variant": "important" }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g9-u1-t1-q1",
+      "type": "single_choice",
+      "text": "Which set of numbers contains zero?",
+      "options": [
+        { "id": "mathematics-g9-u1-t1-q1-a", "text": "Natural numbers" },
+        { "id": "mathematics-g9-u1-t1-q1-b", "text": "Positive integers" },
+        { "id": "mathematics-g9-u1-t1-q1-c", "text": "Whole numbers" },
+        { "id": "mathematics-g9-u1-t1-q1-d", "text": "Prime numbers" }
+      ],
+      "correctOptionId": "mathematics-g9-u1-t1-q1-c",
+      "explanation": "Whole numbers are the natural numbers together with zero. Natural numbers and positive integers start at 1, and prime numbers are greater than 1.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g9-u1-t1-q2",
+      "type": "single_choice",
+      "text": "Which of the following is an integer but not a natural number?",
+      "options": [
+        { "id": "mathematics-g9-u1-t1-q2-a", "text": "$\\frac{3}{4}$" },
+        { "id": "mathematics-g9-u1-t1-q2-b", "text": "$-5$" },
+        { "id": "mathematics-g9-u1-t1-q2-c", "text": "$2.5$" },
+        { "id": "mathematics-g9-u1-t1-q2-d", "text": "$\\pi$" }
+      ],
+      "correctOptionId": "mathematics-g9-u1-t1-q2-b",
+      "explanation": "$-5$ is a whole number with a negative sign, so it is an integer. It is not a natural number because natural numbers are positive counting numbers.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g9-u1-t1-q3",
+      "type": "single_choice",
+      "text": "Which statement is true?",
+      "options": [
+        { "id": "mathematics-g9-u1-t1-q3-a", "text": "Every integer is a natural number." },
+        { "id": "mathematics-g9-u1-t1-q3-b", "text": "Every natural number is a whole number." },
+        { "id": "mathematics-g9-u1-t1-q3-c", "text": "Zero is a natural number." },
+        { "id": "mathematics-g9-u1-t1-q3-d", "text": "Negative numbers are whole numbers." }
+      ],
+      "correctOptionId": "mathematics-g9-u1-t1-q3-b",
+      "explanation": "The natural numbers are contained in the whole numbers. Integers include negatives and zero, and negative numbers are not whole numbers.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

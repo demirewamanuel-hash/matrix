@@ -1,0 +1,71 @@
+{
+  "id": "biology-g12-u1-t1",
+  "unitId": "biology-g12-u1",
+  "title": "Genetics",
+  "description": "Learn how alleles, dominance, and genotype and phenotype explain patterns of inheritance in a monohybrid cross.",
+  "learningObjectives": [
+    "Define allele, dominant, recessive, genotype, and phenotype",
+    "Predict the outcome of a monohybrid cross using a Punnett square",
+    "Explain when a recessive trait is expressed"
+  ],
+  "notes": {
+    "sections": [
+      { "type": "heading", "id": "gn-h1", "level": 2, "content": "Key genetic vocabulary" },
+      { "type": "definition", "id": "gn-d1", "title": "Allele", "content": "An alternative form of a gene that controls a particular characteristic." },
+      { "type": "definition", "id": "gn-d2", "title": "Genotype and phenotype", "content": "The genotype is the genetic makeup of an organism. The phenotype is its observable characteristic." },
+      { "type": "paragraph", "id": "gn-p1", "content": "A dominant allele, written with a capital letter, is expressed when at least one copy is present. A recessive allele, written with a lowercase letter, is expressed only when two copies are present." },
+      { "type": "heading", "id": "gn-h2", "level": 3, "content": "Monohybrid cross" },
+      { "type": "paragraph", "id": "gn-p2", "content": "A monohybrid cross follows one gene. When two heterozygous parents (Aa) are crossed, the offspring are $\\frac{1}{4}$ AA, $\\frac{1}{2}$ Aa, and $\\frac{1}{4}$ aa." },
+      { "type": "formula", "id": "gn-f1", "content": "\\text{Aa} \\times \\text{Aa} \\rightarrow 1\\,\\text{AA} : 2\\,\\text{Aa} : 1\\,\\text{aa}" },
+      { "type": "example", "id": "gn-e1", "title": "Phenotype ratio", "content": "The AA and Aa offspring show the dominant trait, and the aa offspring show the recessive trait. The phenotype ratio is $3:1$." },
+      { "type": "callout", "id": "gn-c1", "title": "Heterozygous means two different alleles", "content": "A heterozygous genotype such as Aa has one dominant allele and one recessive allele.", "variant": "info" }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t1-q1",
+      "type": "single_choice",
+      "text": "In a monohybrid cross of two heterozygous parents (Aa × Aa), what is the expected phenotype ratio?",
+      "options": [
+        { "id": "biology-g12-u1-t1-q1-a", "text": "1:1" },
+        { "id": "biology-g12-u1-t1-q1-b", "text": "1:2:1" },
+        { "id": "biology-g12-u1-t1-q1-c", "text": "3:1" },
+        { "id": "biology-g12-u1-t1-q1-d", "text": "9:3:3:1" }
+      ],
+      "correctOptionId": "biology-g12-u1-t1-q1-c",
+      "explanation": "Three of the four offspring genotypes (AA, Aa, Aa) show the dominant phenotype, and one (aa) shows the recessive phenotype, giving 3:1.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t1-q2",
+      "type": "single_choice",
+      "text": "What is a genotype?",
+      "options": [
+        { "id": "biology-g12-u1-t1-q2-a", "text": "The observable characteristic of an organism" },
+        { "id": "biology-g12-u1-t1-q2-b", "text": "The genetic makeup of an organism" },
+        { "id": "biology-g12-u1-t1-q2-c", "text": "The position of a gene on a chromosome" },
+        { "id": "biology-g12-u1-t1-q2-d", "text": "A type of chromosome" }
+      ],
+      "correctOptionId": "biology-g12-u1-t1-q2-b",
+      "explanation": "The genotype is the set of alleles an organism carries. The observable characteristic is the phenotype.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t1-q3",
+      "type": "single_choice",
+      "text": "A recessive allele is expressed only when",
+      "options": [
+        { "id": "biology-g12-u1-t1-q3-a", "text": "it is paired with a dominant allele" },
+        { "id": "biology-g12-u1-t1-q3-b", "text": "it is absent from the genotype" },
+        { "id": "biology-g12-u1-t1-q3-c", "text": "the organism is heterozygous" },
+        { "id": "biology-g12-u1-t1-q3-d", "text": "the organism is homozygous recessive" }
+      ],
+      "correctOptionId": "biology-g12-u1-t1-q3-d",
+      "explanation": "A recessive trait appears only when both alleles are recessive (for example aa). A dominant allele masks a recessive allele in a heterozygote.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

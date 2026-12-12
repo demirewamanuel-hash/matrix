@@ -1,0 +1,70 @@
+{
+  "id": "chemistry-g9-u1-t1",
+  "unitId": "chemistry-g9-u1",
+  "title": "Introduction to Chemistry",
+  "description": "Classify matter as pure substances or mixtures, and distinguish physical changes from chemical changes.",
+  "learningObjectives": [
+    "Distinguish elements, compounds, and mixtures",
+    "Classify changes as physical or chemical",
+    "Explain why a compound has properties different from its elements"
+  ],
+  "notes": {
+    "sections": [
+      { "type": "heading", "id": "ic-h1", "level": 2, "content": "Pure substances and mixtures" },
+      { "type": "definition", "id": "ic-d1", "title": "Element", "content": "A substance made of only one type of atom." },
+      { "type": "definition", "id": "ic-d2", "title": "Compound", "content": "A substance made of two or more elements chemically combined in fixed proportions." },
+      { "type": "definition", "id": "ic-d3", "title": "Mixture", "content": "Two or more substances mixed together that are not chemically combined. Their proportions can vary." },
+      { "type": "heading", "id": "ic-h2", "level": 3, "content": "Physical and chemical changes" },
+      { "type": "paragraph", "id": "ic-p1", "content": "In a physical change, the substance keeps its identity, as when ice melts into water. In a chemical change, new substances form, as when iron reacts with oxygen to form rust." },
+      { "type": "example", "id": "ic-e1", "title": "Water", "content": "Water is a compound of hydrogen and oxygen. Its properties are different from those of hydrogen gas and oxygen gas." },
+      { "type": "callout", "id": "ic-c1", "title": "Ask whether new substances form", "content": "If the change creates a new substance, it is chemical. If the substance is the same before and after, it is physical.", "variant": "info" }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g9-u1-t1-q1",
+      "type": "single_choice",
+      "text": "Which of these is a pure substance?",
+      "options": [
+        { "id": "chemistry-g9-u1-t1-q1-a", "text": "Air" },
+        { "id": "chemistry-g9-u1-t1-q1-b", "text": "Seawater" },
+        { "id": "chemistry-g9-u1-t1-q1-c", "text": "Distilled water" },
+        { "id": "chemistry-g9-u1-t1-q1-d", "text": "Milk" }
+      ],
+      "correctOptionId": "chemistry-g9-u1-t1-q1-c",
+      "explanation": "Distilled water contains only water molecules. Air, seawater, and milk are all mixtures.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g9-u1-t1-q2",
+      "type": "single_choice",
+      "text": "A compound is best described as",
+      "options": [
+        { "id": "chemistry-g9-u1-t1-q2-a", "text": "a substance made of one element only" },
+        { "id": "chemistry-g9-u1-t1-q2-b", "text": "two or more elements chemically combined" },
+        { "id": "chemistry-g9-u1-t1-q2-c", "text": "a mixture of gases" },
+        { "id": "chemistry-g9-u1-t1-q2-d", "text": "a substance made only of metals" }
+      ],
+      "correctOptionId": "chemistry-g9-u1-t1-q2-b",
+      "explanation": "A compound contains two or more different elements joined chemically in a fixed ratio.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g9-u1-t1-q3",
+      "type": "single_choice",
+      "text": "Which of the following is a physical change?",
+      "options": [
+        { "id": "chemistry-g9-u1-t1-q3-a", "text": "Burning wood" },
+        { "id": "chemistry-g9-u1-t1-q3-b", "text": "Rusting iron" },
+        { "id": "chemistry-g9-u1-t1-q3-c", "text": "Melting ice" },
+        { "id": "chemistry-g9-u1-t1-q3-d", "text": "Cooking an egg" }
+      ],
+      "correctOptionId": "chemistry-g9-u1-t1-q3-c",
+      "explanation": "Melting ice changes only its state. The water that forms is still water. Burning, rusting, and cooking create new substances.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

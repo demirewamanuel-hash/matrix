@@ -1,0 +1,74 @@
+{
+  "id": "english-g10-u1-t1",
+  "unitId": "english-g10-u1",
+  "title": "Grammar",
+  "description": "Practise subject-verb agreement, verb forms, and the parts of speech that connect ideas in a sentence.",
+  "learningObjectives": [
+    "Make verbs agree with their subjects",
+    "Use the correct past tense of irregular verbs",
+    "Identify conjunctions and the job they do"
+  ],
+  "notes": {
+    "sections": [
+      { "type": "heading", "id": "gr-h1", "level": 2, "content": "Subject-verb agreement" },
+      { "type": "paragraph", "id": "gr-p1", "content": "A singular subject takes a singular verb, and a plural subject takes a plural verb. With third-person singular subjects in the present simple, the verb usually takes -s or -es, and negatives use does not or doesn't." },
+      { "type": "example", "id": "gr-e1", "title": "Correct agreement", "content": "She doesn't like tea. The verb doesn't is singular to match the singular subject she." },
+      { "type": "heading", "id": "gr-h2", "level": 3, "content": "Irregular past tenses" },
+      { "type": "table", "id": "gr-t1", "headers": ["Base verb", "Past simple", "Past participle"], "rows": [
+        ["go", "went", "gone"],
+        ["see", "saw", "seen"],
+        ["write", "wrote", "written"]
+      ] },
+      { "type": "heading", "id": "gr-h3", "level": 3, "content": "Conjunctions" },
+      { "type": "definition", "id": "gr-d1", "title": "Conjunction", "content": "A word that joins words, phrases, or clauses. Examples include and, but, because, and although." },
+      { "type": "callout", "id": "gr-c1", "title": "Do not add -ed to irregular verbs", "content": "The past of go is went, not goed.", "variant": "warning" }
+    ]
+  },
+  "questions": [
+    {
+      "id": "english-g10-u1-t1-q1",
+      "type": "single_choice",
+      "text": "Choose the correct sentence.",
+      "options": [
+        { "id": "english-g10-u1-t1-q1-a", "text": "She don't like tea." },
+        { "id": "english-g10-u1-t1-q1-b", "text": "She not like tea." },
+        { "id": "english-g10-u1-t1-q1-c", "text": "She doesn't like tea." },
+        { "id": "english-g10-u1-t1-q1-d", "text": "She didn't likes tea." }
+      ],
+      "correctOptionId": "english-g10-u1-t1-q1-c",
+      "explanation": "The third-person singular subject she requires doesn't, and the main verb stays in its base form, like.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "english-g10-u1-t1-q2",
+      "type": "single_choice",
+      "text": "Choose the correct past tense of 'go'.",
+      "options": [
+        { "id": "english-g10-u1-t1-q2-a", "text": "goed" },
+        { "id": "english-g10-u1-t1-q2-b", "text": "went" },
+        { "id": "english-g10-u1-t1-q2-c", "text": "gone" },
+        { "id": "english-g10-u1-t1-q2-d", "text": "goes" }
+      ],
+      "correctOptionId": "english-g10-u1-t1-q2-b",
+      "explanation": "Go is irregular. Its simple past is went. Gone is the past participle, and goes is the present simple third-person form.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "english-g10-u1-t1-q3",
+      "type": "single_choice",
+      "text": "Which word is a conjunction?",
+      "options": [
+        { "id": "english-g10-u1-t1-q3-a", "text": "quickly" },
+        { "id": "english-g10-u1-t1-q3-b", "text": "because" },
+        { "id": "english-g10-u1-t1-q3-c", "text": "happy" },
+        { "id": "english-g10-u1-t1-q3-d", "text": "under" }
+      ],
+      "correctOptionId": "english-g10-u1-t1-q3-b",
+      "explanation": "Because joins two clauses. Quickly is an adverb, happy is an adjective, and under is a preposition.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

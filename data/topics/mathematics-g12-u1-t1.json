@@ -1,0 +1,69 @@
+{
+  "id": "mathematics-g12-u1-t1",
+  "unitId": "mathematics-g12-u1",
+  "title": "Advanced Functions",
+  "description": "Combine functions by composition and find inverse functions for one-to-one functions.",
+  "learningObjectives": [
+    "Compose two functions",
+    "Find the inverse of a linear function",
+    "Identify one-to-one functions"
+  ],
+  "notes": {
+    "sections": [
+      { "type": "heading", "id": "af-h1", "level": 2, "content": "Composition of functions" },
+      { "type": "definition", "id": "af-d1", "title": "Composition", "content": "$(f \\circ g)(x) = f(g(x))$. The output of $g$ becomes the input of $f$." },
+      { "type": "example", "id": "af-e1", "title": "Composing", "content": "If $f(x) = x + 1$ and $g(x) = 2x$, then $(f \\circ g)(x) = f(2x) = 2x + 1$." },
+      { "type": "heading", "id": "af-h2", "level": 2, "content": "Inverse functions" },
+      { "type": "paragraph", "id": "af-p1", "content": "The inverse $f^{-1}$ reverses the action of $f$. To find it, write $y = f(x)$, swap $x$ and $y$, then solve for $y$." },
+      { "type": "formula", "id": "af-f1", "content": "f(x) = 3x - 6 \\quad \\Rightarrow \\quad y = 3x - 6 \\quad \\Rightarrow \\quad x = \\frac{y + 6}{3} \\quad \\Rightarrow \\quad f^{-1}(x) = \\frac{x + 6}{3}" },
+      { "type": "callout", "id": "af-c1", "title": "One-to-one requirement", "content": "A function has an inverse function only when it is one-to-one, meaning each output comes from exactly one input.", "variant": "important" }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u1-t1-q1",
+      "type": "single_choice",
+      "text": "If $f(x) = x + 1$ and $g(x) = 2x$, what is $(f \\circ g)(x)$?",
+      "options": [
+        { "id": "mathematics-g12-u1-t1-q1-a", "text": "$2x + 2$" },
+        { "id": "mathematics-g12-u1-t1-q1-b", "text": "$2x + 1$" },
+        { "id": "mathematics-g12-u1-t1-q1-c", "text": "$x^2 + 1$" },
+        { "id": "mathematics-g12-u1-t1-q1-d", "text": "$3x + 1$" }
+      ],
+      "correctOptionId": "mathematics-g12-u1-t1-q1-b",
+      "explanation": "$(f \\circ g)(x) = f(g(x)) = f(2x) = 2x + 1$.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u1-t1-q2",
+      "type": "single_choice",
+      "text": "If $f(x) = 3x - 6$, what is $f^{-1}(x)$?",
+      "options": [
+        { "id": "mathematics-g12-u1-t1-q2-a", "text": "$\\frac{x + 6}{3}$" },
+        { "id": "mathematics-g12-u1-t1-q2-b", "text": "$\\frac{x - 6}{3}$" },
+        { "id": "mathematics-g12-u1-t1-q2-c", "text": "$3x + 6$" },
+        { "id": "mathematics-g12-u1-t1-q2-d", "text": "$\\frac{x}{3} - 6$" }
+      ],
+      "correctOptionId": "mathematics-g12-u1-t1-q2-a",
+      "explanation": "Solve $y = 3x - 6$ for $x$: $x = \\frac{y + 6}{3}$. Renaming the variable gives $f^{-1}(x) = \\frac{x + 6}{3}$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u1-t1-q3",
+      "type": "single_choice",
+      "text": "Which function is one-to-one over all real numbers?",
+      "options": [
+        { "id": "mathematics-g12-u1-t1-q3-a", "text": "$x^2$" },
+        { "id": "mathematics-g12-u1-t1-q3-b", "text": "$|x|$" },
+        { "id": "mathematics-g12-u1-t1-q3-c", "text": "$x^3$" },
+        { "id": "mathematics-g12-u1-t1-q3-d", "text": "$\\sin x$" }
+      ],
+      "correctOptionId": "mathematics-g12-u1-t1-q3-c",
+      "explanation": "Every real number has exactly one cube, and each cube comes from exactly one real input. $x^2$ and $|x|$ give the same output for $x$ and $-x$, and $\\sin x$ repeats its values.",
+      "difficulty": "hard",
+      "marks": 1
+    }
+  ]
+}

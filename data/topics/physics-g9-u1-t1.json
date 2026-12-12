@@ -1,0 +1,76 @@
+{
+  "id": "physics-g9-u1-t1",
+  "unitId": "physics-g9-u1",
+  "title": "Measurements and Physical Quantities",
+  "description": "Learn the SI base units, how physical quantities are classified as scalar or vector, and how to convert between units with prefixes.",
+  "learningObjectives": [
+    "Name the SI base units for length, mass, and time",
+    "Distinguish scalar quantities from vector quantities",
+    "Convert between metric units using prefixes"
+  ],
+  "notes": {
+    "sections": [
+      { "type": "heading", "id": "pm-h1", "level": 2, "content": "SI base units" },
+      { "type": "table", "id": "pm-t1", "headers": ["Quantity", "SI base unit", "Symbol"], "rows": [
+        ["Length", "metre", "m"],
+        ["Mass", "kilogram", "kg"],
+        ["Time", "second", "s"],
+        ["Temperature", "kelvin", "K"]
+      ] },
+      { "type": "heading", "id": "pm-h2", "level": 3, "content": "Scalars and vectors" },
+      { "type": "definition", "id": "pm-d1", "title": "Scalar", "content": "A quantity described only by its magnitude, such as mass, temperature, or speed." },
+      { "type": "definition", "id": "pm-d2", "title": "Vector", "content": "A quantity described by both magnitude and direction, such as velocity or force." },
+      { "type": "heading", "id": "pm-h3", "level": 3, "content": "Converting units" },
+      { "type": "formula", "id": "pm-f1", "content": "1\\,\\text{km} = 1000\\,\\text{m}" },
+      { "type": "example", "id": "pm-e1", "title": "Kilometres to metres", "content": "$2.5\\,\\text{km} = 2.5 \\times 1000\\,\\text{m} = 2500\\,\\text{m}$." },
+      { "type": "callout", "id": "pm-c1", "title": "Speed is a scalar", "content": "Speed has no direction. Velocity includes direction, so it is a vector.", "variant": "info" }
+    ]
+  },
+  "questions": [
+    {
+      "id": "physics-g9-u1-t1-q1",
+      "type": "single_choice",
+      "text": "Which is the SI base unit of mass?",
+      "options": [
+        { "id": "physics-g9-u1-t1-q1-a", "text": "Gram" },
+        { "id": "physics-g9-u1-t1-q1-b", "text": "Kilogram" },
+        { "id": "physics-g9-u1-t1-q1-c", "text": "Pound" },
+        { "id": "physics-g9-u1-t1-q1-d", "text": "Tonne" }
+      ],
+      "correctOptionId": "physics-g9-u1-t1-q1-b",
+      "explanation": "The kilogram is the SI base unit of mass. The gram is a prefixed unit of a thousandth of a kilogram, and the pound and tonne are not SI base units.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "physics-g9-u1-t1-q2",
+      "type": "single_choice",
+      "text": "Which quantity is a vector?",
+      "options": [
+        { "id": "physics-g9-u1-t1-q2-a", "text": "Speed" },
+        { "id": "physics-g9-u1-t1-q2-b", "text": "Mass" },
+        { "id": "physics-g9-u1-t1-q2-c", "text": "Velocity" },
+        { "id": "physics-g9-u1-t1-q2-d", "text": "Temperature" }
+      ],
+      "correctOptionId": "physics-g9-u1-t1-q2-c",
+      "explanation": "Velocity has both magnitude and direction. Speed, mass, and temperature have magnitude only.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "physics-g9-u1-t1-q3",
+      "type": "single_choice",
+      "text": "How many metres are there in 2.5 km?",
+      "options": [
+        { "id": "physics-g9-u1-t1-q3-a", "text": "25 m" },
+        { "id": "physics-g9-u1-t1-q3-b", "text": "250 m" },
+        { "id": "physics-g9-u1-t1-q3-c", "text": "2500 m" },
+        { "id": "physics-g9-u1-t1-q3-d", "text": "25000 m" }
+      ],
+      "correctOptionId": "physics-g9-u1-t1-q3-c",
+      "explanation": "One kilometre is 1000 metres, so 2.5 km is $2.5 \\times 1000 = 2500$ m.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

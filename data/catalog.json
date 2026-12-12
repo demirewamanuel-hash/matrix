@@ -1,0 +1,84 @@
+{
+  "subjects": [
+    {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "slug": "mathematics",
+      "description": "Number systems, algebra, functions, and advanced problem solving. Demonstration content.",
+      "grades": [9, 10, 11, 12]
+    },
+    {
+      "id": "biology",
+      "name": "Biology",
+      "slug": "biology",
+      "description": "Cells, human body systems, and heredity. Demonstration content.",
+      "grades": [9, 10, 11, 12]
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "slug": "chemistry",
+      "description": "Matter, atomic structure, bonding, and organic compounds. Demonstration content.",
+      "grades": [9, 10, 11, 12]
+    },
+    {
+      "id": "physics",
+      "name": "Physics",
+      "slug": "physics",
+      "description": "Measurement, motion, forces, and electricity. Demonstration content.",
+      "grades": [9, 10, 11, 12]
+    },
+    {
+      "id": "english",
+      "name": "English",
+      "slug": "english",
+      "description": "Reading comprehension, grammar, and vocabulary. Demonstration content.",
+      "grades": [9, 10, 11, 12]
+    }
+  ],
+  "grades": [
+    { "id": "mathematics-g9", "subjectId": "mathematics", "gradeNumber": 9, "title": "Grade 9", "unitIds": ["mathematics-g9-u1", "mathematics-g9-u2"] },
+    { "id": "mathematics-g10", "subjectId": "mathematics", "gradeNumber": 10, "title": "Grade 10", "unitIds": ["mathematics-g10-u1"] },
+    { "id": "mathematics-g11", "subjectId": "mathematics", "gradeNumber": 11, "title": "Grade 11", "unitIds": ["mathematics-g11-u1"] },
+    { "id": "mathematics-g12", "subjectId": "mathematics", "gradeNumber": 12, "title": "Grade 12", "unitIds": ["mathematics-g12-u1"] },
+    { "id": "biology-g9", "subjectId": "biology", "gradeNumber": 9, "title": "Grade 9", "unitIds": ["biology-g9-u1"] },
+    { "id": "biology-g10", "subjectId": "biology", "gradeNumber": 10, "title": "Grade 10", "unitIds": ["biology-g10-u1"] },
+    { "id": "biology-g11", "subjectId": "biology", "gradeNumber": 11, "title": "Grade 11", "unitIds": ["biology-g11-u1"] },
+    { "id": "biology-g12", "subjectId": "biology", "gradeNumber": 12, "title": "Grade 12", "unitIds": ["biology-g12-u1"] },
+    { "id": "chemistry-g9", "subjectId": "chemistry", "gradeNumber": 9, "title": "Grade 9", "unitIds": ["chemistry-g9-u1"] },
+    { "id": "chemistry-g10", "subjectId": "chemistry", "gradeNumber": 10, "title": "Grade 10", "unitIds": ["chemistry-g10-u1"] },
+    { "id": "chemistry-g11", "subjectId": "chemistry", "gradeNumber": 11, "title": "Grade 11", "unitIds": ["chemistry-g11-u1"] },
+    { "id": "chemistry-g12", "subjectId": "chemistry", "gradeNumber": 12, "title": "Grade 12", "unitIds": ["chemistry-g12-u1"] },
+    { "id": "physics-g9", "subjectId": "physics", "gradeNumber": 9, "title": "Grade 9", "unitIds": ["physics-g9-u1"] },
+    { "id": "physics-g10", "subjectId": "physics", "gradeNumber": 10, "title": "Grade 10", "unitIds": ["physics-g10-u1"] },
+    { "id": "physics-g11", "subjectId": "physics", "gradeNumber": 11, "title": "Grade 11", "unitIds": ["physics-g11-u1"] },
+    { "id": "physics-g12", "subjectId": "physics", "gradeNumber": 12, "title": "Grade 12", "unitIds": ["physics-g12-u1"] },
+    { "id": "english-g9", "subjectId": "english", "gradeNumber": 9, "title": "Grade 9", "unitIds": ["english-g9-u1"] },
+    { "id": "english-g10", "subjectId": "english", "gradeNumber": 10, "title": "Grade 10", "unitIds": ["english-g10-u1"] },
+    { "id": "english-g11", "subjectId": "english", "gradeNumber": 11, "title": "Grade 11", "unitIds": ["english-g11-u1"] },
+    { "id": "english-g12", "subjectId": "english", "gradeNumber": 12, "title": "Grade 12", "unitIds": ["english-g12-u1"] }
+  ],
+  "units": [
+    { "id": "mathematics-g9-u1", "gradeId": "mathematics-g9", "title": "Number Systems", "description": "Sets of numbers and how they relate.", "topicIds": ["mathematics-g9-u1-t1", "mathematics-g9-u1-t2"], "order": 1 },
+    { "id": "mathematics-g9-u2", "gradeId": "mathematics-g9", "title": "Algebra", "description": "Algebraic expressions and simplification.", "topicIds": ["mathematics-g9-u2-t1"], "order": 2 },
+    { "id": "mathematics-g10-u1", "gradeId": "mathematics-g10", "title": "Functions", "description": "Function notation, domain, and range.", "topicIds": ["mathematics-g10-u1-t1"], "order": 1 },
+    { "id": "mathematics-g11-u1", "gradeId": "mathematics-g11", "title": "Further Algebra", "description": "Polynomial expressions and their operations.", "topicIds": ["mathematics-g11-u1-t1"], "order": 1 },
+    { "id": "mathematics-g12-u1", "gradeId": "mathematics-g12", "title": "Advanced Mathematics", "description": "Composition and inverse functions.", "topicIds": ["mathematics-g12-u1-t1"], "order": 1 },
+    { "id": "biology-g9-u1", "gradeId": "biology-g9", "title": "Living Cells", "description": "Cell structure and organelles.", "topicIds": ["biology-g9-u1-t1"], "order": 1 },
+    { "id": "biology-g10-u1", "gradeId": "biology-g10", "title": "Human Body Systems", "description": "Digestion and nutrition in humans.", "topicIds": ["biology-g10-u1-t1"], "order": 1 },
+    { "id": "biology-g11-u1", "gradeId": "biology-g11", "title": "Cell Biology", "description": "Cell membranes and transport.", "topicIds": ["biology-g11-u1-t1"], "order": 1 },
+    { "id": "biology-g12-u1", "gradeId": "biology-g12", "title": "Heredity and Genetics", "description": "Alleles and inheritance patterns.", "topicIds": ["biology-g12-u1-t1"], "order": 1 },
+    { "id": "chemistry-g9-u1", "gradeId": "chemistry-g9", "title": "Foundations of Chemistry", "description": "Matter, elements, and compounds.", "topicIds": ["chemistry-g9-u1-t1"], "order": 1 },
+    { "id": "chemistry-g10-u1", "gradeId": "chemistry-g10", "title": "Atoms and Elements", "description": "Atomic structure and isotopes.", "topicIds": ["chemistry-g10-u1-t1"], "order": 1 },
+    { "id": "chemistry-g11-u1", "gradeId": "chemistry-g11", "title": "Bonding and Structure", "description": "Ionic and covalent bonding.", "topicIds": ["chemistry-g11-u1-t1"], "order": 1 },
+    { "id": "chemistry-g12-u1", "gradeId": "chemistry-g12", "title": "Organic Compounds", "description": "Hydrocarbons and functional groups.", "topicIds": ["chemistry-g12-u1-t1"], "order": 1 },
+    { "id": "physics-g9-u1", "gradeId": "physics-g9", "title": "Measurement", "description": "SI units and physical quantities.", "topicIds": ["physics-g9-u1-t1"], "order": 1 },
+    { "id": "physics-g10-u1", "gradeId": "physics-g10", "title": "Kinematics", "description": "Speed, velocity, and acceleration.", "topicIds": ["physics-g10-u1-t1"], "order": 1 },
+    { "id": "physics-g11-u1", "gradeId": "physics-g11", "title": "Forces and Motion", "description": "Newton's laws and force calculations.", "topicIds": ["physics-g11-u1-t1"], "order": 1 },
+    { "id": "physics-g12-u1", "gradeId": "physics-g12", "title": "Electric Circuits", "description": "Current, voltage, and resistance.", "topicIds": ["physics-g12-u1-t1"], "order": 1 },
+    { "id": "english-g9-u1", "gradeId": "english-g9", "title": "Reading Skills", "description": "Main ideas, details, and inference.", "topicIds": ["english-g9-u1-t1"], "order": 1 },
+    { "id": "english-g10-u1", "gradeId": "english-g10", "title": "Grammar Foundations", "description": "Agreement and verb tense.", "topicIds": ["english-g10-u1-t1"], "order": 1 },
+    { "id": "english-g11-u1", "gradeId": "english-g11", "title": "Vocabulary in Context", "description": "Synonyms, antonyms, and context clues.", "topicIds": ["english-g11-u1-t1"], "order": 1 },
+    { "id": "english-g12-u1", "gradeId": "english-g12", "title": "Advanced Grammar", "description": "Conditionals, reported speech, and passive voice.", "topicIds": ["english-g12-u1-t1"], "order": 1 }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "chemistry-g10-u1-t1",
+  "unitId": "chemistry-g10-u1",
+  "title": "Atomic Structure",
+  "description": "Explore protons, neutrons, and electrons, and use atomic number and mass number to describe atoms and isotopes.",
+  "learningObjectives": [
+    "Describe the charge and location of subatomic particles",
+    "Use atomic number and mass number to find the number of neutrons",
+    "Explain what isotopes are"
+  ],
+  "notes": {
+    "sections": [
+      { "type": "heading", "id": "as-h1", "level": 2, "content": "Subatomic particles" },
+      { "type": "table", "id": "as-t1", "headers": ["Particle", "Charge", "Location"], "rows": [
+        ["Proton", "+1", "Nucleus"],
+        ["Neutron", "0", "Nucleus"],
+        ["Electron", "-1", "Outside the nucleus, in shells"]
+      ] },
+      { "type": "heading", "id": "as-h2", "level": 3, "content": "Atomic number and mass number" },
+      { "type": "definition", "id": "as-d1", "title": "Atomic number (Z)", "content": "The number of protons in an atom. It identifies the element." },
+      { "type": "definition", "id": "as-d2", "title": "Mass number (A)", "content": "The total number of protons and neutrons in the nucleus." },
+      { "type": "formula", "id": "as-f1", "content": "\\text{Number of neutrons} = A - Z" },
+      { "type": "example", "id": "as-e1", "title": "Sodium-23", "content": "An atom with atomic number 11 and mass number 23 has $23 - 11 = 12$ neutrons." },
+      { "type": "heading", "id": "as-h3", "level": 3, "content": "Isotopes" },
+      { "type": "paragraph", "id": "as-p1", "content": "Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons. Isotopes therefore have different mass numbers." },
+      { "type": "callout", "id": "as-c1", "title": "Neutral atoms", "content": "In a neutral atom the number of electrons equals the number of protons.", "variant": "info" }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g10-u1-t1-q1",
+      "type": "single_choice",
+      "text": "An atom has atomic number 11 and mass number 23. How many neutrons does it have?",
+      "options": [
+        { "id": "chemistry-g10-u1-t1-q1-a", "text": "11" },
+        { "id": "chemistry-g10-u1-t1-q1-b", "text": "23" },
+        { "id": "chemistry-g10-u1-t1-q1-c", "text": "12" },
+        { "id": "chemistry-g10-u1-t1-q1-d", "text": "34" }
+      ],
+      "correctOptionId": "chemistry-g10-u1-t1-q1-c",
+      "explanation": "Neutrons = mass number − atomic number = 23 − 11 = 12.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g10-u1-t1-q2",
+      "type": "single_choice",
+      "text": "Which particle has a negative charge?",
+      "options": [
+        { "id": "chemistry-g10-u1-t1-q2-a", "text": "Proton" },
+        { "id": "chemistry-g10-u1-t1-q2-b", "text": "Neutron" },
+        { "id": "chemistry-g10-u1-t1-q2-c", "text": "Electron" },
+        { "id": "chemistry-g10-u1-t1-q2-d", "text": "Nucleus" }
+      ],
+      "correctOptionId": "chemistry-g10-u1-t1-q2-c",
+      "explanation": "Electrons carry a negative charge. Protons are positive, neutrons are neutral, and the nucleus is a region containing protons and neutrons.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g10-u1-t1-q3",
+      "type": "single_choice",
+      "text": "Isotopes of the same element differ in their number of",
+      "options": [
+        { "id": "chemistry-g10-u1-t1-q3-a", "text": "protons" },
+        { "id": "chemistry-g10-u1-t1-q3-b", "text": "neutrons" },
+        { "id": "chemistry-g10-u1-t1-q3-c", "text": "electrons in a neutral atom" },
+        { "id": "chemistry-g10-u1-t1-q3-d", "text": "elements" }
+      ],
+      "correctOptionId": "chemistry-g10-u1-t1-q3-b",
+      "explanation": "Isotopes have the same number of protons, which defines the element, but a different number of neutrons.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}
