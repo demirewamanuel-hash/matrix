@@ -52,7 +52,7 @@ export function ProgressOverview({ totals, subjects }: ProgressOverviewProps) {
       {summary.continueAttempt ? (
         <section
           aria-labelledby="continue-heading"
-          className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-border bg-surface p-5"
+          className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-primary/30 bg-primary/5 p-5"
         >
           <div className="min-w-0 space-y-1">
             <h2 id="continue-heading" className="text-sm font-medium text-muted">
@@ -82,11 +82,16 @@ export function ProgressOverview({ totals, subjects }: ProgressOverviewProps) {
         </h2>
         <ul className="grid gap-4 md:grid-cols-2">
           {summary.subjects.map((subject) => (
-            <li key={subject.subjectId} className="rounded-xl border border-border bg-surface p-5">
-              <ProgressBar
-                value={percentage(subject.completedTopics, subject.totalTopics)}
-                label={`${subjectNameById.get(subject.subjectId) ?? subject.subjectId}: ${subject.completedTopics} of ${subject.totalTopics} topics`}
-              />
+            <li key={subject.subjectId}>
+              <Link
+                href={`/study/${subject.subjectId}`}
+                className="block rounded-xl border border-border bg-surface p-5 transition-colors hover:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              >
+                <ProgressBar
+                  value={percentage(subject.completedTopics, subject.totalTopics)}
+                  label={`${subjectNameById.get(subject.subjectId) ?? subject.subjectId}: ${subject.completedTopics} of ${subject.totalTopics} topics`}
+                />
+              </Link>
             </li>
           ))}
         </ul>
