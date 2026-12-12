@@ -1,0 +1,190 @@
+  {
+    "id": "mathematics-g12-u1-t6",
+    "unitId": "mathematics-g12-u1",
+    "title": "Geometric Sequences and Common Ratio",
+    "description": "Introduces geometric progressions and identifies the constant ratio between consecutive non-zero terms.",
+    "learningObjectives": [
+      "Recognize a geometric sequence",
+      "Calculate the common ratio",
+      "Generate terms by multiplying by the common ratio"
+    ],
+    "notes": {
+      "sections": [
+        {
+          "type": "definition",
+          "id": "geo-d1",
+          "title": "Geometric sequence or geometric progression",
+          "content": "A geometric sequence or geometric progression is one in which the ratio between consecutive terms is a non-zero constant. This constant is called the common ratio."
+        },
+        {
+          "type": "formula",
+          "id": "geo-f1",
+          "content": "r = G_{n+1}/G_n, provided G_n ≠ 0"
+        },
+        {
+          "type": "paragraph",
+          "id": "geo-p1",
+          "content": "Activity 1.4 asks students to find the ratios between consecutive terms in examples including 2, 6, 18, 54, … and 2, −2, 2, −2, … ."
+        },
+        {
+          "type": "example",
+          "id": "geo-e1",
+          "title": "Finding a common ratio",
+          "content": "For 3, 6, 12, 24, 48, …, each term is twice the preceding term. The common ratio is r = 2, and the sixth term is 96."
+        },
+        {
+          "type": "example",
+          "id": "geo-e2",
+          "title": "Generating terms",
+          "content": "If the first term is −1/2 and the common ratio is 1/2, multiply each term by 1/2 to obtain the second through fifth terms: −1/4, −1/8, −1/16, and −1/32."
+        },
+        {
+          "type": "list",
+          "id": "geo-l1",
+          "ordered": false,
+          "items": [
+            "For 1, 2, 4, 8, 16, …, find r and the sixth term.",
+            "Given first term 1 and common ratio 3, find the second, third, fourth, and fifth terms."
+          ],
+          "content": "Exercise 1.7 asks students to find the common ratio and sixth term for 1, 2, 4, 8, 16, … and to generate later terms when the first term is 1 and the common ratio is 3."
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "mathematics-g12-u1-t6-q1",
+        "type": "single_choice",
+        "text": "Which sequence is geometric?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t6-q1-a",
+            "text": "2, 6, 18, 54"
+          },
+          {
+            "id": "mathematics-g12-u1-t6-q1-b",
+            "text": "2, 4, 8, 15"
+          },
+          {
+            "id": "mathematics-g12-u1-t6-q1-c",
+            "text": "3, 6, 9, 12"
+          },
+          {
+            "id": "mathematics-g12-u1-t6-q1-d",
+            "text": "1, 4, 9, 16"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t6-q1-a",
+        "explanation": "Each term is obtained by multiplying the preceding term by 3.",
+        "difficulty": "easy",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t6-q2",
+        "type": "single_choice",
+        "text": "Find the common ratio of 3, 6, 12, 24, ...",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t6-q2-a",
+            "text": "2"
+          },
+          {
+            "id": "mathematics-g12-u1-t6-q2-b",
+            "text": "3"
+          },
+          {
+            "id": "mathematics-g12-u1-t6-q2-c",
+            "text": "6"
+          },
+          {
+            "id": "mathematics-g12-u1-t6-q2-d",
+            "text": "12"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t6-q2-a",
+        "explanation": "Divide a term by the preceding term: 6/3 = 2.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t6-q3",
+        "type": "single_choice",
+        "text": "What is the sixth term of 3, 6, 12, 24, ...?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t6-q3-a",
+            "text": "48"
+          },
+          {
+            "id": "mathematics-g12-u1-t6-q3-b",
+            "text": "72"
+          },
+          {
+            "id": "mathematics-g12-u1-t6-q3-c",
+            "text": "96"
+          },
+          {
+            "id": "mathematics-g12-u1-t6-q3-d",
+            "text": "192"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t6-q3-c",
+        "explanation": "Continue multiplying by 2: 48 is fifth and 96 is sixth.",
+        "difficulty": "hard",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t6-q4",
+        "type": "single_choice",
+        "text": "For a geometric sequence, how is the common ratio found?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t6-q4-a",
+            "text": "Subtract consecutive terms"
+          },
+          {
+            "id": "mathematics-g12-u1-t6-q4-b",
+            "text": "Divide a term by the preceding term"
+          },
+          {
+            "id": "mathematics-g12-u1-t6-q4-c",
+            "text": "Add the first and last terms"
+          },
+          {
+            "id": "mathematics-g12-u1-t6-q4-d",
+            "text": "Multiply consecutive terms"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t6-q4-b",
+        "explanation": "The common ratio is $r=G_{n+1}/G_n$ when the preceding term is non-zero.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t6-q5",
+        "type": "single_choice",
+        "text": "What are the next two terms of −1/2, −1/4, −1/8, ...?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t6-q5-a",
+            "text": "−1/16, −1/32"
+          },
+          {
+            "id": "mathematics-g12-u1-t6-q5-b",
+            "text": "1/16, 1/32"
+          },
+          {
+            "id": "mathematics-g12-u1-t6-q5-c",
+            "text": "−1/12, −1/16"
+          },
+          {
+            "id": "mathematics-g12-u1-t6-q5-d",
+            "text": "−1/4, −1/2"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t6-q5-a",
+        "explanation": "The common ratio is 1/2, so each term is half the preceding term.",
+        "difficulty": "medium",
+        "marks": 1
+      }
+    ]
+  }

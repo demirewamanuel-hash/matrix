@@ -1,0 +1,217 @@
+  {
+    "id": "mathematics-g12-u1-t15",
+    "unitId": "mathematics-g12-u1",
+    "title": "Recurring Decimals as Infinite Geometric Series",
+    "description": "Shows how purely and mixed recurring decimals are represented as infinite decimals and converted into fractions using geometric series.",
+    "learningObjectives": [
+      "Define recurring and repeating decimals",
+      "Distinguish purely recurring decimals from mixed recurring decimals",
+      "Convert a purely recurring decimal into a fraction using a geometric series",
+      "Identify the period of a recurring decimal"
+    ],
+    "notes": {
+      "sections": [
+        {
+          "type": "definition",
+          "id": "rd-d1",
+          "title": "Recurring or repeating decimal",
+          "content": "Recurring or repeating decimals are rational numbers whose decimal representations contain a pattern of digits that repeats indefinitely after the decimal point."
+        },
+        {
+          "type": "definition",
+          "id": "rd-d2",
+          "title": "Purely recurring decimal",
+          "content": "A purely recurring decimal is one whose repeating cycle begins immediately after the decimal point."
+        },
+        {
+          "type": "definition",
+          "id": "rd-d3",
+          "title": "Mixed recurring decimal",
+          "content": "A mixed recurring decimal has one or more non-repeating digits after the decimal point before the repeating cycle begins."
+        },
+        {
+          "type": "definition",
+          "id": "rd-d4",
+          "title": "Period",
+          "content": "The number of digits in the repeating pattern is called the period."
+        },
+        {
+          "type": "paragraph",
+          "id": "rd-p1",
+          "content": "The textbook notes that all recurring decimals are infinite decimals. It describes purely recurring decimals as fractions whose reduced denominators have prime factors other than 2 or 5, and mixed recurring decimals as having denominators involving factors 2 and/or 5 together with other prime factors."
+        },
+        {
+          "type": "heading",
+          "id": "rd-h1",
+          "level": 2,
+          "content": "Converting a purely recurring decimal"
+        },
+        {
+          "type": "example",
+          "id": "rd-e1",
+          "title": "Converting 0.333…",
+          "content": "The decimal 0.333333… can be written as 0.3 + 0.03 + 0.003 + ⋯ . This is an infinite geometric series with first term 3/10 and common ratio 1/10. Its sum is (3/10)/(1 − 1/10) = 1/3."
+        },
+        {
+          "type": "example",
+          "id": "rd-e2",
+          "title": "Converting 0.474747…",
+          "content": "The decimal 0.474747… can be written as 0.47 + 0.0047 + 0.000047 + ⋯ . It is a geometric series with first term 47/100 and common ratio 1/100, giving a sum of 47/99."
+        },
+        {
+          "type": "callout",
+          "id": "rd-c1",
+          "title": "Recurring-decimal pattern",
+          "variant": "info",
+          "content": "For a purely recurring decimal less than one, the textbook notes that the repeating digits form the numerator and the denominator consists of as many 9s as there are digits in the repeating period."
+        },
+        {
+          "type": "list",
+          "id": "rd-l1",
+          "ordered": false,
+          "items": [
+            "Convert the recurring decimals listed in the textbook exercise to fractions.",
+            "Convert the mixed recurring decimals in Review Exercise questions 15 and 16 to fractions, preserving the repeating-digit markings shown in the source."
+          ],
+          "content": "Exercise 1.?? asks students to convert the listed recurring decimals to fractions. The review exercise also includes mixed recurring decimals such as 0.317, 0.037, and 3.2354 (the overline notation is shown in the textbook)."
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "mathematics-g12-u1-t15-q1",
+        "type": "single_choice",
+        "text": "Which recurring decimal can be represented as $0.3+0.03+0.003+\\cdots$?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t15-q1-a",
+            "text": "$0.\\overline{3}$"
+          },
+          {
+            "id": "mathematics-g12-u1-t15-q1-b",
+            "text": "$0.\\overline{03}$"
+          },
+          {
+            "id": "mathematics-g12-u1-t15-q1-c",
+            "text": "$0.\\overline{30}$"
+          },
+          {
+            "id": "mathematics-g12-u1-t15-q1-d",
+            "text": "$0.\\overline{003}$"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t15-q1-a",
+        "explanation": "The terms add to 0.333... .",
+        "difficulty": "easy",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t15-q2",
+        "type": "single_choice",
+        "text": "Express $0.\\overline{6}$ as a fraction using a geometric series.",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t15-q2-a",
+            "text": "$\\frac16$"
+          },
+          {
+            "id": "mathematics-g12-u1-t15-q2-b",
+            "text": "$\\frac13$"
+          },
+          {
+            "id": "mathematics-g12-u1-t15-q2-c",
+            "text": "$\\frac23$"
+          },
+          {
+            "id": "mathematics-g12-u1-t15-q2-d",
+            "text": "$\\frac56$"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t15-q2-c",
+        "explanation": "The series is 0.6 + 0.06 + ... with first term 0.6 and ratio 0.1; its sum is 0.6/0.9 = 2/3.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t15-q3",
+        "type": "single_choice",
+        "text": "What is the common ratio in $0.4+0.04+0.004+\\cdots$?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t15-q3-a",
+            "text": "0.4"
+          },
+          {
+            "id": "mathematics-g12-u1-t15-q3-b",
+            "text": "0.1"
+          },
+          {
+            "id": "mathematics-g12-u1-t15-q3-c",
+            "text": "0.01"
+          },
+          {
+            "id": "mathematics-g12-u1-t15-q3-d",
+            "text": "4"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t15-q3-b",
+        "explanation": "Each term is one tenth of the preceding term.",
+        "difficulty": "hard",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t15-q4",
+        "type": "single_choice",
+        "text": "Which condition allows a recurring decimal's geometric expansion to have a finite sum?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t15-q4-a",
+            "text": "The ratio is greater than 1"
+          },
+          {
+            "id": "mathematics-g12-u1-t15-q4-b",
+            "text": "The ratio equals 1"
+          },
+          {
+            "id": "mathematics-g12-u1-t15-q4-c",
+            "text": "The absolute value of the ratio is less than 1"
+          },
+          {
+            "id": "mathematics-g12-u1-t15-q4-d",
+            "text": "The first term is zero"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t15-q4-c",
+        "explanation": "A geometric series converges when $|r|<1$.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t15-q5",
+        "type": "single_choice",
+        "text": "What fraction is equal to $0.\\overline{27}$?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t15-q5-a",
+            "text": "$\\frac3{11}$"
+          },
+          {
+            "id": "mathematics-g12-u1-t15-q5-b",
+            "text": "$\\frac{27}{100}$"
+          },
+          {
+            "id": "mathematics-g12-u1-t15-q5-c",
+            "text": "$\\frac2{7}$"
+          },
+          {
+            "id": "mathematics-g12-u1-t15-q5-d",
+            "text": "$\\frac{27}{90}$"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t15-q5-a",
+        "explanation": "$0.272727...=27/99=3/11$.",
+        "difficulty": "medium",
+        "marks": 1
+      }
+    ]
+  }

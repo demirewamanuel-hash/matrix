@@ -1,0 +1,243 @@
+  {
+    "id": "mathematics-g12-u1-t17",
+    "unitId": "mathematics-g12-u1",
+    "title": "Applications of Geometric Sequences and Series",
+    "description": "Uses geometric growth and decay, compound interest, depreciation, population growth, and repeated geometric constructions to model real situations.",
+    "learningObjectives": [
+      "Model percentage growth and decay with a geometric sequence",
+      "Calculate future values using a common ratio",
+      "Apply the sum-to-infinity formula to repeated growth or distance problems",
+      "Interpret the meaning of a limiting total"
+    ],
+    "notes": {
+      "sections": [
+        {
+          "type": "heading",
+          "id": "ga-h1",
+          "level": 2,
+          "content": "Compound interest and geometric growth"
+        },
+        {
+          "type": "example",
+          "id": "ga-e1",
+          "title": "Bank deposit at 6%",
+          "content": "A deposit of 3,500 ETB earns 6% annual interest. The balance after each year is obtained by multiplying the preceding balance by 1.06. The balances form a geometric sequence with first term 3,500 and common ratio 1.06; the nth term is G_n = 3,500(1.06)^{n−1} when the first term represents the initial deposit."
+        },
+        {
+          "type": "heading",
+          "id": "ga-h2",
+          "level": 2,
+          "content": "Depreciation and radioactive decay"
+        },
+        {
+          "type": "example",
+          "id": "ga-e2",
+          "title": "Radioactive decay",
+          "content": "A radioactive substance starts at 100 grams and loses half its mass each year. The remaining masses form a geometric sequence with common ratio 1/2. After 10 years the textbook calculates 100(1/2)^10 = 0.09765625 grams."
+        },
+        {
+          "type": "list",
+          "id": "ga-l1",
+          "ordered": false,
+          "items": [
+            "An item worth 28,000 ETB loses one-tenth of its value each year; find its value after four years.",
+            "A boat worth 34,000 ETB loses 12% of its value each year; find its value after five years.",
+            "A town's population grows by 2.5% per year from 100,000; find the population after ten years.",
+            "For a 3,500 ETB deposit earning 6% annually, find the amount at the end of the first, second, third, fourth, and nth years and decide whether the amounts form a geometric sequence."
+          ],
+          "content": "The textbook asks students to apply geometric change to the value of an item, the value of a boat, population growth, and a bank deposit."
+        },
+        {
+          "type": "heading",
+          "id": "ga-h3",
+          "level": 2,
+          "content": "Arithmetic income and expense comparisons"
+        },
+        {
+          "type": "example",
+          "id": "ga-e3",
+          "title": "Grant and expenses",
+          "content": "A disability grant is 4,800 ETB in the first year and increases by a fixed amount each year. If the total over 20 years is 143,500 ETB, the arithmetic-series formula gives a yearly increase of 250 ETB. The same textbook problem compares expenses beginning at 2,600 ETB and increasing by 400 ETB per year with the grant income."
+        },
+        {
+          "type": "heading",
+          "id": "ga-h4",
+          "level": 2,
+          "content": "Geometric series in physical patterns"
+        },
+        {
+          "type": "example",
+          "id": "ga-e4",
+          "title": "Limiting height of a flower",
+          "content": "A flower is 110 cm high when planted and grows 10 cm in the first year. Each subsequent year's growth is half the previous year's growth: 10, 5, 2.5, … . This is a geometric series with first term 10 and ratio 1/2. The total additional growth approaches 20 cm, so the height approaches 130 cm."
+        },
+        {
+          "type": "callout",
+          "id": "ga-c1",
+          "title": "Original visual: Figure 1.6",
+          "variant": "info",
+          "content": "Figure 1.6 (textbook page 53; PDF page 57) graphs the flower's growth over time and illustrates that the growth approaches a limiting value. The source notes that the points may be joined because growth is continuous."
+        },
+        {
+          "type": "example",
+          "id": "ga-e5",
+          "title": "Areas of nested squares",
+          "content": "The textbook considers squares whose side lengths are successively half the preceding square's diagonal. It expresses their areas as a geometric series and uses the sum-to-infinity condition to find the total area."
+        },
+        {
+          "type": "callout",
+          "id": "ga-c2",
+          "title": "Original visuals: geometric constructions",
+          "variant": "info",
+          "content": "The square construction is illustrated on textbook page 54 (PDF page 58). The following exercise page also shows a bouncing-ball diagram and a chain of equilateral triangles, both used for geometric-series distance or area problems."
+        },
+        {
+          "type": "list",
+          "id": "ga-l2",
+          "ordered": false,
+          "items": [
+            "A ball is dropped from a height of h metres and rebounds to 3/4 of the height from which it falls. Show the total vertical distance covered if it continues bouncing.",
+            "Given an equilateral triangle with side length a, use its height as the side of the next equilateral triangle and find the sum of the areas of all the triangles."
+          ],
+          "content": "The application exercises include a bouncing ball that rebounds to a fixed fraction of its previous height and a sequence of equilateral triangles whose heights determine the next side length."
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "mathematics-g12-u1-t17-q1",
+        "type": "single_choice",
+        "text": "A bacteria culture doubles every hour. If it begins with 5 bacteria, how many are present after 4 doubling periods?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t17-q1-a",
+            "text": "40"
+          },
+          {
+            "id": "mathematics-g12-u1-t17-q1-b",
+            "text": "60"
+          },
+          {
+            "id": "mathematics-g12-u1-t17-q1-c",
+            "text": "80"
+          },
+          {
+            "id": "mathematics-g12-u1-t17-q1-d",
+            "text": "100"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t17-q1-c",
+        "explanation": "$5(2)^4=80$.",
+        "difficulty": "easy",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t17-q2",
+        "type": "single_choice",
+        "text": "A ball rebounds to half its previous height. If the first rebound is 8 m, what is the height of the fourth rebound?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t17-q2-a",
+            "text": "1 m"
+          },
+          {
+            "id": "mathematics-g12-u1-t17-q2-b",
+            "text": "2 m"
+          },
+          {
+            "id": "mathematics-g12-u1-t17-q2-c",
+            "text": "4 m"
+          },
+          {
+            "id": "mathematics-g12-u1-t17-q2-d",
+            "text": "0.5 m"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t17-q2-a",
+        "explanation": "The rebound heights are 8, 4, 2, 1 m; the fourth rebound is 1 m.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t17-q3",
+        "type": "single_choice",
+        "text": "An amount grows by 10% each year. Which type of sequence models the yearly amounts?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t17-q3-a",
+            "text": "Arithmetic"
+          },
+          {
+            "id": "mathematics-g12-u1-t17-q3-b",
+            "text": "Geometric"
+          },
+          {
+            "id": "mathematics-g12-u1-t17-q3-c",
+            "text": "Fibonacci"
+          },
+          {
+            "id": "mathematics-g12-u1-t17-q3-d",
+            "text": "Telescoping"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t17-q3-b",
+        "explanation": "Each year is obtained by multiplying the previous amount by 1.10.",
+        "difficulty": "hard",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t17-q4",
+        "type": "single_choice",
+        "text": "A machine's value is halved each year. If it is worth 64,000 birr now, what is its value after three years?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t17-q4-a",
+            "text": "8,000 birr"
+          },
+          {
+            "id": "mathematics-g12-u1-t17-q4-b",
+            "text": "16,000 birr"
+          },
+          {
+            "id": "mathematics-g12-u1-t17-q4-c",
+            "text": "24,000 birr"
+          },
+          {
+            "id": "mathematics-g12-u1-t17-q4-d",
+            "text": "32,000 birr"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t17-q4-a",
+        "explanation": "$64000(1/2)^3=8000$ birr.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t17-q5",
+        "type": "single_choice",
+        "text": "A geometric growth pattern begins at 3 and has common ratio 4. What is the fifth term?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t17-q5-a",
+            "text": "192"
+          },
+          {
+            "id": "mathematics-g12-u1-t17-q5-b",
+            "text": "384"
+          },
+          {
+            "id": "mathematics-g12-u1-t17-q5-c",
+            "text": "768"
+          },
+          {
+            "id": "mathematics-g12-u1-t17-q5-d",
+            "text": "1,024"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t17-q5-c",
+        "explanation": "$G_5=3(4)^4=768$.",
+        "difficulty": "medium",
+        "marks": 1
+      }
+    ]
+  }

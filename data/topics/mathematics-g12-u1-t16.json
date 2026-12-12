@@ -1,0 +1,226 @@
+  {
+    "id": "mathematics-g12-u1-t16",
+    "unitId": "mathematics-g12-u1",
+    "title": "Applications of Arithmetic Sequences and Series",
+    "description": "Applies arithmetic progressions and their sum formulas to salary increases, production schedules, patterns, and capacity problems.",
+    "learningObjectives": [
+      "Model a fixed-amount increase using an arithmetic sequence",
+      "Find a term representing a future salary or production amount",
+      "Calculate cumulative totals using an arithmetic-series formula",
+      "Translate a word problem into first term, common difference, number of terms, and sum"
+    ],
+    "notes": {
+      "sections": [
+        {
+          "type": "paragraph",
+          "id": "app-p1",
+          "content": "The textbook states that this section applies arithmetic and geometric progressions or geometric series to real-life situations."
+        },
+        {
+          "type": "heading",
+          "id": "app-h1",
+          "level": 2,
+          "content": "Monthly salary increases and production"
+        },
+        {
+          "type": "example",
+          "id": "app-e1",
+          "title": "Monthly salary progression",
+          "content": "In Activity 1.9, a monthly salary begins at 200 ETB and increases by 320 ETB each month. The monthly salaries form an arithmetic sequence with first term 200 and common difference 320. The questions ask for the tenth month's salary and total earnings during the first year."
+        },
+        {
+          "type": "example",
+          "id": "app-e2",
+          "title": "Daily production",
+          "content": "A carpenter makes five window frames on the first day and two more frames each following day. The daily production is arithmetic; the task is to determine how many days are needed to complete 192 frames."
+        },
+        {
+          "type": "heading",
+          "id": "app-h2",
+          "level": 2,
+          "content": "Patterns and seating capacity"
+        },
+        {
+          "type": "example",
+          "id": "app-e3",
+          "title": "A growing letter pattern",
+          "content": "The letter pattern shown in the textbook forms columns with 1, 3, 5, 7, 9, … letters. This is an arithmetic sequence with first term 1 and common difference 2. For the column containing M, n = 13 and A_13 = 1 + 12(2) = 25. The textbook also asks which letter is in the last column when the total number of letters is 361."
+        },
+        {
+          "type": "callout",
+          "id": "app-c1",
+          "title": "Original visual: letter pattern",
+          "variant": "info",
+          "content": "The original letter-pattern figure appears on textbook page 45 (PDF page 49). Preserve the arrangement of letters when reproducing this problem in a visual lesson; the sequence of column counts is 1, 3, 5, 7, 9, … ."
+        },
+        {
+          "type": "example",
+          "id": "app-e4",
+          "title": "Theatre capacity",
+          "content": "A theatre fills at rates of 4 people in the first minute, 6 in the second, 8 in the third, and so on. The first six minutes account for 54 people, which is half the hall. The textbook doubles this to obtain a capacity of 108 and solves the arithmetic-sum equation to find that the hall becomes full after 9 minutes."
+        },
+        {
+          "type": "heading",
+          "id": "app-h3",
+          "level": 2,
+          "content": "Annual salary progression"
+        },
+        {
+          "type": "example",
+          "id": "app-e5",
+          "title": "Salary and cumulative earnings",
+          "content": "A firm offers a starting annual salary of 32,500 ETB with a yearly raise of 1,400 ETB. The tenth-year salary is 32,500 + 9(1,400) = 45,100 ETB. Total earnings over the first ten years are 10(32,500 + 45,100)/2 = 388,000 ETB."
+        },
+        {
+          "type": "list",
+          "id": "app-l1",
+          "ordered": false,
+          "items": [
+            "Find the annual salary after scheduled raises of 250 ETB every six months during the first five years, starting from 25,250 ETB per year.",
+            "Model Bontu's yearly savings beginning at 1,000 ETB and increasing by 200 ETB each subsequent year.",
+            "Compare two firms' starting salaries and annual raises over the first 11 years.",
+            "Find the value of the eighteenth prize and total prize value when 18 prizes decrease by 500 ETB from a first prize of 10,000 ETB.",
+            "Find the first prize when 10 prizes total 13,250 ETB and consecutive prizes differ by 250 ETB."
+          ],
+          "content": "The textbook's application exercises include salary raises, savings plans, prize values, and sums of arithmetic progressions."
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "mathematics-g12-u1-t16-q1",
+        "type": "single_choice",
+        "text": "A student saves 50 birr in the first week and increases the amount by 10 birr each week. How much is saved in week 8?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t16-q1-a",
+            "text": "110 birr"
+          },
+          {
+            "id": "mathematics-g12-u1-t16-q1-b",
+            "text": "120 birr"
+          },
+          {
+            "id": "mathematics-g12-u1-t16-q1-c",
+            "text": "130 birr"
+          },
+          {
+            "id": "mathematics-g12-u1-t16-q1-d",
+            "text": "140 birr"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t16-q1-b",
+        "explanation": "$A_8=50+7(10)=120$ birr.",
+        "difficulty": "easy",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t16-q2",
+        "type": "single_choice",
+        "text": "A theatre has 12 seats in the first row and 2 more seats in each following row. How many seats are in row 10?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t16-q2-a",
+            "text": "28"
+          },
+          {
+            "id": "mathematics-g12-u1-t16-q2-b",
+            "text": "30"
+          },
+          {
+            "id": "mathematics-g12-u1-t16-q2-c",
+            "text": "32"
+          },
+          {
+            "id": "mathematics-g12-u1-t16-q2-d",
+            "text": "34"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t16-q2-b",
+        "explanation": "$A_{10}=12+9(2)=30$.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t16-q3",
+        "type": "single_choice",
+        "text": "A worker's monthly payment increases by a fixed amount each month. This pattern is best modelled by:",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t16-q3-a",
+            "text": "An arithmetic sequence"
+          },
+          {
+            "id": "mathematics-g12-u1-t16-q3-b",
+            "text": "A geometric sequence"
+          },
+          {
+            "id": "mathematics-g12-u1-t16-q3-c",
+            "text": "A constant sequence only"
+          },
+          {
+            "id": "mathematics-g12-u1-t16-q3-d",
+            "text": "A Fibonacci sequence"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t16-q3-a",
+        "explanation": "A fixed additive increase gives a constant common difference.",
+        "difficulty": "hard",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t16-q4",
+        "type": "single_choice",
+        "text": "A staircase has 5 blocks in the first step, 8 in the second, 11 in the third, and so on. How many blocks are in the seventh step?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t16-q4-a",
+            "text": "20"
+          },
+          {
+            "id": "mathematics-g12-u1-t16-q4-b",
+            "text": "21"
+          },
+          {
+            "id": "mathematics-g12-u1-t16-q4-c",
+            "text": "23"
+          },
+          {
+            "id": "mathematics-g12-u1-t16-q4-d",
+            "text": "26"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t16-q4-c",
+        "explanation": "The common difference is 3; $A_7=5+6(3)=23$.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t16-q5",
+        "type": "single_choice",
+        "text": "A person deposits 100 birr in the first month and increases the deposit by 25 birr each month. What is the total deposited over four months?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t16-q5-a",
+            "text": "400 birr"
+          },
+          {
+            "id": "mathematics-g12-u1-t16-q5-b",
+            "text": "450 birr"
+          },
+          {
+            "id": "mathematics-g12-u1-t16-q5-c",
+            "text": "500 birr"
+          },
+          {
+            "id": "mathematics-g12-u1-t16-q5-d",
+            "text": "550 birr"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t16-q5-d",
+        "explanation": "The deposits are 100, 125, 150, and 175; total = 550 birr.",
+        "difficulty": "medium",
+        "marks": 1
+      }
+    ]
+  }

@@ -1,0 +1,193 @@
+  {
+    "id": "mathematics-g12-u1-t8",
+    "unitId": "mathematics-g12-u1",
+    "title": "Geometric Mean Between Two Numbers",
+    "description": "Defines the geometric mean and shows how to use the constant-ratio property to find missing terms.",
+    "learningObjectives": [
+      "Define a geometric mean",
+      "Find a geometric mean between two numbers",
+      "Use known terms of a geometric sequence to find a later term"
+    ],
+    "notes": {
+      "sections": [
+        {
+          "type": "definition",
+          "id": "gm-d1",
+          "title": "Geometric mean",
+          "content": "When a, m, and b are terms in a geometric sequence, m is called the geometric mean between a and b (with a ≠ 0, b ≠ 0, and m ≠ 0)."
+        },
+        {
+          "type": "formula",
+          "id": "gm-f1",
+          "content": "m/a = b/m;  m² = ab;  m = ±√(ab)"
+        },
+        {
+          "type": "example",
+          "id": "gm-e1",
+          "title": "Finding an unknown middle term",
+          "content": "If 2, x, 5, … is a geometric sequence, equality of consecutive ratios gives x/2 = 5/x, so x² = 10 and x = ±√10."
+        },
+        {
+          "type": "example",
+          "id": "gm-e2",
+          "title": "Geometric mean of 2 and 8",
+          "content": "For a geometric mean m between 2 and 8, m² = 2 × 8 = 16, so m = ±4. The textbook therefore gives −4 or 4."
+        },
+        {
+          "type": "example",
+          "id": "gm-e3",
+          "title": "Using separated terms",
+          "content": "If G_1 = 5 and G_4 = 1/25, then G_4 = G_1r³ gives r³ = 1/125 and r = 1/5. The eighth term is G_8 = 5(1/5)^7 = 1/5^6."
+        },
+        {
+          "type": "list",
+          "id": "gm-l1",
+          "ordered": false,
+          "items": [
+            "Find the geometric mean between 3 and 12.",
+            "If the second term is 12 and the sixth term is 192, find the eleventh term.",
+            "If x, 4x + 3, and 7x + 6 are consecutive terms of a geometric sequence, find x (x ≠ 0).",
+            "Find three consecutive geometric terms whose sum is 35 and product is 1000, using the form a/r, a, ar."
+          ],
+          "content": "Exercise 1.9 asks students to find geometric means, use two known terms to find another term, solve for x when expressions are consecutive geometric terms, and determine three consecutive geometric terms from their sum and product."
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "mathematics-g12-u1-t8-q1",
+        "type": "single_choice",
+        "text": "What is the geometric mean between 2 and 18 when the terms form a positive geometric sequence?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t8-q1-a",
+            "text": "6"
+          },
+          {
+            "id": "mathematics-g12-u1-t8-q1-b",
+            "text": "8"
+          },
+          {
+            "id": "mathematics-g12-u1-t8-q1-c",
+            "text": "9"
+          },
+          {
+            "id": "mathematics-g12-u1-t8-q1-d",
+            "text": "10"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t8-q1-a",
+        "explanation": "For 2, x, 18, equal ratios give $x^2=2(18)=36$, so x = 6.",
+        "difficulty": "easy",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t8-q2",
+        "type": "single_choice",
+        "text": "If 4, x, 36 are consecutive terms of a positive geometric sequence, find x.",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t8-q2-a",
+            "text": "10"
+          },
+          {
+            "id": "mathematics-g12-u1-t8-q2-b",
+            "text": "12"
+          },
+          {
+            "id": "mathematics-g12-u1-t8-q2-c",
+            "text": "16"
+          },
+          {
+            "id": "mathematics-g12-u1-t8-q2-d",
+            "text": "20"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t8-q2-b",
+        "explanation": "The middle term squared is the product of the outer terms: $x^2=144$, so x = 12.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t8-q3",
+        "type": "single_choice",
+        "text": "Insert two positive geometric means between 2 and 54. What is the common ratio?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t8-q3-a",
+            "text": "2"
+          },
+          {
+            "id": "mathematics-g12-u1-t8-q3-b",
+            "text": "3"
+          },
+          {
+            "id": "mathematics-g12-u1-t8-q3-c",
+            "text": "4"
+          },
+          {
+            "id": "mathematics-g12-u1-t8-q3-d",
+            "text": "6"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t8-q3-b",
+        "explanation": "There are three equal ratio steps, so $54=2r^3$ and r = 3.",
+        "difficulty": "hard",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t8-q4",
+        "type": "single_choice",
+        "text": "Which sequence has 4 as its geometric mean between the first and third terms?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t8-q4-a",
+            "text": "2, 4, 8"
+          },
+          {
+            "id": "mathematics-g12-u1-t8-q4-b",
+            "text": "1, 4, 8"
+          },
+          {
+            "id": "mathematics-g12-u1-t8-q4-c",
+            "text": "2, 4, 12"
+          },
+          {
+            "id": "mathematics-g12-u1-t8-q4-d",
+            "text": "4, 8, 16"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t8-q4-a",
+        "explanation": "For 2, 4, 8, the ratios are both 2.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t8-q5",
+        "type": "single_choice",
+        "text": "For positive numbers a and b, the positive geometric mean is:",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t8-q5-a",
+            "text": "$(a+b)/2$"
+          },
+          {
+            "id": "mathematics-g12-u1-t8-q5-b",
+            "text": "$\\sqrt{ab}$"
+          },
+          {
+            "id": "mathematics-g12-u1-t8-q5-c",
+            "text": "$a-b$"
+          },
+          {
+            "id": "mathematics-g12-u1-t8-q5-d",
+            "text": "$ab/2$"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t8-q5-b",
+        "explanation": "The geometric mean x satisfies $x^2=ab$, hence $x=\\sqrt{ab}$.",
+        "difficulty": "medium",
+        "marks": 1
+      }
+    ]
+  }

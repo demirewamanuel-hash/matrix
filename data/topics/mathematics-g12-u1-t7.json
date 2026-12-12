@@ -1,0 +1,198 @@
+  {
+    "id": "mathematics-g12-u1-t7",
+    "unitId": "mathematics-g12-u1",
+    "title": "The nth Term of a Geometric Sequence",
+    "description": "Derives the general term of a geometric sequence and applies it to calculate specified terms.",
+    "learningObjectives": [
+      "Derive the nth-term formula for a geometric sequence",
+      "Find any term using the first term and common ratio",
+      "Apply the formula when the common ratio is negative or fractional"
+    ],
+    "notes": {
+      "sections": [
+        {
+          "type": "paragraph",
+          "id": "gnt-p1",
+          "content": "If the first term is G_1 and the common ratio is r, then G_2 = G_1r, G_3 = G_1r², G_4 = G_1r³, and the pattern continues."
+        },
+        {
+          "type": "formula",
+          "id": "gnt-f1",
+          "content": "G_n = G_1 r^{n−1}"
+        },
+        {
+          "type": "callout",
+          "id": "gnt-c1",
+          "title": "Theorem 1.2",
+          "variant": "important",
+          "content": "Theorem 1.2 states: If {G_n} is a geometric sequence with first term G_1 and common ratio r, then the nth term is G_n = G_1r^{n−1}."
+        },
+        {
+          "type": "example",
+          "id": "gnt-e1",
+          "title": "Positive common ratio",
+          "content": "If G_1 = 3 and r = 2, then G_n = 3 × 2^{n−1}."
+        },
+        {
+          "type": "example",
+          "id": "gnt-e2",
+          "title": "Negative common ratio",
+          "content": "For 1, −2, 4, −8, 16, …, the first term is 1 and r = −2, so G_n = (−2)^{n−1}."
+        },
+        {
+          "type": "example",
+          "id": "gnt-e3",
+          "title": "Finding the sixth term",
+          "content": "If G_1 = 1 and r = 2, then G_6 = 1 × 2^5 = 32."
+        },
+        {
+          "type": "list",
+          "id": "gnt-l1",
+          "ordered": false,
+          "items": [
+            "Find G_n for each of the four given pairs (G_1, r) in Exercise 1.8.",
+            "Find G_n for the three sequences listed in Exercise 1.8.",
+            "Find the fifth term when G_1 = −3 and r = −1/2."
+          ],
+          "content": "Exercise 1.8 asks for nth-term formulas for geometric sequences with given first terms and ratios, nth terms of listed sequences, and a specified fifth term."
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "mathematics-g12-u1-t7-q1",
+        "type": "single_choice",
+        "text": "What is the nth-term formula for a geometric sequence?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t7-q1-a",
+            "text": "$G_n=G_1+(n-1)r$"
+          },
+          {
+            "id": "mathematics-g12-u1-t7-q1-b",
+            "text": "$G_n=G_1r^{n-1}$"
+          },
+          {
+            "id": "mathematics-g12-u1-t7-q1-c",
+            "text": "$G_n=G_1r^n$"
+          },
+          {
+            "id": "mathematics-g12-u1-t7-q1-d",
+            "text": "$G_n=nG_1r$"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t7-q1-b",
+        "explanation": "The first term is multiplied by the common ratio n − 1 times.",
+        "difficulty": "easy",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t7-q2",
+        "type": "single_choice",
+        "text": "A geometric sequence has first term 3 and common ratio 2. Find its fifth term.",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t7-q2-a",
+            "text": "24"
+          },
+          {
+            "id": "mathematics-g12-u1-t7-q2-b",
+            "text": "32"
+          },
+          {
+            "id": "mathematics-g12-u1-t7-q2-c",
+            "text": "48"
+          },
+          {
+            "id": "mathematics-g12-u1-t7-q2-d",
+            "text": "96"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t7-q2-c",
+        "explanation": "$G_5=3(2)^4=48$.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t7-q3",
+        "type": "single_choice",
+        "text": "The third term of a geometric sequence is 12 and its common ratio is 3. What is the first term?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t7-q3-a",
+            "text": "$\\frac43$"
+          },
+          {
+            "id": "mathematics-g12-u1-t7-q3-b",
+            "text": "4"
+          },
+          {
+            "id": "mathematics-g12-u1-t7-q3-c",
+            "text": "9"
+          },
+          {
+            "id": "mathematics-g12-u1-t7-q3-d",
+            "text": "36"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t7-q3-a",
+        "explanation": "$G_3=G_1(3)^2$, so $G_1=12/9=4/3$.",
+        "difficulty": "hard",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t7-q4",
+        "type": "single_choice",
+        "text": "Which expression gives the eighth term when $G_1=5$ and $r=\\frac12$?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t7-q4-a",
+            "text": "$5(1/2)^7$"
+          },
+          {
+            "id": "mathematics-g12-u1-t7-q4-b",
+            "text": "$5(1/2)^8$"
+          },
+          {
+            "id": "mathematics-g12-u1-t7-q4-c",
+            "text": "$5+7(1/2)$"
+          },
+          {
+            "id": "mathematics-g12-u1-t7-q4-d",
+            "text": "$5(7/2)$"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t7-q4-a",
+        "explanation": "Use $G_n=G_1r^{n-1}$; for n = 8 the exponent is 7.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t7-q5",
+        "type": "single_choice",
+        "text": "If $G_1=2$ and $G_4=54$ in a positive-ratio geometric sequence, what is r?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t7-q5-a",
+            "text": "2"
+          },
+          {
+            "id": "mathematics-g12-u1-t7-q5-b",
+            "text": "3"
+          },
+          {
+            "id": "mathematics-g12-u1-t7-q5-c",
+            "text": "4"
+          },
+          {
+            "id": "mathematics-g12-u1-t7-q5-d",
+            "text": "6"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t7-q5-b",
+        "explanation": "$54=2r^3$, so $r^3=27$ and r = 3.",
+        "difficulty": "medium",
+        "marks": 1
+      }
+    ]
+  }
