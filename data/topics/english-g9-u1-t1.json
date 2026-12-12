@@ -1,0 +1,69 @@
+{
+  "id": "english-g9-u1-t1",
+  "unitId": "english-g9-u1",
+  "title": "Reading Comprehension",
+  "description": "Identify the main idea of a text, the details that support it, and the conclusions a reader can draw from clues.",
+  "learningObjectives": [
+    "Identify the main idea of a paragraph",
+    "Recognise supporting details",
+    "Make an inference from clues in the text"
+  ],
+  "notes": {
+    "sections": [
+      { "type": "heading", "id": "rc-h1", "level": 2, "content": "Main ideas and supporting details" },
+      { "type": "definition", "id": "rc-d1", "title": "Main idea", "content": "The central point that the writer develops throughout a paragraph or passage." },
+      { "type": "paragraph", "id": "rc-p1", "content": "Supporting details explain, prove, or illustrate the main idea. Examples, facts, and reasons are supporting details. A good test is to ask whether a detail helps to explain the main point." },
+      { "type": "heading", "id": "rc-h2", "level": 3, "content": "Making inferences" },
+      { "type": "definition", "id": "rc-d2", "title": "Inference", "content": "A conclusion a reader draws from clues in the text and their own reasoning. The writer does not state it directly." },
+      { "type": "example", "id": "rc-e1", "title": "Reading between the lines", "content": "If a text says a character checked the clock, grabbed her bag, and ran to the door, a reader can infer that she is late for something." },
+      { "type": "callout", "id": "rc-c1", "title": "Stay with the text", "content": "A good inference is supported by evidence in the passage. Avoid answers that rely only on outside knowledge.", "variant": "info" }
+    ]
+  },
+  "questions": [
+    {
+      "id": "english-g9-u1-t1-q1",
+      "type": "single_choice",
+      "text": "The main idea of a paragraph is best described as",
+      "options": [
+        { "id": "english-g9-u1-t1-q1-a", "text": "a minor detail" },
+        { "id": "english-g9-u1-t1-q1-b", "text": "the author's name" },
+        { "id": "english-g9-u1-t1-q1-c", "text": "the central point the paragraph develops" },
+        { "id": "english-g9-u1-t1-q1-d", "text": "the title only" }
+      ],
+      "correctOptionId": "english-g9-u1-t1-q1-c",
+      "explanation": "The main idea is the central point that the rest of the paragraph develops. Details are not the main idea, and a title is not necessarily part of the paragraph.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "english-g9-u1-t1-q2",
+      "type": "single_choice",
+      "text": "An inference is",
+      "options": [
+        { "id": "english-g9-u1-t1-q2-a", "text": "a fact stated directly in the text" },
+        { "id": "english-g9-u1-t1-q2-b", "text": "a word you do not know" },
+        { "id": "english-g9-u1-t1-q2-c", "text": "a conclusion drawn from clues in the text" },
+        { "id": "english-g9-u1-t1-q2-d", "text": "a summary of the last sentence" }
+      ],
+      "correctOptionId": "english-g9-u1-t1-q2-c",
+      "explanation": "An inference is a reasoned conclusion based on clues, not a statement that appears directly in the text.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "english-g9-u1-t1-q3",
+      "type": "single_choice",
+      "text": "Which detail best supports a main idea?",
+      "options": [
+        { "id": "english-g9-u1-t1-q3-a", "text": "an unrelated anecdote" },
+        { "id": "english-g9-u1-t1-q3-b", "text": "a question addressed to the reader" },
+        { "id": "english-g9-u1-t1-q3-c", "text": "a repeated title" },
+        { "id": "english-g9-u1-t1-q3-d", "text": "a relevant example or fact" }
+      ],
+      "correctOptionId": "english-g9-u1-t1-q3-d",
+      "explanation": "A relevant example or fact directly explains or proves the main idea. The other options do not develop the central point.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "english-sample-exam",
+  "subjectId": "english",
+  "title": "English Sample Examination",
+  "description": "A short demonstration paper covering verb forms, articles, punctuation, and vocabulary.",
+  "year": null,
+  "sourceType": "demo",
+  "sourceLabel": "Demonstration content. Not an official previous examination.",
+  "durationMinutes": 20,
+  "instructions": [
+    "Read each question carefully before selecting an answer.",
+    "Select one answer for each question.",
+    "You may mark questions for review and return to them at any time.",
+    "The exam is submitted automatically when the timer ends."
+  ],
+  "settings": { "shuffleQuestions": true, "shuffleOptions": true },
+  "questions": [
+    {
+      "id": "english-sample-exam-q1",
+      "type": "single_choice",
+      "text": "Choose the correct word: The committee ___ its decision yesterday.",
+      "options": [
+        { "id": "english-sample-exam-q1-a", "text": "announce" },
+        { "id": "english-sample-exam-q1-b", "text": "announced" },
+        { "id": "english-sample-exam-q1-c", "text": "announcing" },
+        { "id": "english-sample-exam-q1-d", "text": "announces" }
+      ],
+      "correctOptionId": "english-sample-exam-q1-b",
+      "explanation": "The time expression yesterday requires the simple past tense: announced.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "english-sample-exam-q2",
+      "type": "single_choice",
+      "text": "Which word is a synonym of 'brief'?",
+      "options": [
+        { "id": "english-sample-exam-q2-a", "text": "long" },
+        { "id": "english-sample-exam-q2-b", "text": "short" },
+        { "id": "english-sample-exam-q2-c", "text": "detailed" },
+        { "id": "english-sample-exam-q2-d", "text": "loud" }
+      ],
+      "correctOptionId": "english-sample-exam-q2-b",
+      "explanation": "Brief means short in length or duration.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "english-sample-exam-q3",
+      "type": "single_choice",
+      "text": "Choose the correct article: She is ___ honest person.",
+      "options": [
+        { "id": "english-sample-exam-q3-a", "text": "a" },
+        { "id": "english-sample-exam-q3-b", "text": "an" },
+        { "id": "english-sample-exam-q3-c", "text": "the" },
+        { "id": "english-sample-exam-q3-d", "text": "no article" }
+      ],
+      "correctOptionId": "english-sample-exam-q3-b",
+      "explanation": "The word honest begins with a vowel sound because the h is silent, so the article is an.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "english-sample-exam-q4",
+      "type": "single_choice",
+      "text": "Which sentence is punctuated correctly?",
+      "options": [
+        { "id": "english-sample-exam-q4-a", "text": "Lets eat Grandma." },
+        { "id": "english-sample-exam-q4-b", "text": "Let's eat grandma." },
+        { "id": "english-sample-exam-q4-c", "text": "Let's eat, Grandma." },
+        { "id": "english-sample-exam-q4-d", "text": "Lets' eat grandma." }
+      ],
+      "correctOptionId": "english-sample-exam-q4-c",
+      "explanation": "Let's needs an apostrophe for the contraction of let us. A comma separates the verb from the direct address, and Grandma is capitalised as a name.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "english-sample-exam-q5",
+      "type": "single_choice",
+      "text": "What does 'reluctant' mean?",
+      "options": [
+        { "id": "english-sample-exam-q5-a", "text": "eager" },
+        { "id": "english-sample-exam-q5-b", "text": "unwilling" },
+        { "id": "english-sample-exam-q5-c", "text": "confident" },
+        { "id": "english-sample-exam-q5-d", "text": "excited" }
+      ],
+      "correctOptionId": "english-sample-exam-q5-b",
+      "explanation": "Reluctant means hesitant or unwilling to do something.",
+      "difficulty": "medium",
+      "marks": 2
+    }
+  ]
+}

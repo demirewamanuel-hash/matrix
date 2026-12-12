@@ -1,0 +1,79 @@
+{
+  "id": "biology-g9-u1-t1",
+  "unitId": "biology-g9-u1",
+  "title": "Cells and Living Organisms",
+  "description": "The cell is the basic unit of life. This demonstration topic compares plant and animal cells and the main organelles that carry out their functions.",
+  "learningObjectives": [
+    "Describe the cell as the basic unit of living organisms",
+    "Identify the main organelles of plant and animal cells",
+    "Compare the structures found in plant and animal cells"
+  ],
+  "notes": {
+    "sections": [
+      { "type": "heading", "id": "cl-h1", "level": 2, "content": "The cell as the basic unit of life" },
+      { "type": "paragraph", "id": "cl-p1", "content": "All living organisms are made of one or more cells. Each cell carries out the processes needed for life, such as respiration, growth, and reproduction." },
+      { "type": "definition", "id": "cl-d1", "title": "Organelle", "content": "A specialised structure inside a cell that performs a specific job." },
+      { "type": "heading", "id": "cl-h2", "level": 3, "content": "Key organelles" },
+      { "type": "list", "id": "cl-l1", "ordered": false, "items": [
+        "Nucleus: controls the activities of the cell and contains genetic material",
+        "Cell membrane: controls what enters and leaves the cell",
+        "Mitochondrion: releases energy from food during respiration",
+        "Ribosome: makes proteins"
+      ] },
+      { "type": "table", "id": "cl-t1", "headers": ["Structure", "Plant cell", "Animal cell"], "rows": [
+        ["Cell wall", "Present", "Absent"],
+        ["Chloroplast", "Present", "Absent"],
+        ["Large permanent vacuole", "Present", "Absent or small"],
+        ["Nucleus", "Present", "Present"]
+      ] },
+      { "type": "callout", "id": "cl-c1", "title": "Plant cells have extra structures", "content": "The cell wall gives support and the chloroplasts carry out photosynthesis. Animal cells do not have these structures.", "variant": "info" }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g9-u1-t1-q1",
+      "type": "single_choice",
+      "text": "Which structure controls the activities of a cell?",
+      "options": [
+        { "id": "biology-g9-u1-t1-q1-a", "text": "Mitochondrion" },
+        { "id": "biology-g9-u1-t1-q1-b", "text": "Nucleus" },
+        { "id": "biology-g9-u1-t1-q1-c", "text": "Cell membrane" },
+        { "id": "biology-g9-u1-t1-q1-d", "text": "Ribosome" }
+      ],
+      "correctOptionId": "biology-g9-u1-t1-q1-b",
+      "explanation": "The nucleus contains the genetic material that directs the cell's activities.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g9-u1-t1-q2",
+      "type": "single_choice",
+      "text": "Which structure is found in plant cells but not in animal cells?",
+      "options": [
+        { "id": "biology-g9-u1-t1-q2-a", "text": "Nucleus" },
+        { "id": "biology-g9-u1-t1-q2-b", "text": "Cell wall" },
+        { "id": "biology-g9-u1-t1-q2-c", "text": "Mitochondrion" },
+        { "id": "biology-g9-u1-t1-q2-d", "text": "Cytoplasm" }
+      ],
+      "correctOptionId": "biology-g9-u1-t1-q2-b",
+      "explanation": "Plant cells have a rigid cell wall made of cellulose. Animal cells do not have one. The nucleus, mitochondria, and cytoplasm are found in both.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g9-u1-t1-q3",
+      "type": "single_choice",
+      "text": "Which organelle releases energy from food during respiration?",
+      "options": [
+        { "id": "biology-g9-u1-t1-q3-a", "text": "Chloroplast" },
+        { "id": "biology-g9-u1-t1-q3-b", "text": "Vacuole" },
+        { "id": "biology-g9-u1-t1-q3-c", "text": "Mitochondrion" },
+        { "id": "biology-g9-u1-t1-q3-d", "text": "Ribosome" }
+      ],
+      "correctOptionId": "biology-g9-u1-t1-q3-c",
+      "explanation": "Mitochondria are the site of aerobic respiration, where energy is released from glucose. Chloroplasts capture light energy for photosynthesis instead.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

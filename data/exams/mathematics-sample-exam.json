@@ -1,0 +1,94 @@
+{
+  "id": "mathematics-sample-exam",
+  "subjectId": "mathematics",
+  "title": "Mathematics Sample Examination",
+  "description": "A short demonstration paper for testing the exam interface, timer, and results review.",
+  "year": null,
+  "sourceType": "demo",
+  "sourceLabel": "Demonstration content. Not an official previous examination.",
+  "durationMinutes": 20,
+  "instructions": [
+    "Read each question carefully before selecting an answer.",
+    "Select one answer for each question.",
+    "You may mark questions for review and return to them at any time.",
+    "The exam is submitted automatically when the timer ends."
+  ],
+  "settings": { "shuffleQuestions": true, "shuffleOptions": true },
+  "questions": [
+    {
+      "id": "mathematics-sample-exam-q1",
+      "type": "single_choice",
+      "text": "Which of the following is an irrational number?",
+      "options": [
+        { "id": "mathematics-sample-exam-q1-a", "text": "$\\frac{1}{2}$" },
+        { "id": "mathematics-sample-exam-q1-b", "text": "$\\sqrt{9}$" },
+        { "id": "mathematics-sample-exam-q1-c", "text": "$\\sqrt{7}$" },
+        { "id": "mathematics-sample-exam-q1-d", "text": "$0.25$" }
+      ],
+      "correctOptionId": "mathematics-sample-exam-q1-c",
+      "explanation": "7 is not a perfect square, so $\\sqrt{7}$ is irrational. The other options are rational.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-sample-exam-q2",
+      "type": "single_choice",
+      "text": "Solve for $x$: $2x + 6 = 14$.",
+      "options": [
+        { "id": "mathematics-sample-exam-q2-a", "text": "$x = 3$" },
+        { "id": "mathematics-sample-exam-q2-b", "text": "$x = 4$" },
+        { "id": "mathematics-sample-exam-q2-c", "text": "$x = 5$" },
+        { "id": "mathematics-sample-exam-q2-d", "text": "$x = 10$" }
+      ],
+      "correctOptionId": "mathematics-sample-exam-q2-b",
+      "explanation": "Subtract 6 from both sides to get $2x = 8$, then divide by 2 to get $x = 4$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-sample-exam-q3",
+      "type": "single_choice",
+      "text": "Simplify $(x^2)(x^3)$.",
+      "options": [
+        { "id": "mathematics-sample-exam-q3-a", "text": "$x^5$" },
+        { "id": "mathematics-sample-exam-q3-b", "text": "$x^6$" },
+        { "id": "mathematics-sample-exam-q3-c", "text": "$2x^5$" },
+        { "id": "mathematics-sample-exam-q3-d", "text": "$x$" }
+      ],
+      "correctOptionId": "mathematics-sample-exam-q3-a",
+      "explanation": "When multiplying powers with the same base, add the exponents: $x^{2+3} = x^5$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-sample-exam-q4",
+      "type": "single_choice",
+      "text": "If $f(x) = x^2$, what is $f(-3)$?",
+      "options": [
+        { "id": "mathematics-sample-exam-q4-a", "text": "$-9$" },
+        { "id": "mathematics-sample-exam-q4-b", "text": "$6$" },
+        { "id": "mathematics-sample-exam-q4-c", "text": "$9$" },
+        { "id": "mathematics-sample-exam-q4-d", "text": "$-6$" }
+      ],
+      "correctOptionId": "mathematics-sample-exam-q4-c",
+      "explanation": "$f(-3) = (-3)^2 = 9$. The square of a negative number is positive.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-sample-exam-q5",
+      "type": "single_choice",
+      "text": "What is the value of $\\frac{3}{4} + \\frac{1}{4}$?",
+      "options": [
+        { "id": "mathematics-sample-exam-q5-a", "text": "$\\frac{4}{8}$" },
+        { "id": "mathematics-sample-exam-q5-b", "text": "$1$" },
+        { "id": "mathematics-sample-exam-q5-c", "text": "$\\frac{1}{2}$" },
+        { "id": "mathematics-sample-exam-q5-d", "text": "$\\frac{3}{16}$" }
+      ],
+      "correctOptionId": "mathematics-sample-exam-q5-b",
+      "explanation": "The denominators match, so add the numerators: $\\frac{3 + 1}{4} = \\frac{4}{4} = 1$.",
+      "difficulty": "easy",
+      "marks": 2
+    }
+  ]
+}

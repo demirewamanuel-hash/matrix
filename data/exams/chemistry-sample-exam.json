@@ -1,0 +1,94 @@
+{
+  "id": "chemistry-sample-exam",
+  "subjectId": "chemistry",
+  "title": "Chemistry Sample Examination",
+  "description": "A short demonstration paper covering chemical symbols, reactions, moles, and pH.",
+  "year": null,
+  "sourceType": "demo",
+  "sourceLabel": "Demonstration content. Not an official previous examination.",
+  "durationMinutes": 20,
+  "instructions": [
+    "Read each question carefully before selecting an answer.",
+    "Select one answer for each question.",
+    "You may mark questions for review and return to them at any time.",
+    "The exam is submitted automatically when the timer ends."
+  ],
+  "settings": { "shuffleQuestions": true, "shuffleOptions": true },
+  "questions": [
+    {
+      "id": "chemistry-sample-exam-q1",
+      "type": "single_choice",
+      "text": "What is the chemical symbol for sodium?",
+      "options": [
+        { "id": "chemistry-sample-exam-q1-a", "text": "So" },
+        { "id": "chemistry-sample-exam-q1-b", "text": "Na" },
+        { "id": "chemistry-sample-exam-q1-c", "text": "S" },
+        { "id": "chemistry-sample-exam-q1-d", "text": "Sd" }
+      ],
+      "correctOptionId": "chemistry-sample-exam-q1-b",
+      "explanation": "The symbol Na comes from the Latin name natrium.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "chemistry-sample-exam-q2",
+      "type": "single_choice",
+      "text": "Which gas is produced when zinc reacts with dilute hydrochloric acid?",
+      "options": [
+        { "id": "chemistry-sample-exam-q2-a", "text": "Oxygen" },
+        { "id": "chemistry-sample-exam-q2-b", "text": "Carbon dioxide" },
+        { "id": "chemistry-sample-exam-q2-c", "text": "Hydrogen" },
+        { "id": "chemistry-sample-exam-q2-d", "text": "Chlorine" }
+      ],
+      "correctOptionId": "chemistry-sample-exam-q2-c",
+      "explanation": "Metals such as zinc react with dilute acids to produce hydrogen gas and a salt.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "chemistry-sample-exam-q3",
+      "type": "single_choice",
+      "text": "How many moles are in 36 g of water? (Molar mass of water = 18 g/mol)",
+      "options": [
+        { "id": "chemistry-sample-exam-q3-a", "text": "0.5 mol" },
+        { "id": "chemistry-sample-exam-q3-b", "text": "2 mol" },
+        { "id": "chemistry-sample-exam-q3-c", "text": "18 mol" },
+        { "id": "chemistry-sample-exam-q3-d", "text": "54 mol" }
+      ],
+      "correctOptionId": "chemistry-sample-exam-q3-b",
+      "explanation": "Moles = mass ÷ molar mass = 36 ÷ 18 = 2 mol.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "chemistry-sample-exam-q4",
+      "type": "single_choice",
+      "text": "What type of reaction is $\\text{NaOH} + \\text{HCl} \\rightarrow \\text{NaCl} + \\text{H}_2\\text{O}$?",
+      "options": [
+        { "id": "chemistry-sample-exam-q4-a", "text": "Combination" },
+        { "id": "chemistry-sample-exam-q4-b", "text": "Decomposition" },
+        { "id": "chemistry-sample-exam-q4-c", "text": "Neutralisation" },
+        { "id": "chemistry-sample-exam-q4-d", "text": "Displacement" }
+      ],
+      "correctOptionId": "chemistry-sample-exam-q4-c",
+      "explanation": "An acid reacts with a base to form a salt and water. This is a neutralisation reaction.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "chemistry-sample-exam-q5",
+      "type": "single_choice",
+      "text": "What is the pH of a neutral solution at 25 °C?",
+      "options": [
+        { "id": "chemistry-sample-exam-q5-a", "text": "0" },
+        { "id": "chemistry-sample-exam-q5-b", "text": "7" },
+        { "id": "chemistry-sample-exam-q5-c", "text": "14" },
+        { "id": "chemistry-sample-exam-q5-d", "text": "1" }
+      ],
+      "correctOptionId": "chemistry-sample-exam-q5-b",
+      "explanation": "Pure water at 25 °C has pH 7. Values below 7 are acidic and values above 7 are basic.",
+      "difficulty": "easy",
+      "marks": 2
+    }
+  ]
+}

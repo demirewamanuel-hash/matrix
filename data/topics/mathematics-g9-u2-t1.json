@@ -1,0 +1,71 @@
+{
+  "id": "mathematics-g9-u2-t1",
+  "unitId": "mathematics-g9-u2",
+  "title": "Algebraic Expressions",
+  "description": "Learn to identify terms, coefficients, and like terms, then simplify expressions using the distributive law.",
+  "learningObjectives": [
+    "Identify terms, coefficients, and variables in an expression",
+    "Combine like terms",
+    "Expand a bracket using the distributive law"
+  ],
+  "notes": {
+    "sections": [
+      { "type": "heading", "id": "ae-h1", "level": 2, "content": "Terms and coefficients" },
+      { "type": "paragraph", "id": "ae-p1", "content": "An algebraic expression combines numbers, variables, and operations. In the expression $5x + 3y - 7$, the parts separated by plus or minus signs are called terms. The number multiplying a variable is its coefficient, so $5$ is the coefficient of $x$." },
+      { "type": "definition", "id": "ae-d1", "title": "Like terms", "content": "Terms that have the same variable part, such as $3x$ and $5x$. Only like terms can be added or subtracted." },
+      { "type": "heading", "id": "ae-h2", "level": 3, "content": "Combining like terms" },
+      { "type": "example", "id": "ae-e1", "title": "Simplifying", "content": "$3x + 5x - 2 = 8x - 2$. The $x$ terms combine, and the constant $-2$ stays unchanged." },
+      { "type": "heading", "id": "ae-h3", "level": 3, "content": "The distributive law" },
+      { "type": "formula", "id": "ae-f1", "content": "a(b + c) = ab + ac" },
+      { "type": "paragraph", "id": "ae-p2", "content": "Multiply the number outside the bracket by every term inside it. For example, $2(x + 4) = 2x + 8$." },
+      { "type": "callout", "id": "ae-c1", "title": "Watch the signs", "content": "When a negative number multiplies a bracket, every term inside changes sign: $-3(x - 2) = -3x + 6$.", "variant": "warning" }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g9-u2-t1-q1",
+      "type": "single_choice",
+      "text": "Simplify $3x + 5x - 2$.",
+      "options": [
+        { "id": "mathematics-g9-u2-t1-q1-a", "text": "$8x + 2$" },
+        { "id": "mathematics-g9-u2-t1-q1-b", "text": "$15x - 2$" },
+        { "id": "mathematics-g9-u2-t1-q1-c", "text": "$8x - 2$" },
+        { "id": "mathematics-g9-u2-t1-q1-d", "text": "$8x^2 - 2$" }
+      ],
+      "correctOptionId": "mathematics-g9-u2-t1-q1-c",
+      "explanation": "Only the $x$ terms are like terms: $3x + 5x = 8x$. The constant $-2$ stays as it is, so the answer is $8x - 2$.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g9-u2-t1-q2",
+      "type": "single_choice",
+      "text": "Expand $2(x + 4)$.",
+      "options": [
+        { "id": "mathematics-g9-u2-t1-q2-a", "text": "$2x + 4$" },
+        { "id": "mathematics-g9-u2-t1-q2-b", "text": "$2x + 8$" },
+        { "id": "mathematics-g9-u2-t1-q2-c", "text": "$x + 8$" },
+        { "id": "mathematics-g9-u2-t1-q2-d", "text": "$2x + 6$" }
+      ],
+      "correctOptionId": "mathematics-g9-u2-t1-q2-b",
+      "explanation": "The distributive law gives $2 \\times x + 2 \\times 4 = 2x + 8$.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g9-u2-t1-q3",
+      "type": "single_choice",
+      "text": "What is the coefficient of $y$ in the expression $7 - 3y + y^2$?",
+      "options": [
+        { "id": "mathematics-g9-u2-t1-q3-a", "text": "$7$" },
+        { "id": "mathematics-g9-u2-t1-q3-b", "text": "$-3$" },
+        { "id": "mathematics-g9-u2-t1-q3-c", "text": "$1$" },
+        { "id": "mathematics-g9-u2-t1-q3-d", "text": "$2$" }
+      ],
+      "correctOptionId": "mathematics-g9-u2-t1-q3-b",
+      "explanation": "The term $-3y$ contains $y$ with coefficient $-3$. The term $y^2$ has a different variable part, so it is not considered here.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}
