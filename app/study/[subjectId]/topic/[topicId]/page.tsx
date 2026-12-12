@@ -3,12 +3,31 @@ import { notFound } from "next/navigation";
 import { NoteRenderer } from "@/components/notes/note-renderer";
 import { TopicPractice } from "@/components/study/topic-practice";
 import { TopicTabs } from "@/components/study/topic-tabs";
-import { getGradeById, getSubject, getTopic, getUnit } from "@/lib/content/registry";
+import {
+  getGradeById,
+  getGradesForSubject,
+  getSubject,
+  getSubjects,
+  getTopic,
+  getTopicsForUnit,
+  getUnit,
+  getUnitsForGrade,
+} from "@/lib/content/registry";
 import { toPublicTopic } from "@/lib/content/public";
 
 type TopicPageProps = {
   params: Promise<{ subjectId: string; topicId: string }>;
 };
+
+export function generateStaticParams() {
+  return getSubjects().flatMap((subject) =>
+    getGradesForSubject(subject.id).flatMap((grade) =>
+      getUnitsForGrade(grade.id).flatMap((unit) =>
+        getTopicsForUnit(unit.id).map((topic) => ({ subjectId: subject.id, topicId: topic.id })),
+      ),
+    ),
+  );
+}
 
 export async function generateMetadata({ params }: TopicPageProps) {
   const { topicId } = await params;

@@ -1,11 +1,21 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { TopicStatus } from "@/components/study/topic-status";
-import { getGradesForSubject, getSubject, getTopicsForUnit, getUnitsForGrade } from "@/lib/content/registry";
+import {
+  getGradesForSubject,
+  getSubject,
+  getSubjects,
+  getTopicsForUnit,
+  getUnitsForGrade,
+} from "@/lib/content/registry";
 
 type SubjectStudyPageProps = {
   params: Promise<{ subjectId: string }>;
 };
+
+export function generateStaticParams() {
+  return getSubjects().map((subject) => ({ subjectId: subject.id }));
+}
 
 export async function generateMetadata({ params }: SubjectStudyPageProps) {
   const { subjectId } = await params;
