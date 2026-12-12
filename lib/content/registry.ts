@@ -56,7 +56,23 @@ const topicSources: unknown[] = [
   englishG11U1T1,
   englishG12U1T1,
 ];
-
+import mathematicsG12U1T2 from "@/data/topics/mathematics-g12-u1-t2.json";
+import mathematicsG12U1T3 from "@/data/topics/mathematics-g12-u1-t3.json";
+import mathematicsG12U1T4 from "@/data/topics/mathematics-g12-u1-t4.json";
+import mathematicsG12U1T5 from "@/data/topics/mathematics-g12-u1-t5.json";
+import mathematicsG12U1T6 from "@/data/topics/mathematics-g12-u1-t6.json";
+import mathematicsG12U1T7 from "@/data/topics/mathematics-g12-u1-t7.json";
+import mathematicsG12U1T8 from "@/data/topics/mathematics-g12-u1-t8.json";
+import mathematicsG12U1T9 from "@/data/topics/mathematics-g12-u1-t9.json";
+import mathematicsG12U1T10 from "@/data/topics/mathematics-g12-u1-t10.json";
+import mathematicsG12U1T11 from "@/data/topics/mathematics-g12-u1-t11.json";
+import mathematicsG12U1T12 from "@/data/topics/mathematics-g12-u1-t12.json";
+import mathematicsG12U1T13 from "@/data/topics/mathematics-g12-u1-t13.json";
+import mathematicsG12U1T14 from "@/data/topics/mathematics-g12-u1-t14.json";
+import mathematicsG12U1T15 from "@/data/topics/mathematics-g12-u1-t15.json";
+import mathematicsG12U1T16 from "@/data/topics/mathematics-g12-u1-t16.json";
+import mathematicsG12U1T17 from "@/data/topics/mathematics-g12-u1-t17.json";
+import mathematicsG12U1T18 from "@/data/topics/mathematics-g12-u1-t18.json";
 const examSources: unknown[] = [
   mathematicsExam,
   biologyExam,
