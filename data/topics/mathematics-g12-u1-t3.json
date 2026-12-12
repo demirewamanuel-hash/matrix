@@ -1,55 +1,191 @@
-{
-  "id": "mathematics-g12-u1-t3",
-  "unitId": "mathematics-g12-u1",
-  "title": "Arithmetic Sequences and Common Difference",
-  "description": "Defines arithmetic sequences and develops the idea of a constant difference between consecutive terms.",
-  "learningObjectives": [
-    "Recognize an arithmetic sequence",
-    "Calculate the common difference",
-    "Generate later terms by repeatedly adding the common difference"
-  ],
-  "notes": {
-    "sections": [
+  {
+    "id": "mathematics-g12-u1-t3",
+    "unitId": "mathematics-g12-u1",
+    "title": "Arithmetic Sequences and Common Difference",
+    "description": "Defines arithmetic sequences and develops the idea of a constant difference between consecutive terms.",
+    "learningObjectives": [
+      "Recognize an arithmetic sequence",
+      "Calculate the common difference",
+      "Generate later terms by repeatedly adding the common difference"
+    ],
+    "notes": {
+      "sections": [
+        {
+          "type": "definition",
+          "id": "ar-d1",
+          "title": "Arithmetic sequence or arithmetic progression",
+          "content": "An arithmetic sequence or arithmetic progression is a sequence in which each term except the first is obtained by adding a fixed number, positive or negative, to the preceding term. The fixed number is called the common difference."
+        },
+        {
+          "type": "formula",
+          "id": "ar-f1",
+          "content": "d = A_{n+1} − A_n"
+        },
+        {
+          "type": "example",
+          "id": "ar-e1",
+          "title": "Finding the common difference",
+          "content": "For 2, 5, 8, 11, 14, …, the first term is 2, the third term is 8, and the common difference is 3. The sixth term is 17 because the term after 14 is 14 + 3."
+        },
+        {
+          "type": "example",
+          "id": "ar-e2",
+          "title": "A negative common difference",
+          "content": "If the first term is 10 and the common difference is −4, then the next four terms are 6, 2, −2, and −6."
+        },
+        {
+          "type": "paragraph",
+          "id": "ar-p1",
+          "content": "Activity 1.3 asks students to find the differences between consecutive terms in sequences such as 3, 7, 11, 15, … and 3, −1, −5, −9, … . A constant difference is the identifying feature of an arithmetic sequence."
+        },
+        {
+          "type": "list",
+          "id": "ar-l1",
+          "ordered": false,
+          "items": [
+            "For each sequence shown in Exercise 1.3, identify the first term, third term, and common difference, then find the sixth term.",
+            "Find the terms from the second through fifth for an arithmetic sequence with first term 1 and common difference 5.",
+            "Find the terms from the second through fifth for an arithmetic sequence with first term 2 and common difference −1/2."
+          ],
+          "content": "Exercise 1.3 asks students to identify the first term, third term, and common difference, find the sixth term, and generate terms from a specified first term and common difference."
+        }
+      ]
+    },
+    "questions": [
       {
-        "type": "definition",
-        "id": "ar-d1",
-        "title": "Arithmetic sequence or arithmetic progression",
-        "content": "An arithmetic sequence or arithmetic progression is a sequence in which each term except the first is obtained by adding a fixed number, positive or negative, to the preceding term. The fixed number is called the common difference."
-      },
-      {
-        "type": "formula",
-        "id": "ar-f1",
-        "content": "d = A_{n+1} − A_n"
-      },
-      {
-        "type": "example",
-        "id": "ar-e1",
-        "title": "Finding the common difference",
-        "content": "For 2, 5, 8, 11, 14, …, the first term is 2, the third term is 8, and the common difference is 3. The sixth term is 17 because the term after 14 is 14 + 3."
-      },
-      {
-        "type": "example",
-        "id": "ar-e2",
-        "title": "A negative common difference",
-        "content": "If the first term is 10 and the common difference is −4, then the next four terms are 6, 2, −2, and −6."
-      },
-      {
-        "type": "paragraph",
-        "id": "ar-p1",
-        "content": "Activity 1.3 asks students to find the differences between consecutive terms in sequences such as 3, 7, 11, 15, … and 3, −1, −5, −9, … . A constant difference is the identifying feature of an arithmetic sequence."
-      },
-      {
-        "type": "list",
-        "id": "ar-l1",
-        "ordered": false,
-        "items": [
-          "For each sequence shown in Exercise 1.3, identify the first term, third term, and common difference, then find the sixth term.",
-          "Find the terms from the second through fifth for an arithmetic sequence with first term 1 and common difference 5.",
-          "Find the terms from the second through fifth for an arithmetic sequence with first term 2 and common difference −1/2."
+        "id": "mathematics-g12-u1-t3-q1",
+        "type": "single_choice",
+        "text": "Which sequence is arithmetic?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t3-q1-a",
+            "text": "2, 4, 8, 16"
+          },
+          {
+            "id": "mathematics-g12-u1-t3-q1-b",
+            "text": "3, 7, 11, 15"
+          },
+          {
+            "id": "mathematics-g12-u1-t3-q1-c",
+            "text": "1, 2, 4, 7"
+          },
+          {
+            "id": "mathematics-g12-u1-t3-q1-d",
+            "text": "5, 10, 20, 40"
+          }
         ],
-        "content": "Exercise 1.3 asks students to identify the first term, third term, and common difference, find the sixth term, and generate terms from a specified first term and common difference."
+        "correctOptionId": "mathematics-g12-u1-t3-q1-b",
+        "explanation": "The consecutive differences are all 4.",
+        "difficulty": "easy",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t3-q2",
+        "type": "single_choice",
+        "text": "Find the common difference of 3, 7, 11, 15, ...",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t3-q2-a",
+            "text": "3"
+          },
+          {
+            "id": "mathematics-g12-u1-t3-q2-b",
+            "text": "4"
+          },
+          {
+            "id": "mathematics-g12-u1-t3-q2-c",
+            "text": "7"
+          },
+          {
+            "id": "mathematics-g12-u1-t3-q2-d",
+            "text": "11"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t3-q2-b",
+        "explanation": "Subtract consecutive terms: 7 − 3 = 4.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t3-q3",
+        "type": "single_choice",
+        "text": "What is the sixth term of 2, 5, 8, 11, ...?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t3-q3-a",
+            "text": "14"
+          },
+          {
+            "id": "mathematics-g12-u1-t3-q3-b",
+            "text": "15"
+          },
+          {
+            "id": "mathematics-g12-u1-t3-q3-c",
+            "text": "17"
+          },
+          {
+            "id": "mathematics-g12-u1-t3-q3-d",
+            "text": "20"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t3-q3-c",
+        "explanation": "The common difference is 3; continuing gives 14, 17.",
+        "difficulty": "hard",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t3-q4",
+        "type": "single_choice",
+        "text": "If the first term is 10 and the common difference is −4, what is the fourth term?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t3-q4-a",
+            "text": "−2"
+          },
+          {
+            "id": "mathematics-g12-u1-t3-q4-b",
+            "text": "−6"
+          },
+          {
+            "id": "mathematics-g12-u1-t3-q4-c",
+            "text": "2"
+          },
+          {
+            "id": "mathematics-g12-u1-t3-q4-d",
+            "text": "−4"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t3-q4-a",
+        "explanation": "The terms are 10, 6, 2, −2.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t3-q5",
+        "type": "single_choice",
+        "text": "Which property identifies an arithmetic sequence?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t3-q5-a",
+            "text": "A constant ratio"
+          },
+          {
+            "id": "mathematics-g12-u1-t3-q5-b",
+            "text": "A constant difference between consecutive terms"
+          },
+          {
+            "id": "mathematics-g12-u1-t3-q5-c",
+            "text": "Alternating signs"
+          },
+          {
+            "id": "mathematics-g12-u1-t3-q5-d",
+            "text": "Terms that approach zero"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t3-q5-b",
+        "explanation": "An arithmetic sequence has the same difference between every pair of consecutive terms.",
+        "difficulty": "medium",
+        "marks": 1
       }
     ]
   },
-  "questions": []
-}
