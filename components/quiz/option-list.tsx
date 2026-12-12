@@ -1,8 +1,10 @@
 import { RichText } from "@/components/math/rich-text";
+import { QuestionFigureImage } from "@/components/quiz/question-figure";
 import { optionLabel } from "@/lib/quiz/option-label";
 import { cn } from "@/lib/utils/cn";
+import type { QuestionFigure } from "@/types/question";
 
-export type OptionView = { id: string; text: string };
+export type OptionView = { id: string; text: string; figure?: QuestionFigure };
 
 type OptionListProps = {
   name: string;
@@ -51,8 +53,13 @@ export function OptionList({
             />
             <span className="flex min-w-0 flex-1 flex-wrap items-start gap-x-2 gap-y-1">
               <span className="font-semibold tabular-nums text-foreground">{optionLabel(index)}.</span>
-              <span className="min-w-0 flex-1 text-pretty leading-7 text-foreground">
+              <span className="min-w-0 flex-1 break-words text-pretty leading-7 text-foreground">
                 <RichText text={option.text} />
+                {option.figure ? (
+                  <span className="mt-3 block">
+                    <QuestionFigureImage figure={option.figure} />
+                  </span>
+                ) : null}
               </span>
               {isCorrect ? <span className="text-sm font-semibold text-success">Correct answer</span> : null}
               {isIncorrectChoice ? <span className="text-sm font-semibold text-danger">Your answer</span> : null}

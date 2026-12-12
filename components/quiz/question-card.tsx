@@ -1,5 +1,6 @@
 import { RichText } from "@/components/math/rich-text";
 import { OptionList } from "@/components/quiz/option-list";
+import { QuestionFigureImage } from "@/components/quiz/question-figure";
 import { cn } from "@/lib/utils/cn";
 import type { AnswerFeedback } from "@/types/attempt";
 import type { PublicQuestion } from "@/types/question";
@@ -47,6 +48,8 @@ export function QuestionCard({
       <div className="text-pretty text-lg leading-8 text-foreground">
         <RichText text={question.text} />
       </div>
+
+      {question.figure ? <QuestionFigureImage figure={question.figure} /> : null}
 
       <OptionList
         name={`question-${question.id}`}

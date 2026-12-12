@@ -99,9 +99,16 @@ export const notesSchema = z.object({
   sections: z.array(noteBlockSchema).min(1),
 });
 
+export const figureSchema = z.object({
+  src: z.string().regex(/^\/[^\s]+$/, "Figure paths are local and start with /"),
+  alt: nonEmptyText,
+  caption: nonEmptyText.optional(),
+});
+
 export const optionSchema = z.object({
   id: contentIdSchema,
   text: nonEmptyText,
+  figure: figureSchema.optional(),
 });
 
 export const questionSchema = z
@@ -109,6 +116,7 @@ export const questionSchema = z
     id: contentIdSchema,
     type: z.literal("single_choice"),
     text: nonEmptyText,
+    figure: figureSchema.optional(),
     options: z.array(optionSchema).length(4),
     correctOptionId: contentIdSchema,
     explanation: nonEmptyText,

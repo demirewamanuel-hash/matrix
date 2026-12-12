@@ -10,7 +10,8 @@ export function toPublicQuestion(question: Question): PublicQuestion {
   return {
     id: question.id,
     text: question.text,
-    options: question.options.map((option) => ({ id: option.id, text: option.text })),
+    figure: question.figure,
+    options: question.options.map((option) => ({ id: option.id, text: option.text, figure: option.figure })),
   };
 }
 
