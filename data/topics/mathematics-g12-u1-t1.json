@@ -1,69 +1,242 @@
 {
-  "id": "mathematics-g12-u1-t1",
-  "unitId": "mathematics-g12-u1",
-  "title": "Advanced Functions",
-  "description": "Combine functions by composition and find inverse functions for one-to-one functions.",
-  "learningObjectives": [
-    "Compose two functions",
-    "Find the inverse of a linear function",
-    "Identify one-to-one functions"
-  ],
-  "notes": {
-    "sections": [
-      { "type": "heading", "id": "af-h1", "level": 2, "content": "Composition of functions" },
-      { "type": "definition", "id": "af-d1", "title": "Composition", "content": "$(f \\circ g)(x) = f(g(x))$. The output of $g$ becomes the input of $f$." },
-      { "type": "example", "id": "af-e1", "title": "Composing", "content": "If $f(x) = x + 1$ and $g(x) = 2x$, then $(f \\circ g)(x) = f(2x) = 2x + 1$." },
-      { "type": "heading", "id": "af-h2", "level": 2, "content": "Inverse functions" },
-      { "type": "paragraph", "id": "af-p1", "content": "The inverse $f^{-1}$ reverses the action of $f$. To find it, write $y = f(x)$, swap $x$ and $y$, then solve for $y$." },
-      { "type": "formula", "id": "af-f1", "content": "f(x) = 3x - 6 \\quad \\Rightarrow \\quad y = 3x - 6 \\quad \\Rightarrow \\quad x = \\frac{y + 6}{3} \\quad \\Rightarrow \\quad f^{-1}(x) = \\frac{x + 6}{3}" },
-      { "type": "callout", "id": "af-c1", "title": "One-to-one requirement", "content": "A function has an inverse function only when it is one-to-one, meaning each output comes from exactly one input.", "variant": "important" }
+    "id": "mathematics-g12-u1-t1",
+    "unitId": "mathematics-g12-u1",
+    "title": "Sequences: Meaning, Terms, and Types",
+    "description": "Introduces a sequence as an ordered arrangement of numbers governed by a rule, and distinguishes finite from infinite sequences.",
+    "learningObjectives": [
+      "Explain a sequence as an ordered arrangement of numbers following a rule",
+      "Identify the terms and general term of a sequence",
+      "Distinguish finite sequences from infinite sequences",
+      "Generate terms from a given general-term rule",
+      "Represent a sequence by plotting its ordered pairs"
+    ],
+    "notes": {
+      "sections": [
+        {
+          "type": "heading",
+          "id": "seq-h1",
+          "level": 2,
+          "content": "Meaning and notation"
+        },
+        {
+          "type": "paragraph",
+          "id": "seq-p1",
+          "content": "A sequence is an arrangement of numbers in a definite order according to some rule. The textbook defines a sequence as a function whose domain is the collection of all integers greater than or equal to a given integer m (usually 0 or 1). A sequence is usually denoted by a_n. Its functional values a_1, a_2, a_3, … are called the terms of the sequence."
+        },
+        {
+          "type": "definition",
+          "id": "seq-d1",
+          "title": "Sequence",
+          "content": "A sequence is a function whose domain is the collection of all integers greater than or equal to a given integer m (usually 0 or 1). The values of the function are the terms of the sequence."
+        },
+        {
+          "type": "definition",
+          "id": "seq-d2",
+          "title": "General term",
+          "content": "The term a_n is called the general term, or the nth term, of the sequence."
+        },
+        {
+          "type": "heading",
+          "id": "seq-h2",
+          "level": 2,
+          "content": "Types of sequences"
+        },
+        {
+          "type": "definition",
+          "id": "seq-d3",
+          "title": "Finite sequence",
+          "content": "A sequence that has a last term. The domain of a finite sequence is 1, 2, 3, …, n."
+        },
+        {
+          "type": "definition",
+          "id": "seq-d4",
+          "title": "Infinite sequence",
+          "content": "A sequence that does not have a last term. The textbook gives the set of natural numbers (N) as the domain of an infinite sequence."
+        },
+        {
+          "type": "heading",
+          "id": "seq-h3",
+          "level": 2,
+          "content": "Finding terms from a rule"
+        },
+        {
+          "type": "example",
+          "id": "seq-e1",
+          "title": "Example: first five terms",
+          "content": "For a_n = 2n − 1, substitute n = 1, 2, 3, 4, 5: a_1 = 1, a_2 = 3, a_3 = 5, a_4 = 7, and a_5 = 9. The first five terms are 1, 3, 5, 7, 9."
+        },
+        {
+          "type": "example",
+          "id": "seq-e2",
+          "title": "Example: reciprocal sequence",
+          "content": "For a_n = 1/n, substituting n = 1, 2, 3, 4, 5 gives 1, 1/2, 1/3, 1/4, 1/5."
+        },
+        {
+          "type": "heading",
+          "id": "seq-h4",
+          "level": 2,
+          "content": "Graph of a sequence"
+        },
+        {
+          "type": "paragraph",
+          "id": "seq-p2",
+          "content": "To graph a sequence, make a table of n and a_n, form the ordered pairs (n, a_n), and plot each pair. The textbook's Example 2 uses a_n = 2n + 1 and plots the points (1,3), (2,5), (3,7), (4,9), and (5,11)."
+        },
+        {
+          "type": "callout",
+          "id": "seq-c1",
+          "title": "Original visual: Figure 1.1",
+          "variant": "info",
+          "content": "Figure 1.1 (textbook page 4; PDF page 8) shows the plotted points for a_n = 2n + 1. The note below the figure observes that the graph follows the pattern of a linear equation."
+        },
+        {
+          "type": "list",
+          "id": "seq-l1",
+          "ordered": false,
+          "items": [
+            "List the first five terms for each of the four general terms shown in Exercise 1.1.",
+            "Draw the graphs of the three sequences shown in Exercise 1.1 and observe their patterns.",
+            "Determine the amounts Bontu will have in the fourth, fifth, sixth, and seventh months if the monthly amounts continue from 130 ETB, 210 ETB, and 290 ETB."
+          ],
+          "content": "Textbook Exercise 1.1 asks students to list the first five terms for given general terms, graph three sequences and observe their patterns, and solve a monthly savings problem involving Bontu's uncle giving 130 ETB in January, 210 ETB in February, and 290 ETB in March."
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "mathematics-g12-u1-t1-q1",
+        "type": "single_choice",
+        "text": "For the sequence defined by $a_n=2n$, what are the first five terms?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t1-q1-a",
+            "text": "2, 4, 6, 8, 10"
+          },
+          {
+            "id": "mathematics-g12-u1-t1-q1-b",
+            "text": "1, 2, 3, 4, 5"
+          },
+          {
+            "id": "mathematics-g12-u1-t1-q1-c",
+            "text": "0, 2, 4, 6, 8"
+          },
+          {
+            "id": "mathematics-g12-u1-t1-q1-d",
+            "text": "2, 6, 10, 14, 18"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t1-q1-a",
+        "explanation": "Substitute n = 1, 2, 3, 4, 5 into $a_n=2n$.",
+        "difficulty": "easy",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t1-q2",
+        "type": "single_choice",
+        "text": "What is the fourth term of $a_n=\\left(\\frac12\\right)^{n-1}$?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t1-q2-a",
+            "text": "$\\frac18$"
+          },
+          {
+            "id": "mathematics-g12-u1-t1-q2-b",
+            "text": "$\\frac14$"
+          },
+          {
+            "id": "mathematics-g12-u1-t1-q2-c",
+            "text": "$\\frac12$"
+          },
+          {
+            "id": "mathematics-g12-u1-t1-q2-d",
+            "text": "$\\frac1{16}$"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t1-q2-b",
+        "explanation": "At n = 4, $a_4=(1/2)^3=1/8$.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t1-q3",
+        "type": "single_choice",
+        "text": "Which statement describes a finite sequence?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t1-q3-a",
+            "text": "It has no last term"
+          },
+          {
+            "id": "mathematics-g12-u1-t1-q3-b",
+            "text": "It has a last term"
+          },
+          {
+            "id": "mathematics-g12-u1-t1-q3-c",
+            "text": "Its terms must increase"
+          },
+          {
+            "id": "mathematics-g12-u1-t1-q3-d",
+            "text": "Its terms must have a constant difference"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t1-q3-b",
+        "explanation": "A finite sequence has a final term; an infinite sequence does not.",
+        "difficulty": "hard",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t1-q4",
+        "type": "single_choice",
+        "text": "For $a_n=\\frac{n}{n+1}$, what is $a_3$?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t1-q4-a",
+            "text": "$\\frac34$"
+          },
+          {
+            "id": "mathematics-g12-u1-t1-q4-b",
+            "text": "$\\frac23$"
+          },
+          {
+            "id": "mathematics-g12-u1-t1-q4-c",
+            "text": "$\\frac13$"
+          },
+          {
+            "id": "mathematics-g12-u1-t1-q4-d",
+            "text": "$\\frac43$"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t1-q4-a",
+        "explanation": "Substitute n = 3: $a_3=3/(3+1)=3/4$.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t1-q5",
+        "type": "single_choice",
+        "text": "Bontu saves 130 birr in January, 210 in February, and 290 in March. If the pattern continues, how much does she save in June?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t1-q5-a",
+            "text": "370 birr"
+          },
+          {
+            "id": "mathematics-g12-u1-t1-q5-b",
+            "text": "450 birr"
+          },
+          {
+            "id": "mathematics-g12-u1-t1-q5-c",
+            "text": "530 birr"
+          },
+          {
+            "id": "mathematics-g12-u1-t1-q5-d",
+            "text": "610 birr"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t1-q5-c",
+        "explanation": "The monthly increase is 80 birr. June is the sixth term: 130 + 5(80) = 530 birr.",
+        "difficulty": "medium",
+        "marks": 1
+      }
     ]
-  },
-  "questions": [
-    {
-      "id": "mathematics-g12-u1-t1-q1",
-      "type": "single_choice",
-      "text": "If $f(x) = x + 1$ and $g(x) = 2x$, what is $(f \\circ g)(x)$?",
-      "options": [
-        { "id": "mathematics-g12-u1-t1-q1-a", "text": "$2x + 2$" },
-        { "id": "mathematics-g12-u1-t1-q1-b", "text": "$2x + 1$" },
-        { "id": "mathematics-g12-u1-t1-q1-c", "text": "$x^2 + 1$" },
-        { "id": "mathematics-g12-u1-t1-q1-d", "text": "$3x + 1$" }
-      ],
-      "correctOptionId": "mathematics-g12-u1-t1-q1-b",
-      "explanation": "$(f \\circ g)(x) = f(g(x)) = f(2x) = 2x + 1$.",
-      "difficulty": "easy",
-      "marks": 1
-    },
-    {
-      "id": "mathematics-g12-u1-t1-q2",
-      "type": "single_choice",
-      "text": "If $f(x) = 3x - 6$, what is $f^{-1}(x)$?",
-      "options": [
-        { "id": "mathematics-g12-u1-t1-q2-a", "text": "$\\frac{x + 6}{3}$" },
-        { "id": "mathematics-g12-u1-t1-q2-b", "text": "$\\frac{x - 6}{3}$" },
-        { "id": "mathematics-g12-u1-t1-q2-c", "text": "$3x + 6$" },
-        { "id": "mathematics-g12-u1-t1-q2-d", "text": "$\\frac{x}{3} - 6$" }
-      ],
-      "correctOptionId": "mathematics-g12-u1-t1-q2-a",
-      "explanation": "Solve $y = 3x - 6$ for $x$: $x = \\frac{y + 6}{3}$. Renaming the variable gives $f^{-1}(x) = \\frac{x + 6}{3}$.",
-      "difficulty": "medium",
-      "marks": 1
-    },
-    {
-      "id": "mathematics-g12-u1-t1-q3",
-      "type": "single_choice",
-      "text": "Which function is one-to-one over all real numbers?",
-      "options": [
-        { "id": "mathematics-g12-u1-t1-q3-a", "text": "$x^2$" },
-        { "id": "mathematics-g12-u1-t1-q3-b", "text": "$|x|$" },
-        { "id": "mathematics-g12-u1-t1-q3-c", "text": "$x^3$" },
-        { "id": "mathematics-g12-u1-t1-q3-d", "text": "$\\sin x$" }
-      ],
-      "correctOptionId": "mathematics-g12-u1-t1-q3-c",
-      "explanation": "Every real number has exactly one cube, and each cube comes from exactly one real input. $x^2$ and $|x|$ give the same output for $x$ and $-x$, and $\\sin x$ repeats its values.",
-      "difficulty": "hard",
-      "marks": 1
-    }
-  ]
-}
+  }

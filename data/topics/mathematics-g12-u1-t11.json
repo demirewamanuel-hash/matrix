@@ -1,0 +1,243 @@
+  {
+    "id": "mathematics-g12-u1-t11",
+    "unitId": "mathematics-g12-u1",
+    "title": "Sum of Arithmetic Sequences",
+    "description": "Derives the sum formula for consecutive natural numbers and for any finite arithmetic sequence, then applies it to problems.",
+    "learningObjectives": [
+      "Derive the sum of the first n natural numbers",
+      "Use the arithmetic-series sum formula",
+      "Find a sum when the first and last terms are known",
+      "Find missing terms or common differences from a known sum"
+    ],
+    "notes": {
+      "sections": [
+        {
+          "type": "heading",
+          "id": "as-h1",
+          "level": 2,
+          "content": "Sum of the first n natural numbers"
+        },
+        {
+          "type": "paragraph",
+          "id": "as-p1",
+          "content": "The textbook presents Gauss's pairing method for adding the integers from 1 to 100. Writing the sum forward and backward pairs each end to make 101, giving 2S_100 = 100 × 101 and S_100 = 5050."
+        },
+        {
+          "type": "formula",
+          "id": "as-f1",
+          "content": "1 + 2 + ⋯ + n = n(n + 1)/2"
+        },
+        {
+          "type": "callout",
+          "id": "as-c1",
+          "title": "Natural-number sum",
+          "variant": "important",
+          "content": "The sum of the first n consecutive natural numbers is S_n = n(n + 1)/2."
+        },
+        {
+          "type": "example",
+          "id": "as-e1",
+          "title": "Using the natural-number formula",
+          "content": "The sum of the first 40 natural numbers is 40 × 41 / 2 = 820. The sum of the first 150 natural numbers is 150 × 151 / 2 = 11,325."
+        },
+        {
+          "type": "heading",
+          "id": "as-h2",
+          "level": 2,
+          "content": "Deriving the arithmetic-series formula"
+        },
+        {
+          "type": "paragraph",
+          "id": "as-p2",
+          "content": "For an arithmetic sequence, S_n = A_1 + A_2 + ⋯ + A_n, where A_n = A_1 + (n − 1)d. The textbook groups the first and last terms to obtain the sum formula."
+        },
+        {
+          "type": "formula",
+          "id": "as-f2",
+          "content": "S_n = n/2 [2A_1 + (n − 1)d]"
+        },
+        {
+          "type": "formula",
+          "id": "as-f3",
+          "content": "S_n = n(A_1 + A_n)/2"
+        },
+        {
+          "type": "callout",
+          "id": "as-c2",
+          "title": "Theorem 1.3",
+          "variant": "important",
+          "content": "Theorem 1.3 gives the sum of the first n terms of an arithmetic sequence with first term A_1 and common difference d as S_n = n/2[2A_1 + (n − 1)d], equivalently n(A_1 + A_n)/2."
+        },
+        {
+          "type": "example",
+          "id": "as-e2",
+          "title": "Sum using first and last terms",
+          "content": "For a_n = 5n, the sequence is 5, 10, 15, … . The 35th term is 175, so S_35 = 35(5 + 175)/2 = 3150."
+        },
+        {
+          "type": "example",
+          "id": "as-e3",
+          "title": "Sum using the common difference",
+          "content": "If A_1 = 4 and d = 5, then S_40 = 40/2[2(4) + 39(5)] = 4060."
+        },
+        {
+          "type": "example",
+          "id": "as-e4",
+          "title": "A divisibility application",
+          "content": "The integers from 1 to 100 that are divisible by 10 are 10, 20, …, 100. There are 10 terms, so their sum is 10(10 + 100)/2 = 550."
+        },
+        {
+          "type": "list",
+          "id": "as-l1",
+          "ordered": false,
+          "items": [
+            "Find the sums of the first 30, 99, and 200 natural numbers.",
+            "If the sum of the first n natural numbers is 3240, find n.",
+            "Find partial sums when the first term and last term are given.",
+            "Find sums when A_1, d, and n are given.",
+            "Find S_n when the third term and seventh term are specified.",
+            "Given S_8 = 120 and A_1 = 1, determine the requested terms.",
+            "Find the sum of integers from 1 to 100 divisible by 2 or 5, and the sum of odd integers from 1 to 2001."
+          ],
+          "content": "Exercises 1.13 and the subsequent arithmetic-sum exercises ask for sums of initial natural numbers, sums of arithmetic sequences, and unknown terms or differences from given sums."
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "mathematics-g12-u1-t11-q1",
+        "type": "single_choice",
+        "text": "What is the sum of the first 10 natural numbers?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t11-q1-a",
+            "text": "45"
+          },
+          {
+            "id": "mathematics-g12-u1-t11-q1-b",
+            "text": "50"
+          },
+          {
+            "id": "mathematics-g12-u1-t11-q1-c",
+            "text": "55"
+          },
+          {
+            "id": "mathematics-g12-u1-t11-q1-d",
+            "text": "60"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t11-q1-c",
+        "explanation": "Use $n(n+1)/2=10(11)/2=55$.",
+        "difficulty": "easy",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t11-q2",
+        "type": "single_choice",
+        "text": "Find the sum of the first 20 terms of an arithmetic sequence with first term 3 and common difference 2.",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t11-q2-a",
+            "text": "420"
+          },
+          {
+            "id": "mathematics-g12-u1-t11-q2-b",
+            "text": "440"
+          },
+          {
+            "id": "mathematics-g12-u1-t11-q2-c",
+            "text": "460"
+          },
+          {
+            "id": "mathematics-g12-u1-t11-q2-d",
+            "text": "480"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t11-q2-b",
+        "explanation": "$S_{20}=20/2[2(3)+19(2)]=10(44)=440$.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t11-q3",
+        "type": "single_choice",
+        "text": "An arithmetic sequence has first term 5 and last term 35. If there are 8 terms, what is the sum?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t11-q3-a",
+            "text": "120"
+          },
+          {
+            "id": "mathematics-g12-u1-t11-q3-b",
+            "text": "140"
+          },
+          {
+            "id": "mathematics-g12-u1-t11-q3-c",
+            "text": "160"
+          },
+          {
+            "id": "mathematics-g12-u1-t11-q3-d",
+            "text": "180"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t11-q3-c",
+        "explanation": "$S_n=n(A_1+A_n)/2=8(5+35)/2=160$.",
+        "difficulty": "hard",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t11-q4",
+        "type": "single_choice",
+        "text": "What is the sum of the integers from 1 to 100 that are divisible by 10?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t11-q4-a",
+            "text": "450"
+          },
+          {
+            "id": "mathematics-g12-u1-t11-q4-b",
+            "text": "500"
+          },
+          {
+            "id": "mathematics-g12-u1-t11-q4-c",
+            "text": "550"
+          },
+          {
+            "id": "mathematics-g12-u1-t11-q4-d",
+            "text": "600"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t11-q4-c",
+        "explanation": "The terms are 10, 20, ..., 100. Their sum is $10(10+100)/2=550$.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t11-q5",
+        "type": "single_choice",
+        "text": "If the sum of the first n natural numbers is 210, what is n?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t11-q5-a",
+            "text": "19"
+          },
+          {
+            "id": "mathematics-g12-u1-t11-q5-b",
+            "text": "20"
+          },
+          {
+            "id": "mathematics-g12-u1-t11-q5-c",
+            "text": "21"
+          },
+          {
+            "id": "mathematics-g12-u1-t11-q5-d",
+            "text": "22"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t11-q5-b",
+        "explanation": "Solve $n(n+1)/2=210$; $20(21)/2=210$.",
+        "difficulty": "medium",
+        "marks": 1
+      }
+    ]
+  }

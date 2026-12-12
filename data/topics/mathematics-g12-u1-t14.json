@@ -1,0 +1,215 @@
+  {
+    "id": "mathematics-g12-u1-t14",
+    "unitId": "mathematics-g12-u1",
+    "title": "Infinite Geometric Series and Sum to Infinity",
+    "description": "Defines an infinite series, relates convergence of a series to its partial sums, and derives the sum-to-infinity formula for a convergent geometric series.",
+    "learningObjectives": [
+      "Define an infinite series",
+      "Explain convergence of an infinite series through partial sums",
+      "Determine whether a geometric series has a finite sum",
+      "Calculate the sum to infinity when |r| is less than 1"
+    ],
+    "notes": {
+      "sections": [
+        {
+          "type": "definition",
+          "id": "inf-d1",
+          "title": "Infinite series",
+          "content": "An infinite sum of the form a_1 + a_2 + a_3 + ⋯ + a_n + ⋯ is called an infinite series. In sigma notation it is written as Σa_n."
+        },
+        {
+          "type": "definition",
+          "id": "inf-d2",
+          "title": "Convergent infinite series",
+          "content": "Let {a_n} be a sequence and S_n its nth partial sum. If S_n approaches a real number S as n approaches infinity, the infinite series converges to S; otherwise it diverges."
+        },
+        {
+          "type": "heading",
+          "id": "inf-h1",
+          "level": 2,
+          "content": "Sum to infinity of a geometric series"
+        },
+        {
+          "type": "paragraph",
+          "id": "inf-p1",
+          "content": "For a geometric series with first term G_1 and common ratio r, the finite partial sum is S_n = G_1(1 − r^n)/(1 − r), when r ≠ 1. If |r| < 1, then r^n approaches 0 as n approaches infinity, so the partial sums approach a finite limit."
+        },
+        {
+          "type": "formula",
+          "id": "inf-f1",
+          "content": "S_∞ = G_1/(1 − r), for |r| < 1"
+        },
+        {
+          "type": "callout",
+          "id": "inf-c1",
+          "title": "Convergence condition",
+          "variant": "important",
+          "content": "A geometric series has a finite sum to infinity when the numerical value of its common ratio is between −1 and 1."
+        },
+        {
+          "type": "example",
+          "id": "inf-e1",
+          "title": "A convergent geometric series",
+          "content": "The textbook studies 1/3 + 1/9 + 1/27 + ⋯ . Here G_1 = 1/3 and r = 1/3, so S_∞ = (1/3)/(1 − 1/3) = 1/2."
+        },
+        {
+          "type": "example",
+          "id": "inf-e2",
+          "title": "A divergent geometric series",
+          "content": "The series 3 + 9 + 27 + ⋯ has first term 3 and common ratio 3. Since |r| is not less than 1, the series diverges and has no finite sum to infinity."
+        },
+        {
+          "type": "paragraph",
+          "id": "inf-p2",
+          "content": "When |r| ≥ 1, the geometric series does not have a finite sum to infinity. For r > 1 its partial sums grow without bound (for a positive first term); for r < −1 the terms and partial sums oscillate with increasing magnitude. The case r = −1 also oscillates, while r = 1 does not approach a finite sum."
+        },
+        {
+          "type": "list",
+          "id": "inf-l1",
+          "ordered": false,
+          "items": [
+            "Find the sum of each listed infinite geometric series if it exists, assuming the patterns continue.",
+            "Find the sums of the geometric series listed in Exercise 1.20."
+          ],
+          "content": "Exercises 1.19 and 1.20 ask students to determine whether infinite geometric series converge or diverge and to find the sum when it exists."
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "mathematics-g12-u1-t14-q1",
+        "type": "single_choice",
+        "text": "An infinite series is:",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t14-q1-a",
+            "text": "A finite list of terms"
+          },
+          {
+            "id": "mathematics-g12-u1-t14-q1-b",
+            "text": "An infinite sum of sequence terms"
+          },
+          {
+            "id": "mathematics-g12-u1-t14-q1-c",
+            "text": "The nth term of a sequence"
+          },
+          {
+            "id": "mathematics-g12-u1-t14-q1-d",
+            "text": "A sequence with common difference"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t14-q1-b",
+        "explanation": "An infinite series adds infinitely many terms.",
+        "difficulty": "easy",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t14-q2",
+        "type": "single_choice",
+        "text": "When does a geometric series have a finite sum to infinity?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t14-q2-a",
+            "text": "When r > 1"
+          },
+          {
+            "id": "mathematics-g12-u1-t14-q2-b",
+            "text": "When r = 1"
+          },
+          {
+            "id": "mathematics-g12-u1-t14-q2-c",
+            "text": "When $|r|<1$"
+          },
+          {
+            "id": "mathematics-g12-u1-t14-q2-d",
+            "text": "For every real r"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t14-q2-c",
+        "explanation": "The geometric series converges only when the magnitude of the ratio is less than 1.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t14-q3",
+        "type": "single_choice",
+        "text": "Find the sum to infinity of $6+3+\\frac32+\\cdots$.",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t14-q3-a",
+            "text": "6"
+          },
+          {
+            "id": "mathematics-g12-u1-t14-q3-b",
+            "text": "9"
+          },
+          {
+            "id": "mathematics-g12-u1-t14-q3-c",
+            "text": "12"
+          },
+          {
+            "id": "mathematics-g12-u1-t14-q3-d",
+            "text": "18"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t14-q3-c",
+        "explanation": "Here $G_1=6$, $r=1/2$, so $S_\\infty=6/(1-1/2)=12$.",
+        "difficulty": "hard",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t14-q4",
+        "type": "single_choice",
+        "text": "What is the sum to infinity of a geometric series with first term 8 and ratio −1/2?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t14-q4-a",
+            "text": "$\\frac{16}{3}$"
+          },
+          {
+            "id": "mathematics-g12-u1-t14-q4-b",
+            "text": "$\\frac{8}{3}$"
+          },
+          {
+            "id": "mathematics-g12-u1-t14-q4-c",
+            "text": "4"
+          },
+          {
+            "id": "mathematics-g12-u1-t14-q4-d",
+            "text": "16"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t14-q4-a",
+        "explanation": "$S_\\infty=8/[1-(-1/2)]=8/(3/2)=16/3$.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t14-q5",
+        "type": "single_choice",
+        "text": "A geometric series has first term 10 and common ratio 0.2. What is its sum to infinity?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t14-q5-a",
+            "text": "10"
+          },
+          {
+            "id": "mathematics-g12-u1-t14-q5-b",
+            "text": "12.5"
+          },
+          {
+            "id": "mathematics-g12-u1-t14-q5-c",
+            "text": "20"
+          },
+          {
+            "id": "mathematics-g12-u1-t14-q5-d",
+            "text": "50"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t14-q5-b",
+        "explanation": "$S_\\infty=10/(1-0.2)=12.5$.",
+        "difficulty": "medium",
+        "marks": 1
+      }
+    ]
+  }

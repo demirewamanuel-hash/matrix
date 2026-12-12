@@ -1,0 +1,216 @@
+  {
+    "id": "mathematics-g12-u1-t13",
+    "unitId": "mathematics-g12-u1",
+    "title": "Convergence and Divergence of Infinite Sequences",
+    "description": "Explains the limiting behaviour of infinite sequences and classifies geometric sequences by the value of their common ratio.",
+    "learningObjectives": [
+      "Distinguish convergence from divergence",
+      "Recognize divergence to positive or negative infinity",
+      "Identify oscillating sequences",
+      "Classify geometric sequences using the common ratio"
+    ],
+    "notes": {
+      "sections": [
+        {
+          "type": "heading",
+          "id": "lim-h1",
+          "level": 2,
+          "content": "Convergence and divergence"
+        },
+        {
+          "type": "paragraph",
+          "id": "lim-p1",
+          "content": "The textbook describes the behaviour of an infinite sequence as n approaches infinity. A sequence converges when its terms approach a real number. It diverges when it does not approach a finite limit."
+        },
+        {
+          "type": "list",
+          "id": "lim-l1",
+          "ordered": false,
+          "items": [
+            "Convergence: a_n approaches a real number a as n approaches infinity.",
+            "Divergence to positive infinity: a_n increases without bound.",
+            "Divergence to negative infinity: a_n decreases without bound.",
+            "Oscillation or vibration: the sequence has no limit because its values move back and forth."
+          ],
+          "content": "The textbook lists the following possible behaviours for an infinite sequence:"
+        },
+        {
+          "type": "heading",
+          "id": "lim-h2",
+          "level": 2,
+          "content": "Geometric sequences"
+        },
+        {
+          "type": "paragraph",
+          "id": "lim-p2",
+          "content": "For a geometric sequence with first term G_1 and common ratio r, the textbook distinguishes four cases as n approaches infinity."
+        },
+        {
+          "type": "list",
+          "id": "lim-l2",
+          "ordered": false,
+          "items": [
+            "If r > 1, the terms grow without bound in magnitude in the positive direction when the first term is positive; the sequence diverges.",
+            "If r = 1, the terms remain equal to the first term; the sequence converges to that constant.",
+            "If |r| < 1, the terms approach 0; the sequence converges to 0.",
+            "If r < −1, the terms alternate and grow in magnitude; the sequence oscillates and diverges."
+          ],
+          "content": "Classification by common ratio:"
+        },
+        {
+          "type": "example",
+          "id": "lim-e1",
+          "title": "Classifying geometric sequences",
+          "content": "For G_n = (2)^n, the common ratio is greater than 1, so the sequence diverges. For a geometric sequence with ratio 1/2, the terms approach 0. For ratio −3, the terms oscillate with increasing magnitude."
+        },
+        {
+          "type": "list",
+          "id": "lim-l3",
+          "ordered": false,
+          "items": [
+            "Write the nth-term formula for each sequence in Activity 1.8.",
+            "Find the sum where the sequence converges.",
+            "Classify the geometric sequences shown in the textbook by examining their common ratios."
+          ],
+          "content": "Activity 1.8 asks students to write nth-term formulas for listed sequences and find sums where the sequences converge. The exercise following the examples asks students to classify geometric sequences as convergent, divergent, or oscillating."
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "mathematics-g12-u1-t13-q1",
+        "type": "single_choice",
+        "text": "A sequence converges when its terms:",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t13-q1-a",
+            "text": "Increase without bound"
+          },
+          {
+            "id": "mathematics-g12-u1-t13-q1-b",
+            "text": "Approach a finite real number"
+          },
+          {
+            "id": "mathematics-g12-u1-t13-q1-c",
+            "text": "Alternate forever with fixed magnitude"
+          },
+          {
+            "id": "mathematics-g12-u1-t13-q1-d",
+            "text": "Are all positive"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t13-q1-b",
+        "explanation": "Convergence means the terms approach a finite real limit.",
+        "difficulty": "easy",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t13-q2",
+        "type": "single_choice",
+        "text": "What is the limit of a geometric sequence with first term 5 and common ratio $\\frac13$?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t13-q2-a",
+            "text": "0"
+          },
+          {
+            "id": "mathematics-g12-u1-t13-q2-b",
+            "text": "1"
+          },
+          {
+            "id": "mathematics-g12-u1-t13-q2-c",
+            "text": "3"
+          },
+          {
+            "id": "mathematics-g12-u1-t13-q2-d",
+            "text": "5"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t13-q2-a",
+        "explanation": "Since $|r|<1$, the powers of r approach zero.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t13-q3",
+        "type": "single_choice",
+        "text": "What happens to a geometric sequence with positive first term and ratio 2?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t13-q3-a",
+            "text": "It converges to 0"
+          },
+          {
+            "id": "mathematics-g12-u1-t13-q3-b",
+            "text": "It converges to 2"
+          },
+          {
+            "id": "mathematics-g12-u1-t13-q3-c",
+            "text": "It grows without bound"
+          },
+          {
+            "id": "mathematics-g12-u1-t13-q3-d",
+            "text": "It alternates"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t13-q3-c",
+        "explanation": "A ratio greater than 1 makes the positive terms grow without bound.",
+        "difficulty": "hard",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t13-q4",
+        "type": "single_choice",
+        "text": "A geometric sequence has common ratio −3. Which behaviour does it show?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t13-q4-a",
+            "text": "Converges to zero"
+          },
+          {
+            "id": "mathematics-g12-u1-t13-q4-b",
+            "text": "Alternates with increasing magnitude"
+          },
+          {
+            "id": "mathematics-g12-u1-t13-q4-c",
+            "text": "Remains constant"
+          },
+          {
+            "id": "mathematics-g12-u1-t13-q4-d",
+            "text": "Increases to a finite limit"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t13-q4-b",
+        "explanation": "A negative ratio with magnitude greater than 1 causes alternating signs and growing magnitude.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t13-q5",
+        "type": "single_choice",
+        "text": "What is the behaviour of a geometric sequence when r = 1?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t13-q5-a",
+            "text": "It is constant and convergent"
+          },
+          {
+            "id": "mathematics-g12-u1-t13-q5-b",
+            "text": "It diverges to infinity"
+          },
+          {
+            "id": "mathematics-g12-u1-t13-q5-c",
+            "text": "It alternates"
+          },
+          {
+            "id": "mathematics-g12-u1-t13-q5-d",
+            "text": "It converges to zero in every case"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t13-q5-a",
+        "explanation": "Every term equals the first term, so the sequence converges to that constant.",
+        "difficulty": "medium",
+        "marks": 1
+      }
+    ]
+  }

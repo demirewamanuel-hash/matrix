@@ -1,0 +1,219 @@
+  {
+    "id": "mathematics-g12-u1-t10",
+    "unitId": "mathematics-g12-u1",
+    "title": "Sigma Notation and Its Properties",
+    "description": "Explains sigma notation as a compact representation of sums and develops the properties used to evaluate expressions.",
+    "learningObjectives": [
+      "Interpret the sigma symbol and its limits",
+      "Expand sigma notation into an ordinary sum",
+      "Write a sum using sigma notation",
+      "Apply the properties of sigma notation"
+    ],
+    "notes": {
+      "sections": [
+        {
+          "type": "definition",
+          "id": "sig-d1",
+          "title": "Sigma notation",
+          "content": "Sigma notation is a method used to write a long sum in a concise way. The sum is denoted using the Greek letter Σ (sigma). The lower limit gives the starting index and the upper limit gives the ending index."
+        },
+        {
+          "type": "formula",
+          "id": "sig-f1",
+          "content": "Σ_{k=1}^{n} a_k = a_1 + a_2 + ⋯ + a_n"
+        },
+        {
+          "type": "paragraph",
+          "id": "sig-p1",
+          "content": "In a summation, k is the index of summation, the lower value indicates where the sum begins, and the upper value indicates where it ends."
+        },
+        {
+          "type": "example",
+          "id": "sig-e1",
+          "title": "Expanding sigma notation",
+          "content": "The textbook expands Σ from k = 1 to 8 of 3k as 3 + 6 + 9 + 12 + 15 + 18 + 21 + 24 = 108. It also expands Σ from k = 2 to 6 of k² as 4 + 9 + 16 + 25 + 36 = 90."
+        },
+        {
+          "type": "example",
+          "id": "sig-e2",
+          "title": "Writing a sum with sigma notation",
+          "content": "The sum 3² + 4² + 5² + 6² + 7² can be represented in several equivalent sigma forms, including Σ from k = 3 to 7 of k²."
+        },
+        {
+          "type": "heading",
+          "id": "sig-h1",
+          "level": 2,
+          "content": "Properties of sigma notation"
+        },
+        {
+          "type": "formula",
+          "id": "sig-f2",
+          "content": "Σ_{k=1}^{n} c = nc"
+        },
+        {
+          "type": "formula",
+          "id": "sig-f3",
+          "content": "Σ(ca_k) = cΣa_k;  Σ(a_k + b_k) = Σa_k + Σb_k;  Σ(a_k − b_k) = Σa_k − Σb_k"
+        },
+        {
+          "type": "formula",
+          "id": "sig-f4",
+          "content": "Σ_{k=1}^{n} a_k = Σ_{k=1}^{m} a_k + Σ_{k=m+1}^{n} a_k, for 1 ≤ m < n"
+        },
+        {
+          "type": "example",
+          "id": "sig-e3",
+          "title": "Evaluating sigma expressions",
+          "content": "The textbook evaluates Σ from k = 1 to 3 of 4k as 4 + 8 + 12 = 24. It evaluates Σ from k = 1 to 5 of (3k − 2) as 1 + 4 + 7 + 10 + 13 = 35, and Σ from k = 1 to 6 of 2^{k−1} as 1 + 2 + 4 + 8 + 16 + 32 = 63."
+        },
+        {
+          "type": "list",
+          "id": "sig-l1",
+          "ordered": false,
+          "items": [
+            "Expand each of the four sigma expressions in Exercise 1.11 into an ordinary sum.",
+            "Express 2² + 4² + 6² + 8² + 10² + 12² using sigma notation.",
+            "Evaluate each of the five sigma expressions in Exercise 1.12."
+          ],
+          "content": "Exercises 1.11 and 1.12 ask students to expand sigma expressions, express ordinary sums using sigma notation, and evaluate given sigma expressions."
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "mathematics-g12-u1-t10-q1",
+        "type": "single_choice",
+        "text": "What does the lower limit in $\\sum_{k=2}^{6} k^2$ indicate?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t10-q1-a",
+            "text": "The final value of the sum"
+          },
+          {
+            "id": "mathematics-g12-u1-t10-q1-b",
+            "text": "The starting value of the index"
+          },
+          {
+            "id": "mathematics-g12-u1-t10-q1-c",
+            "text": "The number of terms"
+          },
+          {
+            "id": "mathematics-g12-u1-t10-q1-d",
+            "text": "The exponent"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t10-q1-b",
+        "explanation": "The lower limit tells where the index begins: k = 2.",
+        "difficulty": "easy",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t10-q2",
+        "type": "single_choice",
+        "text": "Expand $\\sum_{k=1}^{4} 2k$.",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t10-q2-a",
+            "text": "2 + 4 + 6 + 8"
+          },
+          {
+            "id": "mathematics-g12-u1-t10-q2-b",
+            "text": "1 + 2 + 3 + 4"
+          },
+          {
+            "id": "mathematics-g12-u1-t10-q2-c",
+            "text": "2 + 4 + 8 + 16"
+          },
+          {
+            "id": "mathematics-g12-u1-t10-q2-d",
+            "text": "4 + 6 + 8 + 10"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t10-q2-a",
+        "explanation": "Substitute k = 1, 2, 3, 4 into 2k.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t10-q3",
+        "type": "single_choice",
+        "text": "Evaluate $\\sum_{k=1}^{3}4k$.",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t10-q3-a",
+            "text": "12"
+          },
+          {
+            "id": "mathematics-g12-u1-t10-q3-b",
+            "text": "18"
+          },
+          {
+            "id": "mathematics-g12-u1-t10-q3-c",
+            "text": "24"
+          },
+          {
+            "id": "mathematics-g12-u1-t10-q3-d",
+            "text": "36"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t10-q3-c",
+        "explanation": "The sum is 4 + 8 + 12 = 24.",
+        "difficulty": "hard",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t10-q4",
+        "type": "single_choice",
+        "text": "Evaluate $\\sum_{k=1}^{5}(3k-2)$.",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t10-q4-a",
+            "text": "25"
+          },
+          {
+            "id": "mathematics-g12-u1-t10-q4-b",
+            "text": "30"
+          },
+          {
+            "id": "mathematics-g12-u1-t10-q4-c",
+            "text": "35"
+          },
+          {
+            "id": "mathematics-g12-u1-t10-q4-d",
+            "text": "40"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t10-q4-c",
+        "explanation": "The terms are 1, 4, 7, 10, 13; their sum is 35.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t10-q5",
+        "type": "single_choice",
+        "text": "Which property is correct?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t10-q5-a",
+            "text": "$\\sum(a_k+b_k)=\\sum a_k-\\sum b_k$"
+          },
+          {
+            "id": "mathematics-g12-u1-t10-q5-b",
+            "text": "$\\sum ca_k=c\\sum a_k$"
+          },
+          {
+            "id": "mathematics-g12-u1-t10-q5-c",
+            "text": "$\\sum c=c$ for any n"
+          },
+          {
+            "id": "mathematics-g12-u1-t10-q5-d",
+            "text": "$\\sum(a_k-b_k)=\\sum a_k+\\sum b_k$"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t10-q5-b",
+        "explanation": "A constant factor can be taken outside a summation.",
+        "difficulty": "medium",
+        "marks": 1
+      }
+    ]
+  }

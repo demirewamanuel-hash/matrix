@@ -1,0 +1,212 @@
+  {
+    "id": "mathematics-g12-u1-t12",
+    "unitId": "mathematics-g12-u1",
+    "title": "Sum of Geometric Sequences",
+    "description": "Derives the finite geometric-series formula and applies it to sums of consecutive terms and problems with known partial sums.",
+    "learningObjectives": [
+      "Derive the sum of the first n terms of a geometric sequence",
+      "Use the finite geometric-series formula",
+      "Handle the special case where the common ratio is 1",
+      "Find a first term or common ratio from two partial sums"
+    ],
+    "notes": {
+      "sections": [
+        {
+          "type": "paragraph",
+          "id": "gs-p1",
+          "content": "For a geometric sequence with first term G_1 and common ratio r, the sum of the first n terms is S_n = G_1 + G_1r + G_1r² + ⋯ + G_1r^{n−1}. Multiplying this equation by r and subtracting eliminates the intermediate terms."
+        },
+        {
+          "type": "formula",
+          "id": "gs-f1",
+          "content": "S_n = G_1(1 − r^n)/(1 − r), for r ≠ 1"
+        },
+        {
+          "type": "formula",
+          "id": "gs-f2",
+          "content": "S_n = nG_1, for r = 1"
+        },
+        {
+          "type": "callout",
+          "id": "gs-c1",
+          "title": "Theorem 1.4",
+          "variant": "important",
+          "content": "Theorem 1.4 gives the sum of the first n terms of a geometric sequence. For r ≠ 1, S_n = G_1(1 − r^n)/(1 − r)."
+        },
+        {
+          "type": "example",
+          "id": "gs-e1",
+          "title": "Finite geometric sum",
+          "content": "For 2, 4, 8, 16, …, the first term is 2, r = 2, and for five terms S_5 = 2(1 − 2^5)/(1 − 2) = 62."
+        },
+        {
+          "type": "example",
+          "id": "gs-e2",
+          "title": "Another geometric sum",
+          "content": "The textbook also applies the formula to 3, 9, 27, 81, …, using first term 3, common ratio 3, and the specified number of terms."
+        },
+        {
+          "type": "heading",
+          "id": "gs-h1",
+          "level": 2,
+          "content": "Using partial sums to determine a geometric sequence"
+        },
+        {
+          "type": "example",
+          "id": "gs-e3",
+          "title": "Finding the first term and common ratio",
+          "content": "If the sum of the first three terms is 7 and the sum of terms four through six is 56, the second sum is r³ times the first. Thus r³ = 56/7 = 8, so r = 2. Substituting into G_1(1 + r + r²) = 7 gives G_1 = 1."
+        },
+        {
+          "type": "list",
+          "id": "gs-l1",
+          "ordered": false,
+          "items": [
+            "Find sums from the first through the tenth term for the geometric sequences listed in the textbook.",
+            "Given 1, 3, 9, 27, …, find S_n.",
+            "If the first three terms sum to 9 and terms four through six sum to −18, find the first term and common ratio.",
+            "Determine how many terms of the listed geometric sequence are needed to give the stated sum.",
+            "Find the indicated sums for the geometric sequences in Exercise 1.?? on the textbook page."
+          ],
+          "content": "The exercises in this section ask for sums of geometric sequences, the number of terms needed to reach a specified sum, and the first term and ratio from sums of separate blocks of terms."
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "mathematics-g12-u1-t12-q1",
+        "type": "single_choice",
+        "text": "Find the sum of the first five terms of 2, 4, 8, 16, ...",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t12-q1-a",
+            "text": "30"
+          },
+          {
+            "id": "mathematics-g12-u1-t12-q1-b",
+            "text": "31"
+          },
+          {
+            "id": "mathematics-g12-u1-t12-q1-c",
+            "text": "32"
+          },
+          {
+            "id": "mathematics-g12-u1-t12-q1-d",
+            "text": "62"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t12-q1-d",
+        "explanation": "The terms are 2, 4, 8, 16, 32; their sum is 62.",
+        "difficulty": "easy",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t12-q2",
+        "type": "single_choice",
+        "text": "Which formula gives the sum of the first n terms of a geometric sequence when r is not 1?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t12-q2-a",
+            "text": "$S_n=\\frac{G_1(1-r^n)}{1-r}$"
+          },
+          {
+            "id": "mathematics-g12-u1-t12-q2-b",
+            "text": "$S_n=G_1+(n-1)r$"
+          },
+          {
+            "id": "mathematics-g12-u1-t12-q2-c",
+            "text": "$S_n=\\frac{n(G_1+G_n)}2$"
+          },
+          {
+            "id": "mathematics-g12-u1-t12-q2-d",
+            "text": "$S_n=G_1r^n$"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t12-q2-a",
+        "explanation": "This is the finite geometric-series formula.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t12-q3",
+        "type": "single_choice",
+        "text": "A geometric sequence has first term 3 and ratio 2. Find the sum of its first four terms.",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t12-q3-a",
+            "text": "24"
+          },
+          {
+            "id": "mathematics-g12-u1-t12-q3-b",
+            "text": "36"
+          },
+          {
+            "id": "mathematics-g12-u1-t12-q3-c",
+            "text": "45"
+          },
+          {
+            "id": "mathematics-g12-u1-t12-q3-d",
+            "text": "48"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t12-q3-c",
+        "explanation": "The terms are 3, 6, 12, 24; the sum is 45.",
+        "difficulty": "hard",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t12-q4",
+        "type": "single_choice",
+        "text": "If r = 1 in a geometric sequence, what is the sum of the first n terms?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t12-q4-a",
+            "text": "$G_1^n$"
+          },
+          {
+            "id": "mathematics-g12-u1-t12-q4-b",
+            "text": "$nG_1$"
+          },
+          {
+            "id": "mathematics-g12-u1-t12-q4-c",
+            "text": "$G_1/n$"
+          },
+          {
+            "id": "mathematics-g12-u1-t12-q4-d",
+            "text": "$G_1(n-1)$"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t12-q4-b",
+        "explanation": "All n terms equal $G_1$, so the sum is $nG_1$.",
+        "difficulty": "medium",
+        "marks": 1
+      },
+      {
+        "id": "mathematics-g12-u1-t12-q5",
+        "type": "single_choice",
+        "text": "The first three terms of a geometric sequence sum to 7 and terms four through six sum to 56. What is the positive common ratio?",
+        "options": [
+          {
+            "id": "mathematics-g12-u1-t12-q5-a",
+            "text": "1"
+          },
+          {
+            "id": "mathematics-g12-u1-t12-q5-b",
+            "text": "2"
+          },
+          {
+            "id": "mathematics-g12-u1-t12-q5-c",
+            "text": "3"
+          },
+          {
+            "id": "mathematics-g12-u1-t12-q5-d",
+            "text": "4"
+          }
+        ],
+        "correctOptionId": "mathematics-g12-u1-t12-q5-b",
+        "explanation": "The second block is r cubed times the first: $r^3=56/7=8$, so r = 2.",
+        "difficulty": "medium",
+        "marks": 1
+      }
+    ]
+  }
