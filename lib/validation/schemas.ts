@@ -163,7 +163,7 @@ export const examSchema = z
     title: nonEmptyText,
     description: nonEmptyText,
     year: z.number().int().min(1900).max(2100).nullable(),
-    sourceType: z.enum(["demo", "verified_previous_exam"]),
+    sourceType: z.enum(["demo", "verified_previous_exam", "textbook"]),
     sourceLabel: nonEmptyText,
     durationMinutes: z.number().int().positive(),
     instructions: z.array(nonEmptyText).min(1),

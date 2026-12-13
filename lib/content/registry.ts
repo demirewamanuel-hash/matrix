@@ -72,7 +72,7 @@ import englishG12U1T1 from "@/data/topics/english-g12-u1-t1.json";
 // ============================================
 // EXAMS
 // ============================================
-
+import SequencesAndSeries  from "@/data/exams/mathematics-g12-unit1-exam.json";
 import biologyExam from "@/data/exams/biology-sample-exam.json";
 import chemistryExam from "@/data/exams/chemistry-sample-exam.json";
 import englishExam from "@/data/exams/english-sample-exam.json";
@@ -170,6 +170,7 @@ const examSources: unknown[] = [
   chemistryExam,
   physicsExam,
   englishExam,
+  SequencesAndSeries
 ];
 
 // ============================================
