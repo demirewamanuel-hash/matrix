@@ -18,7 +18,7 @@
     {
       "id": "biology-sample-exam-q1",
       "type": "single_choice",
-      "text": "Which organelle is the site of photosynthesis in plant cells?",
+      "text": "Whichmm organelle is the site of photosynthesis in plant cells?",
       "options": [
         { "id": "biology-sample-exam-q1-a", "text": "Mitochondrion" },
         { "id": "biology-sample-exam-q1-b", "text": "Chloroplast" },
