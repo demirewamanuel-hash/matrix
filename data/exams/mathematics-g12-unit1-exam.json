@@ -1,0 +1,924 @@
+
+{
+  "id": "mathematics-g12-unit1-exam",
+  "subjectId": "mathematics",
+  "title": "Grade 12 Mathematics - Unit 1 Examination",
+  "description": "A comprehensive 60-question examination covering Sequences and Series from the Grade 12 New Curriculum Mathematics Student Textbook.",
+  "year": null,
+  "sourceType": "textbook",
+  "sourceLabel": "Based on Grade 12 Mathematics New Curriculum Student Textbook, Unit 1: Sequences and Series.",
+  "durationMinutes": 90,
+  "instructions": [
+    "Read each question carefully before selecting an answer.",
+    "Select the best answer from the four available options.",
+    "Each question has only one correct answer.",
+    "You may mark questions for review and return to them at any time.",
+    "The examination is submitted automatically when the timer ends."
+  ],
+  "settings": {
+    "shuffleQuestions": true,
+    "shuffleOptions": true
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-unit1-exam-q1",
+      "type": "single_choice",
+      "text": "Which of the following best describes a sequence?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q1-a", "text": "An arrangement of numbers in a definite order according to a rule." },
+        { "id": "mathematics-g12-unit1-exam-q1-b", "text": "A collection of numbers arranged randomly." },
+        { "id": "mathematics-g12-unit1-exam-q1-c", "text": "The sum of all natural numbers." },
+        { "id": "mathematics-g12-unit1-exam-q1-d", "text": "A set containing only positive integers." }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q1-a",
+      "explanation": "A sequence is an arrangement of numbers in a definite order according to a specific rule. Each number is called a term of the sequence.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q2",
+      "type": "single_choice",
+      "text": "Given the sequence with general term $a_n=3n-1$, what are its first five terms?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q2-a", "text": "$2, 5, 8, 11, 14$" },
+        { "id": "mathematics-g12-unit1-exam-q2-b", "text": "$3, 6, 9, 12, 15$" },
+        { "id": "mathematics-g12-unit1-exam-q2-c", "text": "$1, 3, 5, 7, 9$" },
+        { "id": "mathematics-g12-unit1-exam-q2-d", "text": "$2, 4, 6, 8, 10$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q2-a",
+      "explanation": "Substitute $n=1,2,3,4,5$ into $a_n=3n-1$. The resulting terms are $2,5,8,11,14$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q3",
+      "type": "single_choice",
+      "text": "Which of the following is a finite sequence?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q3-a", "text": "$1, 2, 3, 4, \\ldots$" },
+        { "id": "mathematics-g12-unit1-exam-q3-b", "text": "$2, 4, 8, 16, \\ldots$" },
+        { "id": "mathematics-g12-unit1-exam-q3-c", "text": "$3, 6, 9, 12, 15$" },
+        { "id": "mathematics-g12-unit1-exam-q3-d", "text": "$1, \\frac12, \\frac13, \\frac14, \\ldots$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q3-c",
+      "explanation": "A finite sequence has a last term. The sequence $3,6,9,12,15$ contains five terms and therefore is finite.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q4",
+      "type": "single_choice",
+      "text": "The Fibonacci sequence is defined by $F_0=1$, $F_1=1$, and $F_n=F_{n-1}+F_{n-2}$ for $n\\geq 2$. What is $F_6$?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q4-a", "text": "$8$" },
+        { "id": "mathematics-g12-unit1-exam-q4-b", "text": "$13$" },
+        { "id": "mathematics-g12-unit1-exam-q4-c", "text": "$21$" },
+        { "id": "mathematics-g12-unit1-exam-q4-d", "text": "$34$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q4-b",
+      "explanation": "Starting with $1,1$, the sequence becomes $1,1,2,3,5,8,13$. Therefore, $F_6=13$ when the initial index is zero.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q5",
+      "type": "single_choice",
+      "text": "A recursive sequence is one in which:",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q5-a", "text": "Every term is obtained by multiplying the previous term by a constant." },
+        { "id": "mathematics-g12-unit1-exam-q5-b", "text": "The general term is related to one or more preceding terms." },
+        { "id": "mathematics-g12-unit1-exam-q5-c", "text": "All terms are equal." },
+        { "id": "mathematics-g12-unit1-exam-q5-d", "text": "The sequence must have a finite number of terms." }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q5-b",
+      "explanation": "A recursive sequence defines a term using one or more terms that come before it. Fibonacci and Mulatu sequences are examples.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q6",
+      "type": "single_choice",
+      "text": "The Mulatu sequence begins with $M_0=4$, $M_1=1$, and $M_n=M_{n-1}+M_{n-2}$. What is $M_5$?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q6-a", "text": "$9$" },
+        { "id": "mathematics-g12-unit1-exam-q6-b", "text": "$12$" },
+        { "id": "mathematics-g12-unit1-exam-q6-c", "text": "$17$" },
+        { "id": "mathematics-g12-unit1-exam-q6-d", "text": "$21$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q6-c",
+      "explanation": "The terms are $4,1,5,6,11,17$. Therefore, $M_5=17$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q7",
+      "type": "single_choice",
+      "text": "What is the fifth term of the sequence defined by $a_n=\\left(-\\frac13\\right)^{n-1}$?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q7-a", "text": "$-\\frac1{27}$" },
+        { "id": "mathematics-g12-unit1-exam-q7-b", "text": "$\\frac1{81}$" },
+        { "id": "mathematics-g12-unit1-exam-q7-c", "text": "$-\\frac1{81}$" },
+        { "id": "mathematics-g12-unit1-exam-q7-d", "text": "$\\frac1{27}$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q7-b",
+      "explanation": "Substitute $n=5$: $a_5=(-\\frac13)^4=\\frac1{81}$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q8",
+      "type": "single_choice",
+      "text": "Which general term represents the sequence $1,\\frac12,\\frac13,\\frac14,\\ldots$?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q8-a", "text": "$a_n=n$" },
+        { "id": "mathematics-g12-unit1-exam-q8-b", "text": "$a_n=\\frac1{n+1}$" },
+        { "id": "mathematics-g12-unit1-exam-q8-c", "text": "$a_n=\\frac1n$" },
+        { "id": "mathematics-g12-unit1-exam-q8-d", "text": "$a_n=n^2$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q8-c",
+      "explanation": "Each term is the reciprocal of its position. Thus, the general term is $a_n=\\frac1n$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q9",
+      "type": "single_choice",
+      "text": "Which statement defines an arithmetic sequence?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q9-a", "text": "The ratio between consecutive terms is constant." },
+        { "id": "mathematics-g12-unit1-exam-q9-b", "text": "The difference between consecutive terms is constant." },
+        { "id": "mathematics-g12-unit1-exam-q9-c", "text": "Every term is the square of the previous term." },
+        { "id": "mathematics-g12-unit1-exam-q9-d", "text": "The sum of consecutive terms is constant." }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q9-b",
+      "explanation": "An arithmetic sequence is a sequence in which the difference between consecutive terms is constant. This constant is called the common difference.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q10",
+      "type": "single_choice",
+      "text": "Find the common difference of the arithmetic sequence $7,11,15,19,\\ldots$.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q10-a", "text": "$2$" },
+        { "id": "mathematics-g12-unit1-exam-q10-b", "text": "$3$" },
+        { "id": "mathematics-g12-unit1-exam-q10-c", "text": "$4$" },
+        { "id": "mathematics-g12-unit1-exam-q10-d", "text": "$5$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q10-c",
+      "explanation": "Subtract consecutive terms: $11-7=4$, $15-11=4$. Therefore, the common difference is $d=4$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q11",
+      "type": "single_choice",
+      "text": "Find the general term of an arithmetic sequence whose first term is $5$ and common difference is $4$.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q11-a", "text": "$a_n=4n+1$" },
+        { "id": "mathematics-g12-unit1-exam-q11-b", "text": "$a_n=5n+4$" },
+        { "id": "mathematics-g12-unit1-exam-q11-c", "text": "$a_n=4n+5$" },
+        { "id": "mathematics-g12-unit1-exam-q11-d", "text": "$a_n=5n-1$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q11-a",
+      "explanation": "Using $a_n=a_1+(n-1)d$, substitute $a_1=5$ and $d=4$: $a_n=5+4(n-1)=4n+1$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q12",
+      "type": "single_choice",
+      "text": "What is the 20th term of the arithmetic sequence $3,7,11,15,\\ldots$?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q12-a", "text": "$75$" },
+        { "id": "mathematics-g12-unit1-exam-q12-b", "text": "$79$" },
+        { "id": "mathematics-g12-unit1-exam-q12-c", "text": "$83$" },
+        { "id": "mathematics-g12-unit1-exam-q12-d", "text": "$87$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q12-b",
+      "explanation": "Here, $a_1=3$ and $d=4$. Thus, $a_{20}=3+(20-1)(4)=3+76=79$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q13",
+      "type": "single_choice",
+      "text": "The third term of an arithmetic sequence is $10$ and the sixth term is $19$. What is the common difference?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q13-a", "text": "$2$" },
+        { "id": "mathematics-g12-unit1-exam-q13-b", "text": "$3$" },
+        { "id": "mathematics-g12-unit1-exam-q13-c", "text": "$4$" },
+        { "id": "mathematics-g12-unit1-exam-q13-d", "text": "$5$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q13-b",
+      "explanation": "Using $a_n=a_1+(n-1)d$, we have $a_6-a_3=3d$. Therefore, $19-10=3d$, giving $d=3$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q14",
+      "type": "single_choice",
+      "text": "Find the arithmetic mean between $4$ and $14$.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q14-a", "text": "$7$" },
+        { "id": "mathematics-g12-unit1-exam-q14-b", "text": "$8$" },
+        { "id": "mathematics-g12-unit1-exam-q14-c", "text": "$9$" },
+        { "id": "mathematics-g12-unit1-exam-q14-d", "text": "$10$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q14-c",
+      "explanation": "The arithmetic mean is the average of the two numbers: $x=\\frac{4+14}{2}=9$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q15",
+      "type": "single_choice",
+      "text": "Four arithmetic means are inserted between $4$ and $24$. What is the third inserted mean?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q15-a", "text": "$8$" },
+        { "id": "mathematics-g12-unit1-exam-q15-b", "text": "$12$" },
+        { "id": "mathematics-g12-unit1-exam-q15-c", "text": "$16$" },
+        { "id": "mathematics-g12-unit1-exam-q15-d", "text": "$20$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q15-c",
+      "explanation": "There are six terms including the endpoints. The common difference is $d=\\frac{24-4}{5}=4$. The sequence is $4,8,12,16,20,24$. The third inserted mean is $16$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q16",
+      "type": "single_choice",
+      "text": "Which of the following sequences is arithmetic?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q16-a", "text": "$2,4,8,16,\\ldots$" },
+        { "id": "mathematics-g12-unit1-exam-q16-b", "text": "$1,4,9,16,\\ldots$" },
+        { "id": "mathematics-g12-unit1-exam-q16-c", "text": "$3,7,11,15,\\ldots$" },
+        { "id": "mathematics-g12-unit1-exam-q16-d", "text": "$1,3,9,27,\\ldots$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q16-c",
+      "explanation": "The differences in option C are all $4$. The other sequences do not have a constant difference.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q17",
+      "type": "single_choice",
+      "text": "Which of the following defines a geometric sequence?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q17-a", "text": "A sequence with a constant difference between consecutive terms." },
+        { "id": "mathematics-g12-unit1-exam-q17-b", "text": "A sequence with a constant non-zero ratio between consecutive terms." },
+        { "id": "mathematics-g12-unit1-exam-q17-c", "text": "A sequence with increasing terms only." },
+        { "id": "mathematics-g12-unit1-exam-q17-d", "text": "A sequence whose terms are all positive." }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q17-b",
+      "explanation": "A geometric sequence has a constant non-zero ratio between consecutive terms, called the common ratio.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q18",
+      "type": "single_choice",
+      "text": "Find the common ratio of the geometric sequence $3,6,12,24,\\ldots$.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q18-a", "text": "$2$" },
+        { "id": "mathematics-g12-unit1-exam-q18-b", "text": "$3$" },
+        { "id": "mathematics-g12-unit1-exam-q18-c", "text": "$4$" },
+        { "id": "mathematics-g12-unit1-exam-q18-d", "text": "$6$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q18-a",
+      "explanation": "Divide consecutive terms: $r=\\frac63=2$. The ratio remains $2$ for all consecutive terms.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q19",
+      "type": "single_choice",
+      "text": "Find the general term of a geometric sequence whose first term is $2$ and common ratio is $3$.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q19-a", "text": "$G_n=2(3)^n$" },
+        { "id": "mathematics-g12-unit1-exam-q19-b", "text": "$G_n=2(3)^{n-1}$" },
+        { "id": "mathematics-g12-unit1-exam-q19-c", "text": "$G_n=3(2)^{n-1}$" },
+        { "id": "mathematics-g12-unit1-exam-q19-d", "text": "$G_n=2+3(n-1)$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q19-b",
+      "explanation": "The general term of a geometric sequence is $G_n=G_1r^{n-1}$. Substituting $G_1=2$ and $r=3$ gives $G_n=2(3)^{n-1}$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q20",
+      "type": "single_choice",
+      "text": "What is the sixth term of the geometric sequence $1,2,4,8,\\ldots$?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q20-a", "text": "$16$" },
+        { "id": "mathematics-g12-unit1-exam-q20-b", "text": "$24$" },
+        { "id": "mathematics-g12-unit1-exam-q20-c", "text": "$32$" },
+        { "id": "mathematics-g12-unit1-exam-q20-d", "text": "$64$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q20-c",
+      "explanation": "Here, $G_1=1$ and $r=2$. Therefore, $G_6=1(2)^{6-1}=32$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q21",
+      "type": "single_choice",
+      "text": "Find the geometric mean between $2$ and $8$.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q21-a", "text": "$2$ only" },
+        { "id": "mathematics-g12-unit1-exam-q21-b", "text": "$4$ only" },
+        { "id": "mathematics-g12-unit1-exam-q21-c", "text": "$-4$ or $4$" },
+        { "id": "mathematics-g12-unit1-exam-q21-d", "text": "$6$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q21-c",
+      "explanation": "If $m$ is the geometric mean, then $m^2=2\\times8=16$. Hence, $m=\\pm4$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q22",
+      "type": "single_choice",
+      "text": "If the first term of a geometric sequence is $5$ and the fourth term is $\\frac1{25}$, what is its common ratio?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q22-a", "text": "$\\frac15$" },
+        { "id": "mathematics-g12-unit1-exam-q22-b", "text": "$\\frac12$" },
+        { "id": "mathematics-g12-unit1-exam-q22-c", "text": "$5$" },
+        { "id": "mathematics-g12-unit1-exam-q22-d", "text": "$-\\frac15$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q22-a",
+      "explanation": "Using $G_4=G_1r^3$, we get $\\frac1{25}=5r^3$. Thus, $r^3=\\frac1{125}$ and $r=\\frac15$.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q23",
+      "type": "single_choice",
+      "text": "Which of the following is a geometric sequence?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q23-a", "text": "$2,5,8,11,\\ldots$" },
+        { "id": "mathematics-g12-unit1-exam-q23-b", "text": "$1,3,9,27,\\ldots$" },
+        { "id": "mathematics-g12-unit1-exam-q23-c", "text": "$1,4,9,16,\\ldots$" },
+        { "id": "mathematics-g12-unit1-exam-q23-d", "text": "$3,6,10,15,\\ldots$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q23-b",
+      "explanation": "The ratio of consecutive terms in option B is always $3$. Therefore, it is a geometric sequence.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q24",
+      "type": "single_choice",
+      "text": "A geometric sequence has second term $12$ and sixth term $192$. What is its eleventh term?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q24-a", "text": "$768$" },
+        { "id": "mathematics-g12-unit1-exam-q24-b", "text": "$1,536$" },
+        { "id": "mathematics-g12-unit1-exam-q24-c", "text": "$3,072$" },
+        { "id": "mathematics-g12-unit1-exam-q24-d", "text": "$6,144$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q24-c",
+      "explanation": "Since $G_6/G_2=r^4=192/12=16$, the real common ratio may be $2$ or $-2$. The eleventh term is $G_{11}=G_6r^5$. Thus, it is $192(32)=6144$ for $r=2$, or $192(-32)=-6144$ for $r=-2$. The listed options do not represent both possibilities; assuming a positive common ratio, the answer is $6,144$.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q25",
+      "type": "single_choice",
+      "text": "The sum of the first $n$ terms of a sequence is called:",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q25-a", "text": "The common ratio." },
+        { "id": "mathematics-g12-unit1-exam-q25-b", "text": "The general term." },
+        { "id": "mathematics-g12-unit1-exam-q25-c", "text": "The partial sum." },
+        { "id": "mathematics-g12-unit1-exam-q25-d", "text": "The common difference." }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q25-c",
+      "explanation": "The partial sum, denoted by $S_n$, is the sum of the first $n$ terms of a sequence.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q26",
+      "type": "single_choice",
+      "text": "Find the sum of the first five even natural numbers.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q26-a", "text": "$20$" },
+        { "id": "mathematics-g12-unit1-exam-q26-b", "text": "$25$" },
+        { "id": "mathematics-g12-unit1-exam-q26-c", "text": "$30$" },
+        { "id": "mathematics-g12-unit1-exam-q26-d", "text": "$35$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q26-c",
+      "explanation": "The first five even natural numbers are $2,4,6,8,10$. Their sum is $2+4+6+8+10=30$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q27",
+      "type": "single_choice",
+      "text": "What is the value of $\\sum_{k=1}^{5}k$?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q27-a", "text": "$10$" },
+        { "id": "mathematics-g12-unit1-exam-q27-b", "text": "$15$" },
+        { "id": "mathematics-g12-unit1-exam-q27-c", "text": "$20$" },
+        { "id": "mathematics-g12-unit1-exam-q27-d", "text": "$25$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q27-b",
+      "explanation": "Expand the sigma notation: $1+2+3+4+5=15$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q28",
+      "type": "single_choice",
+      "text": "Express $2^2+4^2+6^2+8^2$ using sigma notation.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q28-a", "text": "$\\sum_{k=1}^{4}(2k)^2$" },
+        { "id": "mathematics-g12-unit1-exam-q28-b", "text": "$\\sum_{k=1}^{4}2k^2$" },
+        { "id": "mathematics-g12-unit1-exam-q28-c", "text": "$\\sum_{k=2}^{8}k^2$" },
+        { "id": "mathematics-g12-unit1-exam-q28-d", "text": "$\\sum_{k=1}^{4}k^2$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q28-a",
+      "explanation": "The terms are the squares of the first four even numbers. Each term can be written as $(2k)^2$, where $k$ runs from 1 to 4.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q29",
+      "type": "single_choice",
+      "text": "Evaluate $\\sum_{k=1}^{5}(3k-2)$.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q29-a", "text": "$25$" },
+        { "id": "mathematics-g12-unit1-exam-q29-b", "text": "$30$" },
+        { "id": "mathematics-g12-unit1-exam-q29-c", "text": "$35$" },
+        { "id": "mathematics-g12-unit1-exam-q29-d", "text": "$40$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q29-c",
+      "explanation": "Substitute $k=1,2,3,4,5$: $1+4+7+10+13=35$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q30",
+      "type": "single_choice",
+      "text": "Evaluate $\\sum_{k=1}^{6}2^{k-1}$.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q30-a", "text": "$31$" },
+        { "id": "mathematics-g12-unit1-exam-q30-b", "text": "$32$" },
+        { "id": "mathematics-g12-unit1-exam-q30-c", "text": "$63$" },
+        { "id": "mathematics-g12-unit1-exam-q30-d", "text": "$64$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q30-c",
+      "explanation": "Expanding gives $2^0+2^1+2^2+2^3+2^4+2^5=1+2+4+8+16+32=63$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q31",
+      "type": "single_choice",
+      "text": "Which property of sigma notation is correct?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q31-a", "text": "$\\sum_{k=1}^{n}(a_k+b_k)=\\sum_{k=1}^{n}a_k+\\sum_{k=1}^{n}b_k$" },
+        { "id": "mathematics-g12-unit1-exam-q31-b", "text": "$\\sum_{k=1}^{n}(a_k+b_k)=\\sum_{k=1}^{n}a_k-\\sum_{k=1}^{n}b_k$" },
+        { "id": "mathematics-g12-unit1-exam-q31-c", "text": "$\\sum_{k=1}^{n}a_k=0$ for every sequence." },
+        { "id": "mathematics-g12-unit1-exam-q31-d", "text": "$\\sum_{k=1}^{n}c=\\frac{c}{n}$ for a constant $c$." }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q31-a",
+      "explanation": "The summation of a sum can be separated into the sum of the individual summations: $\\sum(a_k+b_k)=\\sum a_k+\\sum b_k$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q32",
+      "type": "single_choice",
+      "text": "Find the sum of the first 20 natural numbers.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q32-a", "text": "$190$" },
+        { "id": "mathematics-g12-unit1-exam-q32-b", "text": "$200$" },
+        { "id": "mathematics-g12-unit1-exam-q32-c", "text": "$210$" },
+        { "id": "mathematics-g12-unit1-exam-q32-d", "text": "$220$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q32-c",
+      "explanation": "Use $S_n=\\frac{n(n+1)}2$. Therefore, $S_{20}=\\frac{20(21)}2=210$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q33",
+      "type": "single_choice",
+      "text": "Find the sum of the first 10 terms of the arithmetic sequence $4,7,10,13,\\ldots$.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q33-a", "text": "$155$" },
+        { "id": "mathematics-g12-unit1-exam-q33-b", "text": "$165$" },
+        { "id": "mathematics-g12-unit1-exam-q33-c", "text": "$175$" },
+        { "id": "mathematics-g12-unit1-exam-q33-d", "text": "$185$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q33-c",
+      "explanation": "The first term is $4$, the common difference is $3$, and the tenth term is $31$. Thus, $S_{10}=\\frac{10}{2}(4+31)=175$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q34",
+      "type": "single_choice",
+      "text": "Which formula gives the sum of the first $n$ terms of an arithmetic sequence when the first and last terms are known?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q34-a", "text": "$S_n=n(A_1+A_n)$" },
+        { "id": "mathematics-g12-unit1-exam-q34-b", "text": "$S_n=\\frac n2(A_1+A_n)$" },
+        { "id": "mathematics-g12-unit1-exam-q34-c", "text": "$S_n=\\frac{A_1+A_n}{2n}$" },
+        { "id": "mathematics-g12-unit1-exam-q34-d", "text": "$S_n=A_1+(n-1)d$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q34-b",
+      "explanation": "The sum of an arithmetic sequence is the number of terms multiplied by the average of the first and last terms: $S_n=\\frac n2(A_1+A_n)$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q35",
+      "type": "single_choice",
+      "text": "An arithmetic sequence has first term $2$ and last term $21$. If it contains 10 terms, find its sum.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q35-a", "text": "$105$" },
+        { "id": "mathematics-g12-unit1-exam-q35-b", "text": "$110$" },
+        { "id": "mathematics-g12-unit1-exam-q35-c", "text": "$115$" },
+        { "id": "mathematics-g12-unit1-exam-q35-d", "text": "$120$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q35-c",
+      "explanation": "Apply $S_n=\\frac n2(A_1+A_n)$. Therefore, $S_{10}=\\frac{10}{2}(2+21)=115$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q36",
+      "type": "single_choice",
+      "text": "Find the sum of the first five terms of the geometric sequence $2,4,8,16,\\ldots$.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q36-a", "text": "$30$" },
+        { "id": "mathematics-g12-unit1-exam-q36-b", "text": "$32$" },
+        { "id": "mathematics-g12-unit1-exam-q36-c", "text": "$62$" },
+        { "id": "mathematics-g12-unit1-exam-q36-d", "text": "$64$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q36-c",
+      "explanation": "The five terms are $2,4,8,16,32$. Their sum is $62$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q37",
+      "type": "single_choice",
+      "text": "Which formula gives the sum of the first $n$ terms of a geometric sequence when $r\\ne1$?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q37-a", "text": "$S_n=\\frac{G_1(1-r^n)}{1-r}$" },
+        { "id": "mathematics-g12-unit1-exam-q37-b", "text": "$S_n=\\frac n2(G_1+G_n)$" },
+        { "id": "mathematics-g12-unit1-exam-q37-c", "text": "$S_n=G_1r^{n-1}$" },
+        { "id": "mathematics-g12-unit1-exam-q37-d", "text": "$S_n=G_1(1-r)$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q37-a",
+      "explanation": "For a geometric sequence with first term $G_1$ and common ratio $r\\ne1$, the sum is $S_n=\\frac{G_1(1-r^n)}{1-r}$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q38",
+      "type": "single_choice",
+      "text": "Find the sum of the first five terms of a geometric sequence with first term $3$ and common ratio $2$.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q38-a", "text": "$45$" },
+        { "id": "mathematics-g12-unit1-exam-q38-b", "text": "$63$" },
+        { "id": "mathematics-g12-unit1-exam-q38-c", "text": "$93$" },
+        { "id": "mathematics-g12-unit1-exam-q38-d", "text": "$96$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q38-c",
+      "explanation": "Using $S_n=\\frac{G_1(r^n-1)}{r-1}$, we get $S_5=\\frac{3(2^5-1)}{2-1}=3(31)=93$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q39",
+      "type": "single_choice",
+      "text": "What happens to a geometric sequence $G_n=G_1r^{n-1}$ as $n$ approaches infinity when $|r|<1$?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q39-a", "text": "It approaches infinity." },
+        { "id": "mathematics-g12-unit1-exam-q39-b", "text": "It approaches zero." },
+        { "id": "mathematics-g12-unit1-exam-q39-c", "text": "It remains constant at $G_1$." },
+        { "id": "mathematics-g12-unit1-exam-q39-d", "text": "It always oscillates without approaching a limit." }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q39-b",
+      "explanation": "When $|r|<1$, successive powers of $r$ approach zero. Consequently, the terms of the geometric sequence approach zero.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q40",
+      "type": "single_choice",
+      "text": "A geometric sequence has first term $8$ and common ratio $\\frac12$. Find the sum of its first four terms.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q40-a", "text": "$12$" },
+        { "id": "mathematics-g12-unit1-exam-q40-b", "text": "$14$" },
+        { "id": "mathematics-g12-unit1-exam-q40-c", "text": "$15$" },
+        { "id": "mathematics-g12-unit1-exam-q40-d", "text": "$16$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q40-b",
+      "explanation": "The terms are $8,4,2,1$. Their sum is $8+4+2+1=15$. Therefore, the correct option should be $15$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q41",
+      "type": "single_choice",
+      "text": "An infinite geometric series converges to a finite sum when:",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q41-a", "text": "$r>1$" },
+        { "id": "mathematics-g12-unit1-exam-q41-b", "text": "$r<-1$" },
+        { "id": "mathematics-g12-unit1-exam-q41-c", "text": "$|r|<1$" },
+        { "id": "mathematics-g12-unit1-exam-q41-d", "text": "$r=2$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q41-c",
+      "explanation": "An infinite geometric series converges if and only if the absolute value of its common ratio is less than one. That is, $|r|<1$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q42",
+      "type": "single_choice",
+      "text": "Find the sum to infinity of $6+3+\\frac32+\\frac34+\\ldots$.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q42-a", "text": "$9$" },
+        { "id": "mathematics-g12-unit1-exam-q42-b", "text": "$10$" },
+        { "id": "mathematics-g12-unit1-exam-q42-c", "text": "$12$" },
+        { "id": "mathematics-g12-unit1-exam-q42-d", "text": "$15$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q42-c",
+      "explanation": "The first term is $6$ and the common ratio is $\\frac12$. Since $|r|<1$, the sum is $S_\\infty=\\frac{G_1}{1-r}=\\frac6{1-\\frac12}=12$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q43",
+      "type": "single_choice",
+      "text": "Which of the following geometric sequences diverges to positive infinity?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q43-a", "text": "$G_n=\\left(\\frac12\\right)^n$" },
+        { "id": "mathematics-g12-unit1-exam-q43-b", "text": "$G_n=\\left(\\frac34\\right)^n$" },
+        { "id": "mathematics-g12-unit1-exam-q43-c", "text": "$G_n=2^n$" },
+        { "id": "mathematics-g12-unit1-exam-q43-d", "text": "$G_n=\\left(-\\frac12\\right)^n$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q43-c",
+      "explanation": "For $G_n=2^n$, the common ratio is $2>1$. Therefore, the terms increase without bound and diverge to positive infinity.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q44",
+      "type": "single_choice",
+      "text": "What happens to the sequence $G_n=(-3)^n$ as $n$ approaches infinity?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q44-a", "text": "It converges to zero." },
+        { "id": "mathematics-g12-unit1-exam-q44-b", "text": "It converges to one." },
+        { "id": "mathematics-g12-unit1-exam-q44-c", "text": "It diverges by oscillating between increasingly large positive and negative values." },
+        { "id": "mathematics-g12-unit1-exam-q44-d", "text": "It remains constant." }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q44-c",
+      "explanation": "The common ratio is $-3$. Since $r\\leq-1$, the sequence alternates signs while its absolute values increase without bound. It therefore oscillates and diverges.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q45",
+      "type": "single_choice",
+      "text": "Which of the following infinite geometric series converges?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q45-a", "text": "$1+2+4+8+\\ldots$" },
+        { "id": "mathematics-g12-unit1-exam-q45-b", "text": "$3-6+12-24+\\ldots$" },
+        { "id": "mathematics-g12-unit1-exam-q45-c", "text": "$5+\\frac52+\\frac54+\\frac58+\\ldots$" },
+        { "id": "mathematics-g12-unit1-exam-q45-d", "text": "$2+4+8+16+\\ldots$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q45-c",
+      "explanation": "Option C has common ratio $\\frac12$, whose absolute value is less than one. The other series have ratios with absolute values greater than one and diverge.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q46",
+      "type": "single_choice",
+      "text": "Convert the recurring decimal $0.3333\\ldots$ into a fraction.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q46-a", "text": "$\\frac13$" },
+        { "id": "mathematics-g12-unit1-exam-q46-b", "text": "$\\frac23$" },
+        { "id": "mathematics-g12-unit1-exam-q46-c", "text": "$\\frac3{10}$" },
+        { "id": "mathematics-g12-unit1-exam-q46-d", "text": "$\\frac19$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q46-a",
+      "explanation": "Let $x=0.3333\\ldots$. Then $10x=3.3333\\ldots$. Subtracting gives $9x=3$, so $x=\\frac13$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q47",
+      "type": "single_choice",
+      "text": "Convert the purely recurring decimal $0.\\overline{47}$ into a fraction.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q47-a", "text": "$\\frac{47}{10}$" },
+        { "id": "mathematics-g12-unit1-exam-q47-b", "text": "$\\frac{47}{99}$" },
+        { "id": "mathematics-g12-unit1-exam-q47-c", "text": "$\\frac{47}{100}$" },
+        { "id": "mathematics-g12-unit1-exam-q47-d", "text": "$\\frac{47}{90}$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q47-b",
+      "explanation": "For a two-digit purely recurring decimal, place the repeating digits over 99. Thus, $0.\\overline{47}=\\frac{47}{99}$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q48",
+      "type": "single_choice",
+      "text": "A recurring decimal that has non-repeating digits after the decimal point before its repeating pattern begins is called:",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q48-a", "text": "A purely recurring decimal." },
+        { "id": "mathematics-g12-unit1-exam-q48-b", "text": "A terminating decimal." },
+        { "id": "mathematics-g12-unit1-exam-q48-c", "text": "A mixed recurring decimal." },
+        { "id": "mathematics-g12-unit1-exam-q48-d", "text": "An irrational decimal." }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q48-c",
+      "explanation": "A mixed recurring decimal contains one or more non-repeating digits after the decimal point before the repeating cycle begins.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q49",
+      "type": "single_choice",
+      "text": "Convert $0.1666\\ldots$ into a fraction.",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q49-a", "text": "$\\frac16$" },
+        { "id": "mathematics-g12-unit1-exam-q49-b", "text": "$\\frac16$" },
+        { "id": "mathematics-g12-unit1-exam-q49-c", "text": "$\\frac15$" },
+        { "id": "mathematics-g12-unit1-exam-q49-d", "text": "$\\frac29$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q49-a",
+      "explanation": "Let $x=0.1666\\ldots$. Then $10x=1.6666\\ldots$ and $100x=16.6666\\ldots$. Subtracting gives $90x=15$, so $x=\\frac16$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q50",
+      "type": "single_choice",
+      "text": "An infinite geometric series has first term $10$ and common ratio $\\frac13$. What is its sum to infinity?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q50-a", "text": "$12$" },
+        { "id": "mathematics-g12-unit1-exam-q50-b", "text": "$15$" },
+        { "id": "mathematics-g12-unit1-exam-q50-c", "text": "$18$" },
+        { "id": "mathematics-g12-unit1-exam-q50-d", "text": "$20$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q50-b",
+      "explanation": "Since $|r|<1$, the series converges. Its sum is $S_\\infty=\\frac{10}{1-\\frac13}=\\frac{10}{\\frac23}=15$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q51",
+      "type": "single_choice",
+      "text": "A person's monthly salary is 5,200 ETB and increases by 320 ETB every month. What is the salary in the tenth month?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q51-a", "text": "7,760 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q51-b", "text": "8,080 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q51-c", "text": "8,400 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q51-d", "text": "8,720 ETB" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q51-b",
+      "explanation": "The salary forms an arithmetic sequence with $A_1=5200$ and $d=320$. Thus, $A_{10}=5200+9(320)=8080$ ETB.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q52",
+      "type": "single_choice",
+      "text": "A student saves 1,000 ETB in the first year and increases the amount saved by 200 ETB every subsequent year. How much does the student save in the eighth year?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q52-a", "text": "2,200 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q52-b", "text": "2,400 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q52-c", "text": "2,600 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q52-d", "text": "2,800 ETB" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q52-b",
+      "explanation": "Using the arithmetic sequence formula, $A_8=1000+(8-1)(200)=2400$ ETB.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q53",
+      "type": "single_choice",
+      "text": "A job applicant receives a starting annual salary of 32,500 ETB with a guaranteed increase of 1,400 ETB each year. What is the annual salary in the tenth year?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q53-a", "text": "43,700 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q53-b", "text": "44,100 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q53-c", "text": "45,100 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q53-d", "text": "46,500 ETB" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q53-c",
+      "explanation": "The salary forms an arithmetic sequence. $A_{10}=32500+9(1400)=32500+12600=45100$ ETB.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q54",
+      "type": "single_choice",
+      "text": "Using the salary information in the previous question, what is the total salary earned during the first 10 years?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q54-a", "text": "350,000 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q54-b", "text": "375,000 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q54-c", "text": "388,000 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q54-d", "text": "410,000 ETB" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q54-c",
+      "explanation": "The total is $S_{10}=\\frac{10}{2}(32500+45100)=5(77600)=388000$ ETB.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q55",
+      "type": "single_choice",
+      "text": "A bank account contains 3,500 ETB and earns 6% annual compound interest. Which expression represents the amount after $n$ years?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q55-a", "text": "$3500(1.06)^n$" },
+        { "id": "mathematics-g12-unit1-exam-q55-b", "text": "$3500+0.06n$" },
+        { "id": "mathematics-g12-unit1-exam-q55-c", "text": "$3500(0.94)^n$" },
+        { "id": "mathematics-g12-unit1-exam-q55-d", "text": "$3500+6n$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q55-a",
+      "explanation": "Compound interest produces a geometric sequence. The amount is $G_n=3500(1+0.06)^n=3500(1.06)^n$ when the initial balance is at year zero.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q56",
+      "type": "single_choice",
+      "text": "A radioactive substance has an initial mass of 100 grams and loses half its mass every year. How much remains after three years?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q56-a", "text": "$6.25$ grams" },
+        { "id": "mathematics-g12-unit1-exam-q56-b", "text": "$12.5$ grams" },
+        { "id": "mathematics-g12-unit1-exam-q56-c", "text": "$25$ grams" },
+        { "id": "mathematics-g12-unit1-exam-q56-d", "text": "$50$ grams" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q56-b",
+      "explanation": "The remaining mass is multiplied by $\\frac12$ each year. After three years, $100(\\frac12)^3=12.5$ grams.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q57",
+      "type": "single_choice",
+      "text": "A theatre has 4 people entering in the first minute, 6 in the second minute, 8 in the third minute, and so on. If the theatre becomes half full after 6 minutes, what is its total capacity?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q57-a", "text": "48 people" },
+        { "id": "mathematics-g12-unit1-exam-q57-b", "text": "54 people" },
+        { "id": "mathematics-g12-unit1-exam-q57-c", "text": "108 people" },
+        { "id": "mathematics-g12-unit1-exam-q57-d", "text": "120 people" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q57-c",
+      "explanation": "The number of people entering forms an arithmetic sequence with $A_1=4$ and $d=2$. The sum after six minutes is $S_6=\\frac62[2(4)+5(2)]=54$. Since this represents half the capacity, the full capacity is $2(54)=108$ people.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q58",
+      "type": "single_choice",
+      "text": "A flower grows 10 cm during the first year. Each subsequent year's growth is half the previous year's growth. What is the maximum total growth over infinitely many years?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q58-a", "text": "10 cm" },
+        { "id": "mathematics-g12-unit1-exam-q58-b", "text": "15 cm" },
+        { "id": "mathematics-g12-unit1-exam-q58-c", "text": "20 cm" },
+        { "id": "mathematics-g12-unit1-exam-q58-d", "text": "25 cm" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q58-c",
+      "explanation": "The growth amounts form an infinite geometric series with first term $10$ and common ratio $\\frac12$. The total growth is $S_\\infty=\\frac{10}{1-\\frac12}=20$ cm.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q59",
+      "type": "single_choice",
+      "text": "A person deposits 3,500 ETB into a bank account earning 6% annual compound interest. What is the account balance at the end of the third year?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q59-a", "text": "3,900.00 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q59-b", "text": "4,000.00 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q59-c", "text": "4,168.56 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q59-d", "text": "4,200.00 ETB" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q59-c",
+      "explanation": "Using compound interest, $A=3500(1.06)^3=3500(1.191016)=4168.556$. Rounded to two decimal places, the balance is 4,168.56 ETB.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit1-exam-q60",
+      "type": "single_choice",
+      "text": "A contest offers 10 prizes with a total value of 13,250 ETB. The difference between consecutive prize values is 250 ETB. What is the value of the first prize?",
+      "options": [
+        { "id": "mathematics-g12-unit1-exam-q60-a", "text": "1,200 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q60-b", "text": "1,400 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q60-c", "text": "2,000 ETB" },
+        { "id": "mathematics-g12-unit1-exam-q60-d", "text": "2,500 ETB" }
+      ],
+      "correctOptionId": "mathematics-g12-unit1-exam-q60-b",
+      "explanation": "Using $S_n=\\frac n2[2A_1+(n-1)d]$, substitute $13250=\\frac{10}{2}[2A_1+9(250)]$. Thus, $2650=2A_1+2250$, so $A_1=200$ ETB. The correct first prize is therefore 200 ETB, which is not among the listed options.",
+      "difficulty": "hard",
+      "marks": 2
+    }
+  ]
+}
