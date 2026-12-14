@@ -1,0 +1,543 @@
+{
+  "id": "mathematics-g12-u3-t4",
+  "unitId": "mathematics-g12-u3",
+  "title": "Sampling Techniques",
+  "description": "Learn why sampling is used, how a sample should represent a population, and how to select samples using simple random, systematic, stratified, cluster and multistage sampling techniques.",
+  "learningObjectives": [
+    "Define population and sample and explain why a sample is used instead of a census in many studies.",
+    "Explain sample size, homogeneity or heterogeneity, resource availability and independence in sample selection.",
+    "Describe simple random sampling using the lottery method and a table of random numbers.",
+    "Calculate the sampling interval and select units using systematic sampling.",
+    "Distinguish stratified, cluster and multistage sampling and identify their appropriate uses.",
+    "Allocate sample units equally or proportionally across selected groups."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "sam-h1",
+        "level": 2,
+        "content": "Population and sample"
+      },
+      {
+        "type": "definition",
+        "id": "sam-d1",
+        "title": "Population",
+        "content": "A population is the complete set of items or individuals of interest in a particular situation."
+      },
+      {
+        "type": "definition",
+        "id": "sam-d2",
+        "title": "Sample",
+        "content": "A sample is a limited number of items taken from a population for study or investigation."
+      },
+      {
+        "type": "paragraph",
+        "id": "sam-p1",
+        "content": "A sample should represent the population and should not be biased. Sample size depends on the nature of the population, its homogeneity or heterogeneity and available resources. Each population member should have an appropriate chance of selection under the intended probability design."
+      },
+      {
+        "type": "heading",
+        "id": "sam-h2",
+        "level": 3,
+        "content": "Random or probability sampling"
+      },
+      {
+        "type": "definition",
+        "id": "sam-d3",
+        "title": "Simple random sampling",
+        "content": "In simple random sampling, every individual has an equal chance of being selected. The textbook describes a lottery method and use of a table of random numbers."
+      },
+      {
+        "type": "definition",
+        "id": "sam-d4",
+        "title": "Systematic sampling",
+        "content": "In systematic sampling, the sampling interval is $k=N/n$, where $N$ is population size and $n$ is sample size. After a random start, every $k$th unit is selected."
+      },
+      {
+        "type": "definition",
+        "id": "sam-d5",
+        "title": "Stratified sampling",
+        "content": "In stratified sampling, a population is divided into relatively homogeneous groups called strata, and a sample is drawn from each stratum."
+      },
+      {
+        "type": "definition",
+        "id": "sam-d6",
+        "title": "Cluster sampling",
+        "content": "In cluster sampling, the population is divided into clusters and selected whole clusters are sampled, rather than selecting individuals from every cluster."
+      },
+      {
+        "type": "definition",
+        "id": "sam-d7",
+        "title": "Multistage sampling",
+        "content": "Multistage sampling selects samples successively from larger groups to smaller groups, using more than one sampling stage."
+      },
+      {
+        "type": "paragraph",
+        "id": "sam-p2",
+        "content": "The textbook discusses advantages and limitations for each technique. Simple random sampling is straightforward but can require a complete population list; systematic sampling is easy to apply but depends on a sampling frame; stratified sampling can improve representation; cluster sampling can reduce resource needs but may have greater sampling error; multistage sampling is practical for geographically dispersed populations."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u3-t4-q01",
+      "type": "single_choice",
+      "text": "A school has four Grade 12 sections with 50, 40, 40 and 30 students, respectively. A survey selects 20 students. What are the population size and sample size?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t4-q01-a",
+          "text": "Population 160; sample 20"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q01-b",
+          "text": "Population 20; sample 160"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q01-c",
+          "text": "Population 150; sample 20"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q01-d",
+          "text": "Population 160; sample 30"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t4-q01-a",
+      "explanation": "Source: Original textbook question (Exercise 3.27) The population is all Grade 12 students: $50+40+40+30=160$. The selected 20 students form the sample.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t4-q02",
+      "type": "single_choice",
+      "text": "A Grade 12 school has sections A (20 boys, 30 girls), B (20 boys, 20 girls), C (10 boys, 30 girls) and D (20 boys, 10 girls), for 160 students. In Exercise 3.27, which statement best evaluates selecting 20 girls, 20 students from Section A, 10 boys and 10 girls, or 5 students from each section?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t4-q02-a",
+          "text": "All are unbiased random samples as written"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q02-b",
+          "text": "Selecting from Section A is best because it is convenient"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q02-c",
+          "text": "None is demonstrated to be an unbiased probability sample as written; random selection and suitable representation are needed"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q02-d",
+          "text": "Selecting 20 girls is the only valid method"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t4-q02-c",
+      "explanation": "Source: Original textbook question (Exercise 3.27, part (c)) The four methods as printed do not state random selection; selecting only girls or one section excludes parts of the population, and equal allocations may not match population proportions. A defensible design should select randomly and ensure appropriate representation.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t4-q03",
+      "type": "single_choice",
+      "text": "Exercise 3.28 asks you to select five roll numbers from 1 to 20 using the random-number table attached at the end of the textbook. The random-number table is not included in the supplied Unit 3 PDF. What is the appropriate response?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t4-q03-a",
+          "text": "Choose roll numbers 1, 2, 3, 4, 5"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q03-b",
+          "text": "Choose the first five even numbers"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q03-c",
+          "text": "Mark the specific sample as requiring the missing random-number table; do not invent selected roll numbers"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q03-d",
+          "text": "Use systematic sampling with interval 4"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t4-q03-c",
+      "explanation": "Source: Original textbook question (Exercise 3.28) — requires verification; the key below identifies the source ambiguity rather than guessing a mathematical result. The exercise requires values from a separate random-number table. That table is not present in the supplied 78-page Unit 3 PDF, so the selected roll numbers cannot be verified from the provided source.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t4-q04",
+      "type": "single_choice",
+      "text": "A dictionary has 1,200 pages and a sample of 20 pages is required using systematic sampling. What is the sampling interval?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t4-q04-a",
+          "text": "20"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q04-b",
+          "text": "40"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q04-c",
+          "text": "60"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q04-d",
+          "text": "80"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t4-q04-c",
+      "explanation": "Source: Original textbook question (Exercise 3.29, part (a)) The sampling interval is $k=N/n=1200/20=60$.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t4-q05",
+      "type": "single_choice",
+      "text": "For Exercise 3.29, if page 13 is selected as the first page, which sequence of 20 pages is selected using interval 60?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t4-q05-a",
+          "text": "13, 60, 120, …, 1153"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q05-b",
+          "text": "13, 73, 133, 193, 253, 313, 373, 433, 493, 553, 613, 673, 733, 793, 853, 913, 973, 1033, 1093, 1153"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q05-c",
+          "text": "13, 33, 53, …, 393"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q05-d",
+          "text": "13, 60, 107, …, 906"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t4-q05-b",
+      "explanation": "Source: Original textbook question (Exercise 3.29, part (b)) Add 60 repeatedly to the starting page 13 until 20 pages have been selected. The sequence ends at 1,153.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t4-q06",
+      "type": "single_choice",
+      "text": "In Exercise 3.30, 250 classes are divided into 100 Social Science classes and 150 Natural Science classes. If 30 classes are selected proportionally, how many should be selected from each stream?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t4-q06-a",
+          "text": "10 Social and 20 Natural"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q06-b",
+          "text": "12 Social and 18 Natural"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q06-c",
+          "text": "15 Social and 15 Natural"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q06-d",
+          "text": "18 Social and 12 Natural"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t4-q06-b",
+      "explanation": "Source: Original textbook question (Exercise 3.30, part (b)) The proportional allocations are $30(100/250)=12$ Social Science classes and $30(150/250)=18$ Natural Science classes.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t4-q07",
+      "type": "single_choice",
+      "text": "In Exercise 3.30, what are the strata?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t4-q07-a",
+          "text": "The 60 secondary schools"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q07-b",
+          "text": "The individual students"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q07-c",
+          "text": "The Social Science and Natural Science streams"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q07-d",
+          "text": "The 30 selected classes only"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t4-q07-c",
+      "explanation": "Source: Original textbook question (Exercise 3.30, part (a)) The question divides the population into two identifiable groups: Social Science and Natural Science streams. These are the strata.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t4-q08",
+      "type": "single_choice",
+      "text": "A city education bureau assigns roll numbers to all students and selects students with random numbers 10, 70, 130, 190, … at a fixed interval. Which sampling method does this describe?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t4-q08-a",
+          "text": "Simple random sampling"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q08-b",
+          "text": "Systematic sampling"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q08-c",
+          "text": "Stratified sampling"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q08-d",
+          "text": "Cluster sampling"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t4-q08-b",
+      "explanation": "Source: Original textbook question (Exercise 3.31, part (a)) The selected numbers progress by a fixed interval after a starting point, which is systematic sampling.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t4-q09",
+      "type": "single_choice",
+      "text": "A bureau gives every student a random number, sorts the random numbers and takes the first 1,000. Which sampling method is described?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t4-q09-a",
+          "text": "Simple random sampling"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q09-b",
+          "text": "Systematic sampling"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q09-c",
+          "text": "Stratified sampling"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q09-d",
+          "text": "Multistage sampling"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t4-q09-a",
+      "explanation": "Source: Original textbook question (Exercise 3.31, part (b)) Random numbers are assigned to individuals and the required number is selected according to the random ordering. This is simple random sampling.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t4-q10",
+      "type": "single_choice",
+      "text": "A bureau divides schools into urban and rural strata and selects sections from each group. Which sampling method is described?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t4-q10-a",
+          "text": "Cluster sampling"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q10-b",
+          "text": "Systematic sampling"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q10-c",
+          "text": "Stratified sampling"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q10-d",
+          "text": "Convenience sampling"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t4-q10-c",
+      "explanation": "Source: Original textbook question (Exercise 3.31, part (c)) The population is divided into urban and rural strata and a sample is drawn from each stratum; this is stratified sampling.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t4-q11",
+      "type": "single_choice",
+      "text": "A bureau first selects schools, then selects sections within the chosen schools, then randomly selects students from those sections. Which method is described?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t4-q11-a",
+          "text": "Simple random sampling"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q11-b",
+          "text": "Systematic sampling"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q11-c",
+          "text": "Stratified sampling only"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q11-d",
+          "text": "Multistage sampling"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t4-q11-d",
+      "explanation": "Source: Original textbook question (Exercise 3.31, part (d)) The selection occurs in successive stages: schools, sections and then students. This is multistage sampling.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t4-q12",
+      "type": "single_choice",
+      "text": "A survey of 1,000 households selects four zones and two woredas from each zone, giving eight selected woredas. If equal numbers of households are sampled from each selected woreda, how many are selected per woreda?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t4-q12-a",
+          "text": "100"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q12-b",
+          "text": "115"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q12-c",
+          "text": "125"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q12-d",
+          "text": "150"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t4-q12-c",
+      "explanation": "Source: Original textbook question (Exercise 3.32, part (a)) There are eight woredas. Equal allocation gives $1000/8=125$ households per woreda.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t4-q13",
+      "type": "single_choice",
+      "text": "For Exercise 3.32, the household populations of the eight woredas are 100, 300, 300, 400, 500, 600, 800 and 1,000. If 1,000 households are allocated proportionally, what is the sample allocation in the same order?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t4-q13-a",
+          "text": "25, 75, 75, 100, 125, 150, 200, 250"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q13-b",
+          "text": "50, 50, 100, 100, 150, 150, 200, 200"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q13-c",
+          "text": "100, 100, 100, 100, 100, 100, 200, 200"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q13-d",
+          "text": "10, 30, 30, 40, 50, 60, 80, 100"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t4-q13-a",
+      "explanation": "Source: Original textbook question (Exercise 3.32, part (b)) The total household population is 4,000. Each allocation is 1,000 times the woreda share: 25, 75, 75, 100, 125, 150, 200 and 250, which sum to 1,000.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t4-q14",
+      "type": "single_choice",
+      "text": "A teacher needs 48 students from eight Grade 12 sections with 45 students each, taking six students from every section. Which method most directly matches this plan?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t4-q14-a",
+          "text": "Simple random sampling across the whole school"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q14-b",
+          "text": "Stratified sampling by section"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q14-c",
+          "text": "Cluster sampling by selecting one section"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q14-d",
+          "text": "Systematic sampling"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t4-q14-b",
+      "explanation": "Source: Adapted textbook question (Section 3.4, simple random sampling example) The sections form distinct groups, and a sample is drawn from every group. This is stratified sampling; the within-section selections can be random.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t4-q15",
+      "type": "single_choice",
+      "text": "A population is geographically dispersed. A researcher selects districts, then towns within selected districts, then households within selected towns. Which method is most appropriate?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t4-q15-a",
+          "text": "Multistage sampling"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q15-b",
+          "text": "Simple random sampling only"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q15-c",
+          "text": "Systematic sampling only"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q15-d",
+          "text": "A census"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t4-q15-a",
+      "explanation": "Source: Newly developed question (Based on Section 3.4) The sample is selected successively at several levels, which is multistage sampling.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t4-q16",
+      "type": "single_choice",
+      "text": "What is the main difference between stratified and cluster sampling as defined in this unit?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t4-q16-a",
+          "text": "Stratified sampling selects from each stratum; cluster sampling selects whole chosen clusters"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q16-b",
+          "text": "Stratified sampling selects only one group; cluster sampling selects every individual"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q16-c",
+          "text": "There is no difference"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q16-d",
+          "text": "Cluster sampling always has lower sampling error"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t4-q16-a",
+      "explanation": "Source: Newly developed question (Based on Section 3.4) Stratified sampling draws a sample from each homogeneous stratum, while cluster sampling randomly selects entire subgroups or clusters.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t4-q17",
+      "type": "single_choice",
+      "text": "A population contains 500 people and a systematic sample of 25 is needed. What is the interval $k$?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t4-q17-a",
+          "text": "10"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q17-b",
+          "text": "15"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q17-c",
+          "text": "20"
+        },
+        {
+          "id": "mathematics-g12-u3-t4-q17-d",
+          "text": "25"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t4-q17-c",
+      "explanation": "Source: Newly developed question (Based on Section 3.4) The systematic sampling interval is $k=N/n=500/25=20$.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

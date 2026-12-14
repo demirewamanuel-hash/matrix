@@ -1,0 +1,444 @@
+{
+  "id": "mathematics-g12-u3-t3",
+  "unitId": "mathematics-g12-u3",
+  "title": "Use of Frequency Curves",
+  "description": "Understand how frequency curves describe distribution shape and how the mean, median and mode are related in symmetric, negatively skewed and positively skewed distributions. Calculate Pearson’s and Bowley’s coefficients of skewness.",
+  "learningObjectives": [
+    "Explain how a frequency curve represents the shape of a frequency distribution.",
+    "Relate the positions of mean, median and mode to symmetry and skewness.",
+    "Distinguish negatively skewed, symmetric and positively skewed distributions.",
+    "Calculate Pearson’s coefficient of skewness.",
+    "Calculate Bowley’s coefficient of skewness and interpret its sign."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "sk-h1",
+        "level": 2,
+        "content": "Frequency curves and distribution shape"
+      },
+      {
+        "type": "paragraph",
+        "id": "sk-p1",
+        "content": "A frequency curve describes the shape of a frequency distribution. The relative positions of the mean, median and mode help identify whether a distribution is symmetric or skewed."
+      },
+      {
+        "type": "definition",
+        "id": "sk-d1",
+        "title": "Symmetrical distribution",
+        "content": "For a unimodal symmetric distribution, the mean, median and mode coincide: $\\bar{x}=m_d=m_o$."
+      },
+      {
+        "type": "heading",
+        "id": "sk-h2",
+        "level": 3,
+        "content": "Skewness"
+      },
+      {
+        "type": "paragraph",
+        "id": "sk-p2",
+        "content": "If $\\bar{x}<m_d<m_o$, the distribution is negatively skewed (tail to the left). If $\\bar{x}>m_d>m_o$, it is positively skewed (tail to the right)."
+      },
+      {
+        "type": "formula",
+        "id": "sk-f1",
+        "title": "Pearson’s coefficient of skewness",
+        "content": "$\\alpha=\\dfrac{3(\\bar{x}-m_d)}{SD}$. Pearson’s coefficient is zero for symmetry, positive for positive skewness and negative for negative skewness."
+      },
+      {
+        "type": "formula",
+        "id": "sk-f2",
+        "title": "Bowley’s coefficient of skewness",
+        "content": "$\\beta=\\dfrac{Q_3+Q_1-2m_d}{Q_3-Q_1}$. Bowley’s coefficient uses quartiles and the median."
+      },
+      {
+        "type": "callout",
+        "id": "sk-c1",
+        "title": "Interpretation",
+        "variant": "info",
+        "content": "The sign of either coefficient indicates the direction of skewness: positive = right-skewed, negative = left-skewed, zero = symmetric."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u3-t3-q01",
+      "type": "single_choice",
+      "text": "Activity 3.13 gives Data A: 20, 30, 40, 50, 50, 60, 50, 70, 80. What are its mean, median and mode?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t3-q01-a",
+          "text": "40, 50, 60"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q01-b",
+          "text": "50, 50, 50"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q01-c",
+          "text": "50, 60, 70"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q01-d",
+          "text": "55, 50, 50"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t3-q01-b",
+      "explanation": "Source: Adapted textbook question (Activity 3.13, Data A) The sum is 450, so the mean is 50. The fifth ordered value is 50, and 50 occurs most often; median and mode are also 50.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t3-q02",
+      "type": "single_choice",
+      "text": "Activity 3.13 gives Data B: 20, 30, 10, 40, 80, 50, 80, 60, 80. What are its mean, median and mode?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t3-q02-a",
+          "text": "50, 50, 80"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q02-b",
+          "text": "50, 60, 80"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q02-c",
+          "text": "60, 50, 80"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q02-d",
+          "text": "50, 80, 50"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t3-q02-a",
+      "explanation": "Source: Adapted textbook question (Activity 3.13, Data B) The sum is 450 and there are 9 values, so the mean is 50. The middle value after ordering is 50 and the mode is 80.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t3-q03",
+      "type": "single_choice",
+      "text": "A grouped distribution has classes 20–21, 22–23, 24–25, 26–27, 28–29 with frequencies 4, 12, 24, 12, 4. What does its frequency curve show?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t3-q03-a",
+          "text": "A positively skewed distribution"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q03-b",
+          "text": "A negatively skewed distribution"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q03-c",
+          "text": "A perfectly symmetrical distribution"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q03-d",
+          "text": "A uniform distribution"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t3-q03-c",
+      "explanation": "Source: Adapted textbook question (Section 3.3, worked frequency-curve example) The frequencies rise to a central peak and fall symmetrically. The mean, median and mode coincide at the centre (24.5), so the curve is symmetric.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t3-q04",
+      "type": "single_choice",
+      "text": "For the distribution with classes 0–20, 20–40, 40–60, 60–80, 80–100 and frequencies 8, 12, 30, 14, 6, identify the relationship among mean, median and mode and the skewness.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t3-q04-a",
+          "text": "Mean > median > mode; positively skewed"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q04-b",
+          "text": "Mean < median < mode; negatively skewed"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q04-c",
+          "text": "Mean = median = mode; symmetric"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q04-d",
+          "text": "Mean < mode < median; positively skewed"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t3-q04-b",
+      "explanation": "Source: Original textbook question (Exercise 3.24, parts (a)–(c)) Using grouped-data formulas gives mean approximately 49.43, median 50 and mode 50.59. Thus mean < median < mode, indicating negative skewness.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t3-q05",
+      "type": "single_choice",
+      "text": "Calculate Pearson’s coefficient of skewness for $x=(10,20,30,40,50)$ and $f=(4,6,5,3,2)$.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t3-q05-a",
+          "text": "−0.364"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q05-b",
+          "text": "0"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q05-c",
+          "text": "0.364"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q05-d",
+          "text": "0.500"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t3-q05-c",
+      "explanation": "Source: Original textbook question (Exercise 3.25) The mean is 26.5, median is 25 and population standard deviation is 12.3592. Thus $\\alpha=3(26.5-25)/12.3592=0.364$ (approximately), indicating positive skewness.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t3-q06",
+      "type": "single_choice",
+      "text": "Calculate Bowley’s coefficient of skewness for $x=(10,20,30,40,50)$ and $f=(4,6,5,3,2)$.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t3-q06-a",
+          "text": "−0.333"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q06-b",
+          "text": "0"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q06-c",
+          "text": "0.333"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q06-d",
+          "text": "0.500"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t3-q06-c",
+      "explanation": "Source: Original textbook question (Exercise 3.26, question 1) The total frequency is 20. The textbook quartile positions give $Q_1=20$, median 25 and $Q_3=35$. Thus $\\beta=(35+20-2(25))/(35-20)=5/15=0.333$.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t3-q07",
+      "type": "single_choice",
+      "text": "Exercise 3.26, question 2 asks to compare its Bowley coefficient with the Pearson coefficient “calculated in Exercise 3.24”. What should be checked before completing that comparison?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t3-q07-a",
+          "text": "Exercise 3.24 has the Pearson coefficient for the same data"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q07-b",
+          "text": "The reference may be a misprint: Pearson’s coefficient is calculated in Exercise 3.25 in the supplied unit"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q07-c",
+          "text": "Bowley’s coefficient cannot be compared with Pearson’s coefficient"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q07-d",
+          "text": "The coefficient must be multiplied by 100"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t3-q07-b",
+      "explanation": "Source: Original textbook question (Exercise 3.26, question 2) — requires verification; the key below identifies the source ambiguity rather than guessing a mathematical result. In the supplied unit, Exercise 3.24 concerns drawing a frequency curve and comparing mean, median and mode; Pearson’s coefficient is calculated in Exercise 3.25. The Exercise 3.26 cross-reference to 3.24 appears inconsistent and should be checked.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t3-q08",
+      "type": "single_choice",
+      "text": "For the distribution $x=(100,105,110,115,120)$ and $f=(3,4,5,2,1)$, calculate Pearson’s coefficient of skewness and state the direction of skewness.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t3-q08-a",
+          "text": "−1.05; negatively skewed"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q08-b",
+          "text": "−0.50; negatively skewed"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q08-c",
+          "text": "0; symmetrical"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q08-d",
+          "text": "1.05; positively skewed"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t3-q08-a",
+      "explanation": "Source: Adapted textbook question (Section 3.3.2, Pearson worked Example 1) The textbook worked example gives mean 108, median 110 and standard deviation 5.7. Hence $\u0007lpha=3(108-110)/5.7=-1.05$, indicating negative skewness.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t3-q09",
+      "type": "single_choice",
+      "text": "For the data 11, 8, 7, 13, 12, 14, 15, 17, 20, 16, 19, calculate Bowley’s coefficient of skewness.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t3-q09-a",
+          "text": "−0.50"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q09-b",
+          "text": "−0.25"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q09-c",
+          "text": "0"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q09-d",
+          "text": "0.25"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t3-q09-c",
+      "explanation": "Source: Adapted textbook question (Section 3.3.2, Bowley worked Example 2) The ordered data are 7, 8, 11, 12, 13, 14, 15, 16, 17, 19, 20. The quartiles and median are $Q_1=11$, $m_d=14$ and $Q_3=17$, so $\beta=(17+11-28)/(17-11)=0$.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t3-q10",
+      "type": "single_choice",
+      "text": "A unimodal frequency curve has mean = median = mode. What is the distribution described as in this unit?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t3-q10-a",
+          "text": "Positively skewed"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q10-b",
+          "text": "Negatively skewed"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q10-c",
+          "text": "Perfectly symmetrical"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q10-d",
+          "text": "Bimodal"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t3-q10-c",
+      "explanation": "Source: Newly developed question (Based on Section 3.3.1) The textbook states that a unimodal distribution with mean, median and mode coinciding is perfectly symmetrical.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t3-q11",
+      "type": "single_choice",
+      "text": "Pearson’s coefficient of skewness for a distribution is −0.8. How should the distribution be interpreted?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t3-q11-a",
+          "text": "Positively skewed"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q11-b",
+          "text": "Negatively skewed"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q11-c",
+          "text": "Symmetrical"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q11-d",
+          "text": "Uniform"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t3-q11-b",
+      "explanation": "Source: Newly developed question (Based on Section 3.3.2) A negative Pearson coefficient indicates a negatively skewed distribution (skewed to the left).",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t3-q12",
+      "type": "single_choice",
+      "text": "If $Q_1=12$, median $=18$ and $Q_3=30$, what is Bowley’s coefficient of skewness?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t3-q12-a",
+          "text": "−0.25"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q12-b",
+          "text": "0"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q12-c",
+          "text": "0.333"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q12-d",
+          "text": "0.50"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t3-q12-c",
+      "explanation": "Source: Newly developed question (Based on Section 3.3.2) $\\beta=(30+12-2(18))/(30-12)=6/18=0.333$. The calculation is $(30+12-36)/(30-12)=6/18=0.333$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t3-q13",
+      "type": "single_choice",
+      "text": "For the frequency distribution with classes 0–20, 20–40, 40–60, 60–80, 80–100 and frequencies 8, 12, 30, 14, 6, which coordinates (class midpoint, frequency) should be plotted to construct its frequency curve?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t3-q13-a",
+          "text": "(10, 8), (30, 12), (50, 30), (70, 14), (90, 6)"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q13-b",
+          "text": "(0, 8), (20, 12), (40, 30), (60, 14), (80, 6)"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q13-c",
+          "text": "(8, 10), (12, 30), (30, 50), (14, 70), (6, 90)"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q13-d",
+          "text": "(20, 8), (40, 12), (60, 30), (80, 14), (100, 6)"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t3-q13-a",
+      "explanation": "Source: Original textbook question (Exercise 3.24, part (a)) A frequency curve is plotted using class marks (midpoints) on the horizontal axis and their corresponding frequencies on the vertical axis. The class midpoints are 10, 30, 50, 70 and 90.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t3-q14",
+      "type": "single_choice",
+      "text": "For the grouped distribution with classes 0–20, 20–40, 40–60, 60–80, 80–100 and frequencies 8, 12, 30, 14, 6, calculate the mean, median and mode, respectively.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t3-q14-a",
+          "text": "49.43, 50.00, 50.59"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q14-b",
+          "text": "50.00, 49.43, 50.59"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q14-c",
+          "text": "49.43, 50.59, 50.00"
+        },
+        {
+          "id": "mathematics-g12-u3-t3-q14-d",
+          "text": "50.59, 50.00, 49.43"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t3-q14-a",
+      "explanation": "Source: Original textbook question (Exercise 3.24, part (b)) Using class midpoints, $\\bar{x}=49.43$. The median class is 40–60, giving $m_d=50$. The modal class is 40–60; $m_o=40+[18/(18+16)]20=50.59$.",
+      "difficulty": "hard",
+      "marks": 1
+    }
+  ]
+}

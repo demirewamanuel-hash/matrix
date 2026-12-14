@@ -64,7 +64,7 @@
       "subjectId": "mathematics",
       "gradeNumber": 12,
       "title": "Grade 12",
-      "unitIds": ["mathematics-g12-u1", "mathematics-g12-u2"]
+      "unitIds": ["mathematics-g12-u1", "mathematics-g12-u2", "mathematics-g12-u3"]
     },
     {
       "id": "biology-g9",
@@ -227,6 +227,14 @@
       "description": "Rates of change, gradients of curves, derivatives, tangents and normals, optimisation, areas, Riemann sums, definite integrals, and applications of integration.",
       "topicIds": ["mathematics-g12-u2-t1", "mathematics-g12-u2-t2", "mathematics-g12-u2-t3", "mathematics-g12-u2-t4", "mathematics-g12-u2-t5", "mathematics-g12-u2-t6", "mathematics-g12-u2-t7", "mathematics-g12-u2-t8", "mathematics-g12-u2-t9", "mathematics-g12-u2-t10", "mathematics-g12-u2-t11", "mathematics-g12-u2-t12", "mathematics-g12-u2-t13", "mathematics-g12-u2-t14"],
       "order": 2
+    },
+    {
+      "id": "mathematics-g12-u3",
+      "gradeId": "mathematics-g12",
+      "title": "Statistics: Dispersion, Frequency Curves, and Sampling",
+      "description": "Measures of absolute and relative dispersion, frequency curves, and sampling techniques for collecting and analysing data.",
+      "topicIds": ["mathematics-g12-u3-t1", "mathematics-g12-u3-t2", "mathematics-g12-u3-t3", "mathematics-g12-u3-t4"],
+      "order": 3
     },
     {
       "id": "biology-g9-u1",

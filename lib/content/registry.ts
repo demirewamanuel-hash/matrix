@@ -48,6 +48,11 @@ import mathematicsG12U2T12 from "@/data/topics/mathematics-g12-u2-t12.json";
 import mathematicsG12U2T13 from "@/data/topics/mathematics-g12-u2-t13.json";
 import mathematicsG12U2T14 from "@/data/topics/mathematics-g12-u2-t14.json";
 
+import mathematicsG12U3T1 from "@/data/topics/mathematics-g12-u3-t1.json";
+import mathematicsG12U3T2 from "@/data/topics/mathematics-g12-u3-t2.json";
+import mathematicsG12U3T3 from "@/data/topics/mathematics-g12-u3-t3.json";
+import mathematicsG12U3T4 from "@/data/topics/mathematics-g12-u3-t4.json";
+
 // ============================================
 // BIOLOGY TOPICS
 // ============================================
@@ -166,6 +171,12 @@ const topicSources: unknown[] = [
   mathematicsG12U2T12,
   mathematicsG12U2T13,
   mathematicsG12U2T14,
+
+  // Mathematics Grade 12 - Unit 3
+  mathematicsG12U3T1,
+  mathematicsG12U3T2,
+  mathematicsG12U3T3,
+  mathematicsG12U3T4,
 
   // Biology
   biologyG9U1T1,

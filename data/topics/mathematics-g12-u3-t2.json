@@ -1,0 +1,882 @@
+{
+  "id": "mathematics-g12-u3-t2",
+  "unitId": "mathematics-g12-u3",
+  "title": "Interpretation of Relative Dispersions",
+  "description": "Learn how relative measures compare variability between data sets independently of measurement units. The topic covers coefficient of range, coefficient of quartile deviation, coefficient of mean deviation and coefficient of variation, including interpretation of consistency.",
+  "learningObjectives": [
+    "Explain why relative measures of dispersion are useful for comparing data sets with different units or scales.",
+    "Calculate and interpret the coefficient of range and coefficient of quartile deviation.",
+    "Calculate the coefficient of mean deviation about the mean, median or mode.",
+    "Calculate and interpret the coefficient of variation.",
+    "Compare consistency and variability using relative dispersion."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "rel-h1",
+        "level": 2,
+        "content": "Why relative dispersion?"
+      },
+      {
+        "type": "paragraph",
+        "id": "rel-p1",
+        "content": "A relative measure compares variability across data sets independently of measurement units. It is useful when the data sets have different units, magnitudes or bases of measurement."
+      },
+      {
+        "type": "definition",
+        "id": "rel-d1",
+        "title": "Coefficient of range",
+        "content": "The coefficient of range is $CR=\\dfrac{L-S}{L+S}$, where $L$ is the largest value and $S$ is the smallest value."
+      },
+      {
+        "type": "definition",
+        "id": "rel-d2",
+        "title": "Coefficient of quartile deviation",
+        "content": "The coefficient of quartile deviation is $CQD=\\dfrac{Q_3-Q_1}{Q_3+Q_1}$."
+      },
+      {
+        "type": "heading",
+        "id": "rel-h2",
+        "level": 3,
+        "content": "Coefficient of mean deviation"
+      },
+      {
+        "type": "formula",
+        "id": "rel-f1",
+        "title": "Coefficient of mean deviation",
+        "content": "$CMD=\\dfrac{MD(\\bar{x})}{\\bar{x}}$, $\\dfrac{MD(m_d)}{m_d}$ or $\\dfrac{MD(m_o)}{m_o}$, according to the central value used."
+      },
+      {
+        "type": "definition",
+        "id": "rel-d3",
+        "title": "Coefficient of variation",
+        "content": "The coefficient of variation is a unit-free relative measure given by $CV=\\dfrac{\\sigma}{\\bar{x}}\\times100$."
+      },
+      {
+        "type": "paragraph",
+        "id": "rel-p2",
+        "content": "A larger coefficient of variation indicates greater relative variability; a smaller coefficient indicates greater consistency. Compare coefficients rather than raw standard deviations when the means or scales differ."
+      },
+      {
+        "type": "callout",
+        "id": "rel-c1",
+        "title": "Notation reminder",
+        "variant": "info",
+        "content": "The textbook defines the coefficient of mean deviation as a ratio, whereas coefficient of variation is expressed as a percentage."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u3-t2-q01",
+      "type": "single_choice",
+      "text": "Find the coefficient of range for the hourly wages (in Birr): 42, 17, 83, 59, 72, 76, 64, 45, 40, 32.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q01-a",
+          "text": "0.50"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q01-b",
+          "text": "0.60"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q01-c",
+          "text": "0.66"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q01-d",
+          "text": "0.75"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q01-c",
+      "explanation": "Source: Original textbook question (Exercise 3.19, question 1) The largest value is 83 and the smallest is 17. $CR=(83-17)/(83+17)=66/100=0.66$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q02",
+      "type": "single_choice",
+      "text": "Find the coefficient of range for $x=(10,15,17,18,20)$ and $f=(3,4,9,3,6)$.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q02-a",
+          "text": "0.20"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q02-b",
+          "text": "0.25"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q02-c",
+          "text": "0.33"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q02-d",
+          "text": "0.50"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q02-c",
+      "explanation": "Source: Original textbook question (Exercise 3.19, question 2) The smallest and largest values are 10 and 20. $CR=(20-10)/(20+10)=1/3=0.333$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q03",
+      "type": "single_choice",
+      "text": "Company A has smallest and largest gross incomes of Birr 1,000 and 43,200; Company B has Birr 1,200 and 36,000. Which company has the larger coefficient of range?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q03-a",
+          "text": "Company A"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q03-b",
+          "text": "Company B"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q03-c",
+          "text": "Both are equal"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q03-d",
+          "text": "Cannot be compared using coefficient of range"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q03-a",
+      "explanation": "Source: Original textbook question (Exercise 3.19, question 3) For A, $CR=42,200/44,200=0.955$; for B, $CR=34,800/37,200=0.935$. Company A has the larger relative range.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q04",
+      "type": "single_choice",
+      "text": "Calculate the coefficient of quartile deviation for the marks: 45, 32, 37, 46, 39, 36, 41, 48, 36.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q04-a",
+          "text": "0.10"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q04-b",
+          "text": "0.12"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q04-c",
+          "text": "0.17"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q04-d",
+          "text": "0.20"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q04-b",
+      "explanation": "Source: Original textbook question (Exercise 3.20, question 1) In order, the values are 32, 36, 36, 37, 39, 41, 45, 46, 48. The textbook odd-$n$ rule gives $Q_1=36$ and $Q_3=45.5$. Thus $CQD=(45.5-36)/(45.5+36)=0.1166$, or 0.12.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q05",
+      "type": "single_choice",
+      "text": "Calculate the coefficient of quartile deviation for the data set: 2, 4, 6, 8, 10, 5, 6, 9, 4, 6.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q05-a",
+          "text": "0.25"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q05-b",
+          "text": "0.30"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q05-c",
+          "text": "0.33"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q05-d",
+          "text": "0.40"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q05-c",
+      "explanation": "Source: Original textbook question (Exercise 3.20, question 2) In order: 2, 4, 4, 5, 6, 6, 6, 8, 9, 10. The textbook even-$n$ positions give $Q_1=4$ and $Q_3=8$. $CQD=(8-4)/(8+4)=0.333$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q06",
+      "type": "single_choice",
+      "text": "For the grouped distribution in Exercise 3.21, class boundaries 29.5–39.5, 39.5–49.5, 49.5–59.5, 59.5–69.5, 69.5–79.5, 79.5–89.5, 89.5–99.5 have frequencies 8, 87, 190, 304, 211, 85, 20. Calculate the coefficient of quartile deviation.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q06-a",
+          "text": "0.10"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q06-b",
+          "text": "0.12"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q06-c",
+          "text": "0.13"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q06-d",
+          "text": "0.15"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q06-c",
+      "explanation": "Source: Original textbook question (Exercise 3.21) The total frequency is 905. $Q_1=56.4079$ and $Q_3=73.7536$ using the grouped quartile formula. Therefore $CQD=(Q_3-Q_1)/(Q_3+Q_1)=0.1333$ (approximately).",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q07",
+      "type": "single_choice",
+      "text": "The printed Exercise 3.22 asks: “Calculate the coefficient of quartile deviation from the mean” for the examination marks 45, 32, 37, 46, 39, 36, 41, 48, 36. Which response is justified by the supplied textbook pages?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q07-a",
+          "text": "The coefficient is 0.12"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q07-b",
+          "text": "The coefficient is 0.46"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q07-c",
+          "text": "The wording needs verification: the worked example and formula define coefficient of mean deviation (CMD), not a coefficient of quartile deviation from the mean"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q07-d",
+          "text": "The coefficient is 0.66"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q07-c",
+      "explanation": "Source: Original textbook question (Exercise 3.22, question 1) — requires verification; the key below identifies the source ambiguity rather than guessing a mathematical result. The exercise wording says “coefficient of quartile deviation from the mean”, but the preceding worked example calculates $CMD=MD(\\bar{x})/\\bar{x}$ and the shown definition is about coefficient of mean deviation. The textbook wording is internally inconsistent; do not infer a key without checking an authoritative correction.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q08",
+      "type": "single_choice",
+      "text": "The printed Exercise 3.22 asks for the “coefficient of quartile deviation from the mode” of a continuous grouped distribution with income classes 35–39, 40–44, 45–49, 50–54, 55–59, 60–64, 65–69 and frequencies 13, 15, 17, 28, 12, 10, 5. Which response is justified by the supplied textbook pages?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q08-a",
+          "text": "Use $CQD=(Q_3-Q_1)/(Q_3+Q_1)$ without further context"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q08-b",
+          "text": "The wording needs verification: Definition 3.12 labels it “coefficient of Quartile Deviation” but gives $CMD=MD/m_o$"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q08-c",
+          "text": "Use $CV=\\sigma/\\bar{x}\\times100$"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q08-d",
+          "text": "Use the coefficient of range"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q08-b",
+      "explanation": "Source: Original textbook question (Exercise 3.22, question 2) — requires verification; the key below identifies the source ambiguity rather than guessing a mathematical result. Definition 3.12 in the supplied page labels the measure as a coefficient of quartile deviation, but its displayed formula and explanation are $CMD=MD/m_o$, the coefficient of mean deviation about the mode. The source is inconsistent and should be checked before scoring.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q09",
+      "type": "single_choice",
+      "text": "Company A has median gross income Birr 50,000 and mean deviation about the median 4,430. Company B has median Birr 20,000 and mean deviation 2,200. Calculate the coefficients of mean deviation and identify the more consistent company.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q09-a",
+          "text": "A: 0.0886; B: 0.1100; A is more consistent"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q09-b",
+          "text": "A: 0.1100; B: 0.0886; B is more consistent"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q09-c",
+          "text": "A: 0.4430; B: 0.2200; B is more consistent"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q09-d",
+          "text": "A: 0.0886; B: 0.0886; equally consistent"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q09-a",
+      "explanation": "Source: Original textbook question (Exercise 3.22, question 3) For A, $CMD=4430/50000=0.0886$. For B, $CMD=2200/20000=0.11$. The lower coefficient indicates lower relative dispersion, so Company A is more consistent.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q10",
+      "type": "single_choice",
+      "text": "Find the coefficient of variation for $x=(2,5,7,8,10)$ and $f=(3,4,9,3,6)$.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q10-a",
+          "text": "25.14%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q10-b",
+          "text": "30.00%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q10-c",
+          "text": "35.14%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q10-d",
+          "text": "40.14%"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q10-c",
+      "explanation": "Source: Original textbook question (Exercise 3.23, question 1) The weighted mean is 6.92 and the population standard deviation is approximately 2.4318. Thus $CV=(2.4318/6.92)100=35.14\\%$.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q11",
+      "type": "single_choice",
+      "text": "Two farmers recorded the milk sold per day (litres) over ten days. Farmer A: 42, 17, 83, 59, 72, 76, 64, 45, 40, 32. Farmer B: 28, 70, 31, 0, 59, 108, 82, 14, 3, 95. Which farmer has the lower coefficient of variation and is therefore more consistent?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q11-a",
+          "text": "Farmer A; CV 37.91% versus 75.63%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q11-b",
+          "text": "Farmer B; CV 37.91% versus 75.63%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q11-c",
+          "text": "Farmer A; CV 75.63% versus 37.91%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q11-d",
+          "text": "Both have the same CV"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q11-a",
+      "explanation": "Source: Original textbook question (Exercise 3.23, question 2) Farmer A has mean 53 and SD 20.095, so $CV=37.91\\%$. Farmer B has mean 49 and SD 37.059, so $CV=75.63\\%$. Farmer A is more consistent and also has the higher average daily sales.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q12",
+      "type": "single_choice",
+      "text": "Company A has mean gross income Birr 12,000 and standard deviation 2,400. Company B has mean Birr 20,000 and standard deviation 4,400. Which company has more variable income relative to its mean?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q12-a",
+          "text": "Company A"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q12-b",
+          "text": "Company B"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q12-c",
+          "text": "Both have equal relative variability"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q12-d",
+          "text": "Cannot be compared"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q12-b",
+      "explanation": "Source: Original textbook question (Exercise 3.23, question 3) Company A has $CV=2400/12000\\times100=20\\%$. Company B has $CV=4400/20000\\times100=22\\%$. Company B has greater relative variability.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q13",
+      "type": "single_choice",
+      "text": "For the grouped data with classes 15–20, 20–25, 25–30, 30–35 and frequencies 8, 21, 15, 4, find the coefficient of range.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q13-a",
+          "text": "0.20"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q13-b",
+          "text": "0.30"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q13-c",
+          "text": "0.40"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q13-d",
+          "text": "0.50"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q13-c",
+      "explanation": "Source: Original textbook question (Unit Review Exercise, question 1 (coefficient of range)) The highest upper boundary is 35 and lowest lower boundary is 15. $CR=(35-15)/(35+15)=20/50=0.40$.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q14",
+      "type": "single_choice",
+      "text": "For the grouped data with classes 15–20, 20–25, 25–30, 30–35 and frequencies 8, 21, 15, 4, find the coefficient of quartile deviation.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q14-a",
+          "text": "0.102"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q14-b",
+          "text": "0.132"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q14-c",
+          "text": "0.162"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q14-d",
+          "text": "0.192"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q14-b",
+      "explanation": "Source: Original textbook question (Unit Review Exercise, question 1 (coefficient of quartile deviation)) The grouped quartiles are $Q_1=20.9524$ and $Q_3=27.3333$. $CQD=(27.3333-20.9524)/(27.3333+20.9524)=0.1322$.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q15",
+      "type": "single_choice",
+      "text": "For the mass distribution of 460 infants with classes 2–2.5, 2.5–3, 3–3.5, 3.5–4, 4–4.5, 4.5–5 kg and frequencies 17, 97, 187, 135, 18, 6, find the coefficient of mean deviation about the mean.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q15-a",
+          "text": "0.081"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q15-b",
+          "text": "0.111"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q15-c",
+          "text": "0.211"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q15-d",
+          "text": "0.311"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q15-b",
+      "explanation": "Source: Original textbook question (Unit Review Exercise, question 2) Using class midpoints, the mean is approximately 3.313 kg and the mean deviation about the mean is approximately 0.3673 kg. Therefore $CMD=0.3673/3.313=0.1109$, approximately 0.111.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q16",
+      "type": "single_choice",
+      "text": "A group of children spent the following amounts (Birr) on food during a school trip: 10, 15, 5, 20, 25, 30, 35, 40. Calculate the coefficient of variation.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q16-a",
+          "text": "40.92%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q16-b",
+          "text": "45.92%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q16-c",
+          "text": "50.92%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q16-d",
+          "text": "55.92%"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q16-c",
+      "explanation": "Source: Original textbook question (Unit Review Exercise, question 5) The mean is 22.5 and the population standard deviation is $\\sqrt{131.25}=11.4564$. Thus $CV=11.4564/22.5\\times100=50.92\\%$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q17",
+      "type": "single_choice",
+      "text": "For the study-hours distribution $x=(4,6,8,10,12)$ and $f=(8,21,15,4,5)$, find the mean deviation about the mode, standard deviation and coefficient of variation, respectively.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q17-a",
+          "text": "1.74, 2.25, 31.53%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q17-b",
+          "text": "2.25, 1.74, 31.53%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q17-c",
+          "text": "1.74, 2.25, 35.14%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q17-d",
+          "text": "1.50, 2.00, 28.00%"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q17-a",
+      "explanation": "Source: Original textbook question (Unit Review Exercise, question 6) The mode is 6; the mean deviation about the mode is 1.7358. The mean is 7.1321 and the standard deviation is 2.2490, giving $CV=31.53\\%$.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q18",
+      "type": "single_choice",
+      "text": "Technician A completes 40 analyses with standard deviation 5; technician B completes 160 analyses with standard deviation 15. Which technician shows less relative variation?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q18-a",
+          "text": "Technician A"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q18-b",
+          "text": "Technician B"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q18-c",
+          "text": "Both are equally variable"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q18-d",
+          "text": "Cannot be compared because the SDs differ"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q18-b",
+      "explanation": "Source: Original textbook question (Unit Review Exercise, question 8) Compare coefficients of variation: A has $5/40\\times100=12.5\\%$ and B has $15/160\\times100=9.375\\%$. B has the smaller relative variation.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q19",
+      "type": "single_choice",
+      "text": "A library has 1,500 visitors who borrowed 6,750 books altogether. The review question says “the square of the sum of the borrowed books is 33315”. What must be verified before calculating the coefficient of variation?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q19-a",
+          "text": "Whether 3,315 is the mean"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q19-b",
+          "text": "Whether 33,315 is the sum of the squared individual borrowing counts, rather than the square of the total"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q19-c",
+          "text": "Whether the number of visitors is 33,315"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q19-d",
+          "text": "Nothing; the CV is 31.11% unambiguously"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q19-b",
+      "explanation": "Source: Original textbook question (Unit Review Exercise, question 11) — requires verification; the key below identifies the source ambiguity rather than guessing a mathematical result. The printed wording is ambiguous. The calculation would require the sum of squared individual borrowing counts, not the square of the aggregate 6,750. The supplied text should be checked before assigning a numerical key.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q20",
+      "type": "single_choice",
+      "text": "The unit review table gives: Death (variance 21.20, SD 3.83); Heavy injury (47.20, 12.85); Light injury (88.40, 12.70); Number of accidents (276.40, 12.80). It asks for coefficients of variation. What information is missing from the table as printed?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q20-a",
+          "text": "The standard deviation"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q20-b",
+          "text": "The mean for each category"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q20-c",
+          "text": "The sample size only"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q20-d",
+          "text": "The range"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q20-b",
+      "explanation": "Source: Original textbook question (Unit Review Exercise, question 12) — requires verification; the key below identifies the source ambiguity rather than guessing a mathematical result. The coefficient of variation requires the mean and standard deviation. The table on the supplied review page lists a variance column and a standard-deviation column but does not provide a mean for each row. A numerical CV cannot be verified from the printed information alone.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q21",
+      "type": "single_choice",
+      "text": "The mean and coefficient of variation of seven observations are 8 and 50%. Five observations are 12, 14, 10, 4 and 2. Find the remaining two observations.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q21-a",
+          "text": "5 and 9"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q21-b",
+          "text": "6 and 8"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q21-c",
+          "text": "7 and 7"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q21-d",
+          "text": "4 and 10"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q21-b",
+      "explanation": "Source: Original textbook question (Unit Review Exercise, question 13) The total of all seven observations is 56, so the two missing values sum to 14. The variance is $(0.5\\times8)^2=16$, so the sum of squares is $7(16+64)=560$. The missing squares sum to $560-(144+196+100+16+4)=100$. Solving $x+y=14$ and $x^2+y^2=100$ gives 6 and 8.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q22",
+      "type": "single_choice",
+      "text": "For 100 students, the original mean and coefficient of variation were 60 and 25%. Scores 45 and 70 were incorrectly entered as 40 and 27. Find the corrected mean and coefficient of variation.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q22-a",
+          "text": "Mean 60.48; CV 24.14%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q22-b",
+          "text": "Mean 60.00; CV 25.00%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q22-c",
+          "text": "Mean 61.00; CV 23.50%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q22-d",
+          "text": "Mean 60.48; CV 25.14%"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q22-a",
+      "explanation": "Source: Original textbook question (Unit Review Exercise, question 14) Corrected sum $=100(60)-40-27+45+70=6048$, so mean=60.48. Original variance is $15^2=225$, giving original sum of squares $100(225+60^2)=382500$. Corrected sum of squares is $382500-40^2-27^2+45^2+70^2=387096$. Corrected variance $=387096/100-60.48^2=213.1296$, SD=14.599; CV=24.14%.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q23",
+      "type": "single_choice",
+      "text": "The unit review states that mean deviation about the mean and its coefficient are “180” and “10”, respectively, for classes 11–13, 13–15, 15–17, 17–19, 19–21, 21–23, 23–25 with frequencies 7, 6, 9, 13, F, 5, 4. What is the defensible response before solving for F?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q23-a",
+          "text": "The missing frequency is 20"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q23-b",
+          "text": "The missing frequency is 10"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q23-c",
+          "text": "The values as printed require verification because the coefficient is inconsistent with the scale of the data"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q23-d",
+          "text": "The missing frequency is 40"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q23-c",
+      "explanation": "Source: Original textbook question (Unit Review Exercise, question 15) — requires verification; the key below identifies the source ambiguity rather than guessing a mathematical result. The supplied review page prints 180 and 10 without decimal points. Interpreting them literally is inconsistent with the small class-mark range; the coefficient may be intended as a decimal. The numerical answer must not be guessed.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q24",
+      "type": "single_choice",
+      "text": "The unit review states that mean deviation about the median and its coefficient are “440” and “8”, respectively, for classes 0–10, 10–20, 20–30, 30–40, 40–50, 50–60, 60–70, 70–80, 80–90, 90–100 with frequencies 5, 17, 2, 12, s, 2, 7, t, 9, 4 (total frequency 82). What is the defensible response before solving for s and t?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q24-a",
+          "text": "The unknown frequencies are 5 and 8"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q24-b",
+          "text": "The unknown frequencies are 3 and 6"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q24-c",
+          "text": "The values as printed require verification because the coefficient is inconsistent with the scale of the data"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q24-d",
+          "text": "The total frequency must be 440"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q24-c",
+      "explanation": "Source: Original textbook question (Unit Review Exercise, question 16) — requires verification; the key below identifies the source ambiguity rather than guessing a mathematical result. The review page prints “440” and “8” without clear decimal points. A literal interpretation is not plausible for the 0–100 classes and the displayed coefficient definition. The decimal placement and source data need verification.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q25",
+      "type": "single_choice",
+      "text": "The Physics marks are 10, 15, 18, 20, 20, 21, 21 and the Mathematics marks are 20, 25, 26, 27, 30, 35, 35. Which subject has the larger coefficient of range?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q25-a",
+          "text": "Physics: 0.35; Mathematics: 0.27; Physics has the larger coefficient"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q25-b",
+          "text": "Physics: 0.27; Mathematics: 0.35; Mathematics has the larger coefficient"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q25-c",
+          "text": "Both coefficients are 0.30"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q25-d",
+          "text": "Physics: 0.11; Mathematics: 0.15"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q25-a",
+      "explanation": "Source: Adapted textbook question (Section 3.2.1, worked Example 1) For Physics, $CR=(21-10)/(21+10)=0.35$. For Mathematics, $CR=(35-20)/(35+20)=0.27$. The Physics marks have greater relative dispersion.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q26",
+      "type": "single_choice",
+      "text": "The number of complaints received by a supermarket over ten working days was 21, 15, 18, 10, 5, 17, 21, 19, 28, 25. Find the coefficient of quartile deviation.",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q26-a",
+          "text": "0.12"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q26-b",
+          "text": "0.17"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q26-c",
+          "text": "0.22"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q26-d",
+          "text": "0.27"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q26-b",
+      "explanation": "Source: Adapted textbook question (Section 3.2.2, worked Example 2) Ordered values are 5, 10, 15, 17, 18, 19, 21, 21, 25, 28. By the textbook quartile convention, $Q_1=15$ and $Q_3=21$, so $CQD=(21-15)/(21+15)=0.1667$, approximately 0.17.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q27",
+      "type": "single_choice",
+      "text": "Two sets of students’ marks are Physics: 10, 15, 18, 20, 20, 21, 21 and Mathematics: 20, 25, 26, 27, 30, 35, 35. Why does the textbook compare their coefficients of range rather than comparing their ranges alone?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q27-a",
+          "text": "The raw ranges are in different units"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q27-b",
+          "text": "The coefficients of range are relative measures and allow comparison across different score scales"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q27-c",
+          "text": "The coefficient of range is always smaller than the range"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q27-d",
+          "text": "The ranges are equal"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q27-b",
+      "explanation": "Source: Adapted textbook question (Section 3.2.1, worked Example 1) The subjects have different maximum score scales. A relative coefficient allows the amount of spread to be compared in relation to each data set’s extreme values.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q28",
+      "type": "single_choice",
+      "text": "Two data sets have different measurement units. Which measure is most appropriate for comparing their relative spread when their means are non-zero?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q28-a",
+          "text": "Range"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q28-b",
+          "text": "Variance"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q28-c",
+          "text": "Coefficient of variation"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q28-d",
+          "text": "Inter-quartile range"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q28-c",
+      "explanation": "Source: Newly developed question (Based on Section 3.2) The coefficient of variation is unit-free and expresses standard deviation relative to the mean as a percentage.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q29",
+      "type": "single_choice",
+      "text": "A data set has standard deviation 8 and mean 40. What is its coefficient of variation?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q29-a",
+          "text": "5%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q29-b",
+          "text": "10%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q29-c",
+          "text": "20%"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q29-d",
+          "text": "25%"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q29-c",
+      "explanation": "Source: Newly developed question (Based on Section 3.2.4) $CV=8/40\\times100=20\\%$.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t2-q30",
+      "type": "single_choice",
+      "text": "Two firms have CVs of 12% and 19%. Which statement is consistent with the textbook interpretation?",
+      "options": [
+        {
+          "id": "mathematics-g12-u3-t2-q30-a",
+          "text": "The firm with 19% CV is more consistent"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q30-b",
+          "text": "The firm with 12% CV is more consistent"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q30-c",
+          "text": "Both firms have equal relative dispersion"
+        },
+        {
+          "id": "mathematics-g12-u3-t2-q30-d",
+          "text": "The firm with 12% CV must have the larger SD"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u3-t2-q30-b",
+      "explanation": "Source: Newly developed question (Based on Section 3.2.4) A smaller coefficient of variation indicates less relative variability and greater consistency.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}
