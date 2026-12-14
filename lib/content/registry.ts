@@ -328,6 +328,28 @@ function collectContentIssues(): ContentIssue[] {
     }
   }
 
+  // Check exam -> unit relationships
+  for (const exam of parsedExams.records) {
+    if (exam.unitId === null) continue;
+
+    const unit = unitsById.get(exam.unitId);
+    if (!unit) {
+      issues.push({
+        source: `exam ${exam.id}`,
+        message: `References missing unit ${exam.unitId}`,
+      });
+      continue;
+    }
+
+    const grade = gradesById.get(unit.gradeId);
+    if (!grade || grade.subjectId !== exam.subjectId) {
+      issues.push({
+        source: `exam ${exam.id}`,
+        message: `Unit ${exam.unitId} does not belong to subject ${exam.subjectId}`,
+      });
+    }
+  }
+
   // Check duplicate question IDs across topics and exams
   const questionOwners = new Map<string, string>();
 

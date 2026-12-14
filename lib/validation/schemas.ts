@@ -160,6 +160,7 @@ export const examSchema = z
   .object({
     id: contentIdSchema,
     subjectId: contentIdSchema,
+    unitId: contentIdSchema.nullable(),
     title: nonEmptyText,
     description: nonEmptyText,
     year: z.number().int().min(1900).max(2100).nullable(),
