@@ -1,0 +1,210 @@
+{
+  "id": "mathematics-g12-u2-t6",
+  "unitId": "mathematics-g12-u2",
+  "title": "2.1.6 Equation of Tangents and Normal Lines to Curves",
+  "description": "Use the derivative to obtain the slope and equation of a tangent line, then determine the perpendicular normal line and recognize vertical tangents.",
+  "learningObjectives": [
+    "Find the tangent slope using the derivative.",
+    "Write the equation of a tangent at x=a.",
+    "Find the slope and equation of the normal line.",
+    "Identify points where a function has a vertical tangent line."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t6-h1",
+        "level": 2,
+        "content": "Tangent line equation"
+      },
+      {
+        "type": "paragraph",
+        "id": "t6-p1",
+        "content": "The first derivative at x=a is the slope of the tangent to y=f(x) at (a,f(a)). The point-slope form gives the equation of the tangent."
+      },
+      {
+        "type": "formula",
+        "id": "t6-f1",
+        "content": "y=f\\'(a)(x-a)+f(a)"
+      },
+      {
+        "type": "heading",
+        "id": "t6-h2",
+        "level": 3,
+        "content": "Normal line equation"
+      },
+      {
+        "type": "paragraph",
+        "id": "t6-p2",
+        "content": "A normal line is perpendicular to the tangent at the point of tangency. For non-vertical lines, the product of their slopes is -1."
+      },
+      {
+        "type": "formula",
+        "id": "t6-f2",
+        "content": "m_{\\mathrm{normal}}=-\\frac{1}{f\\'(a)}"
+      },
+      {
+        "type": "formula",
+        "id": "t6-f3",
+        "content": "y=-\\frac{1}{f\\'(a)}(x-a)+f(a)"
+      },
+      {
+        "type": "callout",
+        "id": "t6-c1",
+        "title": "Special case",
+        "content": "The stated normal-slope formula requires a nonzero tangent slope. The textbook separately discusses vertical tangent lines, where the first derivative is undefined in the function’s domain.",
+        "variant": "important"
+      },
+      {
+        "type": "example",
+        "id": "t6-e1",
+        "title": "Tangent line for a known point and slope",
+        "content": "If a tangent has slope 3 at (-2,5), its point-slope equation is y-5=3(x+2)."
+      },
+      {
+        "type": "callout",
+        "id": "t6-c2",
+        "title": "Visual references",
+        "content": "The tangent and normal-line construction is introduced in Section 2.1.6 on textbook page 108 (PDF page 48). The complete diagrams and examples are retained in the corresponding original page images.",
+        "variant": "important"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u2-t6-q1",
+      "type": "single_choice",
+      "text": "Exercise 2.17, Question 1(a): For f(x)=x^3+x+2 at (0,2), which pair gives the tangent and normal lines?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t6-q1-a",
+          "text": "y=x+2 and y=-x+2"
+        },
+        {
+          "id": "mathematics-g12-u2-t6-q1-b",
+          "text": "y=-x+2 and y=x+2"
+        },
+        {
+          "id": "mathematics-g12-u2-t6-q1-c",
+          "text": "y=3x+2 and y=-x/3+2"
+        },
+        {
+          "id": "mathematics-g12-u2-t6-q1-d",
+          "text": "y=x-2 and y=-x-2"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t6-q1-a",
+      "explanation": "f'(x)=3x^2+1, so the tangent slope at 0 is 1 and the normal slope is -1. Both lines pass through (0,2).",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t6-q2",
+      "type": "single_choice",
+      "text": "Exercise 2.17, Question 2(a): At which points does f(x)=√(x^2-x) have vertical tangent lines?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t6-q2-a",
+          "text": "(0,0) and (1,0)"
+        },
+        {
+          "id": "mathematics-g12-u2-t6-q2-b",
+          "text": "(-1,0) and (0,0)"
+        },
+        {
+          "id": "mathematics-g12-u2-t6-q2-c",
+          "text": "(0,1) and (1,1)"
+        },
+        {
+          "id": "mathematics-g12-u2-t6-q2-d",
+          "text": "(0,0) only"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t6-q2-a",
+      "explanation": "The derivative is (2x-1)/(2√(x^2-x)). It becomes unbounded at the domain endpoints x=0 and x=1, giving points (0,0) and (1,0).",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t6-q3",
+      "type": "single_choice",
+      "text": "Exercise 2.17, Question 3: If f(x)=x^2+ax+b and g(x)=x^3-c have the same tangent at (1,2), which constants and common tangent are correct?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t6-q3-a",
+          "text": "a=1, b=0, c=-1; tangent y=3x-1"
+        },
+        {
+          "id": "mathematics-g12-u2-t6-q3-b",
+          "text": "a=0, b=1, c=1; tangent y=2x"
+        },
+        {
+          "id": "mathematics-g12-u2-t6-q3-c",
+          "text": "a=1, b=1, c=-1; tangent y=3x+1"
+        },
+        {
+          "id": "mathematics-g12-u2-t6-q3-d",
+          "text": "a=2, b=-1, c=1; tangent y=x+1"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t6-q3-a",
+      "explanation": "Both functions pass through (1,2), so a+b=1 and c=-1. Equal slopes give 2+a=3, hence a=1 and b=0. The common slope is 3 and the tangent is y-2=3(x-1), or y=3x-1.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t6-q4",
+      "type": "single_choice",
+      "text": "Review Exercise, Question 5: What is the derivative of f(x)=(1-x^3)∛(x+2)?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t6-q4-a",
+          "text": "-3x^2(x+2)^(1/3)+(1-x^3)/(3(x+2)^(2/3))"
+        },
+        {
+          "id": "mathematics-g12-u2-t6-q4-b",
+          "text": "-3x^2(x+2)^(1/3)+(1-x^3)(x+2)^(2/3)"
+        },
+        {
+          "id": "mathematics-g12-u2-t6-q4-c",
+          "text": "3x^2(x+2)^(1/3)+(1-x^3)/(3(x+2)^(2/3))"
+        },
+        {
+          "id": "mathematics-g12-u2-t6-q4-d",
+          "text": "-x^3/(3(x+2)^(2/3))"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t6-q4-a",
+      "explanation": "Apply the product rule. The derivative of 1-x^3 is -3x^2, and the derivative of (x+2)^(1/3) is (1/3)(x+2)^(-2/3).",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t6-q5",
+      "type": "single_choice",
+      "text": "Practice check: If the tangent slope at a point is 4, what is the slope of the normal line?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t6-q5-a",
+          "text": "4"
+        },
+        {
+          "id": "mathematics-g12-u2-t6-q5-b",
+          "text": "-4"
+        },
+        {
+          "id": "mathematics-g12-u2-t6-q5-c",
+          "text": "1/4"
+        },
+        {
+          "id": "mathematics-g12-u2-t6-q5-d",
+          "text": "-1/4"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t6-q5-d",
+      "explanation": "The normal is perpendicular to the tangent, so its slope is the negative reciprocal: -1/4.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": "mathematics-g12-u2-t14",
+  "unitId": "mathematics-g12-u2",
+  "title": "2.3.5 Application of Integration",
+  "description": "Use integration to recover total quantities from marginal or rate functions, including profit, sales, displacement and accumulated pollution.",
+  "learningObjectives": [
+    "Explain integration as accumulation of a rate over an interval.",
+    "Recover a total function from a marginal function using an antiderivative.",
+    "Use initial or boundary information when it is supplied to determine a constant.",
+    "Interpret accumulated quantities and their units."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t14-h1",
+        "level": 2,
+        "content": "Integration as accumulation"
+      },
+      {
+        "type": "paragraph",
+        "id": "t14-p1",
+        "content": "The unit describes integration as useful in business, physical sciences and economics. If a derivative gives a rate of change, integrating that rate over an interval gives the corresponding accumulated change."
+      },
+      {
+        "type": "formula",
+        "id": "t14-f1",
+        "content": "Q(b)-Q(a)=\\int_a^b Q\\'(t)\\,dt"
+      },
+      {
+        "type": "heading",
+        "id": "t14-h2",
+        "level": 3,
+        "content": "Applications in business and motion"
+      },
+      {
+        "type": "example",
+        "id": "t14-e1",
+        "title": "Airline profit",
+        "content": "The textbook gives a marginal-profit function for seats sold on a flight from Addis Ababa to New York City and asks for total profit when 60 seats are sold. Integration of marginal profit gives a total-profit function, with any required constant determined from the stated information."
+      },
+      {
+        "type": "example",
+        "id": "t14-e2",
+        "title": "Distance from velocity",
+        "content": "For a velocity function v(t), displacement over [a,b] is ∫ from a to b v(t)dt. The unit works with a vehicle moving at a stated speed and integrates v(t) to obtain distance travelled."
+      },
+      {
+        "type": "example",
+        "id": "t14-e3",
+        "title": "Sales growth",
+        "content": "If S'(t)=20e^t is the rate at which sales are increasing, accumulated sales over an interval are obtained by integrating the rate over that interval."
+      },
+      {
+        "type": "example",
+        "id": "t14-e4",
+        "title": "Pollutant accumulation",
+        "content": "The review exercise gives N'(t)=280t^(3/2) pounds per month as the pollutant input rate. The amount accumulated over 16 months is the integral of this rate from 0 to 16; to find when 50,000 pounds have entered, set the accumulated integral equal to 50,000 and solve for time."
+      },
+      {
+        "type": "callout",
+        "id": "t14-c1",
+        "title": "Units",
+        "content": "Integrating a rate over time produces the accumulated quantity. For example, (pounds/month)×months gives pounds.",
+        "variant": "important"
+      },
+      {
+        "type": "callout",
+        "id": "t14-c2",
+        "title": "Visual references",
+        "content": "The application section includes the textbook’s airline example on PDF page 88 and moving-vehicle examples on PDF pages 89-90. The review exercise shows the pollution context and photograph on PDF pages 97-98 (printed pages 157-158).",
+        "variant": "important"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u2-t14-q1",
+      "type": "single_choice",
+      "text": "Exercise 2.29, Question 1: If marginal profit is P'(x)=the fifth root of x and P(0)=0, what is the profit accumulated by drilling to 250 ft?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t14-q1-a",
+          "text": "(5/6)·250^(6/5) dollars"
+        },
+        {
+          "id": "mathematics-g12-u2-t14-q1-b",
+          "text": "(1/6)·250^(5/6) dollars"
+        },
+        {
+          "id": "mathematics-g12-u2-t14-q1-c",
+          "text": "5·250^(1/5) dollars"
+        },
+        {
+          "id": "mathematics-g12-u2-t14-q1-d",
+          "text": "250^(6/5) dollars"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t14-q1-a",
+      "explanation": "Integrate x^(1/5): P(x)=∫x^(1/5)dx=(5/6)x^(6/5)+C. Using P(0)=0 gives the stated value at 250 ft.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t14-q2",
+      "type": "single_choice",
+      "text": "Exercise 2.29, Question 2: If S'(t)=20e^t, what are accumulated sales during days 0-5 and from day 1 through day 5?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t14-q2-a",
+          "text": "20(e^5-1) and 20(e^5-e) dollars"
+        },
+        {
+          "id": "mathematics-g12-u2-t14-q2-b",
+          "text": "20e^5 and 20e dollars"
+        },
+        {
+          "id": "mathematics-g12-u2-t14-q2-c",
+          "text": "20(e^5+1) and 20(e^5+e) dollars"
+        },
+        {
+          "id": "mathematics-g12-u2-t14-q2-d",
+          "text": "4(e^5-1) and 4(e^5-e) dollars"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t14-q2-a",
+      "explanation": "Integrating 20e^t gives 20e^t. Evaluating over [0,5] and [1,5] gives the two expressions.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t14-q3",
+      "type": "single_choice",
+      "text": "Review Exercise, Question 15: A cyclist slows uniformly from 30 km/h to rest in 45 seconds. What are the speed after 20 seconds and the distance travelled in 45 seconds?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t14-q3-a",
+          "text": "50/3 km/h and 187.5 m"
+        },
+        {
+          "id": "mathematics-g12-u2-t14-q3-b",
+          "text": "20 km/h and 375 m"
+        },
+        {
+          "id": "mathematics-g12-u2-t14-q3-c",
+          "text": "50/3 km/h and 0.1875 m"
+        },
+        {
+          "id": "mathematics-g12-u2-t14-q3-d",
+          "text": "10 km/h and 187.5 m"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t14-q3-a",
+      "explanation": "The speed decreases linearly: v(20)=30(1-20/45)=50/3 km/h. The average speed over the 45 seconds is 15 km/h, so distance is 15×(45/3600)=0.1875 km=187.5 m.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t14-q4",
+      "type": "single_choice",
+      "text": "Review Exercise, Question 16: If N'(t)=280t^(3/2), how much pollutant enters in 16 months?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t14-q4-a",
+          "text": "114,688 pounds"
+        },
+        {
+          "id": "mathematics-g12-u2-t14-q4-b",
+          "text": "28,672 pounds"
+        },
+        {
+          "id": "mathematics-g12-u2-t14-q4-c",
+          "text": "71,680 pounds"
+        },
+        {
+          "id": "mathematics-g12-u2-t14-q4-d",
+          "text": "280×16^(3/2) pounds"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t14-q4-a",
+      "explanation": "The accumulated amount is ∫₀¹⁶280t^(3/2)dt=112t^(5/2)|₀¹⁶=112×1024=114,688 pounds.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t14-q5",
+      "type": "single_choice",
+      "text": "Practice check: If v(t) is velocity, which integral gives the displacement from t=a to t=b?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t14-q5-a",
+          "text": "∫_a^b v(t)dt"
+        },
+        {
+          "id": "mathematics-g12-u2-t14-q5-b",
+          "text": "v(b)-v(a)"
+        },
+        {
+          "id": "mathematics-g12-u2-t14-q5-c",
+          "text": "∫_a^b v'(t)dt"
+        },
+        {
+          "id": "mathematics-g12-u2-t14-q5-d",
+          "text": "v(a)+v(b)"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t14-q5-a",
+      "explanation": "The accumulated displacement is the integral of velocity over time.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

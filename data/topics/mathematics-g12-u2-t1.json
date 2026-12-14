@@ -1,0 +1,264 @@
+{
+  "id": "mathematics-g12-u2-t1",
+  "unitId": "mathematics-g12-u2",
+  "title": "2.1.1 Understanding Rates of Change",
+  "description": "Understand how one quantity changes in relation to another, distinguish positive, negative and zero rates of change, and calculate average rates over an interval.",
+  "learningObjectives": [
+    "Define rate of change and identify its input and output units.",
+    "Distinguish positive, negative, zero and undefined rates of change.",
+    "Calculate average rate of change from ordered pairs, functions, tables and simple contexts.",
+    "Interpret average rate of change in distance, cost and length contexts."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t1-h1",
+        "level": 2,
+        "content": "Rate of change"
+      },
+      {
+        "type": "paragraph",
+        "id": "t1-p1",
+        "content": "Calculus studies quantities that change. A rate of change describes how one quantity changes in relation to another. Examples in the unit include speed, inflation, population density, cost per unit and the changing length of a burning candle."
+      },
+      {
+        "type": "definition",
+        "id": "t1-d1",
+        "title": "Rate of change",
+        "content": "A rate of change is a rate that describes how one quantity changes in relation to another quantity. The units on a rate of change are output units per input units."
+      },
+      {
+        "type": "list",
+        "id": "t1-l1",
+        "ordered": false,
+        "items": [
+          "Positive rate of change: both quantities increase together; the graph slopes upward.",
+          "Negative rate of change: one quantity increases while the other decreases; the graph slopes downward.",
+          "Zero rate of change: the output remains constant as the input increases; the graph is horizontal."
+        ]
+      },
+      {
+        "type": "callout",
+        "id": "t1-c1",
+        "title": "Interpreting the sign",
+        "content": "A function is increasing where its rate of change is positive and decreasing where its rate of change is negative. If a quantity does not change over time, its rate of change is zero.",
+        "variant": "important"
+      },
+      {
+        "type": "callout",
+        "id": "t1-c2",
+        "title": "Visual references",
+        "content": "Figure 2.1 (PDF page 4; printed page 64) shows a positive rate, Figure 2.2 shows a negative rate, and Figure 2.3 shows a zero rate. The complete original pages are included in visual_references/pdf-page-04.png and pdf-page-05.png.",
+        "variant": "important"
+      },
+      {
+        "type": "heading",
+        "id": "t1-h2",
+        "level": 3,
+        "content": "Average rate of change"
+      },
+      {
+        "type": "definition",
+        "id": "t1-d2",
+        "title": "Average rate of change",
+        "content": "For y=f(x), the average rate of change on [a,b] is the change in y divided by the change in x."
+      },
+      {
+        "type": "formula",
+        "id": "t1-f1",
+        "content": "\\text{Average rate of change}=\\frac{\\Delta y}{\\Delta x}=\\frac{f(b)-f(a)}{b-a}"
+      },
+      {
+        "type": "example",
+        "id": "t1-e1",
+        "title": "Average rate for a linear function",
+        "content": "For f(x)=2x-9 on [3,6], f(6)=3 and f(3)=-3. The average rate is [3-(-3)]/(6-3)=6/3=2."
+      },
+      {
+        "type": "example",
+        "id": "t1-e2",
+        "title": "Average velocity from a table",
+        "content": "The textbook gives a car-distance table with S(2)=10 m, S(3)=25 m and S(4)=43 m. Average velocity from t=2 to t=4 is (43-10)/(4-2)=16.5 m/s; from t=2 to t=3 it is (25-10)/(3-2)=15 m/s."
+      },
+      {
+        "type": "callout",
+        "id": "t1-c3",
+        "title": "Units matter",
+        "content": "A rate is measured in output units per input unit, such as metres per second, Birr per year, or centimetres per minute.",
+        "variant": "important"
+      },
+      {
+        "type": "callout",
+        "id": "t1-c4",
+        "title": "Visual references",
+        "content": "Figure 2.4 illustrates a function used to calculate average rate over an interval; Figure 2.5 shows the secant line through two points on a curve. See PDF pages 8-9 (printed pages 68-69).",
+        "variant": "important"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u2-t1-q1",
+      "type": "single_choice",
+      "text": "Exercise 2.1 (parts a-g): Which sequence gives the rates of change for the seven point-pairs in the order listed?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t1-q1-a",
+          "text": "3, -1, -3, -2, 0, undefined, 0"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q1-b",
+          "text": "3, 1, -3, 2, 0, 0, 0"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q1-c",
+          "text": "-3, -1, 3, -2, 1, undefined, 0"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q1-d",
+          "text": "3, -1, -3, -2, 0, undefined, 1"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t1-q1-a",
+      "explanation": "Use (y2-y1)/(x2-x1) for each pair. The first four rates are 3, -1, -3 and -2; the fifth and seventh are zero; the sixth is undefined because the x-coordinates are equal.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t1-q2",
+      "type": "single_choice",
+      "text": "Exercise 2.2, Question 1(a): What is the average rate of change of f(x)=3x-2 on [0,2]?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t1-q2-a",
+          "text": "2"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q2-b",
+          "text": "3"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q2-c",
+          "text": "4"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q2-d",
+          "text": "6"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t1-q2-b",
+      "explanation": "f(2)=4 and f(0)=-2. The average rate is [4-(-2)]/(2-0)=3.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t1-q3",
+      "type": "single_choice",
+      "text": "Exercise 2.2, Question 2: What is the average annual rate of change in gasoline price between 2007 and 2009?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t1-q3-a",
+          "text": "-ETB 0.43 per year"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q3-b",
+          "text": "ETB 0.215 per year"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q3-c",
+          "text": "-ETB 0.215 per year"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q3-d",
+          "text": "ETB 0.43 per year"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t1-q3-c",
+      "explanation": "The table gives 2.84 Birr in 2007 and 2.41 Birr in 2009. The average rate is (2.41-2.84)/(2009-2007)=-0.215 Birr per year.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t1-q4",
+      "type": "single_choice",
+      "text": "Exercise 2.2, Question 3: Assuming the candle burns at a constant rate, which pair gives its rate of change and total time to burn out?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t1-q4-a",
+          "text": "-0.1 cm/min and 100 min"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q4-b",
+          "text": "-0.1 cm/min and 70 min"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q4-c",
+          "text": "0.1 cm/min and 100 min"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q4-d",
+          "text": "-0.3 cm/min and 30 min"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t1-q4-a",
+      "explanation": "The length changes by 7-10=-3 cm in 30 minutes, giving -3/30=-0.1 cm/min. At this constant rate, a 10 cm candle takes 10/0.1=100 minutes to burn out.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t1-q5",
+      "type": "single_choice",
+      "text": "Review Exercise, Question 3: For f(t)=80-4.9t^2, which sequence gives the average velocities from t=1 to 1.1, 1.01 and 1.001 seconds?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t1-q5-a",
+          "text": "-10.29, -9.849, -9.8049 m/s"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q5-b",
+          "text": "-9.8, -9.8, -9.8 m/s"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q5-c",
+          "text": "10.29, 9.849, 9.8049 m/s"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q5-d",
+          "text": "-10.29, -9.8049, -9.849 m/s"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t1-q5-a",
+      "explanation": "For an interval from 1 to 1+h, the average velocity is [f(1+h)-f(1)]/h=-9.8-4.9h. Substituting h=0.1, 0.01 and 0.001 gives the listed values.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t1-q6",
+      "type": "single_choice",
+      "text": "Practice check (based on Exercise 2.2): Which expression gives the average rate of change of f on [a,b]?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t1-q6-a",
+          "text": "(f(b)+f(a))/(b+a)"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q6-b",
+          "text": "(f(b)-f(a))/(b-a)"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q6-c",
+          "text": "f(b)-f(a)"
+        },
+        {
+          "id": "mathematics-g12-u2-t1-q6-d",
+          "text": "(b-a)/(f(b)-f(a))"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t1-q6-b",
+      "explanation": "Average rate of change is change in output divided by change in input: [f(b)-f(a)]/(b-a).",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

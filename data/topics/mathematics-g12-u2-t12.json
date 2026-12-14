@@ -1,0 +1,189 @@
+{
+  "id": "mathematics-g12-u2-t12",
+  "unitId": "mathematics-g12-u2",
+  "title": "2.3.3 Area and Definite Integrals",
+  "description": "Evaluate definite integrals using antiderivatives and the Fundamental Theorem of Calculus, and apply the integral properties given in the unit.",
+  "learningObjectives": [
+    "State the Fundamental Theorem of Calculus as presented in the unit.",
+    "Evaluate definite integrals by finding an antiderivative and substituting the limits.",
+    "Use the properties of definite integrals.",
+    "Connect the value of a definite integral with signed area."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t12-h1",
+        "level": 2,
+        "content": "Fundamental Theorem of Calculus"
+      },
+      {
+        "type": "definition",
+        "id": "t12-d1",
+        "title": "Fundamental Theorem of Calculus",
+        "content": "If f is continuous and F is an antiderivative of f on [a,b], then the definite integral of f from a to b is F(b)-F(a)."
+      },
+      {
+        "type": "formula",
+        "id": "t12-f1",
+        "content": "\\int_a^b f(x)\\,dx=F(b)-F(a),\\qquad F\\'=f"
+      },
+      {
+        "type": "list",
+        "id": "t12-l1",
+        "ordered": true,
+        "items": [
+          "Find an antiderivative F(x) of f(x).",
+          "Evaluate F(b) and F(a).",
+          "Subtract: F(b)-F(a)."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "t12-h2",
+        "level": 3,
+        "content": "Properties of definite integrals"
+      },
+      {
+        "type": "list",
+        "id": "t12-l2",
+        "ordered": false,
+        "items": [
+          "∫ from a to a f(x)dx=0.",
+          "Reversing the limits changes the sign: ∫ from a to b f(x)dx = -∫ from b to a f(x)dx.",
+          "For a≤c≤b, ∫ from a to b f = ∫ from a to c f + ∫ from c to b f.",
+          "The integral is linear with respect to addition, subtraction and constant multiples."
+        ]
+      },
+      {
+        "type": "example",
+        "id": "t12-e1",
+        "title": "Evaluate a definite integral",
+        "content": "For ∫ from -1 to 2 of (x^2+1)dx, take F(x)=x^3/3+x. Then F(2)-F(-1)=(8/3+2)-(-1/3-1)=6."
+      },
+      {
+        "type": "example",
+        "id": "t12-e2",
+        "title": "Area under a curve",
+        "content": "For a nonnegative function, the definite integral gives the area under its graph over the interval. The unit uses this interpretation alongside the calculation by antiderivatives."
+      },
+      {
+        "type": "callout",
+        "id": "t12-c1",
+        "title": "Visual reference",
+        "content": "Figure 2.28 illustrates the region under a curve and the identity A=F(b)-F(a). See PDF page 79 (printed page 139).",
+        "variant": "important"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u2-t12-q1",
+      "type": "single_choice",
+      "text": "Exercise 2.26, Question 1: For f(x)=x²+1, what are the areas over [0,5] and [-2,2], and what shortcut applies to the second interval?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t12-q1-a",
+          "text": "140/3 and 28/3; use symmetry about the y-axis"
+        },
+        {
+          "id": "mathematics-g12-u2-t12-q1-b",
+          "text": "140/3 and 14/3; use symmetry about the x-axis"
+        },
+        {
+          "id": "mathematics-g12-u2-t12-q1-c",
+          "text": "28/3 and 140/3; no symmetry applies"
+        },
+        {
+          "id": "mathematics-g12-u2-t12-q1-d",
+          "text": "25/3 and 8/3; use a triangle area"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t12-q1-a",
+      "explanation": "An antiderivative is F(x)=x³/3+x. The areas are F(5)-F(0)=140/3 and F(2)-F(-2)=28/3. Since x²+1 is even, the second area is twice the area on [0,2].",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t12-q2",
+      "type": "single_choice",
+      "text": "Exercise 2.26, Question 2(a-c): Which sequence gives the values of the three definite integrals in the exercise?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t12-q2-a",
+          "text": "43, 9/4, 783101/2500"
+        },
+        {
+          "id": "mathematics-g12-u2-t12-q2-b",
+          "text": "43, -9/4, 783101/2500"
+        },
+        {
+          "id": "mathematics-g12-u2-t12-q2-c",
+          "text": "42, 9/4, 313.2404"
+        },
+        {
+          "id": "mathematics-g12-u2-t12-q2-d",
+          "text": "43, 5/4, 783101/2500"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t12-q2-a",
+      "explanation": "Using antiderivatives and the Fundamental Theorem of Calculus gives 43, 9/4 and 783101/2500 (which is 313.2404).",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t12-q3",
+      "type": "single_choice",
+      "text": "Exercise 2.27(a-d): Which sequence gives the four definite integrals in the exercise?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t12-q3-a",
+          "text": "26/3, 44/3, -50, 63/4"
+        },
+        {
+          "id": "mathematics-g12-u2-t12-q3-b",
+          "text": "26/3, 44/3, 50, 63/4"
+        },
+        {
+          "id": "mathematics-g12-u2-t12-q3-c",
+          "text": "8, 14, -50, 16"
+        },
+        {
+          "id": "mathematics-g12-u2-t12-q3-d",
+          "text": "26/3, 40/3, -50, 63/4"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t12-q3-a",
+      "explanation": "Evaluating the four antiderivatives at their stated limits gives 26/3, 44/3, -50 and 63/4.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t12-q4",
+      "type": "single_choice",
+      "text": "Practice check: If F'(x)=f(x), how is ∫ from a to b f(x)dx evaluated?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t12-q4-a",
+          "text": "F(a)+F(b)"
+        },
+        {
+          "id": "mathematics-g12-u2-t12-q4-b",
+          "text": "F(b)-F(a)"
+        },
+        {
+          "id": "mathematics-g12-u2-t12-q4-c",
+          "text": "f(b)-f(a)"
+        },
+        {
+          "id": "mathematics-g12-u2-t12-q4-d",
+          "text": "F'(b)-F'(a)"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t12-q4-b",
+      "explanation": "The Fundamental Theorem of Calculus gives the definite integral as F(b)-F(a).",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

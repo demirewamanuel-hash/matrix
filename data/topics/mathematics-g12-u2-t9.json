@@ -1,0 +1,209 @@
+{
+  "id": "mathematics-g12-u2-t9",
+  "unitId": "mathematics-g12-u2",
+  "title": "2.2.3 Application of Derivative in Road Taxation and Optimisation",
+  "description": "Use derivatives to model annual vehicle costs and optimize an average cost, then apply the same critical-point method to practical maximum/minimum design problems.",
+  "learningObjectives": [
+    "Construct a total-cost and average-cost model from fixed and variable costs.",
+    "Differentiate an average-cost function to locate a candidate minimum.",
+    "Use a sign chart or first derivative test to verify a minimum.",
+    "Formulate and solve basic geometric optimisation problems."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t9-h1",
+        "level": 2,
+        "content": "Road taxation: average cost per mile"
+      },
+      {
+        "type": "paragraph",
+        "id": "t9-p1",
+        "content": "The unit models a motorist’s annual vehicle costs from annual road tax, insurance, petrol, servicing and depreciation. If x is the annual mileage, the total cost is divided by x to obtain average total cost per mile."
+      },
+      {
+        "type": "formula",
+        "id": "t9-f1",
+        "content": "C=50+110+\\frac{0.75x}{30}+\\frac{20x}{3000}+0.00001x^2"
+      },
+      {
+        "type": "formula",
+        "id": "t9-f2",
+        "content": "M=\\frac{C}{x}=\\frac{160}{x}+\\frac{0.75}{30}+\\frac{20}{3000}+0.00001x"
+      },
+      {
+        "type": "paragraph",
+        "id": "t9-p2",
+        "content": "Setting dM/dx=0 gives -160/x^2+0.00001=0, so x^2=16,000,000 and the positive mileage candidate is x=4,000. The textbook then uses a sign chart and the first derivative test to verify that the average cost is minimized there."
+      },
+      {
+        "type": "heading",
+        "id": "t9-h2",
+        "level": 3,
+        "content": "Optimisation procedure"
+      },
+      {
+        "type": "list",
+        "id": "t9-l1",
+        "ordered": true,
+        "items": [
+          "Define the variable and write the quantity to be maximized or minimized as a function.",
+          "Use the constraints to express the function in one variable.",
+          "Differentiate and solve f'(x)=0 for critical values.",
+          "Check the relevant domain and endpoints, then use a sign test or compare function values."
+        ]
+      },
+      {
+        "type": "example",
+        "id": "t9-e1",
+        "title": "Road-cost result",
+        "content": "The model gives a candidate annual mileage of 4,000 miles for minimum average cost per mile. The sign chart in the unit confirms the derivative changes from negative to positive at that mileage."
+      },
+      {
+        "type": "callout",
+        "id": "t9-c1",
+        "title": "Visual reference",
+        "content": "The road-cost sign chart follows the worked example on PDF pages 61-62 (printed pages 121-122). Preserve the full page images for the model and sign-chart table.",
+        "variant": "important"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u2-t9-q1",
+      "type": "single_choice",
+      "text": "Exercise 2.20, Question 1: A 3,200 ft² rectangle is fenced at different costs on its two pairs of opposite sides. Which dimensions minimize total fencing cost?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t9-q1-a",
+          "text": "80 ft by 40 ft"
+        },
+        {
+          "id": "mathematics-g12-u2-t9-q1-b",
+          "text": "60 ft by 53⅓ ft"
+        },
+        {
+          "id": "mathematics-g12-u2-t9-q1-c",
+          "text": "100 ft by 32 ft"
+        },
+        {
+          "id": "mathematics-g12-u2-t9-q1-d",
+          "text": "40 ft by 80 ft with the higher-cost sides 80 ft long"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t9-q1-a",
+      "explanation": "Let x be the two sides costing $1/ft and y the two sides costing $2/ft. With xy=3200, C=2x+4y. Minimizing gives x=80 and y=40.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t9-q2",
+      "type": "single_choice",
+      "text": "Exercise 2.20, Question 2: An open box has a square base and surface area 48 square units. Which dimensions give maximum volume?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t9-q2-a",
+          "text": "Base 4 by 4 and height 2"
+        },
+        {
+          "id": "mathematics-g12-u2-t9-q2-b",
+          "text": "Base 2 by 2 and height 8"
+        },
+        {
+          "id": "mathematics-g12-u2-t9-q2-c",
+          "text": "Base 3 by 3 and height 5"
+        },
+        {
+          "id": "mathematics-g12-u2-t9-q2-d",
+          "text": "Base 6 by 6 and height 1"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t9-q2-a",
+      "explanation": "If x is the base side and h the height, x²+4xh=48. Maximizing V=x²h gives x=4 and h=2.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t9-q3",
+      "type": "single_choice",
+      "text": "Exercise 2.20, Question 3: A closed cylinder has volume 128π cm³. Which radius and height minimize its surface area?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t9-q3-a",
+          "text": "r=4 cm and h=8 cm"
+        },
+        {
+          "id": "mathematics-g12-u2-t9-q3-b",
+          "text": "r=2 cm and h=32 cm"
+        },
+        {
+          "id": "mathematics-g12-u2-t9-q3-c",
+          "text": "r=8 cm and h=2 cm"
+        },
+        {
+          "id": "mathematics-g12-u2-t9-q3-d",
+          "text": "r=4 cm and h=4 cm"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t9-q3-a",
+      "explanation": "Using πr²h=128π, write h=128/r². Minimizing S=2πr²+2πrh gives r=4 and h=8.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t9-q4",
+      "type": "single_choice",
+      "text": "Review Exercise, Question 13: A farmer has 240 m of fencing for three sides of a rectangular field beside a river. Which dimensions maximize the area?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t9-q4-a",
+          "text": "120 m along the river and 60 m perpendicular to it"
+        },
+        {
+          "id": "mathematics-g12-u2-t9-q4-b",
+          "text": "80 m along the river and 80 m perpendicular to it"
+        },
+        {
+          "id": "mathematics-g12-u2-t9-q4-c",
+          "text": "100 m along the river and 70 m perpendicular to it"
+        },
+        {
+          "id": "mathematics-g12-u2-t9-q4-d",
+          "text": "60 m along the river and 120 m perpendicular to it"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t9-q4-a",
+      "explanation": "If x is the side parallel to the river and y is each perpendicular side, x+2y=240. Maximizing A=xy gives y=60 and x=120.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t9-q5",
+      "type": "single_choice",
+      "text": "Practice check: In the road-taxation example, what quantity is minimized?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t9-q5-a",
+          "text": "Annual road tax"
+        },
+        {
+          "id": "mathematics-g12-u2-t9-q5-b",
+          "text": "Total annual cost only"
+        },
+        {
+          "id": "mathematics-g12-u2-t9-q5-c",
+          "text": "Average total cost per mile"
+        },
+        {
+          "id": "mathematics-g12-u2-t9-q5-d",
+          "text": "Petrol cost per gallon"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t9-q5-c",
+      "explanation": "The example forms average total cost M=C/x and differentiates M to find the annual mileage that minimizes cost per mile.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

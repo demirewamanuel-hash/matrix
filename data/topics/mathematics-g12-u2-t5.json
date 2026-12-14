@@ -1,0 +1,374 @@
+{
+  "id": "mathematics-g12-u2-t5",
+  "unitId": "mathematics-g12-u2",
+  "title": "2.1.5 Maximum and Minimum Points",
+  "description": "Use critical numbers and derivative sign information to identify increasing and decreasing intervals, relative extrema and absolute extrema on a closed interval.",
+  "learningObjectives": [
+    "Define increasing, decreasing and strictly monotonic functions.",
+    "Identify critical numbers.",
+    "Distinguish relative (local) and absolute maximum and minimum values.",
+    "Apply the first derivative test.",
+    "Find absolute extrema on a closed interval using critical numbers and endpoints."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t5-h1",
+        "level": 2,
+        "content": "Increasing and decreasing functions"
+      },
+      {
+        "type": "definition",
+        "id": "t5-d1",
+        "title": "Increasing and decreasing",
+        "content": "On an interval I, f is increasing if x1<x2 implies f(x1)≤f(x2), and decreasing if x1<x2 implies f(x1)≥f(x2). Strict inequalities define strictly increasing and strictly decreasing functions."
+      },
+      {
+        "type": "paragraph",
+        "id": "t5-p1",
+        "content": "Geometrically, a function is increasing when its graph rises and decreasing when its graph falls as x moves to the right. The unit gives an increasing/decreasing test using the sign of f'(x) in the interior of an interval."
+      },
+      {
+        "type": "list",
+        "id": "t5-l1",
+        "ordered": false,
+        "items": [
+          "If f'(x)≥0 throughout the interior of I, f is increasing on I.",
+          "If f'(x)≤0 throughout the interior of I, f is decreasing on I.",
+          "If f'(x)>0 (with the stated zero condition in the test), f is strictly increasing.",
+          "If f'(x)<0 (with the stated zero condition in the test), f is strictly decreasing."
+        ]
+      },
+      {
+        "type": "definition",
+        "id": "t5-d2",
+        "title": "Critical number",
+        "content": "A number c in the domain of f is a critical number if and only if f'(c)=0 or f has no derivative at c."
+      },
+      {
+        "type": "heading",
+        "id": "t5-h2",
+        "level": 3,
+        "content": "Relative and absolute extrema"
+      },
+      {
+        "type": "definition",
+        "id": "t5-d3",
+        "title": "Relative (local) maximum and minimum",
+        "content": "A value f(c) is a relative maximum if it is greater than nearby function values in an open interval around c; it is a relative minimum if it is less than nearby values. The point (c,f(c)) is the corresponding relative extremum point."
+      },
+      {
+        "type": "definition",
+        "id": "t5-d4",
+        "title": "Absolute extrema",
+        "content": "An absolute maximum or minimum is the greatest or least value of a function on the stated interval. For a closed interval, the unit’s procedure checks critical numbers in the interval and the endpoints."
+      },
+      {
+        "type": "list",
+        "id": "t5-l2",
+        "ordered": true,
+        "items": [
+          "Find all critical numbers in the interval.",
+          "Evaluate f at each critical number and at both endpoints.",
+          "Compare the resulting values to identify the absolute maximum and minimum."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "t5-h3",
+        "level": 3,
+        "content": "The first derivative test"
+      },
+      {
+        "type": "list",
+        "id": "t5-l3",
+        "ordered": false,
+        "items": [
+          "If f' changes from negative to positive at c, f has a relative minimum at c.",
+          "If f' changes from positive to negative at c, f has a relative maximum at c.",
+          "If the sign of f' does not change at c, there is no relative maximum or minimum at c."
+        ]
+      },
+      {
+        "type": "callout",
+        "id": "t5-c1",
+        "title": "Visual references",
+        "content": "Figures 2.10-2.14 illustrate increasing/decreasing intervals, relative extrema and absolute extrema. See PDF pages 38-45 (printed pages 98-105).",
+        "variant": "important"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u2-t5-q1",
+      "type": "single_choice",
+      "text": "Exercise 2.14, Question 1(a): What are the critical numbers of f(x)=x^3+6x^2?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t5-q1-a",
+          "text": "-4 and 0"
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q1-b",
+          "text": "-6 and 0"
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q1-c",
+          "text": "0 and 4"
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q1-d",
+          "text": "-4 and 6"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t5-q1-a",
+      "explanation": "f'(x)=3x^2+12x=3x(x+4). Setting f'(x)=0 gives x=-4 and x=0.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t5-q2",
+      "type": "single_choice",
+      "text": "Exercise 2.14, Question 2(a): On which intervals is f(x)=x^3+6x^2 increasing and decreasing?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t5-q2-a",
+          "text": "Increasing on (-∞,-4) and (0,∞); decreasing on (-4,0)."
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q2-b",
+          "text": "Increasing on (-4,0); decreasing on (-∞,-4) and (0,∞)."
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q2-c",
+          "text": "Increasing on (-∞,0); decreasing on (0,∞)."
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q2-d",
+          "text": "Increasing on (0,∞) only; decreasing elsewhere."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t5-q2-a",
+      "explanation": "f'(x)=3x(x+4). Its sign is positive outside -4 and 0 and negative between them.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t5-q3",
+      "type": "single_choice",
+      "text": "Exercise 2.15(a): For f(x)=x^2+2x+3 on [-2,2], which are the absolute minimum and maximum values?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t5-q3-a",
+          "text": "Minimum 2 at x=-1; maximum 11 at x=2."
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q3-b",
+          "text": "Minimum 3 at x=-2; maximum 11 at x=2."
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q3-c",
+          "text": "Minimum 2 at x=1; maximum 3 at x=-2."
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q3-d",
+          "text": "Minimum 0 at x=-1; maximum 11 at x=2."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t5-q3-a",
+      "explanation": "Writing f(x)=(x+1)^2+2 gives the minimum 2 at x=-1. The endpoint values are f(-2)=3 and f(2)=11, so the maximum is 11.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t5-q4",
+      "type": "single_choice",
+      "text": "Exercise 2.16, Question 1(a): For f(x)=2x^3-9x^2-24, where are its relative maximum and minimum?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t5-q4-a",
+          "text": "Maximum -24 at x=0; minimum -51 at x=3."
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q4-b",
+          "text": "Maximum -51 at x=3; minimum -24 at x=0."
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q4-c",
+          "text": "Maximum 0 at x=0; minimum 3 at x=3."
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q4-d",
+          "text": "Maximum -24 at x=3; minimum -51 at x=0."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t5-q4-a",
+      "explanation": "f'(x)=6x(x-3). The derivative changes from positive to negative at 0 (maximum) and negative to positive at 3 (minimum). f(0)=-24 and f(3)=-51.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t5-q5",
+      "type": "single_choice",
+      "text": "Exercise 2.16, Question 2: If f(x)=x^3+ax+b has a relative minimum of 4 at x=2, what are a and b?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t5-q5-a",
+          "text": "a=-12, b=20"
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q5-b",
+          "text": "a=12, b=-20"
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q5-c",
+          "text": "a=-6, b=8"
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q5-d",
+          "text": "a=0, b=4"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t5-q5-a",
+      "explanation": "A minimum at x=2 requires f'(2)=12+a=0, so a=-12. Also f(2)=8+2a+b=4, giving b=20.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t5-q6",
+      "type": "single_choice",
+      "text": "Review Exercise, Question 7: For f(x)=6x^5-50x^3-120, which description of monotonicity and relative extrema is correct?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t5-q6-a",
+          "text": "Increasing on (-∞,-√5) and (√5,∞), decreasing on (-√5,√5); max at -√5 and min at √5."
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q6-b",
+          "text": "Increasing on (-√5,√5), decreasing outside; min at -√5 and max at √5."
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q6-c",
+          "text": "Increasing everywhere except x=0; no extrema."
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q6-d",
+          "text": "Decreasing on (-∞,-√5) and (√5,∞); increasing between them."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t5-q6-a",
+      "explanation": "f'(x)=30x^2(x^2-5). Its sign is positive outside [-√5,√5] and negative inside, with a stationary point at x=0 but no sign change there.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t5-q7",
+      "type": "single_choice",
+      "text": "Review Exercise, Question 9: If f(x)=x^2+px+q has f(1)=3 as an extreme value on [0,2], what are p and q?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t5-q7-a",
+          "text": "p=-2 and q=4; the extreme is a minimum."
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q7-b",
+          "text": "p=2 and q=4; the extreme is a maximum."
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q7-c",
+          "text": "p=-1 and q=3; the extreme is a minimum."
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q7-d",
+          "text": "p=-2 and q=3; the extreme is a maximum."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t5-q7-a",
+      "explanation": "For the vertex to occur at x=1, f'(1)=2+p=0, so p=-2. Then f(1)=1-2+q=3 gives q=4. The parabola opens upward, so the value is a minimum.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t5-q8",
+      "type": "single_choice",
+      "text": "Review Exercise, Question 10: Which cubic has stationary points at (1,2) and (2,3)?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t5-q8-a",
+          "text": "h(x)=-2x^3+9x^2-12x+7"
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q8-b",
+          "text": "h(x)=2x^3-9x^2+12x-3"
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q8-c",
+          "text": "h(x)=-2x^3+9x^2-12x+5"
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q8-d",
+          "text": "h(x)=x^3-3x^2+3x+1"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t5-q8-a",
+      "explanation": "The conditions h(1)=2, h(2)=3, h'(1)=0 and h'(2)=0 give a=-2, b=9, c=-12 and d=7.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t5-q9",
+      "type": "single_choice",
+      "text": "Review Exercise, Question 11: For the piecewise function in the exercise, what is its absolute maximum on [0,2]?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t5-q9-a",
+          "text": "14/3 at x=2"
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q9-b",
+          "text": "2/3 at x=1"
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q9-c",
+          "text": "0 at x=0"
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q9-d",
+          "text": "4 at x=2"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t5-q9-a",
+      "explanation": "On 1<x≤2, f(x)=x^2+x-4/3 is increasing, and f(2)=4+2-4/3=14/3, which is the largest value on the full interval.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t5-q10",
+      "type": "single_choice",
+      "text": "Practice check: A critical number c occurs when which condition holds?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t5-q10-a",
+          "text": "f(c)=0 only"
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q10-b",
+          "text": "f'(c)=0 or f' is undefined at c"
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q10-c",
+          "text": "f'(c)>0 only"
+        },
+        {
+          "id": "mathematics-g12-u2-t5-q10-d",
+          "text": "f has an absolute maximum at c"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t5-q10-b",
+      "explanation": "The unit defines a critical number as a domain value where the derivative is zero or does not exist.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

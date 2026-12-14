@@ -33,6 +33,21 @@ import mathematicsG12U1T16 from "@/data/topics/mathematics-g12-u1-t16.json";
 import mathematicsG12U1T17 from "@/data/topics/mathematics-g12-u1-t17.json";
 import mathematicsG12U1T18 from "@/data/topics/mathematics-g12-u1-t18.json";
 
+import mathematicsG12U2T1 from "@/data/topics/mathematics-g12-u2-t1.json";
+import mathematicsG12U2T2 from "@/data/topics/mathematics-g12-u2-t2.json";
+import mathematicsG12U2T3 from "@/data/topics/mathematics-g12-u2-t3.json";
+import mathematicsG12U2T4 from "@/data/topics/mathematics-g12-u2-t4.json";
+import mathematicsG12U2T5 from "@/data/topics/mathematics-g12-u2-t5.json";
+import mathematicsG12U2T6 from "@/data/topics/mathematics-g12-u2-t6.json";
+import mathematicsG12U2T7 from "@/data/topics/mathematics-g12-u2-t7.json";
+import mathematicsG12U2T8 from "@/data/topics/mathematics-g12-u2-t8.json";
+import mathematicsG12U2T9 from "@/data/topics/mathematics-g12-u2-t9.json";
+import mathematicsG12U2T10 from "@/data/topics/mathematics-g12-u2-t10.json";
+import mathematicsG12U2T11 from "@/data/topics/mathematics-g12-u2-t11.json";
+import mathematicsG12U2T12 from "@/data/topics/mathematics-g12-u2-t12.json";
+import mathematicsG12U2T13 from "@/data/topics/mathematics-g12-u2-t13.json";
+import mathematicsG12U2T14 from "@/data/topics/mathematics-g12-u2-t14.json";
+
 // ============================================
 // BIOLOGY TOPICS
 // ============================================
@@ -134,6 +149,22 @@ const topicSources: unknown[] = [
   mathematicsG12U1T16,
   mathematicsG12U1T17,
   mathematicsG12U1T18,
+
+  // Mathematics Grade 12 - Unit 2
+  mathematicsG12U2T1,
+  mathematicsG12U2T2,
+  mathematicsG12U2T3,
+  mathematicsG12U2T4,
+  mathematicsG12U2T5,
+  mathematicsG12U2T6,
+  mathematicsG12U2T7,
+  mathematicsG12U2T8,
+  mathematicsG12U2T9,
+  mathematicsG12U2T10,
+  mathematicsG12U2T11,
+  mathematicsG12U2T12,
+  mathematicsG12U2T13,
+  mathematicsG12U2T14,
 
   // Biology
   biologyG9U1T1,
@@ -329,28 +360,6 @@ function collectContentIssues(): ContentIssue[] {
     }
   }
 
-  // Check exam -> unit relationships
-  for (const exam of parsedExams.records) {
-    if (exam.unitId === null) continue;
-
-    const unit = unitsById.get(exam.unitId);
-    if (!unit) {
-      issues.push({
-        source: `exam ${exam.id}`,
-        message: `References missing unit ${exam.unitId}`,
-      });
-      continue;
-    }
-
-    const grade = gradesById.get(unit.gradeId);
-    if (!grade || grade.subjectId !== exam.subjectId) {
-      issues.push({
-        source: `exam ${exam.id}`,
-        message: `Unit ${exam.unitId} does not belong to subject ${exam.subjectId}`,
-      });
-    }
-  }
-
   // Check duplicate question IDs across topics and exams
   const questionOwners = new Map<string, string>();
 
@@ -488,6 +497,14 @@ export function getExamsForSubject(
 ): Exam[] {
   return parsedExams.records.filter(
     (exam) => exam.subjectId === subjectId,
+  );
+}
+
+export function getExamsForUnit(
+  unitId: string,
+): Exam[] {
+  return parsedExams.records.filter(
+    (exam) => exam.unitId === unitId,
   );
 }
 

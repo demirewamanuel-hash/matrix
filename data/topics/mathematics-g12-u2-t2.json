@@ -1,0 +1,180 @@
+{
+  "id": "mathematics-g12-u2-t2",
+  "unitId": "mathematics-g12-u2",
+  "title": "2.1.2 Gradient of Curves and Rates of Change",
+  "description": "Connect the gradient of a line to average rate of change and use secant lines to estimate the gradient of a curve over an interval.",
+  "learningObjectives": [
+    "Define gradient (slope), tangent line and secant line.",
+    "Calculate the slope of a line through two points.",
+    "Find the slope of a secant line to a function over a stated interval.",
+    "Explain why the secant-line slope equals average rate of change."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t2-h1",
+        "level": 2,
+        "content": "Tangent lines, secant lines and gradient"
+      },
+      {
+        "type": "definition",
+        "id": "t2-d1",
+        "title": "Tangent line",
+        "content": "A tangent line to the graph y=f(x) touches the curve at exactly one point and does not cross the curve at that point. The touching point is the point of tangency."
+      },
+      {
+        "type": "definition",
+        "id": "t2-d2",
+        "title": "Gradient (slope)",
+        "content": "Gradient is a number that describes the steepness and direction of a line. A positive slope rises from left to right, a negative slope falls from left to right, and a zero slope is horizontal."
+      },
+      {
+        "type": "formula",
+        "id": "t2-f1",
+        "content": "\\text{Slope}=\\frac{\\text{vertical change}}{\\text{horizontal change}}=\\frac{y_1-y_0}{x_1-x_0}=\\frac{\\Delta y}{\\Delta x}"
+      },
+      {
+        "type": "paragraph",
+        "id": "t2-p1",
+        "content": "For two points on the graph of y=f(x), the line through the points is a secant line. Its slope is the average rate of change of the function over the corresponding interval."
+      },
+      {
+        "type": "callout",
+        "id": "t2-c1",
+        "title": "Key relationship",
+        "content": "The slope of a secant line equals the average rate of change of the function on the interval.",
+        "variant": "important"
+      },
+      {
+        "type": "example",
+        "id": "t2-e1",
+        "title": "Slope through two points",
+        "content": "For (-5,7) and (0,0), the slope is (0-7)/(0-(-5))=-7/5. For (3,-5) and (-2,9), the slope is (9-(-5))/(-2-3)=14/(-5)=-14/5."
+      },
+      {
+        "type": "example",
+        "id": "t2-e2",
+        "title": "Secant slope for a function",
+        "content": "For f(x)=2x^3+3x-5 on [1,3], f(3)=58 and f(1)=0. The secant slope is (58-0)/(3-1)=29."
+      },
+      {
+        "type": "callout",
+        "id": "t2-c2",
+        "title": "Visual references",
+        "content": "Figure 2.6 compares a tangent line and a secant line. Figures 2.7a-2.7b and 2.8a-2.8b show secant points approaching the point of tangency. See PDF pages 13-18 (printed pages 73-78).",
+        "variant": "important"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u2-t2-q1",
+      "type": "single_choice",
+      "text": "Exercise 2.4, Question 1: What are the slopes of the lines through (a) (-3,-5) and (3,11), and (b) (4,-9) and (5,-7)?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t2-q1-a",
+          "text": "8/3 and 2"
+        },
+        {
+          "id": "mathematics-g12-u2-t2-q1-b",
+          "text": "3/8 and 2"
+        },
+        {
+          "id": "mathematics-g12-u2-t2-q1-c",
+          "text": "8/3 and -2"
+        },
+        {
+          "id": "mathematics-g12-u2-t2-q1-d",
+          "text": "-8/3 and 2"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t2-q1-a",
+      "explanation": "The slopes are (11+5)/(3+3)=16/6=8/3 and (-7+9)/(5-4)=2.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t2-q2",
+      "type": "single_choice",
+      "text": "Exercise 2.4, Question 2: What are the secant-line slopes for (a) f(x)=x^2+1 on [-1,3] and (b) g(x)=x^3-4x+6 on [1,2]?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t2-q2-a",
+          "text": "2 and 3"
+        },
+        {
+          "id": "mathematics-g12-u2-t2-q2-b",
+          "text": "4 and 3"
+        },
+        {
+          "id": "mathematics-g12-u2-t2-q2-c",
+          "text": "2 and 6"
+        },
+        {
+          "id": "mathematics-g12-u2-t2-q2-d",
+          "text": "-2 and 3"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t2-q2-a",
+      "explanation": "For (a), [f(3)-f(-1)]/[3-(-1)]=(10-2)/4=2. For (b), [g(2)-g(1)]/(2-1)=(6-3)=3.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t2-q3",
+      "type": "single_choice",
+      "text": "Review Exercise, Question 2(i): For y=1/x, which sequence gives the secant slopes from x=3 to 3.1, 3.01 and 3.001?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t2-q3-a",
+          "text": "-10/93, -100/903, -1000/9003"
+        },
+        {
+          "id": "mathematics-g12-u2-t2-q3-b",
+          "text": "10/93, 100/903, 1000/9003"
+        },
+        {
+          "id": "mathematics-g12-u2-t2-q3-c",
+          "text": "-1/9, -1/9, -1/9"
+        },
+        {
+          "id": "mathematics-g12-u2-t2-q3-d",
+          "text": "-93/10, -903/100, -9003/1000"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t2-q3-a",
+      "explanation": "The secant slope from 3 to 3+h is [(1/(3+h))-(1/3)]/h=-1/[3(3+h)]. Substitution gives the three fractions shown; they approach -1/9.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t2-q4",
+      "type": "single_choice",
+      "text": "Practice check: What does the slope of a secant line to y=f(x) over [a,b] represent?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t2-q4-a",
+          "text": "The maximum value of f"
+        },
+        {
+          "id": "mathematics-g12-u2-t2-q4-b",
+          "text": "The average rate of change of f on [a,b]"
+        },
+        {
+          "id": "mathematics-g12-u2-t2-q4-c",
+          "text": "The y-intercept of f"
+        },
+        {
+          "id": "mathematics-g12-u2-t2-q4-d",
+          "text": "The area under f"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t2-q4-b",
+      "explanation": "The secant slope is [f(b)-f(a)]/(b-a), which is the average rate of change on the interval.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

@@ -1,7 +1,6 @@
 {
   "id": "mathematics-sample-exam",
   "subjectId": "mathematics",
-  "unitId": null,
   "title": "Mathematics Sample Examination",
   "description": "A short demonstration paper for testing the exam interface, timer, and results review.",
   "year": null,

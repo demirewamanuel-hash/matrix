@@ -1,0 +1,212 @@
+{
+  "id": "mathematics-g12-u2-t10",
+  "unitId": "mathematics-g12-u2",
+  "title": "2.3.1 Areas of Regions and Riemann Sums",
+  "description": "Interpret area under a graph geometrically and approximate it with rectangles whose widths become smaller as the partition is refined.",
+  "learningObjectives": [
+    "Interpret area under a nonnegative rate graph.",
+    "Approximate area with rectangles on equal subintervals.",
+    "Write a Riemann sum using function values and subinterval width.",
+    "Explain how increasing the number of subintervals improves the approximation."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t10-h1",
+        "level": 2,
+        "content": "Area under a graph"
+      },
+      {
+        "type": "paragraph",
+        "id": "t10-p1",
+        "content": "The unit begins integral calculus by considering the area under the graph of a function. For a rate function, area can represent an accumulated quantity such as distance or total production."
+      },
+      {
+        "type": "example",
+        "id": "t10-e1",
+        "title": "Distance from a velocity graph",
+        "content": "For a vehicle with constant velocity 50 miles per hour over 2 hours, the graph forms a rectangle of height 50 and width 2. The distance is 50×2=100 miles."
+      },
+      {
+        "type": "example",
+        "id": "t10-e2",
+        "title": "Area from a marginal-cost graph",
+        "content": "The textbook uses a marginal-cost graph for skateboard production and interprets the area as total cost. The total cost for 150 skateboards is obtained by summing rectangular areas associated with the marginal-cost levels."
+      },
+      {
+        "type": "heading",
+        "id": "t10-h2",
+        "level": 3,
+        "content": "Riemann sums"
+      },
+      {
+        "type": "definition",
+        "id": "t10-d1",
+        "title": "Riemann sum",
+        "content": "Partition [a,b] into n equal subintervals. If Δx=(b-a)/n and x_i is the selected endpoint of the ith subinterval, the sum Σ f(x_i)Δx is a Riemann sum used to approximate the area under the curve."
+      },
+      {
+        "type": "formula",
+        "id": "t10-f1",
+        "content": "\\Delta x=\\frac{b-a}{n},\\qquad A\\approx\\sum_{i=1}^{n}f(x_i)\\Delta x"
+      },
+      {
+        "type": "list",
+        "id": "t10-l1",
+        "ordered": true,
+        "items": [
+          "Draw the graph of f(x).",
+          "Divide [a,b] into n equal subintervals and calculate Δx=(b-a)/n.",
+          "Construct rectangles using the selected endpoint on each subinterval.",
+          "Find each rectangle’s area.",
+          "Add the rectangle areas to approximate the total area under the curve."
+        ]
+      },
+      {
+        "type": "callout",
+        "id": "t10-c1",
+        "title": "Visual references",
+        "content": "Figures 2.17-2.25 show rectangles, rate graphs and Riemann-sum approximations. See PDF pages 64-72 (printed pages 124-132). The original graphs and tables are retained in the visual_references page images.",
+        "variant": "important"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u2-t10-q1",
+      "type": "single_choice",
+      "text": "Exercise 2.21, Question 1: An object has velocity v(x)=3x miles/hour. What distance does it travel from hour 3 to hour 5?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t10-q1-a",
+          "text": "24 miles"
+        },
+        {
+          "id": "mathematics-g12-u2-t10-q1-b",
+          "text": "18 miles"
+        },
+        {
+          "id": "mathematics-g12-u2-t10-q1-c",
+          "text": "30 miles"
+        },
+        {
+          "id": "mathematics-g12-u2-t10-q1-d",
+          "text": "12 miles"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t10-q1-a",
+      "explanation": "Distance is the area under v=3x between 3 and 5: ∫₃⁵3x dx=(3/2)(25-9)=24 miles.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t10-q2",
+      "type": "single_choice",
+      "text": "Exercise 2.21, Question 2: If marginal profit is P'(x)=0.15x thousand dollars per month, how much profit accumulates over the first 12 months?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t10-q2-a",
+          "text": "10.8 thousand dollars"
+        },
+        {
+          "id": "mathematics-g12-u2-t10-q2-b",
+          "text": "21.6 thousand dollars"
+        },
+        {
+          "id": "mathematics-g12-u2-t10-q2-c",
+          "text": "1.8 thousand dollars"
+        },
+        {
+          "id": "mathematics-g12-u2-t10-q2-d",
+          "text": "18 thousand dollars"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t10-q2-a",
+      "explanation": "Accumulated profit is ∫₀¹²0.15x dx=0.075(144)=10.8 thousand dollars.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t10-q3",
+      "type": "single_choice",
+      "text": "Exercise 2.22, Question 1: For f(x)=x²+1 on [1,5], the textbook constructs upper rectangles using left endpoints. What are the four-rectangle and eight-rectangle approximations?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t10-q3-a",
+          "text": "34 and 39.5 square units"
+        },
+        {
+          "id": "mathematics-g12-u2-t10-q3-b",
+          "text": "58 and 102 square units"
+        },
+        {
+          "id": "mathematics-g12-u2-t10-q3-c",
+          "text": "34 and 102 square units"
+        },
+        {
+          "id": "mathematics-g12-u2-t10-q3-d",
+          "text": "79 and 34 square units"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t10-q3-a",
+      "explanation": "With four intervals of width 1, the left sum is 2+5+10+17=34. With eight intervals of width 0.5, the left sum is 0.5(2+3.25+5+7.25+10+13.25+17+21.25)=39.5.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t10-q4",
+      "type": "single_choice",
+      "text": "Exercise 2.22, Question 2: What is Σ from i=1 to 6 of (i²+i) when written as an ordinary sum?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t10-q4-a",
+          "text": "2+6+12+20+30+42=112"
+        },
+        {
+          "id": "mathematics-g12-u2-t10-q4-b",
+          "text": "1+4+9+16+25+36=91"
+        },
+        {
+          "id": "mathematics-g12-u2-t10-q4-c",
+          "text": "1+2+3+4+5+6=21"
+        },
+        {
+          "id": "mathematics-g12-u2-t10-q4-d",
+          "text": "2+4+6+8+10+12=42"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t10-q4-a",
+      "explanation": "Substituting i=1,2,3,4,5,6 gives 2,6,12,20,30 and 42. Their sum is 112.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t10-q5",
+      "type": "single_choice",
+      "text": "Practice check: If [a,b] is divided into n equal subintervals, what is the width of each subinterval?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t10-q5-a",
+          "text": "n/(b-a)"
+        },
+        {
+          "id": "mathematics-g12-u2-t10-q5-b",
+          "text": "(b-a)/n"
+        },
+        {
+          "id": "mathematics-g12-u2-t10-q5-c",
+          "text": "a+b/n"
+        },
+        {
+          "id": "mathematics-g12-u2-t10-q5-d",
+          "text": "b-a"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t10-q5-b",
+      "explanation": "The partition width is Δx=(b-a)/n.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "mathematics-g12-u2-t8",
+  "unitId": "mathematics-g12-u2",
+  "title": "2.2.2 Applications of Derivatives in Business and Economics",
+  "description": "Interpret derivatives as marginal quantities and use cost, revenue and profit functions to analyse production and sales decisions.",
+  "learningObjectives": [
+    "Explain the meaning of marginal cost, marginal revenue and marginal profit.",
+    "Differentiate cost, revenue and profit functions.",
+    "Calculate total cost, revenue and profit at a stated output.",
+    "Evaluate marginal quantities at a specified production level."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t8-h1",
+        "level": 2,
+        "content": "Marginal quantities"
+      },
+      {
+        "type": "paragraph",
+        "id": "t8-p1",
+        "content": "In business and economics, derivatives are used to study how costs, revenue and profit change when the quantity produced or sold changes. The unit describes marginal values as derivatives of the corresponding total functions."
+      },
+      {
+        "type": "formula",
+        "id": "t8-f1",
+        "content": "P(x)=R(x)-C(x)"
+      },
+      {
+        "type": "formula",
+        "id": "t8-f2",
+        "content": "\\text{Marginal cost}=C\\'(x),\\quad\\text{marginal revenue}=R\\'(x),\\quad\\text{marginal profit}=P\\'(x)"
+      },
+      {
+        "type": "paragraph",
+        "id": "t8-p2",
+        "content": "Here x represents the number of units produced or sold. The derivative gives the rate of change of the total function with respect to x."
+      },
+      {
+        "type": "example",
+        "id": "t8-e1",
+        "title": "Profit function example",
+        "content": "The textbook introduces a company profit function in terms of units sold and asks for the sales volume that maximizes profit and the profit at that volume. The method is to differentiate the profit function, find critical values and evaluate the profit at the relevant value."
+      },
+      {
+        "type": "example",
+        "id": "t8-e2",
+        "title": "Revenue and cost example",
+        "content": "For the functions C(x)=62x^2+27,500 and R(x)=x^3-12x^2+40x+10, total profit is P(x)=R(x)-C(x). Marginal cost, revenue and profit are obtained by differentiating C, R and P respectively."
+      },
+      {
+        "type": "callout",
+        "id": "t8-c1",
+        "title": "Source reference",
+        "content": "Exercise 2.19 provides a combined cost-and-revenue function problem. The textbook’s worked examples also discuss a profit function and revenue maximization (PDF pages 56-60; printed pages 116-120).",
+        "variant": "important"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u2-t8-q1",
+      "type": "single_choice",
+      "text": "Exercise 2.19(a): If C(x)=62x²+27,500 and R(x)=x³-12x²+40x+10, which expression gives total profit?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t8-q1-a",
+          "text": "P(x)=x³-74x²+40x-27,490"
+        },
+        {
+          "id": "mathematics-g12-u2-t8-q1-b",
+          "text": "P(x)=x³+50x²+40x+27,510"
+        },
+        {
+          "id": "mathematics-g12-u2-t8-q1-c",
+          "text": "P(x)=x³-12x²+40x+10"
+        },
+        {
+          "id": "mathematics-g12-u2-t8-q1-d",
+          "text": "P(x)=62x²+27,500"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t8-q1-a",
+      "explanation": "Profit equals revenue minus cost: P(x)=R(x)-C(x)=x³-74x²+40x-27,490.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u2-t8-q2",
+      "type": "single_choice",
+      "text": "Practice check: If total profit is P(x)=R(x)-C(x), which expression gives marginal profit?",
+      "options": [
+        {
+          "id": "mathematics-g12-u2-t8-q2-a",
+          "text": "R(x)-C(x)"
+        },
+        {
+          "id": "mathematics-g12-u2-t8-q2-b",
+          "text": "R'(x)-C'(x)"
+        },
+        {
+          "id": "mathematics-g12-u2-t8-q2-c",
+          "text": "R'(x)+C'(x)"
+        },
+        {
+          "id": "mathematics-g12-u2-t8-q2-d",
+          "text": "C'(x)-R(x)"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u2-t8-q2-b",
+      "explanation": "Differentiating P(x)=R(x)-C(x) gives P'(x)=R'(x)-C'(x).",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}
