@@ -3,6 +3,7 @@ import { ChevronDown } from "lucide-react";
 import { notFound } from "next/navigation";
 import { TopicStatus } from "@/components/study/topic-status";
 import {
+  getExamsForUnit,
   getGradesForSubject,
   getSubject,
   getSubjects,
@@ -63,6 +64,7 @@ export default async function SubjectStudyPage({ params }: SubjectStudyPageProps
               <div className="space-y-3 border-t border-border p-4 sm:p-5">
                 {units.map((unit) => {
                   const topics = getTopicsForUnit(unit.id);
+                  const exams = getExamsForUnit(unit.id);
 
                   return (
                     <details key={unit.id} className="group/unit rounded-lg border border-border">
@@ -93,6 +95,32 @@ export default async function SubjectStudyPage({ params }: SubjectStudyPageProps
                             </li>
                           ))}
                         </ul>
+                        {exams.length > 0 && (
+                          <section className="mt-4 pt-4 border-t border-border">
+                            <h3 className="text-sm font-semibold text-foreground">
+                              Unit Examination
+                            </h3>
+                            <ul className="divide-y divide-border">
+                              {exams.map((exam) => (
+                                <li
+                                  key={exam.id}
+                                  className="flex flex-wrap items-center justify-between gap-3 py-3"
+                                >
+                                  <Link
+                                    href={`/exam-practice/${subject.id}/${exam.id}`}
+                                    className="font-medium text-primary underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                                  >
+                                    {exam.title}
+                                  </Link>
+                                  <span className="text-sm text-muted">
+                                    {exam.durationMinutes} minutes ·
+                                    {exam.questions.length} questions
+                                  </span>
+                                </li>
+                              ))}
+                            </ul>
+                          </section>
+                        )}
                       </div>
                     </details>
                   );
