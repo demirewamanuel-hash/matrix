@@ -1,0 +1,1089 @@
+{
+  "id": "mathematics-g12-unit2-exam",
+  "subjectId": "mathematics",
+  "unitId": "mathematics-g12-u2",
+  "title": "Grade 12 Mathematics - Unit 2 Examination",
+  "description": "A comprehensive 71-question examination covering Rates of Change, Derivatives, and Integrals from the Grade 12 New Curriculum Mathematics Student Textbook.",
+  "year": null,
+  "sourceType": "textbook",
+  "sourceLabel": "Based on Grade 12 Mathematics New Curriculum Student Textbook, Unit 2: Rates of Change, Derivatives, and Integrals.",
+  "durationMinutes": 90,
+  "instructions": [
+    "Read each question carefully before selecting an answer.",
+    "Select the best answer from the four available options.",
+    "Each question has only one correct answer.",
+    "You may mark questions for review and return to them at any time.",
+    "The examination is submitted automatically when the timer ends."
+  ],
+  "settings": {
+    "shuffleQuestions": true,
+    "shuffleOptions": true
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-unit2-exam-q1",
+      "type": "single_choice",
+      "text": "What does the rate of change of one quantity with respect to another describe?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q1-a", "text": "How the two quantities are related through multiplication only." },
+        { "id": "mathematics-g12-unit2-exam-q1-b", "text": "How one quantity changes in relation to another quantity." },
+        { "id": "mathematics-g12-unit2-exam-q1-c", "text": "The sum of the two quantities." },
+        { "id": "mathematics-g12-unit2-exam-q1-d", "text": "The difference between their initial values." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q1-b",
+      "explanation": "A rate of change describes how an output quantity changes relative to an input quantity.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q2",
+      "type": "single_choice",
+      "text": "A positive rate of change means that, as the input increases, the output generally:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q2-a", "text": "Decreases." },
+        { "id": "mathematics-g12-unit2-exam-q2-b", "text": "Remains constant." },
+        { "id": "mathematics-g12-unit2-exam-q2-c", "text": "Increases." },
+        { "id": "mathematics-g12-unit2-exam-q2-d", "text": "Becomes undefined." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q2-c",
+      "explanation": "A positive rate corresponds to an upward trend: both quantities increase together.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q3",
+      "type": "single_choice",
+      "text": "Which graph represents a zero rate of change?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q3-a", "text": "A horizontal line." },
+        { "id": "mathematics-g12-unit2-exam-q3-b", "text": "A vertical line." },
+        { "id": "mathematics-g12-unit2-exam-q3-c", "text": "A line sloping upward." },
+        { "id": "mathematics-g12-unit2-exam-q3-d", "text": "A line sloping downward." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q3-a",
+      "explanation": "A horizontal graph has constant output as the input changes, so its rate of change is zero.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q4",
+      "type": "single_choice",
+      "text": "Find the rate of change between the points $(2, 3)$ and $(5, 12)$.",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q4-a", "text": "$2$" },
+        { "id": "mathematics-g12-unit2-exam-q4-b", "text": "$3$" },
+        { "id": "mathematics-g12-unit2-exam-q4-c", "text": "$4$" },
+        { "id": "mathematics-g12-unit2-exam-q4-d", "text": "$9$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q4-b",
+      "explanation": "Rate of change $= \\frac{12 - 3}{5 - 2} = \\frac{9}{3} = 3$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q5",
+      "type": "single_choice",
+      "text": "What is the average rate of change of $f(x) = 2x - 9$ on $[3, 6]$?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q5-a", "text": "$-2$" },
+        { "id": "mathematics-g12-unit2-exam-q5-b", "text": "$1$" },
+        { "id": "mathematics-g12-unit2-exam-q5-c", "text": "$2$" },
+        { "id": "mathematics-g12-unit2-exam-q5-d", "text": "$3$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q5-c",
+      "explanation": "$f(6)=3$ and $f(3)=-3$. The average rate is $\\frac{3-(-3)}{6-3}=2$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q6",
+      "type": "single_choice",
+      "text": "A car travels $10\\text{ m}$ at $t=2\\text{ s}$ and $43\\text{ m}$ at $t=4\\text{ s}$. What is its average velocity over this interval?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q6-a", "text": "$15\\text{ m/s}$" },
+        { "id": "mathematics-g12-unit2-exam-q6-b", "text": "$16.5\\text{ m/s}$" },
+        { "id": "mathematics-g12-unit2-exam-q6-c", "text": "$21.5\\text{ m/s}$" },
+        { "id": "mathematics-g12-unit2-exam-q6-d", "text": "$33\\text{ m/s}$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q6-b",
+      "explanation": "Average velocity $= \\frac{\\text{change in distance}}{\\text{change in time}} = \\frac{43-10}{4-2}=16.5\\text{ m/s}$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q7",
+      "type": "single_choice",
+      "text": "A candle decreases in length from $10\\text{ cm}$ to $7\\text{ cm}$ in $30\\text{ minutes}$. What is its average rate of change in length?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q7-a", "text": "$0.1\\text{ cm/min}$" },
+        { "id": "mathematics-g12-unit2-exam-q7-b", "text": "$-0.1\\text{ cm/min}$" },
+        { "id": "mathematics-g12-unit2-exam-q7-c", "text": "$-3\\text{ cm/min}$" },
+        { "id": "mathematics-g12-unit2-exam-q7-d", "text": "$3\\text{ cm/min}$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q7-b",
+      "explanation": "The rate is $\\frac{7-10}{30} = \\frac{-3}{30} = -0.1\\text{ cm/min}$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q8",
+      "type": "single_choice",
+      "text": "The average rate of change of $f$ on $[a,b]$ is:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q8-a", "text": "$\\frac{f(a)+f(b)}{a+b}$" },
+        { "id": "mathematics-g12-unit2-exam-q8-b", "text": "$\\frac{b-a}{f(b)-f(a)}$" },
+        { "id": "mathematics-g12-unit2-exam-q8-c", "text": "$\\frac{f(b)-f(a)}{b-a}$" },
+        { "id": "mathematics-g12-unit2-exam-q8-d", "text": "$f(b)-f(a)$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q8-c",
+      "explanation": "Average rate of change is the change in output divided by the change in input.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q9",
+      "type": "single_choice",
+      "text": "The instantaneous rate of change of a function at a point is the limit of the average rate as:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q9-a", "text": "The interval width approaches zero." },
+        { "id": "mathematics-g12-unit2-exam-q9-b", "text": "The interval width approaches infinity." },
+        { "id": "mathematics-g12-unit2-exam-q9-c", "text": "The function value approaches zero." },
+        { "id": "mathematics-g12-unit2-exam-q9-d", "text": "The input becomes negative." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q9-a",
+      "explanation": "Instantaneous rate is obtained as the second point approaches the point of interest, so the interval width tends to zero.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q10",
+      "type": "single_choice",
+      "text": "For $f(x)=2x^2+9$, what is the instantaneous rate of change at $x=-3$?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q10-a", "text": "$-12$" },
+        { "id": "mathematics-g12-unit2-exam-q10-b", "text": "$-6$" },
+        { "id": "mathematics-g12-unit2-exam-q10-c", "text": "$6$" },
+        { "id": "mathematics-g12-unit2-exam-q10-d", "text": "$12$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q10-a",
+      "explanation": "The derivative is $f'(x)=4x$. Thus $f'(-3)=-12$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q11",
+      "type": "single_choice",
+      "text": "What is the slope of a secant line through two distinct points on a curve?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q11-a", "text": "The instantaneous rate at the first point only." },
+        { "id": "mathematics-g12-unit2-exam-q11-b", "text": "The average rate of change between the two points." },
+        { "id": "mathematics-g12-unit2-exam-q11-c", "text": "Always zero." },
+        { "id": "mathematics-g12-unit2-exam-q11-d", "text": "The y-intercept of the curve." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q11-b",
+      "explanation": "A secant line passes through two points; its slope equals the average rate of change over the interval.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q12",
+      "type": "single_choice",
+      "text": "A tangent line to a curve at a point:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q12-a", "text": "Intersects the curve at every point." },
+        { "id": "mathematics-g12-unit2-exam-q12-b", "text": "Touches the curve at the point and has the curve's instantaneous slope there." },
+        { "id": "mathematics-g12-unit2-exam-q12-c", "text": "Must be horizontal." },
+        { "id": "mathematics-g12-unit2-exam-q12-d", "text": "Must be vertical." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q12-b",
+      "explanation": "The tangent line represents the local direction of the curve and its slope is the derivative at the point.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q13",
+      "type": "single_choice",
+      "text": "Find the slope of the line through $(-5, 7)$ and $(0, 0)$.",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q13-a", "text": "$-\\frac{7}{5}$" },
+        { "id": "mathematics-g12-unit2-exam-q13-b", "text": "$-\\frac{5}{7}$" },
+        { "id": "mathematics-g12-unit2-exam-q13-c", "text": "$\\frac{5}{7}$" },
+        { "id": "mathematics-g12-unit2-exam-q13-d", "text": "$\\frac{7}{5}$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q13-a",
+      "explanation": "Slope $= \\frac{0-7}{0-(-5)} = -\\frac{7}{5}$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q14",
+      "type": "single_choice",
+      "text": "For $f(x)=x^2$, what is the gradient at $x=2$?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q14-a", "text": "$2$" },
+        { "id": "mathematics-g12-unit2-exam-q14-b", "text": "$3$" },
+        { "id": "mathematics-g12-unit2-exam-q14-c", "text": "$4$" },
+        { "id": "mathematics-g12-unit2-exam-q14-d", "text": "$8$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q14-c",
+      "explanation": "For $f(x)=x^2$, $f'(x)=2x$. At $x=2$, the gradient is $4$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q15",
+      "type": "single_choice",
+      "text": "For $f(x)=x^2$, the gradient of the tangent at the point $(a,a^2)$ is:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q15-a", "text": "$a$" },
+        { "id": "mathematics-g12-unit2-exam-q15-b", "text": "$2a$" },
+        { "id": "mathematics-g12-unit2-exam-q15-c", "text": "$a^2$" },
+        { "id": "mathematics-g12-unit2-exam-q15-d", "text": "$2a^2$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q15-b",
+      "explanation": "Differentiating $x^2$ gives $2x$; evaluating at $x=a$ gives $2a$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q16",
+      "type": "single_choice",
+      "text": "Which expression defines the derivative of $f$ at $x=a$ using a difference quotient?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q16-a", "text": "$\\lim_{h\\to 0} \\frac{f(a+h)-f(a)}{h}$" },
+        { "id": "mathematics-g12-unit2-exam-q16-b", "text": "$\\lim_{h\\to 0} \\frac{f(a+h)+f(a)}{h}$" },
+        { "id": "mathematics-g12-unit2-exam-q16-c", "text": "$\\frac{f(a)-f(0)}{a}$" },
+        { "id": "mathematics-g12-unit2-exam-q16-d", "text": "$f(a+h)-f(a)$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q16-a",
+      "explanation": "The derivative at $a$ is the limit of the difference quotient as $h$ approaches zero.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q17",
+      "type": "single_choice",
+      "text": "If $f(x)=k$, where $k$ is a constant, then $f'(x)$ equals:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q17-a", "text": "$k$" },
+        { "id": "mathematics-g12-unit2-exam-q17-b", "text": "$1$" },
+        { "id": "mathematics-g12-unit2-exam-q17-c", "text": "$x$" },
+        { "id": "mathematics-g12-unit2-exam-q17-d", "text": "$0$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q17-d",
+      "explanation": "A constant function does not change as $x$ changes, so its derivative is zero.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q18",
+      "type": "single_choice",
+      "text": "Using the power rule, the derivative of $x^7$ is:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q18-a", "text": "$7x^6$" },
+        { "id": "mathematics-g12-unit2-exam-q18-b", "text": "$6x^7$" },
+        { "id": "mathematics-g12-unit2-exam-q18-c", "text": "$x^6$" },
+        { "id": "mathematics-g12-unit2-exam-q18-d", "text": "$7x^8$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q18-a",
+      "explanation": "The power rule states $\\frac{d}{dx}(x^n) = nx^{n-1}$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q19",
+      "type": "single_choice",
+      "text": "What is the derivative of $x^{-3}$?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q19-a", "text": "$-3x^{-4}$" },
+        { "id": "mathematics-g12-unit2-exam-q19-b", "text": "$3x^{-2}$" },
+        { "id": "mathematics-g12-unit2-exam-q19-c", "text": "$-4x^{-3}$" },
+        { "id": "mathematics-g12-unit2-exam-q19-d", "text": "$-3x^{-2}$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q19-a",
+      "explanation": "By the power rule, $\\frac{d}{dx}(x^{-3}) = -3x^{-4}$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q20",
+      "type": "single_choice",
+      "text": "Find the derivative of $f(x)=5x^4-3x^2+7$.",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q20-a", "text": "$20x^3-6x$" },
+        { "id": "mathematics-g12-unit2-exam-q20-b", "text": "$5x^3-3x$" },
+        { "id": "mathematics-g12-unit2-exam-q20-c", "text": "$20x^4-6x^2$" },
+        { "id": "mathematics-g12-unit2-exam-q20-d", "text": "$20x^3-3x$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q20-a",
+      "explanation": "Differentiate each term: $20x^3-6x+0$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q21",
+      "type": "single_choice",
+      "text": "Which rule is used to differentiate the sum of two differentiable functions?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q21-a", "text": "Product rule." },
+        { "id": "mathematics-g12-unit2-exam-q21-b", "text": "Quotient rule." },
+        { "id": "mathematics-g12-unit2-exam-q21-c", "text": "Sum rule: $(f+g)'=f'+g'$." },
+        { "id": "mathematics-g12-unit2-exam-q21-d", "text": "Chain rule only." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q21-c",
+      "explanation": "The derivative of a sum is the sum of the derivatives.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q22",
+      "type": "single_choice",
+      "text": "If $f(x)=3x^2$ and $g(x)=x^3$, what is $(f+g)'(x)$?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q22-a", "text": "$6x+x^2$" },
+        { "id": "mathematics-g12-unit2-exam-q22-b", "text": "$6x+3x^2$" },
+        { "id": "mathematics-g12-unit2-exam-q22-c", "text": "$3x^2+6x$" },
+        { "id": "mathematics-g12-unit2-exam-q22-d", "text": "$6x+3x^3$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q22-b",
+      "explanation": "$f'(x)=6x$ and $g'(x)=3x^2$, so the derivative of the sum is $6x+3x^2$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q23",
+      "type": "single_choice",
+      "text": "If $y=4f(x)$, then $\\frac{dy}{dx}$ is:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q23-a", "text": "$f'(x)$" },
+        { "id": "mathematics-g12-unit2-exam-q23-b", "text": "$4+f'(x)$" },
+        { "id": "mathematics-g12-unit2-exam-q23-c", "text": "$4f'(x)$" },
+        { "id": "mathematics-g12-unit2-exam-q23-d", "text": "$4xf'(x)$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q23-c",
+      "explanation": "The constant multiple rule gives $(kf)'=kf'$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q24",
+      "type": "single_choice",
+      "text": "Using the product rule, the derivative of $f(x)g(x)$ is:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q24-a", "text": "$f'(x)g'(x)$" },
+        { "id": "mathematics-g12-unit2-exam-q24-b", "text": "$f'(x)g(x)+f(x)g'(x)$" },
+        { "id": "mathematics-g12-unit2-exam-q24-c", "text": "$\\frac{f'(x)}{g'(x)}$" },
+        { "id": "mathematics-g12-unit2-exam-q24-d", "text": "$\\frac{f'(x)g(x)-f(x)g'(x)}{g(x)^2}$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q24-b",
+      "explanation": "The product rule differentiates the first factor times the second, plus the first times the derivative of the second.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q25",
+      "type": "single_choice",
+      "text": "Find the derivative of $y=x^2(x+3)$.",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q25-a", "text": "$2x(x+3)+x^2$" },
+        { "id": "mathematics-g12-unit2-exam-q25-b", "text": "$x^2+3$" },
+        { "id": "mathematics-g12-unit2-exam-q25-c", "text": "$2x+3$" },
+        { "id": "mathematics-g12-unit2-exam-q25-d", "text": "$3x^2+3$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q25-a",
+      "explanation": "Using the product rule gives $2x(x+3)+x^2 = 3x^2+6x$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q26",
+      "type": "single_choice",
+      "text": "The quotient rule for $\\left(\\frac{f}{g}\\right)'$, where $g$ is nonzero, is:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q26-a", "text": "$\\frac{f'g-fg'}{g^2}$" },
+        { "id": "mathematics-g12-unit2-exam-q26-b", "text": "$\\frac{f'g+fg'}{g}$" },
+        { "id": "mathematics-g12-unit2-exam-q26-c", "text": "$\\frac{f'}{g'}$" },
+        { "id": "mathematics-g12-unit2-exam-q26-d", "text": "$\\frac{(fg)'}{g}$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q26-a",
+      "explanation": "The quotient rule is $\\frac{f'g-fg'}{g^2}$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q27",
+      "type": "single_choice",
+      "text": "Find the derivative of $y=\\frac{x^2+1}{x}$.",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q27-a", "text": "$1-\\frac{1}{x^2}$" },
+        { "id": "mathematics-g12-unit2-exam-q27-b", "text": "$1+\\frac{1}{x^2}$" },
+        { "id": "mathematics-g12-unit2-exam-q27-c", "text": "$\\frac{2x}{x}$" },
+        { "id": "mathematics-g12-unit2-exam-q27-d", "text": "$x-1$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q27-a",
+      "explanation": "Rewrite $y=x+x^{-1}$. Differentiating gives $y'=1-x^{-2}$.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q28",
+      "type": "single_choice",
+      "text": "The chain rule is most directly used when a function is:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q28-a", "text": "A constant." },
+        { "id": "mathematics-g12-unit2-exam-q28-b", "text": "A composition of one function inside another." },
+        { "id": "mathematics-g12-unit2-exam-q28-c", "text": "A sum of constants only." },
+        { "id": "mathematics-g12-unit2-exam-q28-d", "text": "A straight line only." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q28-b",
+      "explanation": "The chain rule differentiates composite functions by differentiating the outer function and multiplying by the inner derivative.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q29",
+      "type": "single_choice",
+      "text": "Differentiate $y=(2x+3)^4$.",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q29-a", "text": "$4(2x+3)^3$" },
+        { "id": "mathematics-g12-unit2-exam-q29-b", "text": "$8(2x+3)^3$" },
+        { "id": "mathematics-g12-unit2-exam-q29-c", "text": "$8(2x+3)^4$" },
+        { "id": "mathematics-g12-unit2-exam-q29-d", "text": "$2(2x+3)^3$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q29-b",
+      "explanation": "By the chain rule, $y'=4(2x+3)^3\\cdot 2=8(2x+3)^3$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q30",
+      "type": "single_choice",
+      "text": "Differentiate $y=\\sqrt{x^2+1}$.",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q30-a", "text": "$\\frac{1}{2\\sqrt{x^2+1}}$" },
+        { "id": "mathematics-g12-unit2-exam-q30-b", "text": "$\\frac{x}{\\sqrt{x^2+1}}$" },
+        { "id": "mathematics-g12-unit2-exam-q30-c", "text": "$2x\\sqrt{x^2+1}$" },
+        { "id": "mathematics-g12-unit2-exam-q30-d", "text": "$\\frac{1}{\\sqrt{x^2+1}}$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q30-b",
+      "explanation": "Write $y=(x^2+1)^{1/2}$. The chain rule gives $y'=\\frac{1}{2}(x^2+1)^{-1/2}(2x)=\\frac{x}{\\sqrt{x^2+1}}$.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q31",
+      "type": "single_choice",
+      "text": "A critical number $c$ of $f$ occurs when:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q31-a", "text": "$f(c)=0$ only." },
+        { "id": "mathematics-g12-unit2-exam-q31-b", "text": "$f'(c)=0$ or $f'(c)$ does not exist, provided $f(c)$ is defined." },
+        { "id": "mathematics-g12-unit2-exam-q31-c", "text": "$f(c)$ is a maximum only." },
+        { "id": "mathematics-g12-unit2-exam-q31-d", "text": "The graph crosses the y-axis." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q31-b",
+      "explanation": "A critical number belongs to the domain of $f$ and has derivative zero or an undefined derivative.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q32",
+      "type": "single_choice",
+      "text": "If $f'(x)>0$ throughout an interval, then $f$ is:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q32-a", "text": "Decreasing on the interval." },
+        { "id": "mathematics-g12-unit2-exam-q32-b", "text": "Increasing on the interval." },
+        { "id": "mathematics-g12-unit2-exam-q32-c", "text": "Constant on the interval." },
+        { "id": "mathematics-g12-unit2-exam-q32-d", "text": "Undefined on the interval." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q32-b",
+      "explanation": "A positive derivative indicates that the function is increasing.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q33",
+      "type": "single_choice",
+      "text": "If $f'(x)<0$ throughout an interval, then $f$ is:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q33-a", "text": "Strictly increasing." },
+        { "id": "mathematics-g12-unit2-exam-q33-b", "text": "Constant." },
+        { "id": "mathematics-g12-unit2-exam-q33-c", "text": "Decreasing." },
+        { "id": "mathematics-g12-unit2-exam-q33-d", "text": "Always zero." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q33-c",
+      "explanation": "A negative derivative indicates that the function is decreasing.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q34",
+      "type": "single_choice",
+      "text": "For $f(x)=x^2-4x+1$, at which x-value does the derivative equal zero?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q34-a", "text": "$-2$" },
+        { "id": "mathematics-g12-unit2-exam-q34-b", "text": "$0$" },
+        { "id": "mathematics-g12-unit2-exam-q34-c", "text": "$2$" },
+        { "id": "mathematics-g12-unit2-exam-q34-d", "text": "$4$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q34-c",
+      "explanation": "$f'(x)=2x-4$. Setting it equal to zero gives $x=2$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q35",
+      "type": "single_choice",
+      "text": "If $f'$ changes from positive to negative at a critical number $c$, then $f$ has a:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q35-a", "text": "Relative minimum at $c$." },
+        { "id": "mathematics-g12-unit2-exam-q35-b", "text": "Relative maximum at $c$." },
+        { "id": "mathematics-g12-unit2-exam-q35-c", "text": "Point of inflection necessarily." },
+        { "id": "mathematics-g12-unit2-exam-q35-d", "text": "Vertical asymptote at $c$." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q35-b",
+      "explanation": "The first derivative test identifies a local maximum when the derivative changes from positive to negative.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q36",
+      "type": "single_choice",
+      "text": "If $f'$ changes from negative to positive at $c$, then $f$ has a:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q36-a", "text": "Relative maximum." },
+        { "id": "mathematics-g12-unit2-exam-q36-b", "text": "Relative minimum." },
+        { "id": "mathematics-g12-unit2-exam-q36-c", "text": "Neither a maximum nor a minimum." },
+        { "id": "mathematics-g12-unit2-exam-q36-d", "text": "Vertical tangent necessarily." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q36-b",
+      "explanation": "A negative-to-positive derivative sign change means the function changes from decreasing to increasing, giving a local minimum.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q37",
+      "type": "single_choice",
+      "text": "Which statement about an absolute maximum on a domain is correct?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q37-a", "text": "It is smaller than every function value." },
+        { "id": "mathematics-g12-unit2-exam-q37-b", "text": "It is at least as large as every function value on the domain." },
+        { "id": "mathematics-g12-unit2-exam-q37-c", "text": "It must occur at $x=0$." },
+        { "id": "mathematics-g12-unit2-exam-q37-d", "text": "It is always the only maximum." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q37-b",
+      "explanation": "An absolute maximum is a function value that is greater than or equal to all other values on the specified domain.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q38",
+      "type": "single_choice",
+      "text": "To find absolute extrema on a closed interval $[a,b]$, one should evaluate $f$ at:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q38-a", "text": "Only the endpoints." },
+        { "id": "mathematics-g12-unit2-exam-q38-b", "text": "Only the critical numbers." },
+        { "id": "mathematics-g12-unit2-exam-q38-c", "text": "All critical numbers in the interval and both endpoints." },
+        { "id": "mathematics-g12-unit2-exam-q38-d", "text": "Only points where $f'$ is positive." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q38-c",
+      "explanation": "The closed-interval method compares values at interior critical numbers and at both endpoints.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q39",
+      "type": "single_choice",
+      "text": "Find the tangent line to $y=x^2$ at $x=2$.",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q39-a", "text": "$y=2x+2$" },
+        { "id": "mathematics-g12-unit2-exam-q39-b", "text": "$y=4x-4$" },
+        { "id": "mathematics-g12-unit2-exam-q39-c", "text": "$y=4x+4$" },
+        { "id": "mathematics-g12-unit2-exam-q39-d", "text": "$y=x+2$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q39-b",
+      "explanation": "At $x=2$, the point is $(2,4)$ and slope is $f'(2)=4$. Thus $y-4=4(x-2)$, or $y=4x-4$.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q40",
+      "type": "single_choice",
+      "text": "The slope of a normal line to a curve is:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q40-a", "text": "Equal to the tangent slope." },
+        { "id": "mathematics-g12-unit2-exam-q40-b", "text": "The negative reciprocal of the tangent slope, when the tangent slope is nonzero." },
+        { "id": "mathematics-g12-unit2-exam-q40-c", "text": "Always zero." },
+        { "id": "mathematics-g12-unit2-exam-q40-d", "text": "Always the reciprocal without a negative sign." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q40-b",
+      "explanation": "Normal and tangent lines are perpendicular, so their slopes multiply to $-1$ when both are finite and nonzero.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q41",
+      "type": "single_choice",
+      "text": "If the tangent slope at a point is $3$, what is the slope of the normal line?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q41-a", "text": "$3$" },
+        { "id": "mathematics-g12-unit2-exam-q41-b", "text": "$-3$" },
+        { "id": "mathematics-g12-unit2-exam-q41-c", "text": "$\\frac{1}{3}$" },
+        { "id": "mathematics-g12-unit2-exam-q41-d", "text": "$-\\frac{1}{3}$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q41-d",
+      "explanation": "The normal slope is the negative reciprocal: $-\\frac{1}{3}$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q42",
+      "type": "single_choice",
+      "text": "If $x$ and $y$ satisfy $3y=x^2$ and $\\frac{dx}{dt}=2$, what is $\\frac{dy}{dt}$ when $x=6$?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q42-a", "text": "$4$" },
+        { "id": "mathematics-g12-unit2-exam-q42-b", "text": "$6$" },
+        { "id": "mathematics-g12-unit2-exam-q42-c", "text": "$8$" },
+        { "id": "mathematics-g12-unit2-exam-q42-d", "text": "$12$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q42-c",
+      "explanation": "Differentiate $3y=x^2$ with respect to $t$: $3\\frac{dy}{dt}=2x\\frac{dx}{dt}$. At $x=6$, $\\frac{dy}{dt}=\\frac{2\\cdot 6\\cdot 2}{3}=8$.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q43",
+      "type": "single_choice",
+      "text": "The area of a circle is $A=\\pi r^2$. If $\\frac{dr}{dt}=1.5\\text{ cm/s}$, what is $\\frac{dA}{dt}$ when the diameter is $12\\text{ cm}$?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q43-a", "text": "$9\\pi\\text{ cm}^2/\\text{s}$" },
+        { "id": "mathematics-g12-unit2-exam-q43-b", "text": "$12\\pi\\text{ cm}^2/\\text{s}$" },
+        { "id": "mathematics-g12-unit2-exam-q43-c", "text": "$18\\pi\\text{ cm}^2/\\text{s}$" },
+        { "id": "mathematics-g12-unit2-exam-q43-d", "text": "$36\\pi\\text{ cm}^2/\\text{s}$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q43-c",
+      "explanation": "$\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}$. With $r=6$ and $\\frac{dr}{dt}=1.5$, the rate is $18\\pi\\text{ cm}^2/\\text{s}$.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q44",
+      "type": "single_choice",
+      "text": "A particle has displacement $s(t)=t^3-3t^2+5t+7$. What is its velocity function?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q44-a", "text": "$3t^2-6t+5$" },
+        { "id": "mathematics-g12-unit2-exam-q44-b", "text": "$t^2-6t+5$" },
+        { "id": "mathematics-g12-unit2-exam-q44-c", "text": "$3t^2-3t+7$" },
+        { "id": "mathematics-g12-unit2-exam-q44-d", "text": "$t^3-6t+5$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q44-a",
+      "explanation": "Velocity is the derivative of displacement: $s'(t)=3t^2-6t+5$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q45",
+      "type": "single_choice",
+      "text": "For the same displacement $s(t)=t^3-3t^2+5t+7$, what is acceleration at $t=2$?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q45-a", "text": "$2$" },
+        { "id": "mathematics-g12-unit2-exam-q45-b", "text": "$4$" },
+        { "id": "mathematics-g12-unit2-exam-q45-c", "text": "$6$" },
+        { "id": "mathematics-g12-unit2-exam-q45-d", "text": "$8$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q45-c",
+      "explanation": "Acceleration is the derivative of velocity: $a(t)=6t-6$. At $t=2$, $a=6$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q46",
+      "type": "single_choice",
+      "text": "If $P(x)=x-0.00001x^2$ is a profit function, what output level makes marginal profit zero?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q46-a", "text": "$5,000\\text{ units}$" },
+        { "id": "mathematics-g12-unit2-exam-q46-b", "text": "$25,000\\text{ units}$" },
+        { "id": "mathematics-g12-unit2-exam-q46-c", "text": "$50,000\\text{ units}$" },
+        { "id": "mathematics-g12-unit2-exam-q46-d", "text": "$100,000\\text{ units}$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q46-c",
+      "explanation": "Marginal profit $P'(x)=1-0.00002x$. Setting it to zero gives $x=50,000$.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q47",
+      "type": "single_choice",
+      "text": "If demand is $P=6-\\frac{x}{2}$, which revenue function follows from $R=xP$?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q47-a", "text": "$R(x)=6-\\frac{x}{2}$" },
+        { "id": "mathematics-g12-unit2-exam-q47-b", "text": "$R(x)=6x-\\frac{x^2}{2}$" },
+        { "id": "mathematics-g12-unit2-exam-q47-c", "text": "$R(x)=6x+\\frac{x^2}{2}$" },
+        { "id": "mathematics-g12-unit2-exam-q47-d", "text": "$R(x)=x^2-6x$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q47-b",
+      "explanation": "Revenue equals price times quantity: $R(x)=x\\left(6-\\frac{x}{2}\\right)=6x-\\frac{x^2}{2}$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q48",
+      "type": "single_choice",
+      "text": "A marginal cost function gives:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q48-a", "text": "Total cost at every output directly." },
+        { "id": "mathematics-g12-unit2-exam-q48-b", "text": "The rate of change of total cost with respect to output." },
+        { "id": "mathematics-g12-unit2-exam-q48-c", "text": "The average cost per unit only." },
+        { "id": "mathematics-g12-unit2-exam-q48-d", "text": "The fixed cost only." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q48-b",
+      "explanation": "Marginal cost is the derivative of total cost with respect to the quantity produced.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q49",
+      "type": "single_choice",
+      "text": "In road-cost optimization, minimizing average cost per mile requires differentiating:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q49-a", "text": "Total cost only." },
+        { "id": "mathematics-g12-unit2-exam-q49-b", "text": "Average total cost per mile with respect to annual mileage." },
+        { "id": "mathematics-g12-unit2-exam-q49-c", "text": "Fuel cost only." },
+        { "id": "mathematics-g12-unit2-exam-q49-d", "text": "Annual tax only." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q49-b",
+      "explanation": "The average cost is expressed as a function of mileage, then differentiated and set equal to zero to locate a minimum.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q50",
+      "type": "single_choice",
+      "text": "A Riemann sum approximates the area under a curve by:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q50-a", "text": "Adding areas of rectangles over subintervals." },
+        { "id": "mathematics-g12-unit2-exam-q50-b", "text": "Multiplying the endpoints only." },
+        { "id": "mathematics-g12-unit2-exam-q50-c", "text": "Finding the slope of the tangent." },
+        { "id": "mathematics-g12-unit2-exam-q50-d", "text": "Adding the x-intercepts." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q50-a",
+      "explanation": "A Riemann sum partitions an interval and adds the areas of representative rectangles.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q51",
+      "type": "single_choice",
+      "text": "For an interval $[a,b]$ divided into $n$ equal subintervals, the width of each is:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q51-a", "text": "$\\frac{n}{b-a}$" },
+        { "id": "mathematics-g12-unit2-exam-q51-b", "text": "$\\frac{b-a}{n}$" },
+        { "id": "mathematics-g12-unit2-exam-q51-c", "text": "$a+\\frac{b}{n}$" },
+        { "id": "mathematics-g12-unit2-exam-q51-d", "text": "$n(a+b)$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q51-b",
+      "explanation": "Equal subinterval width is $\\Delta x=\\frac{b-a}{n}$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q52",
+      "type": "single_choice",
+      "text": "Which notation represents a Riemann sum using left endpoints?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q52-a", "text": "$\\sum f(x_i)\\Delta x$" },
+        { "id": "mathematics-g12-unit2-exam-q52-b", "text": "$\\sum f'(x_i)$" },
+        { "id": "mathematics-g12-unit2-exam-q52-c", "text": "$\\int f'(x)\\,dx$" },
+        { "id": "mathematics-g12-unit2-exam-q52-d", "text": "$f(b)-f(a)$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q52-a",
+      "explanation": "The left-endpoint Riemann sum adds $f(x_i)\\Delta x$ across all subintervals.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q53",
+      "type": "single_choice",
+      "text": "As the number of subintervals in a Riemann sum increases without bound, the rectangle width:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q53-a", "text": "Increases without bound." },
+        { "id": "mathematics-g12-unit2-exam-q53-b", "text": "Approaches zero." },
+        { "id": "mathematics-g12-unit2-exam-q53-c", "text": "Remains equal to one." },
+        { "id": "mathematics-g12-unit2-exam-q53-d", "text": "Becomes negative." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q53-b",
+      "explanation": "Since $\\Delta x=\\frac{b-a}{n}$, increasing $n$ makes $\\Delta x$ approach zero.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q54",
+      "type": "single_choice",
+      "text": "A definite integral of a nonnegative continuous function over $[a,b]$ represents:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q54-a", "text": "The slope at $x=a$." },
+        { "id": "mathematics-g12-unit2-exam-q54-b", "text": "The exact area under the graph from $a$ to $b$." },
+        { "id": "mathematics-g12-unit2-exam-q54-c", "text": "The average rate of change only." },
+        { "id": "mathematics-g12-unit2-exam-q54-d", "text": "The y-intercept." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q54-b",
+      "explanation": "For a nonnegative function, the definite integral gives the area between the graph and x-axis over the interval.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q55",
+      "type": "single_choice",
+      "text": "Which expression is the definite integral of $f(x)$ from $a$ to $b$?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q55-a", "text": "$\\int_a^b f(x)\\,dx$" },
+        { "id": "mathematics-g12-unit2-exam-q55-b", "text": "$\\int f'(x)\\,dx$" },
+        { "id": "mathematics-g12-unit2-exam-q55-c", "text": "$f(b)+f(a)$" },
+        { "id": "mathematics-g12-unit2-exam-q55-d", "text": "$f'(b)-f'(a)$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q55-a",
+      "explanation": "The integral sign with lower limit $a$ and upper limit $b$ denotes the definite integral over $[a,b]$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q56",
+      "type": "single_choice",
+      "text": "If $F'(x)=f(x)$, the Fundamental Theorem of Calculus gives:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q56-a", "text": "$\\int_a^b f(x)\\,dx=F(a)+F(b)$" },
+        { "id": "mathematics-g12-unit2-exam-q56-b", "text": "$\\int_a^b f(x)\\,dx=F(b)-F(a)$" },
+        { "id": "mathematics-g12-unit2-exam-q56-c", "text": "$\\int_a^b f(x)\\,dx=f(b)-f(a)$" },
+        { "id": "mathematics-g12-unit2-exam-q56-d", "text": "$\\int_a^b f(x)\\,dx=F'(b)$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q56-b",
+      "explanation": "The definite integral is evaluated by subtracting the antiderivative at the lower limit from its value at the upper limit.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q57",
+      "type": "single_choice",
+      "text": "What is an antiderivative of $3x^2$?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q57-a", "text": "$3x$" },
+        { "id": "mathematics-g12-unit2-exam-q57-b", "text": "$x^3$" },
+        { "id": "mathematics-g12-unit2-exam-q57-c", "text": "$6x$" },
+        { "id": "mathematics-g12-unit2-exam-q57-d", "text": "$x^2$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q57-b",
+      "explanation": "The derivative of $x^3$ is $3x^2$, so $x^3$ is an antiderivative.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q58",
+      "type": "single_choice",
+      "text": "Evaluate $\\int x^4\\,dx$.",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q58-a", "text": "$4x^3+C$" },
+        { "id": "mathematics-g12-unit2-exam-q58-b", "text": "$\\frac{x^5}{5}+C$" },
+        { "id": "mathematics-g12-unit2-exam-q58-c", "text": "$x^5+C$" },
+        { "id": "mathematics-g12-unit2-exam-q58-d", "text": "$\\frac{x^4}{5}+C$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q58-b",
+      "explanation": "Using the power rule for integration, $\\int x^4\\,dx=\\frac{x^5}{5}+C$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q59",
+      "type": "single_choice",
+      "text": "Evaluate $\\int 6\\,dx$.",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q59-a", "text": "$6x+C$" },
+        { "id": "mathematics-g12-unit2-exam-q59-b", "text": "$x^6+C$" },
+        { "id": "mathematics-g12-unit2-exam-q59-c", "text": "$6+C$" },
+        { "id": "mathematics-g12-unit2-exam-q59-d", "text": "$0$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q59-a",
+      "explanation": "The antiderivative of a constant $k$ is $kx+C$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q60",
+      "type": "single_choice",
+      "text": "Why is the constant of integration $C$ included in an indefinite integral?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q60-a", "text": "Because every derivative has infinitely many antiderivatives differing by a constant." },
+        { "id": "mathematics-g12-unit2-exam-q60-b", "text": "Because integration always gives zero." },
+        { "id": "mathematics-g12-unit2-exam-q60-c", "text": "Because $x$ must be positive." },
+        { "id": "mathematics-g12-unit2-exam-q60-d", "text": "Because $C$ is the upper limit." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q60-a",
+      "explanation": "Differentiating any constant gives zero, so all antiderivatives in a family differ by an arbitrary constant.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q61",
+      "type": "single_choice",
+      "text": "Evaluate $\\int_0^2 (3x+2)\\,dx$.",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q61-a", "text": "$8$" },
+        { "id": "mathematics-g12-unit2-exam-q61-b", "text": "$10$" },
+        { "id": "mathematics-g12-unit2-exam-q61-c", "text": "$12$" },
+        { "id": "mathematics-g12-unit2-exam-q61-d", "text": "$14$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q61-b",
+      "explanation": "An antiderivative is $\\frac{3}{2}x^2+2x$. Evaluating from $0$ to $2$ gives $6+4=10$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q62",
+      "type": "single_choice",
+      "text": "What is the value of $\\int_0^2 x^2\\,dx$?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q62-a", "text": "$2$" },
+        { "id": "mathematics-g12-unit2-exam-q62-b", "text": "$\\frac{4}{3}$" },
+        { "id": "mathematics-g12-unit2-exam-q62-c", "text": "$\\frac{8}{3}$" },
+        { "id": "mathematics-g12-unit2-exam-q62-d", "text": "$4$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q62-c",
+      "explanation": "An antiderivative is $\\frac{x^3}{3}$. Thus $\\left[\\frac{x^3}{3}\\right]_0^2=\\frac{8}{3}$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q63",
+      "type": "single_choice",
+      "text": "If a function is below the x-axis throughout $[a,b]$, its definite integral is:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q63-a", "text": "Positive." },
+        { "id": "mathematics-g12-unit2-exam-q63-b", "text": "Negative." },
+        { "id": "mathematics-g12-unit2-exam-q63-c", "text": "Always zero." },
+        { "id": "mathematics-g12-unit2-exam-q63-d", "text": "Undefined." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q63-b",
+      "explanation": "The definite integral records signed area; regions below the x-axis contribute negative values.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q64",
+      "type": "single_choice",
+      "text": "The geometric area between a curve and the x-axis when the function is nonpositive on $[a,b]$ is:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q64-a", "text": "$\\int_a^b f(x)\\,dx$" },
+        { "id": "mathematics-g12-unit2-exam-q64-b", "text": "$-\\int_a^b f(x)\\,dx$" },
+        { "id": "mathematics-g12-unit2-exam-q64-c", "text": "$f(b)-f(a)$" },
+        { "id": "mathematics-g12-unit2-exam-q64-d", "text": "$\\int_a^b f'(x)\\,dx$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q64-b",
+      "explanation": "When $f(x)\\leq 0$, the signed integral is negative, so the positive geometric area is its opposite.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q65",
+      "type": "single_choice",
+      "text": "Which property is true for every integrable function $f$?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q65-a", "text": "$\\int_a^a f(x)\\,dx=1$" },
+        { "id": "mathematics-g12-unit2-exam-q65-b", "text": "$\\int_a^a f(x)\\,dx=0$" },
+        { "id": "mathematics-g12-unit2-exam-q65-c", "text": "$\\int_a^b f(x)\\,dx=\\int_b^a f(x)\\,dx$" },
+        { "id": "mathematics-g12-unit2-exam-q65-d", "text": "$\\int_a^b 0\\,dx=1$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q65-b",
+      "explanation": "An integral over an interval of zero width is zero.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q66",
+      "type": "single_choice",
+      "text": "Which identity expresses additivity of definite integrals for $a\\leq c\\leq b$?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q66-a", "text": "$\\int_a^b f = \\int_a^c f + \\int_c^b f$" },
+        { "id": "mathematics-g12-unit2-exam-q66-b", "text": "$\\int_a^b f = \\int_b^a f$" },
+        { "id": "mathematics-g12-unit2-exam-q66-c", "text": "$\\int_a^b f = 0$" },
+        { "id": "mathematics-g12-unit2-exam-q66-d", "text": "$\\int_a^b f = \\int_a^c f - \\int_c^b f$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q66-a",
+      "explanation": "The integral over $[a,b]$ is the sum of the integrals over $[a,c]$ and $[c,b]$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q67",
+      "type": "single_choice",
+      "text": "A velocity function $v(t)$ is integrated over a time interval to obtain:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q67-a", "text": "Acceleration." },
+        { "id": "mathematics-g12-unit2-exam-q67-b", "text": "Displacement change (and distance when velocity is nonnegative)." },
+        { "id": "mathematics-g12-unit2-exam-q67-c", "text": "Instantaneous velocity." },
+        { "id": "mathematics-g12-unit2-exam-q67-d", "text": "The slope of the velocity graph." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q67-b",
+      "explanation": "The integral of velocity with respect to time gives displacement change; if velocity stays nonnegative, it also gives distance traveled.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q68",
+      "type": "single_choice",
+      "text": "A marginal profit function $P'(x)$ is integrated from $0$ to $60$ to obtain:",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q68-a", "text": "The marginal profit at $x=60$." },
+        { "id": "mathematics-g12-unit2-exam-q68-b", "text": "The accumulated change in profit over production from $0$ to $60$." },
+        { "id": "mathematics-g12-unit2-exam-q68-c", "text": "The derivative of total cost." },
+        { "id": "mathematics-g12-unit2-exam-q68-d", "text": "The average selling price." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q68-b",
+      "explanation": "Integrating marginal profit accumulates the change in profit over the output interval; an initial profit condition may be needed for total profit.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q69",
+      "type": "single_choice",
+      "text": "If the marginal cost is a constant $40\\text{ ETB}$ per skateboard for $50$ skateboards, what is the total variable cost?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q69-a", "text": "$\\text{ETB } 400$" },
+        { "id": "mathematics-g12-unit2-exam-q69-b", "text": "$\\text{ETB } 1,000$" },
+        { "id": "mathematics-g12-unit2-exam-q69-c", "text": "$\\text{ETB } 2,000$" },
+        { "id": "mathematics-g12-unit2-exam-q69-d", "text": "$\\text{ETB } 4,000$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q69-c",
+      "explanation": "The total variable cost is the area of a rectangle: $40\\times 50=2,000\\text{ ETB}$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q70",
+      "type": "single_choice",
+      "text": "For $f(x)=x^2+1$ on $[1,5]$, what is the width of each of four equal subintervals?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q70-a", "text": "$0.5$" },
+        { "id": "mathematics-g12-unit2-exam-q70-b", "text": "$1$" },
+        { "id": "mathematics-g12-unit2-exam-q70-c", "text": "$2$" },
+        { "id": "mathematics-g12-unit2-exam-q70-d", "text": "$4$" }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q70-b",
+      "explanation": "$\\Delta x=\\frac{5-1}{4}=1$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit2-exam-q71",
+      "type": "single_choice",
+      "text": "Which statement best describes the relationship between differentiation and integration in this unit?",
+      "options": [
+        { "id": "mathematics-g12-unit2-exam-q71-a", "text": "They are unrelated processes." },
+        { "id": "mathematics-g12-unit2-exam-q71-b", "text": "Integration reverses differentiation through antiderivatives." },
+        { "id": "mathematics-g12-unit2-exam-q71-c", "text": "Differentiation always gives area." },
+        { "id": "mathematics-g12-unit2-exam-q71-d", "text": "Integration always gives slope." }
+      ],
+      "correctOptionId": "mathematics-g12-unit2-exam-q71-b",
+      "explanation": "Integration is the reverse operation of differentiation: it finds antiderivatives, while differentiation recovers the original integrand.",
+      "difficulty": "easy",
+      "marks": 2
+    }
+  ]
+}

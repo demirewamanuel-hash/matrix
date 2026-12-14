@@ -92,6 +92,7 @@ import biologyExam from "@/data/exams/biology-sample-exam.json";
 import chemistryExam from "@/data/exams/chemistry-sample-exam.json";
 import englishExam from "@/data/exams/english-sample-exam.json";
 import mathematicsExam from "@/data/exams/mathematics-sample-exam.json";
+import mathematicsG12Unit2Exam from "@/data/exams/mathematics-g12-unit2-exam.json";
 import physicsExam from "@/data/exams/physics-sample-exam.json";
 
 // ============================================
@@ -197,6 +198,7 @@ const topicSources: unknown[] = [
 
 const examSources: unknown[] = [
   mathematicsExam,
+  mathematicsG12Unit2Exam,
   biologyExam,
   chemistryExam,
   physicsExam,
