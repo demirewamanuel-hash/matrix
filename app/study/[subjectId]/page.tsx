@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ChevronDown } from "lucide-react";
 import { notFound } from "next/navigation";
 import { TopicStatus } from "@/components/study/topic-status";
 import {
@@ -42,34 +43,65 @@ export default async function SubjectStudyPage({ params }: SubjectStudyPageProps
         <p className="text-pretty text-muted">{subject.description}</p>
       </header>
 
-      {grades.map((grade) => (
-        <section key={grade.id} aria-labelledby={`grade-${grade.id}`} className="space-y-6">
-          <h2 id={`grade-${grade.id}`} className="text-xl font-semibold text-foreground">
-            {grade.title}
-          </h2>
-          {getUnitsForGrade(grade.id).map((unit) => (
-            <div key={unit.id} className="space-y-3 rounded-xl border border-border bg-surface p-5">
-              <div className="space-y-1">
-                <h3 className="text-lg font-semibold text-foreground">{unit.title}</h3>
-                <p className="text-pretty text-sm leading-6 text-muted">{unit.description}</p>
+      <div className="space-y-3">
+        {grades.map((grade) => {
+          const units = getUnitsForGrade(grade.id);
+          const topicCount = units.reduce((total, unit) => total + getTopicsForUnit(unit.id).length, 0);
+
+          return (
+            <details key={grade.id} className="group rounded-xl border border-border bg-surface">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-xl p-5 hover:bg-background focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent [&::-webkit-details-marker]:hidden">
+                <span className="min-w-0">
+                  <span className="block text-lg font-semibold text-foreground">{grade.title}</span>
+                  <span className="mt-1 block text-sm text-muted">
+                    {units.length} {units.length === 1 ? "unit" : "units"} · {topicCount} {topicCount === 1 ? "topic" : "topics"}
+                  </span>
+                </span>
+                <ChevronDown aria-hidden className="size-5 shrink-0 text-muted transition-transform group-open:rotate-180" />
+              </summary>
+
+              <div className="space-y-3 border-t border-border p-4 sm:p-5">
+                {units.map((unit) => {
+                  const topics = getTopicsForUnit(unit.id);
+
+                  return (
+                    <details key={unit.id} className="group/unit rounded-lg border border-border">
+                      <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-lg px-4 py-3 hover:bg-background focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent [&::-webkit-details-marker]:hidden">
+                        <span className="min-w-0">
+                          <span className="block font-semibold text-foreground">
+                            Unit {unit.order}: {unit.title}
+                          </span>
+                          <span className="mt-1 block text-sm text-muted">
+                            {topics.length} {topics.length === 1 ? "topic" : "topics"}
+                          </span>
+                        </span>
+                        <ChevronDown aria-hidden className="size-4 shrink-0 text-muted transition-transform group-open/unit:rotate-180" />
+                      </summary>
+
+                      <div className="border-t border-border px-4 py-2">
+                        <p className="pb-2 pt-2 text-sm leading-6 text-muted">{unit.description}</p>
+                        <ul className="divide-y divide-border">
+                          {topics.map((topic) => (
+                            <li key={topic.id} className="flex flex-wrap items-center justify-between gap-3 py-3">
+                              <Link
+                                href={`/study/${subject.id}/topic/${topic.id}`}
+                                className="font-medium text-primary underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                              >
+                                {topic.title}
+                              </Link>
+                              <TopicStatus topicId={topic.id} />
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    </details>
+                  );
+                })}
               </div>
-              <ul className="divide-y divide-border">
-                {getTopicsForUnit(unit.id).map((topic) => (
-                  <li key={topic.id} className="flex flex-wrap items-center justify-between gap-3 py-3">
-                    <Link
-                      href={`/study/${subject.id}/topic/${topic.id}`}
-                      className="font-medium text-primary underline-offset-4 hover:underline"
-                    >
-                      {topic.title}
-                    </Link>
-                    <TopicStatus topicId={topic.id} />
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </section>
-      ))}
+            </details>
+          );
+        })}
+      </div>
     </div>
   );
 }
