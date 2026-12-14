@@ -16,6 +16,25 @@
   --danger: #b42318;
   --danger-soft: #fdebe9;
   --radius: 0.75rem;
+  color-scheme: light;
+}
+
+.dark {
+  --background: #0b1113;
+  --foreground: #e5eeec;
+  --surface: #141d20;
+  --muted: #a7b5b2;
+  --border: #2c3a3d;
+  --primary: #67c1c2;
+  --primary-foreground: #092426;
+  --accent: #f0b84e;
+  --success: #6fce91;
+  --success-soft: #173525;
+  --warning: #f3bd62;
+  --warning-soft: #392d18;
+  --danger: #ff8b80;
+  --danger-soft: #3c211f;
+  color-scheme: dark;
 }
 
 @theme inline {
