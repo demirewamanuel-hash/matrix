@@ -49,10 +49,16 @@
         "content": "In simple random sampling, every individual has an equal chance of being selected. The textbook describes a lottery method and use of a table of random numbers."
       },
       {
+        "type": "formula",
+        "id": "sam-f1",
+        "title": "Systematic sampling interval",
+        "content": "k=N/n"
+      },
+      {
         "type": "definition",
         "id": "sam-d4",
         "title": "Systematic sampling",
-        "content": "In systematic sampling, the sampling interval is $k=N/n$, where $N$ is population size and $n$ is sample size. After a random start, every $k$th unit is selected."
+        "content": "In systematic sampling, the sampling interval is defined by the formula above, where $N$ is population size and $n$ is sample size. After a random start, every $k$th unit is selected."
       },
       {
         "type": "definition",

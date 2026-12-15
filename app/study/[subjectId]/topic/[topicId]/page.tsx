@@ -6,6 +6,7 @@ import { TopicLearningActions } from "@/components/study/topic-learning-actions"
 import { TopicPractice } from "@/components/study/topic-practice";
 import { TopicTabs } from "@/components/study/topic-tabs";
 import {
+  getExamsForUnit,
   getGradeById,
   getGradesForSubject,
   getSubject,
@@ -16,6 +17,7 @@ import {
   getUnitsForGrade,
 } from "@/lib/content/registry";
 import { toPublicTopic } from "@/lib/content/public";
+import { TopicExam } from "@/components/study/topic-exam";
 
 type TopicPageProps = {
   params: Promise<{ subjectId: string; topicId: string }>;
@@ -110,6 +112,11 @@ export default async function TopicPage({ params }: TopicPageProps) {
               id: "practice",
               label: "Practice",
               content: <TopicPractice topic={toPublicTopic(topic)} subjectId={subject.id} />,
+            },
+            {
+              id: "exam",
+              label: "Exam",
+              content: <TopicExam unitId={topic.unitId} subjectId={subject.id} />,
             },
           ]}
         />

@@ -1,0 +1,1644 @@
+{
+  "id": "mathematics-g12-unit3-exam",
+  "subjectId": "mathematics",
+  "unitId": "mathematics-g12-u3",
+  "title": "Grade 12 Mathematics - Unit 3 Examination",
+  "description": "A comprehensive 60-question examination covering Measures of Absolute Dispersions, Relative Dispersions, Use of Frequency Curves, and Sampling Techniques from the Grade 12 New Curriculum Mathematics Student Textbook, Unit 3: Statistics.",
+  "year": null,
+  "sourceType": "textbook",
+  "sourceLabel": "Based on Grade 12 Mathematics New Curriculum Student Textbook, Unit 3: Statistics.",
+  "durationMinutes": 90,
+  "instructions": [
+    "Read each question carefully before selecting an answer.",
+    "Select the best answer from the four available options.",
+    "Each question has only one correct answer.",
+    "You may mark questions for review and return to them at any time.",
+    "The examination is submitted automatically when the timer ends."
+  ],
+  "settings": {
+    "shuffleQuestions": true,
+    "shuffleOptions": true
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-unit3-exam-q1",
+      "type": "single_choice",
+      "text": "What does a measure of dispersion describe?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q1-a",
+          "text": "The most frequently occurring value in a data set."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q1-b",
+          "text": "The degree to which numerical data values spread about an average."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q1-c",
+          "text": "The total number of observations in a data set."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q1-d",
+          "text": "The central position of the observations only."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q1-b",
+      "explanation": "A measure of dispersion describes the spread or variation of data values around a central value or average.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q2",
+      "type": "single_choice",
+      "text": "Which pair gives the two broad types of measures of dispersion discussed in the unit?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q2-a",
+          "text": "Qualitative and quantitative measures."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q2-b",
+          "text": "Mean and median measures."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q2-c",
+          "text": "Absolute and relative measures."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q2-d",
+          "text": "Grouped and ungrouped measures."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q2-c",
+      "explanation": "The textbook classifies measures of dispersion as absolute measures and relative measures.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q3",
+      "type": "single_choice",
+      "text": "Range, inter-quartile range, mean deviation and standard deviation are expressed in:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q3-a",
+          "text": "The same units as the original data."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q3-b",
+          "text": "Percentages only."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q3-c",
+          "text": "No units under any circumstances."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q3-d",
+          "text": "Units squared in every case."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q3-a",
+      "explanation": "Absolute measures such as range and standard deviation use the same measurement units as the data (variance is in squared units).",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q4",
+      "type": "single_choice",
+      "text": "Find the range of the data set 12, 7, 15, 9, 11.",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q4-a",
+          "text": "6"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q4-b",
+          "text": "7"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q4-c",
+          "text": "8"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q4-d",
+          "text": "9"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q4-c",
+      "explanation": "The largest value is 15 and the smallest is 7. Thus, R = 15 - 7 = 8.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q5",
+      "type": "single_choice",
+      "text": "A grouped distribution has classes 5-9, 10-14, 15-19 and 20-24. Using class boundaries, what is its range?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q5-a",
+          "text": "19"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q5-b",
+          "text": "20"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q5-c",
+          "text": "21"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q5-d",
+          "text": "24"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q5-b",
+      "explanation": "The lowest class boundary is 4.5 and the highest class boundary is 24.5. The range is 24.5 - 4.5 = 20.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q6",
+      "type": "single_choice",
+      "text": "Which is an advantage of the range?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q6-a",
+          "text": "It uses every observation in the data set."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q6-b",
+          "text": "It is unaffected by extreme values."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q6-c",
+          "text": "It is simple to compute."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q6-d",
+          "text": "It describes the variation of all values between the extremes."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q6-c",
+      "explanation": "The range is easy and simple to calculate, although it uses only the extreme values.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q7",
+      "type": "single_choice",
+      "text": "Which statement describes a limitation of the range?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q7-a",
+          "text": "It cannot be calculated for ungrouped data."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q7-b",
+          "text": "It depends only on the extreme values and ignores variation between them."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q7-c",
+          "text": "It is expressed in squared units."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q7-d",
+          "text": "It always underestimates the spread."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q7-b",
+      "explanation": "The range uses only the largest and smallest values and does not consider how the remaining observations vary.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q8",
+      "type": "single_choice",
+      "text": "The inter-quartile range (IQR) is defined as:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q8-a",
+          "text": "Q1 + Q3."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q8-b",
+          "text": "(Q1 + Q3)/2."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q8-c",
+          "text": "Q3 - Q1."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q8-d",
+          "text": "(Q3 - Q1)/2."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q8-c",
+      "explanation": "The inter-quartile range is the difference between the third quartile and the first quartile: IQR = Q3 - Q1.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q9",
+      "type": "single_choice",
+      "text": "For the ordered data 2, 4, 6, 8, 10, 12, 14, using the textbook's ungrouped-data quartile rule, what is the inter-quartile range?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q9-a",
+          "text": "6"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q9-b",
+          "text": "8"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q9-c",
+          "text": "10"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q9-d",
+          "text": "12"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q9-b",
+      "explanation": "There are 7 observations. Q1 is the 2nd item (4) and Q3 is the 6th item (12). Therefore, IQR = 12 - 4 = 8.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q10",
+      "type": "single_choice",
+      "text": "If Q1 = 14 and Q3 = 30, what is the quartile deviation?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q10-a",
+          "text": "6"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q10-b",
+          "text": "8"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q10-c",
+          "text": "16"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q10-d",
+          "text": "22"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q10-b",
+      "explanation": "Quartile deviation is half the inter-quartile range: QD = (Q3 - Q1)/2 = (30 - 14)/2 = 8.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q11",
+      "type": "single_choice",
+      "text": "Mean deviation about the mean is calculated by:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q11-a",
+          "text": "Dividing the sum of signed deviations by the number of observations."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q11-b",
+          "text": "Dividing the sum of absolute deviations from the mean by the number of observations."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q11-c",
+          "text": "Dividing the range by the mean."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q11-d",
+          "text": "Taking the square root of the sum of squared deviations."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q11-b",
+      "explanation": "Mean deviation about the mean is the average of the absolute differences between each observation and the arithmetic mean.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q12",
+      "type": "single_choice",
+      "text": "Find the mean deviation about the mean for the data 2, 4, 6, 8.",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q12-a",
+          "text": "1"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q12-b",
+          "text": "1.5"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q12-c",
+          "text": "2"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q12-d",
+          "text": "2.5"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q12-c",
+      "explanation": "The mean is 5. The absolute deviations are 3, 1, 1 and 3; their sum is 8. Mean deviation = 8/4 = 2.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q13",
+      "type": "single_choice",
+      "text": "To calculate mean deviation about the median, which value is used as the reference centre?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q13-a",
+          "text": "The largest observation."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q13-b",
+          "text": "The arithmetic mean."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q13-c",
+          "text": "The median."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q13-d",
+          "text": "The range."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q13-c",
+      "explanation": "The formula for mean deviation about the median replaces the mean with the median and averages the absolute deviations from it.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q14",
+      "type": "single_choice",
+      "text": "For the data 1, 2, 2, 3, what is the mean deviation about the mode?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q14-a",
+          "text": "0"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q14-b",
+          "text": "0.5"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q14-c",
+          "text": "1"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q14-d",
+          "text": "1.5"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q14-b",
+      "explanation": "The mode is 2. The absolute deviations from 2 are 1, 0, 0 and 1. Their sum divided by 4 is 2/4 = 0.5.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q15",
+      "type": "single_choice",
+      "text": "When calculating mean deviation for a continuous grouped frequency distribution, each class is represented by its:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q15-a",
+          "text": "Lower class boundary."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q15-b",
+          "text": "Upper class boundary."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q15-c",
+          "text": "Class midpoint (class mark)."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q15-d",
+          "text": "Class frequency only."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q15-c",
+      "explanation": "For grouped data, the class midpoint is used in place of each individual observation when calculating mean deviation.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q16",
+      "type": "single_choice",
+      "text": "The variance of a data set is:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q16-a",
+          "text": "The average of the absolute deviations from the median."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q16-b",
+          "text": "The average of the squared differences of values from the mean."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q16-c",
+          "text": "The difference between the highest and lowest values."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q16-d",
+          "text": "Half the difference between Q3 and Q1."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q16-b",
+      "explanation": "The textbook defines variance as the average of the squared deviations of the observations from their mean.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q17",
+      "type": "single_choice",
+      "text": "Find the variance of the data 2, 4, 6, 8 using the textbook's population-style formula (divide by n).",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q17-a",
+          "text": "2.5"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q17-b",
+          "text": "4"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q17-c",
+          "text": "5"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q17-d",
+          "text": "6.25"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q17-c",
+      "explanation": "The mean is 5. The squared deviations are 9, 1, 1 and 9, with sum 20. Variance = 20/4 = 5.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q18",
+      "type": "single_choice",
+      "text": "The standard deviation of a data set is:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q18-a",
+          "text": "The square of the variance."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q18-b",
+          "text": "The positive square root of the variance."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q18-c",
+          "text": "The reciprocal of the variance."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q18-d",
+          "text": "The range divided by the number of observations."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q18-b",
+      "explanation": "Standard deviation is defined as the positive square root of variance and is represented by sigma (σ).",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q19",
+      "type": "single_choice",
+      "text": "What is the standard deviation of the data 2, 4, 6, 8, using division by n for the variance?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q19-a",
+          "text": "√2"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q19-b",
+          "text": "2"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q19-c",
+          "text": "√5"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q19-d",
+          "text": "5"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q19-c",
+      "explanation": "The variance is 5, so the standard deviation is √5 (approximately 2.236).",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q20",
+      "type": "single_choice",
+      "text": "Why can standard deviation be strongly affected by extreme values?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q20-a",
+          "text": "It considers only the first and last observations."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q20-b",
+          "text": "It squares deviations from the mean before averaging them."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q20-c",
+          "text": "It ignores values near the mean."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q20-d",
+          "text": "It is calculated using quartiles only."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q20-b",
+      "explanation": "Squaring deviations gives relatively large influence to observations far from the mean, so extreme values can affect standard deviation strongly.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q21",
+      "type": "single_choice",
+      "text": "Why are relative measures of dispersion useful when comparing two data sets?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q21-a",
+          "text": "They always give the same value for both data sets."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q21-b",
+          "text": "They compare variability independently of the units of measurement."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q21-c",
+          "text": "They use only the smallest observation."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q21-d",
+          "text": "They remove the need to calculate a central value."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q21-b",
+      "explanation": "Relative measures are unit-free and allow comparison of the dispersion of data sets measured on different scales or in different units.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q22",
+      "type": "single_choice",
+      "text": "Which statement about a relative measure of dispersion is correct?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q22-a",
+          "text": "It is always expressed in the original data units."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q22-b",
+          "text": "It is expressed in squared units."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q22-c",
+          "text": "It has no units of measurement."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q22-d",
+          "text": "It must be a whole number."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q22-c",
+      "explanation": "A relative measure is a ratio or coefficient, so it has no measurement units.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q23",
+      "type": "single_choice",
+      "text": "The coefficient of range (CR) is given by:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q23-a",
+          "text": "(L - S)/(L + S)."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q23-b",
+          "text": "(L + S)/(L - S)."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q23-c",
+          "text": "(Q3 - Q1)/(Q3 + Q1)."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q23-d",
+          "text": "σ/x̄ × 100."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q23-a",
+      "explanation": "The coefficient of range is CR = (L - S)/(L + S), where L is the largest value and S is the smallest value.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q24",
+      "type": "single_choice",
+      "text": "A data set has largest value L = 31 and smallest value S = 22. What is its coefficient of range, to two decimal places?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q24-a",
+          "text": "0.12"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q24-b",
+          "text": "0.17"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q24-c",
+          "text": "0.29"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q24-d",
+          "text": "0.53"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q24-b",
+      "explanation": "CR = (31 - 22)/(31 + 22) = 9/53 ≈ 0.17.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q25",
+      "type": "single_choice",
+      "text": "If L = 55 and S = 5, what is the coefficient of range?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q25-a",
+          "text": "0.50"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q25-b",
+          "text": "0.75"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q25-c",
+          "text": "0.83"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q25-d",
+          "text": "1.00"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q25-c",
+      "explanation": "CR = (55 - 5)/(55 + 5) = 50/60 = 0.8333, approximately 0.83.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q26",
+      "type": "single_choice",
+      "text": "The coefficient of quartile deviation (CQD) is:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q26-a",
+          "text": "(Q3 - Q1)/2."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q26-b",
+          "text": "(Q3 + Q1)/(Q3 - Q1)."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q26-c",
+          "text": "(Q3 - Q1)/(Q3 + Q1)."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q26-d",
+          "text": "(Q3 + Q1)/2."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q26-c",
+      "explanation": "The coefficient of quartile deviation is CQD = (Q3 - Q1)/(Q3 + Q1).",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q27",
+      "type": "single_choice",
+      "text": "If Q1 = 10 and Q3 = 30, what is the coefficient of quartile deviation?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q27-a",
+          "text": "0.25"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q27-b",
+          "text": "0.40"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q27-c",
+          "text": "0.50"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q27-d",
+          "text": "0.75"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q27-c",
+      "explanation": "CQD = (30 - 10)/(30 + 10) = 20/40 = 0.50.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q28",
+      "type": "single_choice",
+      "text": "The coefficient of mean deviation about the mean is calculated as:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q28-a",
+          "text": "Mean deviation about the mean divided by the arithmetic mean."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q28-b",
+          "text": "Arithmetic mean divided by mean deviation about the mean."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q28-c",
+          "text": "Mean deviation about the mean multiplied by the range."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q28-d",
+          "text": "Standard deviation divided by the median."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q28-a",
+      "explanation": "The coefficient of mean deviation about the mean is CMD = MD(x̄)/x̄.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q29",
+      "type": "single_choice",
+      "text": "If the mean of a distribution is 20 and its mean deviation about the mean is 4, find the coefficient of mean deviation about the mean.",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q29-a",
+          "text": "0.10"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q29-b",
+          "text": "0.20"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q29-c",
+          "text": "0.25"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q29-d",
+          "text": "0.80"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q29-b",
+      "explanation": "CMD = MD(x̄)/x̄ = 4/20 = 0.20.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q30",
+      "type": "single_choice",
+      "text": "The coefficient of mean deviation about the median is obtained by dividing mean deviation about the median by the:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q30-a",
+          "text": "Mean."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q30-b",
+          "text": "Mode."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q30-c",
+          "text": "Median."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q30-d",
+          "text": "Range."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q30-c",
+      "explanation": "For the median-based coefficient, CMD = MD(md)/md; the median is the reference value in the denominator.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q31",
+      "type": "single_choice",
+      "text": "If the median is 50 and the mean deviation about the median is 5, what is the coefficient of mean deviation about the median?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q31-a",
+          "text": "0.05"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q31-b",
+          "text": "0.10"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q31-c",
+          "text": "0.20"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q31-d",
+          "text": "0.25"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q31-b",
+      "explanation": "The coefficient is 5/50 = 0.10.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q32",
+      "type": "single_choice",
+      "text": "The coefficient of variation (CV) is defined by:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q32-a",
+          "text": "CV = x̄/σ × 100."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q32-b",
+          "text": "CV = σ/x̄ × 100."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q32-c",
+          "text": "CV = (Q3 - Q1)/2."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q32-d",
+          "text": "CV = (L - S)/(L + S)."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q32-b",
+      "explanation": "The coefficient of variation is CV = (σ/x̄) × 100, where σ is standard deviation and x̄ is mean.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q33",
+      "type": "single_choice",
+      "text": "A distribution has mean 40 and standard deviation 5. What is its coefficient of variation?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q33-a",
+          "text": "8%"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q33-b",
+          "text": "10%"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q33-c",
+          "text": "12.5%"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q33-d",
+          "text": "20%"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q33-c",
+      "explanation": "CV = (5/40) × 100 = 12.5%.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q34",
+      "type": "single_choice",
+      "text": "Company A has mean income 20,000 and standard deviation 4,000. Company B has mean income 50,000 and standard deviation 5,000. Which company has greater relative variability?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q34-a",
+          "text": "Company A, because its CV is 20% compared with 10% for B."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q34-b",
+          "text": "Company B, because its standard deviation is larger."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q34-c",
+          "text": "Both companies have equal relative variability."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q34-d",
+          "text": "It cannot be compared using the coefficient of variation."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q34-a",
+      "explanation": "CV(A) = 4,000/20,000 × 100 = 20%; CV(B) = 5,000/50,000 × 100 = 10%. Company A has greater relative variability.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q35",
+      "type": "single_choice",
+      "text": "When comparing the consistency of two distributions using the coefficient of variation, the more consistent distribution generally has:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q35-a",
+          "text": "The higher coefficient of variation."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q35-b",
+          "text": "The lower coefficient of variation."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q35-c",
+          "text": "The higher range only."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q35-d",
+          "text": "The larger mean in every case."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q35-b",
+      "explanation": "A smaller coefficient of variation indicates less relative variability and therefore greater consistency.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q36",
+      "type": "single_choice",
+      "text": "What does the shape of a frequency curve help describe?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q36-a",
+          "text": "The exact identity of every observation."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q36-b",
+          "text": "The distribution of the data set."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q36-c",
+          "text": "Only the sample size."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q36-d",
+          "text": "The units used to measure the data."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q36-b",
+      "explanation": "A frequency curve gives a visual description of how the values in a distribution are distributed.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q37",
+      "type": "single_choice",
+      "text": "For a perfectly symmetrical unimodal distribution, which relationship normally holds?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q37-a",
+          "text": "Mean < Median < Mode."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q37-b",
+          "text": "Mean > Median > Mode."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q37-c",
+          "text": "Mean = Median = Mode."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q37-d",
+          "text": "Mean = Mode but not the median."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q37-c",
+      "explanation": "For a perfectly symmetrical unimodal distribution, the mean, median and mode coincide.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q38",
+      "type": "single_choice",
+      "text": "If Mean > Median > Mode, the distribution is:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q38-a",
+          "text": "Negatively skewed."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q38-b",
+          "text": "Positively skewed."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q38-c",
+          "text": "Perfectly symmetrical."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q38-d",
+          "text": "Uniformly distributed."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q38-b",
+      "explanation": "When the mean is the largest and the mode is the smallest, the distribution is positively skewed (skewed to the right).",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q39",
+      "type": "single_choice",
+      "text": "If Mean < Median < Mode, the distribution is:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q39-a",
+          "text": "Positively skewed."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q39-b",
+          "text": "Negatively skewed."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q39-c",
+          "text": "Perfectly symmetrical."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q39-d",
+          "text": "Not a frequency distribution."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q39-b",
+      "explanation": "When the mean is the smallest and the mode is the largest, the distribution is negatively skewed (skewed to the left).",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q40",
+      "type": "single_choice",
+      "text": "Pearson's coefficient of skewness (α) is calculated using:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q40-a",
+          "text": "(Q3 + Q1 - 2Median)/(Q3 - Q1)."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q40-b",
+          "text": "3(Mean - Median)/Standard deviation."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q40-c",
+          "text": "(Largest - Smallest)/(Largest + Smallest)."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q40-d",
+          "text": "Standard deviation/Mean × 100."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q40-b",
+      "explanation": "Pearson's coefficient of skewness is α = 3(Mean - Median)/standard deviation.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q41",
+      "type": "single_choice",
+      "text": "A distribution has mean 108, median 110 and standard deviation 5.7. Using Pearson's coefficient, what is its skewness coefficient (approximately)?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q41-a",
+          "text": "-1.05"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q41-b",
+          "text": "-0.35"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q41-c",
+          "text": "0"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q41-d",
+          "text": "1.05"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q41-a",
+      "explanation": "α = 3(108 - 110)/5.7 = -6/5.7 ≈ -1.05. The negative sign indicates negative skewness.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q42",
+      "type": "single_choice",
+      "text": "A positive value of Pearson's coefficient of skewness indicates that a distribution is:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q42-a",
+          "text": "Negatively skewed."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q42-b",
+          "text": "Symmetrical."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q42-c",
+          "text": "Positively skewed."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q42-d",
+          "text": "Necessarily bimodal."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q42-c",
+      "explanation": "According to the textbook, α > 0 indicates positive skewness (a right-skewed distribution).",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q43",
+      "type": "single_choice",
+      "text": "Bowley's coefficient of skewness (β) is given by:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q43-a",
+          "text": "(Q3 + Q1 - 2Median)/(Q3 - Q1)."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q43-b",
+          "text": "3(Mean - Median)/standard deviation."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q43-c",
+          "text": "(Q3 - Q1)/(Q3 + Q1)."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q43-d",
+          "text": "(Mean - Mode)/standard deviation."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q43-a",
+      "explanation": "Bowley's coefficient uses quartiles and the median: β = (Q3 + Q1 - 2Median)/(Q3 - Q1).",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q44",
+      "type": "single_choice",
+      "text": "For a data set, Q1 = 11, median = 14 and Q3 = 17. What is Bowley's coefficient of skewness?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q44-a",
+          "text": "-1"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q44-b",
+          "text": "0"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q44-c",
+          "text": "0.17"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q44-d",
+          "text": "1"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q44-b",
+      "explanation": "β = (17 + 11 - 2×14)/(17 - 11) = (28 - 28)/6 = 0. The distribution is symmetrical by this measure.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q45",
+      "type": "single_choice",
+      "text": "If Bowley's coefficient of skewness is less than zero, the distribution is:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q45-a",
+          "text": "Positively skewed."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q45-b",
+          "text": "Negatively skewed."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q45-c",
+          "text": "Symmetrical."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q45-d",
+          "text": "Uniform."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q45-b",
+      "explanation": "A negative Bowley's coefficient indicates negative skewness; a positive value indicates positive skewness and zero indicates symmetry.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q46",
+      "type": "single_choice",
+      "text": "In statistics, a population is:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q46-a",
+          "text": "A small group selected for an investigation."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q46-b",
+          "text": "The complete collection of items or individuals under consideration."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q46-c",
+          "text": "Only the people who respond to a questionnaire."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q46-d",
+          "text": "A list of randomly selected observations."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q46-b",
+      "explanation": "A population is the complete collection of items or individuals of interest in a particular situation.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q47",
+      "type": "single_choice",
+      "text": "A sample is:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q47-a",
+          "text": "The complete collection of all items in a study."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q47-b",
+          "text": "A limited number of items taken from a population for study."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q47-c",
+          "text": "A list containing only incorrect observations."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q47-d",
+          "text": "The population mean."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q47-b",
+      "explanation": "A sample is a limited number of items taken from the population being studied or investigated.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q48",
+      "type": "single_choice",
+      "text": "Why is sampling often used instead of collecting information from an entire population?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q48-a",
+          "text": "A census is always inaccurate."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q48-b",
+          "text": "A census may be impractical and costly in time, energy and resources."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q48-c",
+          "text": "A sample automatically removes all bias."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q48-d",
+          "text": "A population never contains many individuals."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q48-b",
+      "explanation": "The textbook explains that collecting information from the whole population is often impractical and costly, so a sample is used.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q49",
+      "type": "single_choice",
+      "text": "Which factors does the textbook identify as relevant when deciding the size of a sample?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q49-a",
+          "text": "The colour and shape of the questionnaire."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q49-b",
+          "text": "Population homogeneity or heterogeneity and availability of resources."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q49-c",
+          "text": "The order in which questions are printed only."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q49-d",
+          "text": "The value of the population mean only."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q49-b",
+      "explanation": "The unit discusses the nature of the population (homogeneous or heterogeneous) and available resources as considerations in determining sample size.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q50",
+      "type": "single_choice",
+      "text": "In simple random sampling, each individual in the population has:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q50-a",
+          "text": "A different guaranteed chance of selection."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q50-b",
+          "text": "No chance of selection unless volunteering."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q50-c",
+          "text": "An equal chance of being selected."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q50-d",
+          "text": "A chance of selection only if in the largest subgroup."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q50-c",
+      "explanation": "Simple random sampling is defined as selecting individuals so that every individual has an equal chance of being selected.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q51",
+      "type": "single_choice",
+      "text": "Which procedure describes the lottery method of simple random sampling?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q51-a",
+          "text": "Select only individuals who are easiest to contact."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q51-b",
+          "text": "Write names or codes on identical slips, mix them, and draw blindly until the required sample is obtained."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q51-c",
+          "text": "Choose every tenth individual without a random start."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q51-d",
+          "text": "Divide the population into clusters and select all clusters."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q51-b",
+      "explanation": "The lottery method uses identical slips bearing names or codes, mixes them in a container and makes blind selections.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q52",
+      "type": "single_choice",
+      "text": "In systematic sampling, the sampling interval k is calculated by:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q52-a",
+          "text": "k = n/N."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q52-b",
+          "text": "k = N + n."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q52-c",
+          "text": "k = N/n."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q52-d",
+          "text": "k = N × n."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q52-c",
+      "explanation": "The textbook gives the systematic sampling interval as k = N/n, where N is population size and n is sample size.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q53",
+      "type": "single_choice",
+      "text": "A population contains 1,200 items and a sample of 20 is required. What is the systematic sampling interval?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q53-a",
+          "text": "20"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q53-b",
+          "text": "40"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q53-c",
+          "text": "60"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q53-d",
+          "text": "80"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q53-c",
+      "explanation": "k = N/n = 1,200/20 = 60.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q54",
+      "type": "single_choice",
+      "text": "For a systematic sample with interval k = 60 and first selected number 13, what is the second selected number?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q54-a",
+          "text": "60"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q54-b",
+          "text": "63"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q54-c",
+          "text": "73"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q54-d",
+          "text": "83"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q54-c",
+      "explanation": "After the first selected member, add the interval: 13 + 60 = 73.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q55",
+      "type": "single_choice",
+      "text": "Stratified sampling is most appropriate when the population:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q55-a",
+          "text": "Has identifiable subgroups or strata that are relatively homogeneous within each group."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q55-b",
+          "text": "Contains no identifiable categories."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q55-c",
+          "text": "Can only be sampled by selecting entire geographic areas."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q55-d",
+          "text": "Is too small to divide into groups."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q55-a",
+      "explanation": "In stratified sampling, the population is divided into homogeneous groups called strata, and a sample is drawn from each stratum.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q56",
+      "type": "single_choice",
+      "text": "A study will select 30 classes from 250 classes: 100 are Social Science and 150 are Natural Science. Using proportional stratified allocation, how many classes should be selected from each stream?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q56-a",
+          "text": "10 Social Science and 20 Natural Science."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q56-b",
+          "text": "12 Social Science and 18 Natural Science."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q56-c",
+          "text": "15 Social Science and 15 Natural Science."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q56-d",
+          "text": "18 Social Science and 12 Natural Science."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q56-b",
+      "explanation": "Proportional allocation gives Social Science: 30×100/250 = 12; Natural Science: 30×150/250 = 18.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q57",
+      "type": "single_choice",
+      "text": "In cluster sampling, the researcher generally:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q57-a",
+          "text": "Selects individuals from every subgroup."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q57-b",
+          "text": "Randomly selects entire subgroups or clusters rather than sampling individuals from every subgroup."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q57-c",
+          "text": "Selects every kth individual from one ordered list."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q57-d",
+          "text": "Divides the population into strata and samples from each stratum."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q57-b",
+      "explanation": "Cluster sampling divides the population into subgroups and randomly selects entire subgroups (clusters).",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q58",
+      "type": "single_choice",
+      "text": "What is the main feature of multistage sampling?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q58-a",
+          "text": "The sample is selected in a single step from the whole population."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q58-b",
+          "text": "The researcher successively selects smaller groups from larger groups over several stages."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q58-c",
+          "text": "Only one individual is selected from each stratum."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q58-d",
+          "text": "The method never uses random selection."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q58-b",
+      "explanation": "Multistage sampling selects groups successively, for example counties, then towns, then areas and households.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q59",
+      "type": "single_choice",
+      "text": "Which is an advantage of multistage sampling for a geographically dispersed population?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q59-a",
+          "text": "It eliminates the need for a sampling frame at every stage."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q59-b",
+          "text": "It is practical and can reduce the time and cost of data collection."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q59-c",
+          "text": "It is always more accurate than simple random sampling of the same size."
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q59-d",
+          "text": "It guarantees that every subgroup has exactly the same number of members."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q59-b",
+      "explanation": "The textbook notes that multistage sampling is practical for large, dispersed populations and can reduce data-collection costs and time.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit3-exam-q60",
+      "type": "single_choice",
+      "text": "A sample of 1,000 households is to be selected proportionally from eight woredas with 100, 300, 300, 400, 500, 600, 800 and 1,000 households, respectively. How many households should be selected from the woreda with 800 households?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit3-exam-q60-a",
+          "text": "100"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q60-b",
+          "text": "150"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q60-c",
+          "text": "200"
+        },
+        {
+          "id": "mathematics-g12-unit3-exam-q60-d",
+          "text": "250"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit3-exam-q60-c",
+      "explanation": "The total number of households is 4,000. The proportional sample for the woreda is (800/4,000) × 1,000 = 200 households.",
+      "difficulty": "hard",
+      "marks": 2
+    }
+  ]
+}

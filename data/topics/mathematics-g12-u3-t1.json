@@ -52,7 +52,24 @@
         "type": "formula",
         "id": "abs-f1",
         "title": "Quartile deviation",
-        "content": "$QD=\\dfrac{Q_3-Q_1}{2}$. For grouped data, locate the quartile class using cumulative frequency and interpolate within the class."
+        "content": "QD=\\dfrac{Q_3-Q_1}{2}"
+      },
+      {
+        "type": "definition",
+        "id": "abs-d6",
+        "title": "Quartile deviation for grouped data",
+        "content": "Locate the quartile class using cumulative frequency ($Q_1$ at position $n/4$, $Q_3$ at $3n/4$) and interpolate within the class."
+      },
+      {
+        "type": "formula",
+        "id": "abs-f4",
+        "title": "Quartile deviation interpolation",
+        "content": "Q = L + \\dfrac{\\text{position} - CF_{\\text{before}}}{f} \\times w"
+      },
+      {
+        "type": "paragraph",
+        "id": "abs-p4",
+        "content": "where $L$ is the lower class boundary, $CF_{\\text{before}}$ is the cumulative frequency before the quartile class, $f$ is the quartile-class frequency, and $w$ is the class width."
       },
       {
         "type": "heading",
@@ -70,7 +87,12 @@
         "type": "formula",
         "id": "abs-f2",
         "title": "Mean deviation for frequency data",
-        "content": "$MD(\\bar{x})=\\dfrac{\\sum f_i|x_i-\\bar{x}|}{\\sum f_i}$; similarly, replace $\\bar{x}$ with the median $m_d$ or mode $m_o$ to obtain mean deviation about the median or mode."
+        "content": "MD(\\bar{x})=\\dfrac{\\sum f_i|x_i-\\bar{x}|}{\\sum f_i}"
+      },
+      {
+        "type": "paragraph",
+        "id": "abs-p6",
+        "content": "Similarly, replace $\\bar{x}$ with the median $m_d$ or mode $m_o$ to obtain mean deviation about the median or mode."
       },
       {
         "type": "heading",
@@ -88,7 +110,12 @@
         "type": "formula",
         "id": "abs-f3",
         "title": "Variance and standard deviation",
-        "content": "$\\sigma^2=\\dfrac{\\sum f_i(x_i-\\bar{x})^2}{\\sum f_i}$ and $\\sigma=\\sqrt{\\sigma^2}$. For grouped data, use each class midpoint $m_i$ in place of $x_i$."
+        "content": "\\sigma^2=\\dfrac{\\sum f_i(x_i-\\bar{x})^2}{\\sum f_i} \\quad \\text{and} \\quad \\sigma=\\sqrt{\\sigma^2}"
+      },
+      {
+        "type": "paragraph",
+        "id": "abs-p5",
+        "content": "For grouped data, replace each $x_i$ by the class midpoint $m_i$ everywhere, including in $\\bar{x}=\\dfrac{\\sum f_i m_i}{\\sum f_i}$."
       },
       {
         "type": "callout",

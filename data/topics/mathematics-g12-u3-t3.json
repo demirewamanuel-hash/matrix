@@ -43,14 +43,24 @@
       {
         "type": "formula",
         "id": "sk-f1",
-        "title": "Pearson’s coefficient of skewness",
-        "content": "$\\alpha=\\dfrac{3(\\bar{x}-m_d)}{SD}$. Pearson’s coefficient is zero for symmetry, positive for positive skewness and negative for negative skewness."
+        "title": "Pearson's coefficient of skewness",
+        "content": "\\alpha=\\dfrac{3(\\bar{x}-m_d)}{SD}"
+      },
+      {
+        "type": "paragraph",
+        "id": "sk-p3",
+        "content": "Pearson’s coefficient is zero for symmetry, positive for positive skewness and negative for negative skewness."
       },
       {
         "type": "formula",
         "id": "sk-f2",
-        "title": "Bowley’s coefficient of skewness",
-        "content": "$\\beta=\\dfrac{Q_3+Q_1-2m_d}{Q_3-Q_1}$. Bowley’s coefficient uses quartiles and the median."
+        "title": "Bowley's coefficient of skewness",
+        "content": "\\beta=\\dfrac{Q_3+Q_1-2m_d}{Q_3-Q_1}"
+      },
+      {
+        "type": "paragraph",
+        "id": "sk-p4",
+        "content": "Bowley’s coefficient uses quartiles and the median."
       },
       {
         "type": "callout",

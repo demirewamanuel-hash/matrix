@@ -24,10 +24,16 @@
         "content": "A relative measure compares variability across data sets independently of measurement units. It is useful when the data sets have different units, magnitudes or bases of measurement."
       },
       {
+        "type": "formula",
+        "id": "rel-f0",
+        "title": "Coefficient of range",
+        "content": "CR=\\dfrac{L-S}{L+S}"
+      },
+      {
         "type": "definition",
         "id": "rel-d1",
         "title": "Coefficient of range",
-        "content": "The coefficient of range is $CR=\\dfrac{L-S}{L+S}$, where $L$ is the largest value and $S$ is the smallest value."
+        "content": "The coefficient of range, where $L$ is the largest value and $S$ is the smallest value."
       },
       {
         "type": "definition",
@@ -45,7 +51,12 @@
         "type": "formula",
         "id": "rel-f1",
         "title": "Coefficient of mean deviation",
-        "content": "$CMD=\\dfrac{MD(\\bar{x})}{\\bar{x}}$, $\\dfrac{MD(m_d)}{m_d}$ or $\\dfrac{MD(m_o)}{m_o}$, according to the central value used."
+        "content": "CMD=\\dfrac{MD(\\bar{x})}{\\bar{x}}, \\dfrac{MD(m_d)}{m_d} \\text{ or } \\dfrac{MD(m_o)}{m_o}"
+      },
+      {
+        "type": "paragraph",
+        "id": "rel-p3",
+        "content": "according to the central value used."
       },
       {
         "type": "definition",
