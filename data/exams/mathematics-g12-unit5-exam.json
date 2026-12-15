@@ -1,0 +1,1644 @@
+{
+  "id": "mathematics-g12-unit5-exam",
+  "subjectId": "mathematics",
+  "unitId": "mathematics-g12-u5",
+  "title": "Grade 12 Mathematics - Unit 5 Examination",
+  "description": "A comprehensive 60-question examination covering ratios and continued ratios, rates and rates of change, proportion, percentages, markup and discounts, simple and compound interest, annuities, depreciation, savings planning, investment strategies, business financing, direct taxes in Ethiopia, and indirect taxes including VAT, turnover tax, excise tax, customs duty, and stamp duty from the Grade 12 New Curriculum Mathematics Student Textbook, Unit 5: Mathematical Applications in Business.",
+  "year": null,
+  "sourceType": "textbook",
+  "sourceLabel": "Based on Grade 12 Mathematics New Curriculum Student Textbook, Unit 5: Mathematical Applications in Business.",
+  "durationMinutes": 90,
+  "instructions": [
+    "Read each question carefully before selecting an answer.",
+    "Select the best answer from the four available options.",
+    "Each question has only one correct answer.",
+    "You may mark questions for review and return to them at any time.",
+    "The examination is submitted automatically when the timer ends."
+  ],
+  "settings": {
+    "shuffleQuestions": true,
+    "shuffleOptions": true
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-unit5-exam-q1",
+      "type": "single_choice",
+      "text": "Which ratio is equivalent to comparing 2 miles with 1 kilometre, using 1 mile = 1.6 kilometres?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q1-a",
+          "text": "16:5"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q1-b",
+          "text": "5:16"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q1-c",
+          "text": "2:1"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q1-d",
+          "text": "5:32"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q1-a",
+      "explanation": "Source: Unit 5, Ratios and Continued Ratios. Convert to the same unit: 2 miles = 3.2 kilometres. The ratio is 3.2:1, which is equivalent to 16:5.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q2",
+      "type": "single_choice",
+      "text": "A school has 100 teachers, of whom 16 are female diploma holders. What is the part-to-whole ratio of female diploma holders to all teachers in simplest form?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q2-a",
+          "text": "4:25"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q2-b",
+          "text": "4:21"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q2-c",
+          "text": "21:25"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q2-d",
+          "text": "16:84"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q2-a",
+      "explanation": "Source: Unit 5, Ratios and Continued Ratios. The required ratio is 16:100. Dividing both terms by 4 gives 4:25.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q3",
+      "type": "single_choice",
+      "text": "Birr 1,500 is divided among three partners in the ratio 2:3:7. How much does the second partner receive?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q3-a",
+          "text": "Birr 250"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q3-b",
+          "text": "Birr 375"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q3-c",
+          "text": "Birr 750"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q3-d",
+          "text": "Birr 875"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q3-b",
+      "explanation": "Source: Unit 5, Ratios and Continued Ratios. The total number of parts is 2 + 3 + 7 = 12. One part is 1,500/12 = Birr 125, so the second partner receives 3 × 125 = Birr 375.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q4",
+      "type": "single_choice",
+      "text": "The length, width, and height of a box are 75 cm, 60 cm, and 45 cm. What is their continued ratio in simplest form?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q4-a",
+          "text": "5:4:3"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q4-b",
+          "text": "3:4:5"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q4-c",
+          "text": "15:12:9"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q4-d",
+          "text": "25:20:15"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q4-a",
+      "explanation": "Source: Unit 5, Ratios and Continued Ratios. Divide each term of 75:60:45 by the greatest common factor, 15. The simplified continued ratio is 5:4:3.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q5",
+      "type": "single_choice",
+      "text": "A typist completes 1,215 words in 15 minutes. What is the typing rate?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q5-a",
+          "text": "81 words per minute"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q5-b",
+          "text": "75 words per minute"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q5-c",
+          "text": "90 words per minute"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q5-d",
+          "text": "1,215 words per minute"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q5-a",
+      "explanation": "Source: Unit 5, Rates and Rates of Change. The unit rate is words divided by minutes: 1,215/15 = 81 words per minute.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q6",
+      "type": "single_choice",
+      "text": "The price of a product rises from Birr 1,277 to Birr 1,780. What is the approximate rate of increase relative to the original price?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q6-a",
+          "text": "29.4%"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q6-b",
+          "text": "39.4%"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q6-c",
+          "text": "49.4%"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q6-d",
+          "text": "50.3%"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q6-b",
+      "explanation": "Source: Unit 5, Rates and Rates of Change. The increase is 1,780 − 1,277 = Birr 503. The rate of change is 503/1,277 × 100% ≈ 39.4%.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q7",
+      "type": "single_choice",
+      "text": "A bakery's daily income rises from Birr 120,000 to Birr 171,000 as sales of special bread rise from 1,000 to 2,000 loaves. What is the average income increase per additional loaf?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q7-a",
+          "text": "Birr 17"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q7-b",
+          "text": "Birr 35"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q7-c",
+          "text": "Birr 51"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q7-d",
+          "text": "Birr 171"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q7-c",
+      "explanation": "Source: Unit 5, Rates and Rates of Change. The income increase is Birr 51,000 and the increase in loaves is 1,000. The average increase per additional loaf is 51,000/1,000 = Birr 51.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q8",
+      "type": "single_choice",
+      "text": "A company's revenue increases from Birr 1,600 to Birr 2,400. What is the rate of change relative to the original revenue?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q8-a",
+          "text": "25%"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q8-b",
+          "text": "33.3%"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q8-c",
+          "text": "50%"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q8-d",
+          "text": "80%"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q8-c",
+      "explanation": "Source: Unit 5, Rates and Rates of Change. The increase is Birr 800. Dividing by the original revenue gives 800/1,600 = 0.5 = 50%.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q9",
+      "type": "single_choice",
+      "text": "If 5:30 = 1:6, which equality shows the product-of-extremes and product-of-means property?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q9-a",
+          "text": "5 × 6 = 30 × 1"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q9-b",
+          "text": "5 × 30 = 1 × 6"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q9-c",
+          "text": "5 + 6 = 30 + 1"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q9-d",
+          "text": "5/30 = 6/1"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q9-a",
+      "explanation": "Source: Unit 5, Proportion and Compound Proportion. In a proportion a/b = c/d, the product of the extremes equals the product of the means. Here 5 × 6 = 30 × 1.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q10",
+      "type": "single_choice",
+      "text": "If y varies directly with x and y = 9 when x = 1, which equation relates y and x?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q10-a",
+          "text": "y = x/9"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q10-b",
+          "text": "y = 9x"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q10-c",
+          "text": "y = 9 + x"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q10-d",
+          "text": "y = 9/x"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q10-b",
+      "explanation": "Source: Unit 5, Proportion and Compound Proportion. For direct proportion, y = kx. Since 9 = k(1), k = 9 and therefore y = 9x.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q11",
+      "type": "single_choice",
+      "text": "If x and y vary inversely, which quantity remains constant?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q11-a",
+          "text": "x + y"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q11-b",
+          "text": "x − y"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q11-c",
+          "text": "xy"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q11-d",
+          "text": "x/y"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q11-c",
+      "explanation": "Source: Unit 5, Proportion and Compound Proportion. For inverse proportion, y = k/x, so the product xy = k remains constant.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q12",
+      "type": "single_choice",
+      "text": "A construction plan uses a scale of 1 cm to 25 m. What actual distance is represented by 3.2 cm on the plan?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q12-a",
+          "text": "8 m"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q12-b",
+          "text": "32 m"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q12-c",
+          "text": "80 m"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q12-d",
+          "text": "800 m"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q12-c",
+      "explanation": "Source: Unit 5, Proportion and Compound Proportion. At 25 m per centimetre, 3.2 cm represents 3.2 × 25 = 80 m.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q13",
+      "type": "single_choice",
+      "text": "What is 35% of 1,500?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q13-a",
+          "text": "350"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q13-b",
+          "text": "425"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q13-c",
+          "text": "525"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q13-d",
+          "text": "575"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q13-c",
+      "explanation": "Source: Unit 5, Percentages, Markup, and Discounts. Convert 35% to 0.35 and multiply: 0.35 × 1,500 = 525.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q14",
+      "type": "single_choice",
+      "text": "A product costs Birr 250 and sells for Birr 330. What is the markup?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q14-a",
+          "text": "Birr 50"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q14-b",
+          "text": "Birr 80"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q14-c",
+          "text": "Birr 250"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q14-d",
+          "text": "Birr 330"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q14-b",
+      "explanation": "Source: Unit 5, Percentages, Markup, and Discounts. Markup is selling price minus cost price: 330 − 250 = Birr 80.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q15",
+      "type": "single_choice",
+      "text": "A shop buys an item for Birr 250 and sells it for Birr 330. What is the markup percentage on cost?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q15-a",
+          "text": "24%"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q15-b",
+          "text": "30%"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q15-c",
+          "text": "32%"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q15-d",
+          "text": "40%"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q15-c",
+      "explanation": "Source: Unit 5, Percentages, Markup, and Discounts. The markup is Birr 80. Markup percentage on cost = (80/250) × 100% = 32%.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q16",
+      "type": "single_choice",
+      "text": "A telephone call normally costs Birr 6.00 per minute and receives a 20% discount. What is the discounted price per minute?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q16-a",
+          "text": "Birr 1.20"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q16-b",
+          "text": "Birr 4.20"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q16-c",
+          "text": "Birr 4.80"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q16-d",
+          "text": "Birr 5.20"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q16-c",
+      "explanation": "Source: Unit 5, Percentages, Markup, and Discounts. The discount is 0.20 × 6 = Birr 1.20. The discounted price is 6 − 1.20 = Birr 4.80.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q17",
+      "type": "single_choice",
+      "text": "A customer pays Birr 81 after a 25% discount. What was the regular price?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q17-a",
+          "text": "Birr 96"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q17-b",
+          "text": "Birr 100"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q17-c",
+          "text": "Birr 108"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q17-d",
+          "text": "Birr 125"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q17-c",
+      "explanation": "Source: Unit 5, Percentages, Markup, and Discounts. After a 25% discount, the customer pays 75% of the regular price. The regular price is 81/0.75 = Birr 108.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q18",
+      "type": "single_choice",
+      "text": "Ashamo borrows Birr 18,500 at 9.5% simple interest for 2 years. How much interest does he pay?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q18-a",
+          "text": "Birr 1,757.50"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q18-b",
+          "text": "Birr 3,515"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q18-c",
+          "text": "Birr 18,500"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q18-d",
+          "text": "Birr 22,015"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q18-b",
+      "explanation": "Source: Unit 5, Simple Interest and Future Value. Using I = Prt, I = 18,500 × 0.095 × 2 = Birr 3,515.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q19",
+      "type": "single_choice",
+      "text": "What is the future value of a Birr 18,500 loan after 2 years at 9.5% simple interest?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q19-a",
+          "text": "Birr 18,500"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q19-b",
+          "text": "Birr 20,257.50"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q19-c",
+          "text": "Birr 22,015"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q19-d",
+          "text": "Birr 25,515"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q19-c",
+      "explanation": "Source: Unit 5, Simple Interest and Future Value. The simple interest is Birr 3,515. The accumulated amount is A = P + I = 18,500 + 3,515 = Birr 22,015.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q20",
+      "type": "single_choice",
+      "text": "A principal of Birr 20,000 earns Birr 320 simple interest at 8% per year. What is the loan term?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q20-a",
+          "text": "0.1 year"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q20-b",
+          "text": "0.2 year"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q20-c",
+          "text": "0.4 year"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q20-d",
+          "text": "2 years"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q20-b",
+      "explanation": "Source: Unit 5, Simple Interest and Future Value. Rearrange I = Prt: t = I/(Pr) = 320/(20,000 × 0.08) = 0.2 year.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q21",
+      "type": "single_choice",
+      "text": "Which statement correctly describes simple interest?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q21-a",
+          "text": "Interest is calculated on the accumulated balance each period."
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q21-b",
+          "text": "Interest is calculated on the original principal throughout the term."
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q21-c",
+          "text": "The interest rate must change every year."
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q21-d",
+          "text": "The principal is added to the rate."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q21-b",
+      "explanation": "Source: Unit 5, Simple Interest and Future Value. With simple interest, interest is calculated on the original principal for the whole term; previously earned interest is not added to the base.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q22",
+      "type": "single_choice",
+      "text": "A loan of Birr 10,000 is charged simple interest at 5% per year for 3 years. What is the total interest?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q22-a",
+          "text": "Birr 500"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q22-b",
+          "text": "Birr 1,000"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q22-c",
+          "text": "Birr 1,500"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q22-d",
+          "text": "Birr 15,000"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q22-c",
+      "explanation": "Source: Unit 5, Simple Interest and Future Value. Using I = Prt, I = 10,000 × 0.05 × 3 = Birr 1,500.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q23",
+      "type": "single_choice",
+      "text": "Birr 3,000 is deposited at 9% compound interest annually for 3 years. What is the approximate balance?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q23-a",
+          "text": "Birr 3,540.00"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q23-b",
+          "text": "Birr 3,810.00"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q23-c",
+          "text": "Birr 3,885.08"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q23-d",
+          "text": "Birr 4,000.00"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q23-c",
+      "explanation": "Source: Unit 5, Compound Interest and Compounding Frequency. Using A = P(1 + r)^t, A = 3,000(1.09)^3 ≈ Birr 3,885.08.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q24",
+      "type": "single_choice",
+      "text": "Birr 5,000 is invested at 10% compound interest annually for 2 years. How much compound interest is earned?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q24-a",
+          "text": "Birr 500"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q24-b",
+          "text": "Birr 1,000"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q24-c",
+          "text": "Birr 1,050"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q24-d",
+          "text": "Birr 6,050"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q24-c",
+      "explanation": "Source: Unit 5, Compound Interest and Compounding Frequency. The accumulated value is 5,000(1.10)^2 = Birr 6,050. Compound interest is 6,050 − 5,000 = Birr 1,050.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q25",
+      "type": "single_choice",
+      "text": "An investment earns 8% nominal annual interest compounded quarterly. What is the interest rate per compounding period?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q25-a",
+          "text": "1%"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q25-b",
+          "text": "2%"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q25-c",
+          "text": "4%"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q25-d",
+          "text": "8%"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q25-b",
+      "explanation": "Source: Unit 5, Compound Interest and Compounding Frequency. Quarterly compounding means four periods per year. The periodic rate is 8%/4 = 2% per quarter.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q26",
+      "type": "single_choice",
+      "text": "Birr 100 is invested for one year at 10% nominal interest compounded semi-annually. What is the future value?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q26-a",
+          "text": "Birr 110.00"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q26-b",
+          "text": "Birr 110.25"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q26-c",
+          "text": "Birr 111.00"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q26-d",
+          "text": "Birr 121.00"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q26-b",
+      "explanation": "Source: Unit 5, Compound Interest and Compounding Frequency. There are two periods and the rate per period is 10%/2 = 5%. A = 100(1.05)^2 = Birr 110.25.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q27",
+      "type": "single_choice",
+      "text": "Which formula gives the accumulated value when a nominal annual rate r is compounded m times per year for t years?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q27-a",
+          "text": "$A=P(1+rt)$"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q27-b",
+          "text": "$A=P(1+r)^t$"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q27-c",
+          "text": "$A=P(1+r/m)^{mt}$"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q27-d",
+          "text": "$A=P+Prm$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q27-c",
+      "explanation": "Source: Unit 5, Compound Interest and Compounding Frequency. For m compounding periods per year, the periodic rate is r/m and the total number of periods is mt. Therefore A = P(1 + r/m)^(mt).",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q28",
+      "type": "single_choice",
+      "text": "When are payments made in an ordinary annuity?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q28-a",
+          "text": "At the beginning of each period"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q28-b",
+          "text": "At the end of each period"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q28-c",
+          "text": "Only once at the start"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q28-d",
+          "text": "At irregular intervals"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q28-b",
+      "explanation": "Source: Unit 5, Annuities and Annuity Computations. An ordinary annuity consists of equal payments made at the end of each period.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q29",
+      "type": "single_choice",
+      "text": "When are payments made in an annuity due?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q29-a",
+          "text": "At the beginning of each period"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q29-b",
+          "text": "At the end of each period"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q29-c",
+          "text": "Only after the final period"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q29-d",
+          "text": "Only when interest is zero"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q29-a",
+      "explanation": "Source: Unit 5, Annuities and Annuity Computations. An annuity due makes each payment at the beginning of the period, so each payment earns one extra period of interest compared with an ordinary annuity.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q30",
+      "type": "single_choice",
+      "text": "Which expression represents the future value annuity factor S_n for periodic rate i and n payments?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q30-a",
+          "text": "$S_n=\\frac{(1+i)^n-1}{i}$"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q30-b",
+          "text": "$S_n=\\frac{i}{(1+i)^n-1}$"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q30-c",
+          "text": "$S_n=(1+i)^n$"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q30-d",
+          "text": "$S_n=ni$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q30-a",
+      "explanation": "Source: Unit 5, Annuities and Annuity Computations. The future value annuity factor is S_n = [(1 + i)^n − 1]/i. Multiplying this factor by the payment gives the ordinary annuity future value.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q31",
+      "type": "single_choice",
+      "text": "A person deposits Birr 1,000 at the end of each year for 3 years. If the annual interest rate is 5%, what is the approximate future value immediately after the third deposit?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q31-a",
+          "text": "Birr 3,000.00"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q31-b",
+          "text": "Birr 3,050.00"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q31-c",
+          "text": "Birr 3,152.50"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q31-d",
+          "text": "Birr 3,310.13"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q31-c",
+      "explanation": "Source: Unit 5, Annuities and Annuity Computations. For an ordinary annuity, FV = R[(1.05^3 − 1)/0.05] = 1,000 × 3.1525 = Birr 3,152.50.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q32",
+      "type": "single_choice",
+      "text": "Using the same payments and interest rate, what is the future value of a 3-year annuity due with Birr 1,000 paid at the beginning of each year and 5% interest?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q32-a",
+          "text": "Birr 3,000.00"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q32-b",
+          "text": "Birr 3,152.50"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q32-c",
+          "text": "Birr 3,200.00"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q32-d",
+          "text": "Birr 3,310.13"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q32-d",
+      "explanation": "Source: Unit 5, Annuities and Annuity Computations. The annuity-due value is the ordinary-annuity value multiplied by (1 + i): 3,152.50 × 1.05 = Birr 3,310.125, approximately Birr 3,310.13.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q33",
+      "type": "single_choice",
+      "text": "A machine costs Birr 100,000, has a residual value of Birr 10,000, and a useful life of 5 years. What is its annual straight-line depreciation?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q33-a",
+          "text": "Birr 10,000"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q33-b",
+          "text": "Birr 18,000"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q33-c",
+          "text": "Birr 20,000"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q33-d",
+          "text": "Birr 22,000"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q33-b",
+      "explanation": "Source: Unit 5, Depreciation of Fixed Assets. Annual straight-line depreciation = (cost − residual value)/useful life = (100,000 − 10,000)/5 = Birr 18,000.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q34",
+      "type": "single_choice",
+      "text": "An asset initially valued at Birr 80,000 depreciates by 20% per year using the declining-balance method. What is its value after 2 years?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q34-a",
+          "text": "Birr 48,000"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q34-b",
+          "text": "Birr 51,200"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q34-c",
+          "text": "Birr 60,000"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q34-d",
+          "text": "Birr 64,000"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q34-b",
+      "explanation": "Source: Unit 5, Depreciation of Fixed Assets. Using V_n = P(1 − d)^n, V_2 = 80,000(0.80)^2 = Birr 51,200.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q35",
+      "type": "single_choice",
+      "text": "A vehicle costs Birr 200,000 and loses 10% of its value each year under the declining-balance method. What is its approximate value after 5 years?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q35-a",
+          "text": "Birr 100,000"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q35-b",
+          "text": "Birr 118,098"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q35-c",
+          "text": "Birr 130,000"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q35-d",
+          "text": "Birr 180,000"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q35-b",
+      "explanation": "Source: Unit 5, Depreciation of Fixed Assets. V_5 = 200,000(1 − 0.10)^5 = 200,000(0.9)^5 ≈ Birr 118,098.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q36",
+      "type": "single_choice",
+      "text": "What does the residual or salvage value of a fixed asset mean?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q36-a",
+          "text": "The original purchase price"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q36-b",
+          "text": "The estimated value at the end of its useful life"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q36-c",
+          "text": "The total depreciation charged in the first year"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q36-d",
+          "text": "The annual maintenance expense"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q36-b",
+      "explanation": "Source: Unit 5, Depreciation of Fixed Assets. Residual or salvage value is the estimated amount that can be recovered from an asset at the end of its useful life.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q37",
+      "type": "single_choice",
+      "text": "Which statement distinguishes straight-line depreciation from declining-balance depreciation?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q37-a",
+          "text": "Straight-line depreciation charges an equal amount each full year."
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q37-b",
+          "text": "Straight-line depreciation applies a fixed percentage to the changing book value."
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q37-c",
+          "text": "Declining-balance depreciation always charges the same amount each year."
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q37-d",
+          "text": "Neither method considers the asset's value."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q37-a",
+      "explanation": "Source: Unit 5, Depreciation of Fixed Assets. Under the straight-line method, the depreciable amount is spread evenly over the useful life, producing an equal annual charge for each full year.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q38",
+      "type": "single_choice",
+      "text": "Which is a common reason for establishing a personal savings fund?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q38-a",
+          "text": "To eliminate every future expense"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q38-b",
+          "text": "To prepare for emergencies and unexpected expenses"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q38-c",
+          "text": "To guarantee that all investments produce high returns"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q38-d",
+          "text": "To avoid keeping any financial records"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q38-b",
+      "explanation": "Source: Unit 5, Saving Money and Savings Planning. A savings fund can provide money for emergencies and unexpected expenses. Saving does not eliminate expenses or guarantee investment returns.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q39",
+      "type": "single_choice",
+      "text": "Which action is most important when preparing a practical savings plan?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q39-a",
+          "text": "Set a target without considering income"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q39-b",
+          "text": "Estimate income and expenses, then set a realistic savings goal"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q39-c",
+          "text": "Spend first and save only what is left without tracking it"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q39-d",
+          "text": "Borrow money each month to meet the target"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q39-b",
+      "explanation": "Source: Unit 5, Saving Money and Savings Planning. A practical plan begins by understanding income and expenses, then setting a realistic goal and a regular amount to save.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q40",
+      "type": "single_choice",
+      "text": "Which function of money makes it possible to compare the prices of different goods using a common measure?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q40-a",
+          "text": "Medium of exchange"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q40-b",
+          "text": "Unit of account"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q40-c",
+          "text": "Store of value only"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q40-d",
+          "text": "Means of production"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q40-b",
+      "explanation": "Source: Unit 5, Saving Money and Savings Planning. Money serves as a unit of account, providing a common measure for expressing and comparing prices and values.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q41",
+      "type": "single_choice",
+      "text": "Why should a savings plan consider both access to funds and the risk of loss?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q41-a",
+          "text": "Because every savings product has identical risk and access"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q41-b",
+          "text": "Because funds may be needed quickly and different choices carry different risks"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q41-c",
+          "text": "Because liquidity always increases the interest rate"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q41-d",
+          "text": "Because risk is unrelated to financial decisions"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q41-b",
+      "explanation": "Source: Unit 5, Saving Money and Savings Planning. A sound plan considers liquidity (how easily funds can be accessed) and risk (the possibility of loss), alongside the savings goal and expected return.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q42",
+      "type": "single_choice",
+      "text": "What is an investment strategy?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q42-a",
+          "text": "A plan for choosing investments to pursue financial goals"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q42-b",
+          "text": "A guarantee that an investment cannot lose value"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q42-c",
+          "text": "A method of avoiding all financial decisions"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q42-d",
+          "text": "A schedule for spending all available savings"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q42-a",
+      "explanation": "Source: Unit 5, Investment Strategies and Returns. An investment strategy is a plan for selecting investments in line with goals, time horizon, risk tolerance, and expected return.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q43",
+      "type": "single_choice",
+      "text": "Which description best fits a conservative investment approach?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q43-a",
+          "text": "It accepts high risk in pursuit of rapid gains"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q43-b",
+          "text": "It generally prioritizes lower risk and stability"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q43-c",
+          "text": "It guarantees the highest possible return"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q43-d",
+          "text": "It avoids considering liquidity"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q43-b",
+      "explanation": "Source: Unit 5, Investment Strategies and Returns. A conservative approach generally emphasizes capital preservation and lower risk rather than pursuing the highest possible return.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q44",
+      "type": "single_choice",
+      "text": "What does liquidity describe in an investment?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q44-a",
+          "text": "The ease of converting it into cash without a significant loss in value"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q44-b",
+          "text": "The annual dividend paid to shareholders"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q44-c",
+          "text": "The amount of tax paid on business income"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q44-d",
+          "text": "The length of time an asset has been depreciated"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q44-a",
+      "explanation": "Source: Unit 5, Investment Strategies and Returns. Liquidity is the ease with which an asset can be converted into cash without a significant loss in value.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q45",
+      "type": "single_choice",
+      "text": "A company distributes Birr 120,000 in dividends. It has 6,000 shares, and an investor owns 250 shares. How much dividend does the investor receive?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q45-a",
+          "text": "Birr 2,500"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q45-b",
+          "text": "Birr 5,000"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q45-c",
+          "text": "Birr 10,000"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q45-d",
+          "text": "Birr 20,000"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q45-b",
+      "explanation": "Source: Unit 5, Investment Strategies and Returns. The investor owns 250/6,000 of the shares. Dividend = 120,000 × (250/6,000) = Birr 5,000.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q46",
+      "type": "single_choice",
+      "text": "What is equity financing?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q46-a",
+          "text": "Raising capital by borrowing money that must be repaid"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q46-b",
+          "text": "Raising capital by providing an ownership interest in the business"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q46-c",
+          "text": "Collecting tax on imported goods"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q46-d",
+          "text": "Reducing the book value of fixed assets"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q46-b",
+      "explanation": "Source: Unit 5, Business Financing: Equity and Debt. Equity financing raises funds from owners or investors in exchange for an ownership interest in the business.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q47",
+      "type": "single_choice",
+      "text": "What is debt financing?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q47-a",
+          "text": "Raising funds through borrowing that creates an obligation to repay"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q47-b",
+          "text": "Selling ownership shares without repayment obligations"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q47-c",
+          "text": "Using only retained profits"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q47-d",
+          "text": "Receiving a dividend from another company"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q47-a",
+      "explanation": "Source: Unit 5, Business Financing: Equity and Debt. Debt financing involves borrowing funds and creates an obligation to repay the principal, usually with interest, according to agreed terms.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q48",
+      "type": "single_choice",
+      "text": "Which is a potential advantage of equity financing for a business?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q48-a",
+          "text": "It always gives existing owners more control"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q48-b",
+          "text": "It creates a fixed interest repayment every month"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q48-c",
+          "text": "It does not require scheduled repayment of principal like a loan"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q48-d",
+          "text": "It guarantees that dividends will never be paid"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q48-c",
+      "explanation": "Source: Unit 5, Business Financing: Equity and Debt. Equity funds do not normally require scheduled principal repayments like debt. However, issuing equity may dilute existing owners' control.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q49",
+      "type": "single_choice",
+      "text": "Which is a potential disadvantage of debt financing?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q49-a",
+          "text": "The lender automatically becomes an owner"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q49-b",
+          "text": "Interest and repayment obligations can create financial pressure"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q49-c",
+          "text": "The business must distribute all profits as dividends"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q49-d",
+          "text": "It always eliminates the business's legal obligations"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q49-b",
+      "explanation": "Source: Unit 5, Business Financing: Equity and Debt. Debt creates repayment and interest obligations. These fixed commitments can put pressure on cash flow, especially when business revenue falls.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q50",
+      "type": "single_choice",
+      "text": "Which statement best defines a tax?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q50-a",
+          "text": "A voluntary gift made to a private business"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q50-b",
+          "text": "A compulsory payment imposed by government to raise public revenue"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q50-c",
+          "text": "A loan that must always be repaid with interest"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q50-d",
+          "text": "A dividend paid to company shareholders"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q50-b",
+      "explanation": "Source: Unit 5, Taxation and Direct Taxes in Ethiopia. A tax is a compulsory payment imposed by a government to raise revenue for public purposes; it is not a private loan or voluntary gift.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q51",
+      "type": "single_choice",
+      "text": "Which is a key purpose of government tax revenue?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q51-a",
+          "text": "To finance public services and government functions"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q51-b",
+          "text": "To guarantee profit for every private company"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q51-c",
+          "text": "To replace all household income"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q51-d",
+          "text": "To prevent all forms of trade"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q51-a",
+      "explanation": "Source: Unit 5, Taxation and Direct Taxes in Ethiopia. Tax revenue helps government finance public services and functions, including services and infrastructure that benefit the public.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q52",
+      "type": "single_choice",
+      "text": "Which of the following is generally classified as a direct tax?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q52-a",
+          "text": "Value added tax on a purchase"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q52-b",
+          "text": "Customs duty on imported goods"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q52-c",
+          "text": "Tax on an individual's or business's taxable income"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q52-d",
+          "text": "Excise tax on a selected product"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q52-c",
+      "explanation": "Source: Unit 5, Taxation and Direct Taxes in Ethiopia. A direct tax is imposed directly on a person or entity, commonly on income or profit. VAT, customs duty, and excise tax are indirect taxes.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q53",
+      "type": "single_choice",
+      "text": "A taxpayer has taxable income of Birr 100,000. Using a hypothetical tax rate of 20% and a deduction of Birr 5,000, what is the tax liability under the formula used in the textbook examples?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q53-a",
+          "text": "Birr 5,000"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q53-b",
+          "text": "Birr 15,000"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q53-c",
+          "text": "Birr 20,000"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q53-d",
+          "text": "Birr 25,000"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q53-b",
+      "explanation": "Source: Unit 5, Taxation and Direct Taxes in Ethiopia. Tax liability = taxable income × applicable rate − deduction = 100,000 × 0.20 − 5,000 = Birr 15,000. The rate and deduction here are supplied by the question.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q54",
+      "type": "single_choice",
+      "text": "Dividend income received by an individual is treated in the Unit 5 discussion as which kind of tax subject?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q54-a",
+          "text": "Income subject to direct taxation"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q54-b",
+          "text": "A customs duty"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q54-c",
+          "text": "A turnover tax on gross sales"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q54-d",
+          "text": "A stamp duty on a document"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q54-a",
+      "explanation": "Source: Unit 5, Taxation and Direct Taxes in Ethiopia. The unit discusses tax on dividend income under direct taxes and income categories; it is not a customs, turnover, or stamp duty.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q55",
+      "type": "single_choice",
+      "text": "Which statement best describes an indirect tax?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q55-a",
+          "text": "A tax imposed directly on a person's taxable income"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q55-b",
+          "text": "A tax imposed on goods or services whose burden may be passed to consumers"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q55-c",
+          "text": "A compulsory payment made only by company owners"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q55-d",
+          "text": "A tax that can never affect the final price of a product"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q55-b",
+      "explanation": "Source: Unit 5, Indirect Taxes: VAT, Turnover, Excise, Customs, and Stamp Duty. An indirect tax is imposed on goods or services, and the person or business paying it to the authority may pass its cost on to the consumer.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q56",
+      "type": "single_choice",
+      "text": "A product has a VAT-exclusive price of Birr 7,500. At a VAT rate of 15%, how much VAT is added?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q56-a",
+          "text": "Birr 750"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q56-b",
+          "text": "Birr 1,000"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q56-c",
+          "text": "Birr 1,125"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q56-d",
+          "text": "Birr 8,625"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q56-c",
+      "explanation": "Source: Unit 5, Indirect Taxes: VAT, Turnover, Excise, Customs, and Stamp Duty. VAT = VAT-exclusive price × rate = 7,500 × 0.15 = Birr 1,125.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q57",
+      "type": "single_choice",
+      "text": "A price of Birr 7,500 already includes VAT at 15%. What is the VAT-exclusive price?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q57-a",
+          "text": "Birr 6,375"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q57-b",
+          "text": "Birr 6,521.74"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q57-c",
+          "text": "Birr 7,500"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q57-d",
+          "text": "Birr 8,625"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q57-b",
+      "explanation": "Source: Unit 5, Indirect Taxes: VAT, Turnover, Excise, Customs, and Stamp Duty. VAT-inclusive price = exclusive price × 1.15. Therefore the exclusive price is 7,500/1.15 ≈ Birr 6,521.74.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q58",
+      "type": "single_choice",
+      "text": "A business has turnover of Birr 400,000 and the question specifies a turnover tax rate of 2%. What is the turnover tax?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q58-a",
+          "text": "Birr 800"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q58-b",
+          "text": "Birr 4,000"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q58-c",
+          "text": "Birr 8,000"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q58-d",
+          "text": "Birr 20,000"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q58-c",
+      "explanation": "Source: Unit 5, Indirect Taxes: VAT, Turnover, Excise, Customs, and Stamp Duty. Turnover tax is calculated on turnover in this question: 400,000 × 0.02 = Birr 8,000. The rate is supplied in the question.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q59",
+      "type": "single_choice",
+      "text": "Which tax is typically applied to selected categories of goods, as distinct from a general tax on income?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q59-a",
+          "text": "Excise tax"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q59-b",
+          "text": "Personal income tax"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q59-c",
+          "text": "Business income tax"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q59-d",
+          "text": "Dividend tax"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q59-a",
+      "explanation": "Source: Unit 5, Indirect Taxes: VAT, Turnover, Excise, Customs, and Stamp Duty. Excise tax is an indirect tax applied to selected categories of goods. Income taxes are direct taxes on income.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit5-exam-q60",
+      "type": "single_choice",
+      "text": "Which pairing correctly matches the tax with its usual subject?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit5-exam-q60-a",
+          "text": "Customs duty — imported goods; stamp duty — specified documents or legal instruments"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q60-b",
+          "text": "Customs duty — salaries; stamp duty — annual business profit"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q60-c",
+          "text": "Customs duty — dividends; stamp duty — household savings"
+        },
+        {
+          "id": "mathematics-g12-unit5-exam-q60-d",
+          "text": "Customs duty — employee wages; stamp duty — company shares only"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit5-exam-q60-a",
+      "explanation": "Source: Unit 5, Indirect Taxes: VAT, Turnover, Excise, Customs, and Stamp Duty. Customs duty is associated with goods crossing customs borders, especially imports. Stamp duty applies to specified documents or legal instruments.",
+      "difficulty": "medium",
+      "marks": 2
+    }
+  ]
+}

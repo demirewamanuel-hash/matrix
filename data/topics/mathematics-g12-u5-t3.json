@@ -1,0 +1,174 @@
+{
+  "id": "mathematics-g12-u5-t3",
+  "unitId": "mathematics-g12-u5",
+  "title": "Proportion and Compound Proportion",
+  "description": "Explains proportions as equal ratios and develops direct, inverse, and compound proportional relationships used in practical business situations.",
+  "learningObjectives": [
+    "Define a proportion and identify its terms",
+    "Use the product of extremes and means to solve proportions",
+    "Solve direct-proportion problems",
+    "Solve inverse-proportion problems",
+    "Model compound proportion relationships"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t3-1",
+        "level": 2,
+        "content": "Meaning of proportion"
+      },
+      {
+        "type": "definition",
+        "id": "u5t3-2",
+        "title": "Proportion",
+        "content": "A proportion is an equation between two ratios, such as a/b = c/d, where the denominators are nonzero."
+      },
+      {
+        "type": "formula",
+        "id": "u5t3-3",
+        "content": "If a/b = c/d, then a × d = b × c. The product of the extremes equals the product of the means."
+      },
+      {
+        "type": "example",
+        "id": "u5t3-4",
+        "title": "Scale drawing",
+        "content": "A construction plan uses a scale of 1 cm to 25 m. A distance of 3.20 cm on the plan represents 3.20 × 2,500 cm = 8,000 cm = 80 m on the ground."
+      },
+      {
+        "type": "heading",
+        "id": "u5t3-5",
+        "level": 2,
+        "content": "Direct and inverse proportion"
+      },
+      {
+        "type": "definition",
+        "id": "u5t3-6",
+        "title": "Constant of variation",
+        "content": "For direct proportion, y/x = k and y = kx. For inverse proportion, xy = k, where k is a positive constant."
+      },
+      {
+        "type": "heading",
+        "id": "u5t3-7",
+        "level": 2,
+        "content": "Compound proportion"
+      },
+      {
+        "type": "example",
+        "id": "u5t3-8",
+        "title": "Boyle's law example",
+        "content": "At constant temperature, pressure and volume are inversely proportional. If a gas has volume 4 m³ at pressure 1 kilopascal, then at volume 3 m³ the pressure is found from P₁V₁ = P₂V₂: 1 × 4 = P₂ × 3, so P₂ = 4/3 kilopascals."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u5-t3-q1",
+      "type": "single_choice",
+      "text": "If 5:30 = 1:6, which statement expresses the proportion property correctly?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t3-q1-a",
+          "text": "5 × 6 = 30 × 1"
+        },
+        {
+          "id": "mathematics-g12-u5-t3-q1-b",
+          "text": "5 × 30 = 1 × 6"
+        },
+        {
+          "id": "mathematics-g12-u5-t3-q1-c",
+          "text": "5 + 6 = 30 + 1"
+        },
+        {
+          "id": "mathematics-g12-u5-t3-q1-d",
+          "text": "5/30 = 6/1"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t3-q1-a",
+      "explanation": "The product of the extremes equals the product of the means: 5 × 6 = 30 × 1.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t3-q2",
+      "type": "single_choice",
+      "text": "If y varies directly with x and y = 9 when x = 1, what is the equation relating y and x?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t3-q2-a",
+          "text": "y = x/9"
+        },
+        {
+          "id": "mathematics-g12-u5-t3-q2-b",
+          "text": "y = 9x"
+        },
+        {
+          "id": "mathematics-g12-u5-t3-q2-c",
+          "text": "y = 9 + x"
+        },
+        {
+          "id": "mathematics-g12-u5-t3-q2-d",
+          "text": "y = 9/x"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t3-q2-b",
+      "explanation": "For direct proportion y = kx. Since y/x = 9/1 = 9, the equation is y = 9x.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t3-q3",
+      "type": "single_choice",
+      "text": "If x and y vary inversely, which quantity remains constant?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t3-q3-a",
+          "text": "x + y"
+        },
+        {
+          "id": "mathematics-g12-u5-t3-q3-b",
+          "text": "x − y"
+        },
+        {
+          "id": "mathematics-g12-u5-t3-q3-c",
+          "text": "xy"
+        },
+        {
+          "id": "mathematics-g12-u5-t3-q3-d",
+          "text": "x/y"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t3-q3-c",
+      "explanation": "For inverse proportion, the product xy remains constant.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t3-q4",
+      "type": "single_choice",
+      "text": "A gas has volume 4 m³ at pressure 1 kPa. At constant temperature, what is the pressure when the volume is 3 m³?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t3-q4-a",
+          "text": "0.75 kPa"
+        },
+        {
+          "id": "mathematics-g12-u5-t3-q4-b",
+          "text": "1.00 kPa"
+        },
+        {
+          "id": "mathematics-g12-u5-t3-q4-c",
+          "text": "1.33 kPa"
+        },
+        {
+          "id": "mathematics-g12-u5-t3-q4-d",
+          "text": "4.00 kPa"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t3-q4-c",
+      "explanation": "Using P₁V₁ = P₂V₂ gives 1 × 4 = P₂ × 3, so P₂ = 4/3 ≈ 1.33 kPa.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

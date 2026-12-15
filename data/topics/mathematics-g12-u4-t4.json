@@ -1,0 +1,241 @@
+{
+  "id": "mathematics-g12-u4-t4",
+  "unitId": "mathematics-g12-u4",
+  "title": "Vertices, Non-Negativity Constraints, and Further Systems",
+  "description": "Extend graphical systems by identifying corner points, applying non-negativity constraints, and determining the vertices of feasible regions.",
+  "learningObjectives": [
+    "Define a vertex or corner point of a solution region",
+    "Apply non-negativity constraints when variables represent quantities",
+    "Find coordinates of feasible-region vertices from boundary-line intersections",
+    "Model practical restrictions as systems of linear inequalities"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "lp-t4-h1",
+        "level": 2,
+        "content": "4.1.5 Further on the System of Inequalities"
+      },
+      {
+        "type": "definition",
+        "id": "lp-t4-d1",
+        "title": "Vertex (corner point)",
+        "content": "A point of intersection of two or more boundary lines of a solution region."
+      },
+      {
+        "type": "paragraph",
+        "id": "lp-t4-p1",
+        "content": "In practical situations, variables such as quantities produced, articles purchased, and hours worked cannot be negative. In such cases, the constraints include $x\\geq0$ and $y\\geq0$, so the feasible region lies in the first quadrant."
+      },
+      {
+        "type": "example",
+        "id": "lp-t4-e1",
+        "title": "A three-constraint system",
+        "content": "Solve the system $5x+4y\\leq40$, $x\\geq1$, and $y\\geq2$. Rewrite the first inequality as $y\\leq-\\frac54x+10$. Draw the three boundary lines $y=-\\frac54x+10$, $x=1$, and $y=2$. The intersection of the sloping line and $x=1$ is $(1,\\frac{35}{4})$; the intersection of the sloping line and $y=2$ is $(\\frac{32}{5},2)$. The feasible region includes the boundaries because the inequalities are inclusive (Figure 4.10)."
+      },
+      {
+        "type": "example",
+        "id": "lp-t4-e2",
+        "title": "Ficho’s answer-sheet and pencil budget",
+        "content": "Let $x$ be the number of answer sheets and $y$ the number of pencils. The number of answer sheets must be at least 40 more than pencils, and the total cost is at most Birr 400, with each answer sheet costing Birr 1 and each pencil Birr 2. The model is $x\\geq y+40$, $x+2y\\leq400$, $x\\geq0$, $y\\geq0$. The boundary lines are $y=x-40$ and $y=-\\frac12x+200$, together with the axes. The feasible-region vertices are $(40,0)$, $(160,120)$, and $(400,0)$ (Figure 4.11)."
+      },
+      {
+        "type": "example",
+        "id": "lp-t4-e3",
+        "title": "A system with three sloping boundaries",
+        "content": "Graph $y\\leq-2x+22$, $y\\leq-x+13$, $y\\leq-\\frac25x+10$, $x\\geq0$, and $y\\geq0$. The common first-quadrant region is bounded by the axes and the lower portions of the three lines. Figure 4.12 labels the feasible-region corner points $(0,0)$, $(0,10)$, $(5,8)$, and $(9,4)$. The intersection $(\\frac{15}{2},7)$ of two boundary lines is shown for reference but is outside the feasible region because it does not satisfy all constraints."
+      },
+      {
+        "type": "callout",
+        "id": "lp-t4-c1",
+        "title": "Graph references",
+        "content": "Figure 4.10 (p.256; `figure_4_10.jpg`) shows the first-quadrant feasible region for the fencing/budget-style constraint system. Figure 4.11 (p.258; `figure_4_11.jpg`) shows the answer-sheet and pencil model. Figure 4.12 (p.259; `figure_4_12.jpg`) shows a feasible region formed by three sloping boundaries and the coordinate axes.",
+        "variant": "important"
+      },
+      {
+        "type": "heading",
+        "id": "lp-t4-h2",
+        "level": 3,
+        "content": "Exercise 4.5 and review practice"
+      },
+      {
+        "type": "list",
+        "id": "lp-t4-l1",
+        "ordered": false,
+        "items": [
+          "Exercise 4.5(1): Solve the system $y\\leq-2x+5$, $x\\geq0$, $y\\geq1$.",
+          "Exercise 4.5(2): Solve the system $y\\leq-\\frac12x+5$, $y\\leq-x+8$, $y\\leq x$, $x\\geq0$, $y\\geq0$.",
+          "Exercise 4.5(3): A rectangular field is built with at most 200 metres of fencing. Write a linear inequality in terms of length $l$ and width $w$, and sketch all possible solutions.",
+          "Exercise 4.5(4): A company sells one product for Birr 8 and another for Birr 12. If revenue must be at least Birr 2,400, write and graph the inequality in terms of quantities $x$ and $y$.",
+          "Exercise 4.5(5): Yiseresh displays at least 25 photographs. Each small photo costs Birr 40 and each large photo Birr 80; the total budget is at most Birr 2,000. Formulate and graph the system, then test 20 small plus 10 large and 10 small plus 30 large photos.",
+          "Review Exercise 4: Solve the system $y\\leq-5x+2$, $x\\geq0$, $y\\geq1$. "
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u4-t4-q01",
+      "type": "single_choice",
+      "text": "What is a vertex (corner point) of a solution region?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t4-q01-a",
+          "text": "Any point outside the shaded region"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q01-b",
+          "text": "A point where two or more boundary lines intersect"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q01-c",
+          "text": "The midpoint of a boundary line"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q01-d",
+          "text": "The point where the axes cross only"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t4-q01-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.5 (Further on systems of inequalities). This is a textbook-based assessment question, not a verbatim textbook MCQ. A vertex, also called a corner point, is a point of intersection of two or more boundary lines of a solution region.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t4-q02",
+      "type": "single_choice",
+      "text": "What do the constraints $x\\geq0$ and $y\\geq0$ restrict the solution region to?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t4-q02-a",
+          "text": "The third quadrant"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q02-b",
+          "text": "The second quadrant"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q02-c",
+          "text": "The first quadrant, including its axes"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q02-d",
+          "text": "Only the positive $x$-axis"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t4-q02-c",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.5 (Further on systems of inequalities). This is a textbook-based assessment question, not a verbatim textbook MCQ. Both variables are non-negative, so feasible points lie in the first quadrant or on its coordinate axes.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t4-q03",
+      "type": "single_choice",
+      "text": "In Ficho's supply problem, $x$ is the number of answer sheets and $y$ is the number of pencils. 'At least 40 more answer sheets than pencils' is represented by:",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t4-q03-a",
+          "text": "$x\\leq y+40$"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q03-b",
+          "text": "$x\\geq y+40$"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q03-c",
+          "text": "$y\\geq x+40$"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q03-d",
+          "text": "$x+y\\geq40$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t4-q03-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.5 (Further on systems of inequalities). This is a textbook-based assessment question, not a verbatim textbook MCQ. At least 40 more answer sheets means the number of answer sheets is greater than or equal to the number of pencils plus 40.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t4-q04",
+      "type": "single_choice",
+      "text": "If answer sheets cost Birr 1 each and pencils cost Birr 2 each, with a total budget of at most Birr 400, which constraint applies?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t4-q04-a",
+          "text": "$x+2y\\leq400$"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q04-b",
+          "text": "$x+2y\\geq400$"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q04-c",
+          "text": "$2x+y\\leq400$"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q04-d",
+          "text": "$x+y=400$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t4-q04-a",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.5 (Further on systems of inequalities). This is a textbook-based assessment question, not a verbatim textbook MCQ. The total cost is $x+2y$. 'At most Birr 400' means it cannot exceed 400.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t4-q05",
+      "type": "single_choice",
+      "text": "Does the point $(150,100)$ satisfy Ficho's constraints $x\\geq y+40$ and $x+2y\\leq400$?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t4-q05-a",
+          "text": "Yes, because $150\\geq140$ and $350\\leq400$"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q05-b",
+          "text": "No, because $150<140$"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q05-c",
+          "text": "No, because $350>400$"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q05-d",
+          "text": "Yes, because $150+100=250$ only"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t4-q05-a",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.5 (Further on systems of inequalities). This is a textbook-based assessment question, not a verbatim textbook MCQ. For $(150,100)$, the first condition is $150\\geq140$ and the budget condition is $150+2(100)=350\\leq400$. Both hold.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t4-q06",
+      "type": "single_choice",
+      "text": "Which ordered pair is permitted by the non-negativity constraints?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t4-q06-a",
+          "text": "$(-2,5)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q06-b",
+          "text": "$(3,-1)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q06-c",
+          "text": "$(0,4)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t4-q06-d",
+          "text": "$(-1,-1)$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t4-q06-c",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.5 (Further on systems of inequalities). This is a textbook-based assessment question, not a verbatim textbook MCQ. Non-negativity requires both coordinates to be zero or positive. Only $(0,4)$ meets both conditions.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "id": "mathematics-g12-u4-t1",
+  "unitId": "mathematics-g12-u4",
+  "title": "Linear Inequalities in One Variable and Word Problems",
+  "description": "Review the meaning and solution of linear inequalities, apply inequality rules, and translate everyday limits into mathematical statements.",
+  "learningObjectives": [
+    "Distinguish an inequality from an equation and identify its solution set",
+    "Apply the rules for adding, subtracting, multiplying, and dividing inequalities",
+    "Solve linear inequalities in one variable and represent solutions on a number line",
+    "Translate simple word problems into linear inequalities"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "lp-t1-h1",
+        "level": 2,
+        "content": "Unit 4: Introduction to Linear Programming"
+      },
+      {
+        "type": "paragraph",
+        "id": "lp-t1-p1",
+        "content": "The unit develops graphical methods for solving systems of linear inequalities and introductory linear programming problems. It also introduces real-life applications and the use of a spreadsheet to solve linear programming problems. The textbook assumes prior study of linear equations, inequalities, and systems of inequalities in Grade 9."
+      },
+      {
+        "type": "list",
+        "id": "lp-t1-l1",
+        "ordered": false,
+        "items": [
+          "Deduce how to find regions of inequality graphs.",
+          "Solve systems of linear inequalities.",
+          "Construct linear programming problems.",
+          "Solve real-life linear programming problems.",
+          "Use a spreadsheet to solve linear programming problems."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "lp-t1-h2",
+        "level": 3,
+        "content": "4.1.1 Inequalities"
+      },
+      {
+        "type": "paragraph",
+        "id": "lp-t1-p2",
+        "content": "An inequality is a mathematical statement involving one of the signs $<$, $>$, $\\leq$, or $\\geq$. Unlike an equation, an inequality does not contain an equality sign. The two sides are called the left-hand side and the right-hand side."
+      },
+      {
+        "type": "example",
+        "id": "lp-t1-e1",
+        "title": "Buying wheat flour with a fixed budget",
+        "content": "Alem has Birr 500 to buy wheat flour in 5 kg packets. Each packet costs Birr 130. If $x$ is the number of packets, the total cost is $130x$. Since the amount spent cannot exceed Birr 500, the model is $130x < 500$ in the textbook example. Because $x$ cannot be negative or fractional, testing whole-number values gives $x=0,1,2,3$ as the values that make the inequality true. The solution set shown is $\\{0,1,2,3\\}$. The example illustrates how solutions of an inequality are the values of the variable that make the statement true."
+      },
+      {
+        "type": "heading",
+        "id": "lp-t1-h3",
+        "level": 3,
+        "content": "Rules for solving inequalities"
+      },
+      {
+        "type": "list",
+        "id": "lp-t1-l2",
+        "ordered": false,
+        "items": [
+          "Adding the same number to, or subtracting the same number from, both sides does not change the inequality sign.",
+          "Multiplying or dividing both sides by the same positive number does not change the inequality sign.",
+          "Multiplying or dividing both sides by a negative number reverses the inequality sign."
+        ]
+      },
+      {
+        "type": "callout",
+        "id": "lp-t1-c1",
+        "title": "Important: reverse the sign for a negative multiplier",
+        "content": "The inequality sign is reversed whenever both sides are multiplied or divided by a negative number. This is the important exception to the ordinary manipulation rules.",
+        "variant": "important"
+      },
+      {
+        "type": "example",
+        "id": "lp-t1-e2",
+        "title": "Solving $7x+3<5x+9$",
+        "content": "Subtract $5x$ and $3$ from both sides: $7x+3<5x+9$, so $2x<6$, and hence $x<3$. The solution is represented by the interval $(-\\infty,3)$ and by an open point at 3 with the number line shaded to the left (Figure 4.1)."
+      },
+      {
+        "type": "example",
+        "id": "lp-t1-e3",
+        "title": "Solving a compound inequality",
+        "content": "Solve $2x-3<1$ and $4x-1\\geq1$. The first inequality gives $x<2$. The second gives $4x\\geq2$, so $x\\geq\\frac12$. Combining them gives $\\frac12\\leq x<2$ (Figure 4.2)."
+      },
+      {
+        "type": "example",
+        "id": "lp-t1-e4",
+        "title": "Solving an inequality with fractions",
+        "content": "For $\\frac{3x-5}{2}\\geq\\frac{x+1}{4}-2$, multiply both sides by 4, which is positive, to obtain $2(3x-5)\\geq x+1-8$. Simplifying gives $6x-10\\geq x-7$, then $5x\\geq3$, and finally $x\\geq\\frac35$. The interval is $[\\frac35,\\infty)$ (Figure 4.3)."
+      },
+      {
+        "type": "callout",
+        "id": "lp-t1-c2",
+        "title": "Number-line visuals",
+        "content": "Figure 4.1 (textbook p.241; visual asset `figure_4_1.jpg`) shows $x<3$. Figure 4.2 (p.242; `figure_4_2.jpg`) shows $\\frac12\\leq x<2$. Figure 4.3 (p.242; `figure_4_3.jpg`) shows $x\\geq\\frac35$. The open/closed endpoints and shaded direction encode whether a boundary value is excluded or included.",
+        "variant": "important"
+      },
+      {
+        "type": "heading",
+        "id": "lp-t1-h4",
+        "level": 3,
+        "content": "4.1.2 Word Problem of Linear Inequality"
+      },
+      {
+        "type": "paragraph",
+        "id": "lp-t1-p3",
+        "content": "The textbook gives a three-step procedure for solving a word problem involving a linear inequality."
+      },
+      {
+        "type": "list",
+        "id": "lp-t1-l3",
+        "ordered": true,
+        "items": [
+          "Step 1: Understand the problem.",
+          "Step 2: Set up the mathematical model.",
+          "Step 3: Solve the problem."
+        ]
+      },
+      {
+        "type": "example",
+        "id": "lp-t1-e5",
+        "title": "Exercise books and pens",
+        "content": "A student has Birr 120. An exercise book costs Birr 20 and a pen costs Birr 10. If $x$ is the number of exercise books and $y$ is the number of pens, the total cost is $20x+10y$, and the budget condition is $20x+10y\\leq120$."
+      },
+      {
+        "type": "example",
+        "id": "lp-t1-e6",
+        "title": "Taxi fare",
+        "content": "A taxi charges a flat rate of Birr 1.75 and an additional Birr 0.75 per kilometre. If $x$ is the distance travelled and the passenger has at most Birr 10, then $T=0.75x+1.75\\leq10$. Solving gives $x\\leq11$. The maximum distance is 11 km."
+      },
+      {
+        "type": "example",
+        "id": "lp-t1-e7",
+        "title": "Consecutive odd natural numbers",
+        "content": "Let $n$ be a natural number. Two consecutive odd natural numbers are $2n-1$ and $2n+1$. If both are larger than 20 and their sum is less than 80, then $2n-1>20$ and $(2n-1)+(2n+1)<80$. These give $n>\\frac{21}{2}$ and $n<20$. Thus $n$ can be 11 through 19, producing the pairs $(21,23),(23,25),(25,27),(27,29),(29,31),(31,33),(33,35),(35,37),(37,39)$."
+      },
+      {
+        "type": "heading",
+        "id": "lp-t1-h5",
+        "level": 3,
+        "content": "Exercise 4.1: Solving inequalities"
+      },
+      {
+        "type": "list",
+        "id": "lp-t1-l4",
+        "ordered": false,
+        "items": [
+          "a) Solve $5x+1<2x+7$ and show the solution on a number line.",
+          "b) Solve the system $3x+1<16$ and $-2x+5\\leq13$.",
+          "c) Solve the compound inequality $-1<-2x+3\\leq2$.",
+          "d) Solve $\\frac{2x}{3}-3>\\frac{16x}{21}-\\frac{13}{3}-\\frac{2x}{15}$.",
+          "e) Solve $\\frac{x-4}{2}<\\frac{7x}{2}-(3x+2)$.",
+          "f) Solve $5(x-4)+17-14x>13-4x$.",
+          "g) Solve $12x-1\\leq3(4x-3)$.",
+          "h) Solve $11(2x-15)<x+3$.",
+          "i) Solve $\\frac{x}{x-3}<2$, where $x\\ne3$.",
+          "j) Solve $\\frac{x+2}{x}-1\\geq0$, where $x\\ne0$."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "lp-t1-h6",
+        "level": 3,
+        "content": "Exercise 4.2: Word problems involving inequalities"
+      },
+      {
+        "type": "list",
+        "id": "lp-t1-l5",
+        "ordered": false,
+        "items": [
+          "1) To obtain an A grade, a student must average 85 marks or more in five examinations. Semira scored 87, 82, 81, and 80 in the first four examinations. Find the minimum mark she must obtain in the fifth examination.",
+          "2) Find all pairs of consecutive odd positive integers that are both smaller than 20 and whose sum is greater than 21.",
+          "3a) Lenssa practices bicycling for at least 12 hours per week. Each session lasts 3/4 of an hour. If she has already practiced 3 hours this week, determine how many more sessions she needs to meet or exceed her weekly goal.",
+          "3b) A rectangular prism has a base length of 13 cm and width of 1/2 cm. Its volume is less than or equal to 65 cm^3. Find all possible heights."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u4-t1-q01",
+      "type": "single_choice",
+      "text": "Alem has Birr 500 and each packet of wheat flour costs Birr 130. What is the greatest whole number of packets she can buy without exceeding her budget?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t1-q01-a",
+          "text": "2 packets"
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q01-b",
+          "text": "3 packets"
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q01-c",
+          "text": "4 packets"
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q01-d",
+          "text": "5 packets"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t1-q01-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.1–4.1.2 (Inequalities and word problems of linear inequalities). This is a textbook-based assessment question, not a verbatim textbook MCQ. Three packets cost Birr 390, while four packets cost Birr 520 and exceed the Birr 500 budget.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t1-q02",
+      "type": "single_choice",
+      "text": "Solve the inequality $7x+3<5x+9$.",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t1-q02-a",
+          "text": "$x<3$"
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q02-b",
+          "text": "$x>3$"
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q02-c",
+          "text": "$x<-3$"
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q02-d",
+          "text": "$x> -3$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t1-q02-a",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.1–4.1.2 (Inequalities and word problems of linear inequalities). This is a textbook-based assessment question, not a verbatim textbook MCQ. Subtracting $5x$ and 3 from both sides gives $2x<6$, so $x<3$.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t1-q03",
+      "type": "single_choice",
+      "text": "Which statement is correct when both sides of an inequality are divided by a negative number?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t1-q03-a",
+          "text": "The inequality sign stays the same."
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q03-b",
+          "text": "The inequality sign is reversed."
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q03-c",
+          "text": "The inequality becomes an equation."
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q03-d",
+          "text": "The variables must be removed."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t1-q03-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.1–4.1.2 (Inequalities and word problems of linear inequalities). This is a textbook-based assessment question, not a verbatim textbook MCQ. The sign of an inequality reverses whenever both sides are multiplied or divided by a negative number.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t1-q04",
+      "type": "single_choice",
+      "text": "Solve the compound inequalities $2x-3<1$ and $4x-1\\geq1$ simultaneously.",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t1-q04-a",
+          "text": "$x<\\frac12$"
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q04-b",
+          "text": "$x\\geq2$"
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q04-c",
+          "text": "$\\frac12\\leq x<2$"
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q04-d",
+          "text": "$-2<x\\leq\\frac12$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t1-q04-c",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.1–4.1.2 (Inequalities and word problems of linear inequalities). This is a textbook-based assessment question, not a verbatim textbook MCQ. The first inequality gives $x<2$. The second gives $x\\geq\\frac12$. Their common solution is $\\frac12\\leq x<2$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t1-q05",
+      "type": "single_choice",
+      "text": "A taxi charges Birr 1.75 plus Birr 0.75 per kilometre. With a maximum budget of Birr 10, what is the maximum distance?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t1-q05-a",
+          "text": "8 km"
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q05-b",
+          "text": "10 km"
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q05-c",
+          "text": "11 km"
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q05-d",
+          "text": "12 km"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t1-q05-c",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.1–4.1.2 (Inequalities and word problems of linear inequalities). This is a textbook-based assessment question, not a verbatim textbook MCQ. The model is $0.75x+1.75\\leq10$. Subtracting 1.75 and dividing by 0.75 gives $x\\leq11$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t1-q06",
+      "type": "single_choice",
+      "text": "A student has Birr 120. Exercise books cost Birr 20 each and pens cost Birr 10 each. Which inequality represents the budget if $x$ is books and $y$ is pens?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t1-q06-a",
+          "text": "$20x+10y\\geq120$"
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q06-b",
+          "text": "$20x+10y\\leq120$"
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q06-c",
+          "text": "$10x+20y=120$"
+        },
+        {
+          "id": "mathematics-g12-u4-t1-q06-d",
+          "text": "$20x-10y\\leq120$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t1-q06-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.1–4.1.2 (Inequalities and word problems of linear inequalities). This is a textbook-based assessment question, not a verbatim textbook MCQ. The total cost is $20x+10y$. Since the student cannot spend more than Birr 120, the total must be less than or equal to 120.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

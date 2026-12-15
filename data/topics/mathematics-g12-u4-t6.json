@@ -1,0 +1,330 @@
+{
+  "id": "mathematics-g12-u4-t6",
+  "unitId": "mathematics-g12-u4",
+  "title": "The Graphical Corner Point Method for Optimization",
+  "description": "Use the vertices of a feasible region to find maximum or minimum values of a linear objective function, and distinguish bounded from unbounded regions.",
+  "learningObjectives": [
+    "Define bounded and unbounded feasible regions",
+    "State the textbook theorems about optimal values at corner points",
+    "Apply the corner point method to maximize or minimize an objective function",
+    "Recognize when an unbounded region may have no maximum or minimum value"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "lp-t6-h1",
+        "level": 2,
+        "content": "4.2.1 Steps to Solve a Linear Programming Problem"
+      },
+      {
+        "type": "definition",
+        "id": "lp-t6-d1",
+        "title": "Corner point",
+        "content": "A point in the region which is the intersection of two boundary lines."
+      },
+      {
+        "type": "definition",
+        "id": "lp-t6-d2",
+        "title": "Bounded feasible region",
+        "content": "A feasible region of a system of linear inequalities that can be enclosed within a line."
+      },
+      {
+        "type": "definition",
+        "id": "lp-t6-d3",
+        "title": "Unbounded feasible region",
+        "content": "A feasible region that is not enclosed within a line and extends indefinitely in at least one direction."
+      },
+      {
+        "type": "paragraph",
+        "id": "lp-t6-p1",
+        "content": "The textbook states that proofs of the following theorems are beyond the scope of the unit."
+      },
+      {
+        "type": "callout",
+        "id": "lp-t6-c1",
+        "title": "Theorem 4.1",
+        "content": "If a linear objective function $Z=ax+by$ has an optimal value on a feasible region, that optimal value must occur at a corner point (vertex) of the feasible region.",
+        "variant": "important"
+      },
+      {
+        "type": "callout",
+        "id": "lp-t6-c2",
+        "title": "Theorem 4.2",
+        "content": "If the feasible region is bounded, the objective function has both a maximum and a minimum value on the region, and each occurs at a corner point (vertex).",
+        "variant": "important"
+      },
+      {
+        "type": "callout",
+        "id": "lp-t6-c3",
+        "title": "Remark for an unbounded region",
+        "content": "If the feasible region is unbounded, a maximum or minimum value may not exist. If an optimum does exist, Theorem 4.1 says it must occur at a corner point.",
+        "variant": "important"
+      },
+      {
+        "type": "heading",
+        "id": "lp-t6-h2",
+        "level": 3,
+        "content": "Steps of the corner point method"
+      },
+      {
+        "type": "list",
+        "id": "lp-t6-l1",
+        "ordered": true,
+        "items": [
+          "Step 1: Draw the graph of the feasible region.",
+          "Step 2: Determine the coordinates of the corner points, by inspection or by solving the equations of the two boundary lines that meet at each point.",
+          "Step 3: Evaluate the objective function at each corner point. Let $M$ and $m$ be the largest and smallest values, respectively.",
+          "Step 4: If the feasible region is bounded, $M$ and $m$ are the maximum and minimum values of $Z$. If it is unbounded, determine whether the objective function can continue to increase or decrease without bound."
+        ]
+      },
+      {
+        "type": "example",
+        "id": "lp-t6-e1",
+        "title": "Maximize $Z=x+y$",
+        "content": "Maximize $Z=x+y$ subject to $x+2y\\leq4$, $x-y\\leq1$, $x\\geq0$, and $y\\geq0$. Rewrite the constraints as $y\\leq-\\frac12x+2$ and $y\\geq x-1$, and graph the feasible region. Its corner points are $(0,0)$, $(1,0)$, $(0,2)$, and $(2,1)$. The corresponding objective values are 0, 1, 2, and 3. The maximum is 3 at $(2,1)$ (Figure 4.14)."
+      },
+      {
+        "type": "example",
+        "id": "lp-t6-e2",
+        "title": "Maximize $Z=3x+2y$ on the same region",
+        "content": "Using the same feasible region as Example 1, evaluate $Z=3x+2y$ at $(0,0)$, $(1,0)$, $(2,1)$, and $(0,2)$. The values are 0, 3, 8, and 4, respectively. Therefore, the maximum value is 8 at $(2,1)$. The textbook includes the corner-point evaluation table on p.269."
+      },
+      {
+        "type": "example",
+        "id": "lp-t6-e3",
+        "title": "Maximize $Z=4x+6y$",
+        "content": "The constraints are $y\\leq x+1$, $y\\leq-x+27$, $y\\leq-\\frac25x+18$, and $x,y\\geq0$. The textbook lists the feasible-region vertices as $(0,0)$, $(27,0)$, $(15,12)$, $(\\frac{85}{7},\\frac{92}{7})$, and $(0,1)$. Evaluating $Z=4x+6y$ gives 0, 108, 132, approximately 127.43, and 6. The maximum is 132 at $(15,12)$ (Figure 4.15)."
+      },
+      {
+        "type": "example",
+        "id": "lp-t6-e4",
+        "title": "Minimize $Z=2x+4y$ in an unbounded region",
+        "content": "The constraints are $y\\geq-\\frac12x+5$, $y\\geq-3x+10$, $x\\geq0$, and $y\\geq0$. The feasible region is unbounded, so the problem has no maximum value. The corner points shown are $(0,10)$, $(2,4)$, and $(10,0)$, where the objective values are 40, 20, and 20. The minimum is 20. Every point on the line segment joining $(2,4)$ and $(10,0)$ gives the same minimum, so the solution is not unique (Figure 4.16)."
+      },
+      {
+        "type": "callout",
+        "id": "lp-t6-c4",
+        "title": "Observations from the unbounded example",
+        "content": "An optimization problem can have infinitely many optimal solutions. In the example above, every point on the indicated line segment gives the same minimum value. The text also notes that not every optimization problem has a unique pair $(x,y)$ corresponding to the optimum.",
+        "variant": "important"
+      },
+      {
+        "type": "callout",
+        "id": "lp-t6-c5",
+        "title": "Graph references",
+        "content": "Figure 4.13(a) (p.263; `figure_4_13a.jpg`) shows the furniture dealer’s feasible region; Figure 4.13(b) (p.265; `figure_4_13b.jpg`) shows the objective line moved through that region. Figures 4.14, 4.15, and 4.16 (pp.269, 271, and 272) show the corner-point method examples.",
+        "variant": "important"
+      },
+      {
+        "type": "heading",
+        "id": "lp-t6-h3",
+        "level": 3,
+        "content": "Further on a linear programming problem"
+      },
+      {
+        "type": "callout",
+        "id": "lp-t6-c6",
+        "title": "Activity 4.5: Identify feasible regions and vertices",
+        "content": "Draw the regions enclosed by (a) $2x+5y\\leq10$, $x\\geq0$, $y\\geq0$; and (b) $x+y\\leq40$, $2x+3y\\leq72$, $x\\geq0$, $y\\geq0$. Identify the vertices.",
+        "variant": "important"
+      },
+      {
+        "type": "heading",
+        "id": "lp-t6-h4",
+        "level": 3,
+        "content": "Exercises 4.6–4.8 and unit review"
+      },
+      {
+        "type": "list",
+        "id": "lp-t6-l2",
+        "ordered": false,
+        "items": [
+          "Exercise 4.6(1): A furniture dealer has Birr 50,000, storage for at most 60 pieces, table cost Birr 2,500, chair cost Birr 500, and profits Birr 200 per table and Birr 50 per chair. Find the objective function and maximum profit.",
+          "Exercise 4.6(2): An ice-cream company makes products A and B. A requires 1 unit of milk and 3 units of cream; B requires 1 unit of milk and 2 units of cream. There are 5 milk units and 12 cream units. Profits are Birr 6 for A and Birr 5 for B. Determine the production mix that maximizes profit.",
+          "Exercise 4.7(a): Maximize $Z=x+y$ subject to $2x+3y\\leq12$, $2x+y<8$, and $x,y\\geq0$.",
+          "Exercise 4.7(b): Find the values of $x$ and $y$ that maximize $Z=x+3y$ subject to $2x+3y\\leq24$, $x-y<7$, $y\\leq6$, and $x,y\\geq0$.",
+          "Exercise 4.7(c): Minimize $Z=-40x+20y$ subject to $2x-y\\geq-5$, $3x+y\\geq3$, $2x-3y\\leq12$, and $x,y\\geq0$.",
+          "Exercise 4.8(a): Maximize $Z=3x+4y$ subject to $x+y\\leq4$, $x,y\\geq0$.",
+          "Exercise 4.8(b): Maximize or minimize $Z=5x+6y$ subject to $2x+y\\leq16$, $x-y\\leq10$, and $x,y\\geq0$.",
+          "Exercise 4.8(c): Maximize or minimize $Z=2x+3y$ subject to $3x+7y\\leq42$, $x+5y\\leq42$, and $x,y\\geq0$.",
+          "Review Exercise 5: Discuss the steps for solving linear programming problems.",
+          "Review Exercise 8(i): Find the maximum and minimum values of $Z=6x+4y$ subject to $x+y\\leq5$, $y\\geq2$, and $x,y\\geq0$.",
+          "Review Exercise 8(ii): Find the maximum and minimum values of $Z=3x+5y$ subject to $x-2y\\leq6$, $x\\leq10$, $y\\geq1$, and $x,y\\geq0$.",
+          "Review Exercise 8(iii): Find the maximum and minimum values of $Z=6x+4y$ subject to $2x+3y\\leq30$, $3x+2y\\leq24$, $x+y\\geq3$, and $x,y\\geq0$.",
+          "Review Exercise 8(iv): Find the maximum and minimum values of $Z=3x+9y$ subject to $x+4y\\leq8$, $x+2y\\leq4$, and $x,y\\geq0$.",
+          "Review Exercise 9: Maximize or minimize $Z=3x+4y$ subject to $x+2y\\leq14$, $3x-y\\geq0$, $x-y\\leq2$, and $x,y\\geq0$.",
+          "Review Exercise 10: Minimize and maximize $Z=5x+10y$ subject to $x+2y\\leq120$, $x+y\\geq60$, $x-2y\\leq0$, and $x,y\\geq0$.",
+          "Review Exercise 11: Minimize and maximize $Z=x+2y$ subject to $x+2y\\leq100$, $2x-y\\leq0$, $2x+y\\leq200$, and $x,y\\geq0$.",
+          "Review Exercise 12: Maximize $Z=-x+2y$ subject to $x\\geq3$, $x+y\\geq5$, $x+2y\\leq6$, and $y\\geq0$.",
+          "Review Exercise 13: Maximize $Z=x+y$ subject to $x-y\\leq-1$, $-x+y\\leq0$, and $x,y\\geq0$.",
+          "Review Exercise 14: Find the maximum and minimum values for (a) $Z=6x+10y$ subject to $2x+5y\\leq10$, $x,y\\geq0$; and (b) $Z=4x+y$ subject to $x-y\\leq40$, $2x+3y\\leq72$, $x,y\\geq0$."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u4-t6-q01",
+      "type": "single_choice",
+      "text": "Which sequence correctly describes the corner point method?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t6-q01-a",
+          "text": "Evaluate random points, then draw the graph"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q01-b",
+          "text": "Draw the feasible region, find its corner points, evaluate the objective function, and compare the values"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q01-c",
+          "text": "Find the objective function, ignore constraints, and choose a point"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q01-d",
+          "text": "Draw only the objective line and select its intercept"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t6-q01-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.2.1 (Steps to solve a linear programming problem). This is a textbook-based assessment question, not a verbatim textbook MCQ. The method requires graphing the feasible region, finding corner coordinates, evaluating the objective function at each corner, and comparing the results.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t6-q02",
+      "type": "single_choice",
+      "text": "According to Theorem 4.1, if a linear objective function has an optimal value on a feasible region, where must that value occur?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t6-q02-a",
+          "text": "At a corner point of the feasible region"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q02-b",
+          "text": "At every point outside the feasible region"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q02-c",
+          "text": "Only at the origin"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q02-d",
+          "text": "At the midpoint of every boundary segment"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t6-q02-a",
+      "explanation": "Source: Unit 4 textbook, Section 4.2.1 (Steps to solve a linear programming problem). This is a textbook-based assessment question, not a verbatim textbook MCQ. Theorem 4.1 states that an existing optimal value of a linear objective function occurs at a corner point (vertex) of the feasible region.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t6-q03",
+      "type": "single_choice",
+      "text": "For $Z=x+y$, what is the value of the objective function at the point $(2,1)$?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t6-q03-a",
+          "text": "1"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q03-b",
+          "text": "2"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q03-c",
+          "text": "3"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q03-d",
+          "text": "4"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t6-q03-c",
+      "explanation": "Source: Unit 4 textbook, Section 4.2.1 (Steps to solve a linear programming problem). This is a textbook-based assessment question, not a verbatim textbook MCQ. Substitute $x=2$ and $y=1$: $Z=2+1=3$.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t6-q04",
+      "type": "single_choice",
+      "text": "For $Z=3x+2y$, which value is obtained at the vertex $(2,1)$?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t6-q04-a",
+          "text": "5"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q04-b",
+          "text": "7"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q04-c",
+          "text": "8"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q04-d",
+          "text": "10"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t6-q04-c",
+      "explanation": "Source: Unit 4 textbook, Section 4.2.1 (Steps to solve a linear programming problem). This is a textbook-based assessment question, not a verbatim textbook MCQ. Substitute $(2,1)$: $Z=3(2)+2(1)=6+2=8$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t6-q05",
+      "type": "single_choice",
+      "text": "If a feasible region is bounded, what does Theorem 4.2 state about a linear objective function?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t6-q05-a",
+          "text": "It has neither a maximum nor a minimum"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q05-b",
+          "text": "It has both a maximum and a minimum, each at a corner point"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q05-c",
+          "text": "It has a maximum only at an interior point"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q05-d",
+          "text": "Its value is constant everywhere"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t6-q05-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.2.1 (Steps to solve a linear programming problem). This is a textbook-based assessment question, not a verbatim textbook MCQ. Theorem 4.2 states that a bounded feasible region has both a maximum and a minimum value, and each occurs at a corner point.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t6-q06",
+      "type": "single_choice",
+      "text": "What can happen when the feasible region is unbounded?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t6-q06-a",
+          "text": "A maximum and minimum must always exist"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q06-b",
+          "text": "A maximum or minimum may fail to exist"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q06-c",
+          "text": "There can be no feasible points"
+        },
+        {
+          "id": "mathematics-g12-u4-t6-q06-d",
+          "text": "Every point must be a vertex"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t6-q06-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.2.1 (Steps to solve a linear programming problem). This is a textbook-based assessment question, not a verbatim textbook MCQ. For an unbounded feasible region, a maximum or minimum may not exist. If an optimum exists, it must occur at a corner point.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

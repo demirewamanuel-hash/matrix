@@ -1,0 +1,186 @@
+{
+  "id": "mathematics-g12-u5-t6",
+  "unitId": "mathematics-g12-u5",
+  "title": "Compound Interest and Compounding Frequency",
+  "description": "Explains how interest is added to principal, the compound-interest formula, compounding periods, and the effect of different compounding frequencies.",
+  "learningObjectives": [
+    "Distinguish simple interest from compound interest",
+    "Calculate compound future value and compound interest",
+    "Use the compound-interest formula for periodic compounding",
+    "Identify annual, semi-annual, quarterly, monthly, weekly, and daily compounding",
+    "Determine the number of periods and rate per period"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t6-1",
+        "level": 2,
+        "content": "Meaning of compound interest"
+      },
+      {
+        "type": "definition",
+        "id": "u5t6-2",
+        "title": "Compound interest",
+        "content": "Compound interest is interest calculated on the principal together with interest previously added to the account."
+      },
+      {
+        "type": "example",
+        "id": "u5t6-3",
+        "title": "Annual compounding",
+        "content": "A deposit of Birr 3,000 earns 9% compounded annually. After year 1 the balance is Birr 3,270; after year 2 it is Birr 3,564.30; after year 3 it is Birr 3,885.08. The compound interest earned is Birr 885.08."
+      },
+      {
+        "type": "formula",
+        "id": "u5t6-4",
+        "content": "A = P(1 + r)^t, where P is principal, r is the annual rate as a decimal, and t is the number of years."
+      },
+      {
+        "type": "formula",
+        "id": "u5t6-5",
+        "content": "CI = P[(1 + r)^t − 1]."
+      },
+      {
+        "type": "heading",
+        "id": "u5t6-6",
+        "level": 2,
+        "content": "Compounding more than once per year"
+      },
+      {
+        "type": "formula",
+        "id": "u5t6-7",
+        "content": "A = P(1 + r/m)^(mt), where m is the number of compounding periods per year."
+      },
+      {
+        "type": "list",
+        "id": "u5t6-8",
+        "ordered": false,
+        "items": [
+          "Annually: m = 1",
+          "semi-annually: m = 2",
+          "quarterly: m = 4",
+          "monthly: m = 12",
+          "weekly: m = 52",
+          "daily: m = 365. The textbook also notes the bankers' convention of 360 days."
+        ],
+        "content": "Common compounding frequencies"
+      },
+      {
+        "type": "example",
+        "id": "u5t6-9",
+        "title": "Compounding-frequency comparison",
+        "content": "For Birr 100 at 10% for one year, the amount is calculated using A = 100(1 + 0.10/m)^m. More frequent compounding produces a slightly higher accumulated amount than annual compounding."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u5-t6-q1",
+      "type": "single_choice",
+      "text": "Birr 3,000 is deposited at 9% compound interest annually for 3 years. What is the approximate balance?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t6-q1-a",
+          "text": "Birr 3,540.00"
+        },
+        {
+          "id": "mathematics-g12-u5-t6-q1-b",
+          "text": "Birr 3,810.00"
+        },
+        {
+          "id": "mathematics-g12-u5-t6-q1-c",
+          "text": "Birr 3,885.08"
+        },
+        {
+          "id": "mathematics-g12-u5-t6-q1-d",
+          "text": "Birr 4,000.00"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t6-q1-c",
+      "explanation": "A = 3,000(1.09)^3 ≈ Birr 3,885.08.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t6-q2",
+      "type": "single_choice",
+      "text": "What is the compound-interest future-value formula when interest is compounded annually?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t6-q2-a",
+          "text": "A = P(1 + rt)"
+        },
+        {
+          "id": "mathematics-g12-u5-t6-q2-b",
+          "text": "A = P(1 + r)^t"
+        },
+        {
+          "id": "mathematics-g12-u5-t6-q2-c",
+          "text": "A = Prt"
+        },
+        {
+          "id": "mathematics-g12-u5-t6-q2-d",
+          "text": "A = P + r + t"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t6-q2-b",
+      "explanation": "For annual compounding, A = P(1 + r)^t.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t6-q3",
+      "type": "single_choice",
+      "text": "An investment earns 12% nominal annual interest compounded quarterly. What is the rate per compounding period?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t6-q3-a",
+          "text": "12%"
+        },
+        {
+          "id": "mathematics-g12-u5-t6-q3-b",
+          "text": "6%"
+        },
+        {
+          "id": "mathematics-g12-u5-t6-q3-c",
+          "text": "4%"
+        },
+        {
+          "id": "mathematics-g12-u5-t6-q3-d",
+          "text": "3%"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t6-q3-d",
+      "explanation": "Quarterly compounding means four periods per year, so the periodic rate is 0.12/4 = 0.03 = 3%.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t6-q4",
+      "type": "single_choice",
+      "text": "At 8% nominal annual interest compounded monthly for 2 years, how many conversion periods are there?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t6-q4-a",
+          "text": "2"
+        },
+        {
+          "id": "mathematics-g12-u5-t6-q4-b",
+          "text": "8"
+        },
+        {
+          "id": "mathematics-g12-u5-t6-q4-c",
+          "text": "12"
+        },
+        {
+          "id": "mathematics-g12-u5-t6-q4-d",
+          "text": "24"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t6-q4-d",
+      "explanation": "There are 12 periods per year, so mt = 12 × 2 = 24 periods.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

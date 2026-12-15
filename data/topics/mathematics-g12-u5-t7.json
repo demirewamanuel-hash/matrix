@@ -1,0 +1,187 @@
+{
+  "id": "mathematics-g12-u5-t7",
+  "unitId": "mathematics-g12-u5",
+  "title": "Annuities and Annuity Computations",
+  "description": "Defines annuities, ordinary annuities, and annuities due, and introduces present value, future value, annuity factors, and regular loan or savings payments.",
+  "learningObjectives": [
+    "Define an annuity and recognize common examples",
+    "Distinguish ordinary annuities from annuities due",
+    "Distinguish present value from future value",
+    "Calculate the future value of an ordinary annuity",
+    "Apply annuity factors to regular savings and loan-payment problems"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t7-1",
+        "level": 2,
+        "content": "Meaning and examples of annuities"
+      },
+      {
+        "type": "definition",
+        "id": "u5t7-2",
+        "title": "Ordinary annuity",
+        "content": "An ordinary annuity is an annuity whose payments are made at the end of each time period."
+      },
+      {
+        "type": "definition",
+        "id": "u5t7-3",
+        "title": "Annuity due",
+        "content": "An annuity due is an annuity whose payments are made at the beginning of each time period."
+      },
+      {
+        "type": "callout",
+        "id": "u5t7-4",
+        "title": "Recognizing payment timing",
+        "variant": "info",
+        "content": "A car loan whose first payment is due one month after the loan begins is an ordinary annuity. Rent paid immediately at the start of each year is an annuity due."
+      },
+      {
+        "type": "heading",
+        "id": "u5t7-5",
+        "level": 2,
+        "content": "Present value and future value"
+      },
+      {
+        "type": "definition",
+        "id": "u5t7-6",
+        "title": "Future value annuity factor",
+        "content": "For a given interest rate, payment frequency, and number of payments, the future value annuity factor is the accumulated value when each payment is Birr 1. The textbook denotes it by S_n."
+      },
+      {
+        "type": "formula",
+        "id": "u5t7-7",
+        "content": "FV = R × S_n, where R is the payment per period and S_n = [(1 + i)^n − 1]/i. Here i is the interest rate per payment period and n is the number of payments."
+      },
+      {
+        "type": "formula",
+        "id": "u5t7-8",
+        "content": "FV = R × S_n × (1 + i). Payments at the beginning of each period earn one additional period of interest compared with an ordinary annuity."
+      },
+      {
+        "type": "example",
+        "id": "u5t7-9",
+        "title": "Annual savings",
+        "content": "Depositing Birr 1,000 at the end of each year into an account earning 7.5% annually for 10 years gives FV = 1,000 × [(1.075)^10 − 1]/0.075 ≈ Birr 14,147.09."
+      },
+      {
+        "type": "callout",
+        "id": "u5t7-10",
+        "title": "Loan-payment calculation",
+        "variant": "info",
+        "content": "For a loan represented by an annuity, the present value is related to the periodic payment by PV = R × a_n. The textbook uses this relationship to find a monthly payment on a car loan."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u5-t7-q1",
+      "type": "single_choice",
+      "text": "A payment made at the end of every month is an example of which type of annuity?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t7-q1-a",
+          "text": "Annuity due"
+        },
+        {
+          "id": "mathematics-g12-u5-t7-q1-b",
+          "text": "Ordinary annuity"
+        },
+        {
+          "id": "mathematics-g12-u5-t7-q1-c",
+          "text": "Perpetuity only"
+        },
+        {
+          "id": "mathematics-g12-u5-t7-q1-d",
+          "text": "Compound principal"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t7-q1-b",
+      "explanation": "An ordinary annuity has payments at the end of each period.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t7-q2",
+      "type": "single_choice",
+      "text": "A person pays the first annual rent immediately at the beginning of the first year. What type of annuity does this describe?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t7-q2-a",
+          "text": "Ordinary annuity"
+        },
+        {
+          "id": "mathematics-g12-u5-t7-q2-b",
+          "text": "Annuity due"
+        },
+        {
+          "id": "mathematics-g12-u5-t7-q2-c",
+          "text": "Simple interest"
+        },
+        {
+          "id": "mathematics-g12-u5-t7-q2-d",
+          "text": "Compound interest"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t7-q2-b",
+      "explanation": "Annuity-due payments are made at the beginning of each period.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t7-q3",
+      "type": "single_choice",
+      "text": "What does the future value annuity factor S_n represent?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t7-q3-a",
+          "text": "The value today of one lump-sum payment"
+        },
+        {
+          "id": "mathematics-g12-u5-t7-q3-b",
+          "text": "The accumulated value when each periodic payment is Birr 1"
+        },
+        {
+          "id": "mathematics-g12-u5-t7-q3-c",
+          "text": "The annual interest rate"
+        },
+        {
+          "id": "mathematics-g12-u5-t7-q3-d",
+          "text": "The number of payments per year"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t7-q3-b",
+      "explanation": "The factor is the future value accumulated when each payment is Birr 1 for the stated rate and number of payments.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t7-q4",
+      "type": "single_choice",
+      "text": "An ordinary annuity pays Birr 1,000 at the end of each year for 10 years at 7.5% annually. Using S_n = [(1+i)^n − 1]/i, what is its approximate future value?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t7-q4-a",
+          "text": "Birr 7,500"
+        },
+        {
+          "id": "mathematics-g12-u5-t7-q4-b",
+          "text": "Birr 10,000"
+        },
+        {
+          "id": "mathematics-g12-u5-t7-q4-c",
+          "text": "Birr 14,147.09"
+        },
+        {
+          "id": "mathematics-g12-u5-t7-q4-d",
+          "text": "Birr 17,500"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t7-q4-c",
+      "explanation": "The factor is approximately 14.14709, so FV = 1,000 × 14.14709 = Birr 14,147.09.",
+      "difficulty": "hard",
+      "marks": 1
+    }
+  ]
+}

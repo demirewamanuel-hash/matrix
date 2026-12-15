@@ -1,0 +1,182 @@
+{
+  "id": "mathematics-g12-u5-t9",
+  "unitId": "mathematics-g12-u5",
+  "title": "Saving Money and Savings Planning",
+  "description": "Introduces the role and functions of money, reasons for saving, steps in planning a savings program, and the relationship between saving and investment.",
+  "learningObjectives": [
+    "Describe key functions of money discussed in the textbook",
+    "Identify common reasons for saving money",
+    "Outline steps for planning a savings program",
+    "Distinguish saving products from investments",
+    "Explain how regular savings can support future investment"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t9-1",
+        "level": 2,
+        "content": "Money and its functions"
+      },
+      {
+        "type": "heading",
+        "id": "u5t9-2",
+        "level": 2,
+        "content": "Reasons for saving money"
+      },
+      {
+        "type": "list",
+        "id": "u5t9-3",
+        "ordered": false,
+        "items": [
+          "Emergency funds",
+          "major purchases and vacations",
+          "earning interest",
+          "retirement",
+          "sinking funds",
+          "a house down payment",
+          "and education."
+        ],
+        "content": "Reasons for saving"
+      },
+      {
+        "type": "heading",
+        "id": "u5t9-4",
+        "level": 2,
+        "content": "Planning a saving program"
+      },
+      {
+        "type": "list",
+        "id": "u5t9-5",
+        "ordered": false,
+        "items": [
+          "1. Record expenses. 2. Budget for saving. 3. Find ways to reduce spending. 4. Set savings goals. 5. Decide priorities. 6. Pick the right tools. 7. Make saving automatic. 8. Watch savings grow."
+        ],
+        "content": "Steps in a savings plan"
+      },
+      {
+        "type": "heading",
+        "id": "u5t9-6",
+        "level": 2,
+        "content": "Savings as investment"
+      },
+      {
+        "type": "callout",
+        "id": "u5t9-7",
+        "title": "Risk and access",
+        "variant": "info",
+        "content": "The textbook distinguishes savings products, which generally allow access to money, from investments, which may expose the investor to loss of principal."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u5-t9-q1",
+      "type": "single_choice",
+      "text": "Which of the following is identified in the textbook as a reason for saving money?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t9-q1-a",
+          "text": "Avoiding all expenses"
+        },
+        {
+          "id": "mathematics-g12-u5-t9-q1-b",
+          "text": "Building an emergency fund"
+        },
+        {
+          "id": "mathematics-g12-u5-t9-q1-c",
+          "text": "Eliminating the need for budgeting"
+        },
+        {
+          "id": "mathematics-g12-u5-t9-q1-d",
+          "text": "Guaranteeing high investment returns"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t9-q1-b",
+      "explanation": "Emergency funds are one of the reasons for saving listed in the textbook.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t9-q2",
+      "type": "single_choice",
+      "text": "Which action comes first in the textbook's savings-planning sequence?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t9-q2-a",
+          "text": "Automate saving"
+        },
+        {
+          "id": "mathematics-g12-u5-t9-q2-b",
+          "text": "Choose investment products"
+        },
+        {
+          "id": "mathematics-g12-u5-t9-q2-c",
+          "text": "Record expenses"
+        },
+        {
+          "id": "mathematics-g12-u5-t9-q2-d",
+          "text": "Monitor savings growth"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t9-q2-c",
+      "explanation": "The first listed step is to record expenses.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t9-q3",
+      "type": "single_choice",
+      "text": "Which group contains savings products named in the textbook?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t9-q3-a",
+          "text": "Shares, bonds, and mutual funds"
+        },
+        {
+          "id": "mathematics-g12-u5-t9-q3-b",
+          "text": "Savings accounts, checking accounts, and certificates of deposit"
+        },
+        {
+          "id": "mathematics-g12-u5-t9-q3-c",
+          "text": "Real estate, machinery, and land"
+        },
+        {
+          "id": "mathematics-g12-u5-t9-q3-d",
+          "text": "Foreign currency and commodities only"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t9-q3-b",
+      "explanation": "The investor owns 200/1,000,000 of the shares. Dividend = 450,000 × 200/1,000,000 = Birr 90.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t9-q4",
+      "type": "single_choice",
+      "text": "What is a key difference between saving and investing described in the textbook?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t9-q4-a",
+          "text": "Investing always guarantees the principal"
+        },
+        {
+          "id": "mathematics-g12-u5-t9-q4-b",
+          "text": "Savings products always earn more"
+        },
+        {
+          "id": "mathematics-g12-u5-t9-q4-c",
+          "text": "Investments can offer higher returns but carry a greater risk of losing principal"
+        },
+        {
+          "id": "mathematics-g12-u5-t9-q4-d",
+          "text": "Savings cannot be accessed"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t9-q4-c",
+      "explanation": "The textbook explains that investments have a greater chance of loss than savings products, but also offer the opportunity to earn more.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

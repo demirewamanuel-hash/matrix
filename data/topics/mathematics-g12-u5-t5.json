@@ -1,0 +1,179 @@
+{
+  "id": "mathematics-g12-u5-t5",
+  "unitId": "mathematics-g12-u5",
+  "title": "Simple Interest and Future Value",
+  "description": "Introduces interest, principal, debtor, creditor, loan term, simple interest, and the accumulated amount at the end of a loan or investment period.",
+  "learningObjectives": [
+    "Define interest, principal, debtor, creditor, and term of loan",
+    "Calculate simple interest using principal, rate, and time",
+    "Calculate the future value of a simple-interest investment",
+    "Rearrange the simple-interest formula to find an unknown variable",
+    "Convert loan terms between years, months, and days when required"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t5-1",
+        "level": 2,
+        "content": "Interest and financial terminology"
+      },
+      {
+        "type": "definition",
+        "id": "u5t5-2",
+        "title": "Principal",
+        "content": "The principal is the capital originally invested or the amount borrowed."
+      },
+      {
+        "type": "definition",
+        "id": "u5t5-3",
+        "title": "Debtor and creditor",
+        "content": "A debtor is a person who owes money. A creditor is the person to whom money is owed."
+      },
+      {
+        "type": "definition",
+        "id": "u5t5-4",
+        "title": "Term of loan",
+        "content": "The term of a loan is the length of time for which the loan is made."
+      },
+      {
+        "type": "heading",
+        "id": "u5t5-5",
+        "level": 2,
+        "content": "Simple interest"
+      },
+      {
+        "type": "formula",
+        "id": "u5t5-6",
+        "content": "I = Prt, where I is simple interest, P is principal, r is the annual interest rate expressed as a decimal, and t is time in years."
+      },
+      {
+        "type": "formula",
+        "id": "u5t5-7",
+        "content": "A = P + I = P(1 + rt), where A is the accumulated or future value."
+      },
+      {
+        "type": "example",
+        "id": "u5t5-8",
+        "title": "Simple-interest loan",
+        "content": "Ashamo borrows Birr 18,500 at 9.5% simple interest for 2 years. I = 18,500 × 0.095 × 2 = Birr 3,515. The future value is 18,500 + 3,515 = Birr 22,015."
+      },
+      {
+        "type": "example",
+        "id": "u5t5-9",
+        "title": "Finding the loan term",
+        "content": "For a principal of Birr 20,000, annual rate 8%, and interest Birr 320, t = I/(Pr) = 320/(20,000 × 0.08) = 0.2 year."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u5-t5-q1",
+      "type": "single_choice",
+      "text": "Ashamo borrows Birr 18,500 at 9.5% simple interest for 2 years. How much interest does he pay?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t5-q1-a",
+          "text": "Birr 1,757.50"
+        },
+        {
+          "id": "mathematics-g12-u5-t5-q1-b",
+          "text": "Birr 3,515"
+        },
+        {
+          "id": "mathematics-g12-u5-t5-q1-c",
+          "text": "Birr 18,500"
+        },
+        {
+          "id": "mathematics-g12-u5-t5-q1-d",
+          "text": "Birr 22,015"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t5-q1-b",
+      "explanation": "Using I = Prt: 18,500 × 0.095 × 2 = Birr 3,515.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t5-q2",
+      "type": "single_choice",
+      "text": "What is the future value of a Birr 18,500 loan after 2 years at 9.5% simple interest?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t5-q2-a",
+          "text": "Birr 18,500"
+        },
+        {
+          "id": "mathematics-g12-u5-t5-q2-b",
+          "text": "Birr 20,257.50"
+        },
+        {
+          "id": "mathematics-g12-u5-t5-q2-c",
+          "text": "Birr 22,015"
+        },
+        {
+          "id": "mathematics-g12-u5-t5-q2-d",
+          "text": "Birr 25,515"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t5-q2-c",
+      "explanation": "The interest is Birr 3,515. Therefore A = P + I = 18,500 + 3,515 = Birr 22,015.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t5-q3",
+      "type": "single_choice",
+      "text": "A principal of Birr 20,000 earns Birr 320 simple interest at 8% per year. What is the loan term?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t5-q3-a",
+          "text": "0.1 year"
+        },
+        {
+          "id": "mathematics-g12-u5-t5-q3-b",
+          "text": "0.2 year"
+        },
+        {
+          "id": "mathematics-g12-u5-t5-q3-c",
+          "text": "0.4 year"
+        },
+        {
+          "id": "mathematics-g12-u5-t5-q3-d",
+          "text": "2 years"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t5-q3-b",
+      "explanation": "t = I/(Pr) = 320/(20,000 × 0.08) = 0.2 year.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t5-q4",
+      "type": "single_choice",
+      "text": "Which statement about simple interest is correct?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t5-q4-a",
+          "text": "Interest is calculated on the accumulated balance each period"
+        },
+        {
+          "id": "mathematics-g12-u5-t5-q4-b",
+          "text": "Interest is calculated on the original principal throughout the term"
+        },
+        {
+          "id": "mathematics-g12-u5-t5-q4-c",
+          "text": "The interest rate must change every year"
+        },
+        {
+          "id": "mathematics-g12-u5-t5-q4-d",
+          "text": "The principal is added to the rate"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t5-q4-b",
+      "explanation": "Simple interest is calculated on the original principal during the whole term.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "id": "mathematics-g12-u4-t10",
+  "unitId": "mathematics-g12-u4",
+  "title": "Transportation Problems",
+  "description": "Formulate transportation decisions from supply capacities, destination requirements, vehicle or route limits, and shipping costs.",
+  "learningObjectives": [
+    "Identify supply, demand, and unit transportation-cost information",
+    "Choose decision variables for shipments between origins and destinations",
+    "Formulate constraints for supply and demand",
+    "Minimize transportation cost using the feasible-region corner points"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "lp-t10-h1",
+        "level": 2,
+        "content": "Transportation Problems"
+      },
+      {
+        "type": "paragraph",
+        "id": "lp-t10-p1",
+        "content": "Transportation problems determine a transportation schedule that gives the cheapest way to move a product from plants or factories at different locations to markets at different locations."
+      },
+      {
+        "type": "example",
+        "id": "lp-t10-e1",
+        "title": "Buses and vans for a class trip",
+        "content": "A high-school senior class must rent buses and vans. Each bus carries 45 students, requires 4 supervisors, and costs Birr 4,000. Each van carries 12 students, requires 1 supervisor, and costs Birr 600. At least 420 students must be accommodated and at most 48 supervisors are available. Let $x$ be buses and $y$ vans. The objective is to minimize $Z=4000x+600y$, subject to $4x+y\\leq48$, $45x+12y\\geq420$, and $x,y\\geq0$. The textbook graphs the constraints and compares candidate corner points. It reports the minimum cost as Birr 21,000 at the plan using 35 vans and no buses."
+      },
+      {
+        "type": "callout",
+        "id": "lp-t10-c1",
+        "title": "Figure 4.21",
+        "content": "Figure 4.21 (textbook p.286; visual asset `figure_4_21.jpg`) shows the feasible region between the supervisor and student-accommodation constraints for the bus/van problem.",
+        "variant": "important"
+      },
+      {
+        "type": "example",
+        "id": "lp-t10-e2",
+        "title": "Shipment from two industrial parks to three markets",
+        "content": "Two factories at Industrial Parks 1 and 2 supply markets A, B, and C, whose weekly requirements are 5, 5, and 4 units. Park 1 can supply 8 units and Park 2 can supply 6 units. The unit transportation costs (Birr) are: Park 1 to A 160, B 100, C 150; Park 2 to A 100, B 120, C 100. Let $x$ and $y$ be the units sent from Park 1 to markets A and B; then $8-x-y$ go from Park 1 to C. The model has $x+y\\leq8$, $x\\leq5$, $y\\leq5$, $x+y\\geq4$, and $x,y\\geq0$. The total cost simplifies to $Z=10x-70y+1900$. The feasible-region vertices are $(0,4)$, $(0,5)$, $(3,5)$, $(5,3)$, $(5,0)$, and $(4,0)$. Their costs are 1620, 1550, 1580, 1740, 1950, and 1940. The minimum is Birr 1550 at $(0,5)$. The optimal plan sends 0, 5, and 3 units from Park 1 to A, B, and C, and 5, 0, and 1 units from Park 2 to A, B, and C."
+      },
+      {
+        "type": "callout",
+        "id": "lp-t10-c2",
+        "title": "Transportation diagrams",
+        "content": "Figure 4.22 (textbook p.288; visual asset `figure_4_22.jpg`) is a flow diagram showing Park 1 and Park 2 supplying markets A, B, and C. Figure 4.23 (p.289; `figure_4_23.jpg`) shows the corresponding feasible region and its corner points.",
+        "variant": "important"
+      },
+      {
+        "type": "heading",
+        "id": "lp-t10-h2",
+        "level": 3,
+        "content": "Exercise 4.12"
+      },
+      {
+        "type": "list",
+        "id": "lp-t10-l1",
+        "ordered": false,
+        "items": [
+          "Exercise 4.12: An oil company has depots A and B with capacities of 7,000 L and 4,000 L. Petrol stations D, E, and F require 4,500 L, 3,000 L, and 3,500 L in Addis Ababa. Distances (km) are: D from A/B = 7/3; E from A/B = 6/4; F from A/B = 3/2. If transporting 10 litres costs Birr 2 per kilometre, determine the delivery schedule that minimizes transportation cost and the minimum cost."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u4-t10-q01",
+      "type": "single_choice",
+      "text": "In the class-trip transportation problem, if $x$ is buses and $y$ is vans, which inequality represents accommodating at least 420 students?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t10-q01-a",
+          "text": "$45x+12y\\geq420$"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q01-b",
+          "text": "$45x+12y\\leq420$"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q01-c",
+          "text": "$12x+45y\\geq420$"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q01-d",
+          "text": "$x+y\\geq420$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t10-q01-a",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.1 D (Transportation problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. Each bus carries 45 students and each van carries 12. At least 420 students requires $45x+12y\\geq420$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t10-q02",
+      "type": "single_choice",
+      "text": "Which constraint represents the limit of at most 48 supervisors when each bus needs 4 and each van needs 1?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t10-q02-a",
+          "text": "$4x+y\\geq48$"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q02-b",
+          "text": "$4x+y\\leq48$"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q02-c",
+          "text": "$x+4y\\leq48$"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q02-d",
+          "text": "$4x-y\\leq48$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t10-q02-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.1 D (Transportation problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. The number of supervisors is $4x+y$. At most 48 supervisors gives $4x+y\\leq48$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t10-q03",
+      "type": "single_choice",
+      "text": "If a bus costs Birr 4,000 and a van costs Birr 600, what is the objective function for minimizing rental cost?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t10-q03-a",
+          "text": "Maximize $Z=4000x+600y$"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q03-b",
+          "text": "Minimize $Z=4000x+600y$"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q03-c",
+          "text": "Minimize $Z=600x+4000y$"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q03-d",
+          "text": "Minimize $Z=45x+12y$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t10-q03-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.1 D (Transportation problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. The total rental cost is Birr $4000x+600y$, and the problem asks for the minimum transportation cost.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t10-q04",
+      "type": "single_choice",
+      "text": "In a transportation problem, what is the main decision being modeled?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t10-q04-a",
+          "text": "How much product to ship from supply locations to demand locations"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q04-b",
+          "text": "How many workers to hire for each factory"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q04-c",
+          "text": "How to graph a single inequality only"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q04-d",
+          "text": "How much profit each consumer earns"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t10-q04-a",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.1 D (Transportation problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. Transportation models determine the quantities shipped from sources such as factories or depots to destinations such as markets while satisfying supply and demand.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t10-q05",
+      "type": "single_choice",
+      "text": "In the two-park, three-market example, what are the weekly market requirements for A, B, and C?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t10-q05-a",
+          "text": "5, 5, and 4 units"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q05-b",
+          "text": "8, 6, and 4 units"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q05-c",
+          "text": "4, 5, and 5 units"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q05-d",
+          "text": "5, 4, and 6 units"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t10-q05-a",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.1 D (Transportation problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. The textbook states that the weekly requirements of markets A, B, and C are 5, 5, and 4 units, respectively.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t10-q06",
+      "type": "single_choice",
+      "text": "What minimum transportation cost is obtained in the textbook's two-park, three-market example?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t10-q06-a",
+          "text": "Birr 1,500"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q06-b",
+          "text": "Birr 1,550"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q06-c",
+          "text": "Birr 1,620"
+        },
+        {
+          "id": "mathematics-g12-u4-t10-q06-d",
+          "text": "Birr 1,900"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t10-q06-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.1 D (Transportation problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. The evaluated corner-point table gives the minimum value of $Z$ as 1,550 at $(x,y)=(0,5)$.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

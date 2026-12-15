@@ -1,0 +1,283 @@
+{
+  "id": "mathematics-g12-u4-t2",
+  "unitId": "mathematics-g12-u4",
+  "title": "Linear Inequalities in Two Variables and Their Graphical Solutions",
+  "description": "Represent linear inequalities in the coordinate plane, identify half-planes, and use boundary-line styles and test points to determine solution regions.",
+  "learningObjectives": [
+    "Define a half-plane in the xy-plane",
+    "Determine whether a boundary line should be dashed or solid",
+    "Use a test point to identify the half-plane satisfying an inequality",
+    "Write inequalities for regions described relative to the coordinate axes"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "lp-t2-h1",
+        "level": 2,
+        "content": "4.1.3 Linear Inequalities in Two Variables and Their Graphical Solutions"
+      },
+      {
+        "type": "paragraph",
+        "id": "lp-t2-p1",
+        "content": "A linear inequality in two variables has a graph consisting of a region of the coordinate plane. A line divides the Cartesian plane into two parts. Each part is a half-plane. A vertical line divides the plane into left and right half-planes, while a non-vertical line divides it into upper and lower half-planes."
+      },
+      {
+        "type": "heading",
+        "id": "lp-t2-h4",
+        "level": 3,
+        "content": "Activity 4.1: Revising straight-line graphs"
+      },
+      {
+        "type": "list",
+        "id": "lp-t2-l3",
+        "ordered": false,
+        "items": [
+          "Plot the line $y=mx+b$ for different values of $m$ and $b$, considering $m<0$, $m>0$, and $m=0$.",
+          "Find the slope and y-intercept of $y=3x+2$, $y=\\frac13x+2$, $y=-4x+5$, and $x+2y=2$.",
+          "Draw the graphs of $y=2$, $x=-4$, and $y=-3$."
+        ]
+      },
+      {
+        "type": "definition",
+        "id": "lp-t2-d1",
+        "title": "Half-plane",
+        "content": "The region on a side of a line in the $xy$-plane."
+      },
+      {
+        "type": "paragraph",
+        "id": "lp-t2-p2",
+        "content": "Activity 4.2 asks the learner to choose any three points and show which side of the line $y=x$ each point occupies in the $xy$-coordinate plane."
+      },
+      {
+        "type": "callout",
+        "id": "lp-t2-c1",
+        "title": "Figure 4.4: vertical and non-vertical half-planes",
+        "content": "The two diagrams in Figure 4.4 (textbook p.247; visual asset `figure_4_4.jpg`) illustrate the regions $x\\leq0$ and $y\\geq x$ and show how a boundary line separates the plane into half-planes.",
+        "variant": "important"
+      },
+      {
+        "type": "heading",
+        "id": "lp-t2-h2",
+        "level": 3,
+        "content": "Steps to draw the graph of an inequality"
+      },
+      {
+        "type": "list",
+        "id": "lp-t2-l1",
+        "ordered": true,
+        "items": [
+          "Replace the inequality sign by an equal sign and draw the boundary line.",
+          "For a strict inequality such as $y>mx+c$ or $y<mx+c$, points on the line are not included; draw a broken or dashed line.",
+          "For an inclusive inequality such as $y\\geq mx+c$ or $y\\leq mx+c$, points on the line are included; draw a solid line.",
+          "Test a point in one half-plane. If it satisfies the inequality, that whole half-plane is the solution region.",
+          "If the test point does not satisfy the inequality, use the opposite half-plane. Shade the half-plane that satisfies the inequality."
+        ]
+      },
+      {
+        "type": "example",
+        "id": "lp-t2-e1",
+        "title": "Graphing $y<5x+7$ and $y\\geq2x+3$",
+        "content": "For $y<5x+7$, first draw the boundary line $y=5x+7$. It passes through $(0,7)$ and has slope 5. Because the inequality is strict, draw the line dashed. Test $(0,0)$: the left side is 0 and the right side is 7, so the point satisfies the inequality; shade the half-plane containing it (shown in Figure 4.5). For $y\\geq2x+3$, draw the line $y=2x+3$ as a solid line. The test point $(0,0)$ gives $0<3$, so it does not satisfy the inequality; shade the opposite side (Figure 4.6)."
+      },
+      {
+        "type": "example",
+        "id": "lp-t2-e2",
+        "title": "All ordered pairs with y-coordinate at least 5",
+        "content": "The x-coordinate can be any real number, while the y-coordinate must be at least 5. The inequality is $y\\geq5$. Its graph is the solid horizontal line $y=5$ and the region above it (Figure 4.7)."
+      },
+      {
+        "type": "callout",
+        "id": "lp-t2-c2",
+        "title": "Graph references",
+        "content": "Figure 4.5 (p.248; `figure_4_5.jpg`) illustrates $y<5x+7$ with a dashed boundary. Figure 4.6 (p.249; `figure_4_6.jpg`) illustrates $y\\geq2x+3$ with a solid boundary. Figure 4.7 (p.250; `figure_4_7.jpg`) shows $y\\geq5$.",
+        "variant": "important"
+      },
+      {
+        "type": "heading",
+        "id": "lp-t2-h3",
+        "level": 3,
+        "content": "Exercise 4.3 and review practice"
+      },
+      {
+        "type": "list",
+        "id": "lp-t2-l2",
+        "ordered": false,
+        "items": [
+          "Exercise 4.3(1): Graph $y>5x+3$, $y\\leq-\\frac12x+7$, $x>4$, and $5x+2y>6$.",
+          "Exercise 4.3(2): Determine whether $(2,5)$ is a solution of $y+5x\\geq1$.",
+          "Exercise 4.3(3): Determine whether $(2,\\frac12)$ is a solution of $5x-2y<10$.",
+          "Exercise 4.3(4): Write inequalities for the upper half-plane above the x-axis, the lower half-plane below the x-axis, the half-plane left of the y-axis, and the half-plane right of the y-axis.",
+          "Review Exercise 1: Test the ordered pairs $(0,1)$, $(-4,-1)$, $(-2,0)$, $(4,2)$, and $(3,0)$ in $y>x-1$.",
+          "Review Exercise 2: Graph $y\\leq x-1$, $y<\\frac35x+2$, $y\\leq-\\frac12x+4$, and $y\\geq-\\frac13x-2$.",
+          "Review Exercise 6: Sultan works at a gas station for Birr 11 per hour and as a computer technician for Birr 16.5 per hour. He wants to earn at least Birr 3,300 in four weeks. Assuming 15 working hours per day and 5 days per week, formulate an inequality for the hours allocated to each job, graph it, and list three solutions.",
+          "Review Exercise 7: Fikadu must burn 500 calories each day through running or biking. He burns 15 calories per minute running and 10 calories per minute biking, and can exercise for at most 40 minutes per day. Formulate and graph an inequality for the situation and list three solutions."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u4-t2-q01",
+      "type": "single_choice",
+      "text": "What is a half-plane?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t2-q01-a",
+          "text": "The region enclosed by a circle"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q01-b",
+          "text": "The region on one side of a line in the $xy$-plane"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q01-c",
+          "text": "Only the boundary line itself"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q01-d",
+          "text": "The region between two parallel axes"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t2-q01-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.3 (Linear inequalities in two variables and their graphical solutions). This is a textbook-based assessment question, not a verbatim textbook MCQ. The textbook defines a half-plane as the region on a side of a line in the $xy$-plane.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t2-q02",
+      "type": "single_choice",
+      "text": "Which boundary line should be used when graphing $y<3x+2$?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t2-q02-a",
+          "text": "A solid line, because the inequality is strict"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q02-b",
+          "text": "A dashed line, because points on the line are excluded"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q02-c",
+          "text": "A vertical line"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q02-d",
+          "text": "No boundary line is needed"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t2-q02-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.3 (Linear inequalities in two variables and their graphical solutions). This is a textbook-based assessment question, not a verbatim textbook MCQ. For a strict inequality ($<$ or $>$), points on the boundary line are not included, so the line is drawn dashed.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t2-q03",
+      "type": "single_choice",
+      "text": "Which boundary line should be used for $x\\geq4$?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t2-q03-a",
+          "text": "A dashed line $x=4$"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q03-b",
+          "text": "A solid line $x=4$"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q03-c",
+          "text": "A dashed line $y=4$"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q03-d",
+          "text": "A solid line $y=4$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t2-q03-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.3 (Linear inequalities in two variables and their graphical solutions). This is a textbook-based assessment question, not a verbatim textbook MCQ. The inequality includes equality, so points on $x=4$ belong to the solution region and the boundary is solid.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t2-q04",
+      "type": "single_choice",
+      "text": "When testing the point $(0,0)$ in $y<5x+7$, what result is obtained?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t2-q04-a",
+          "text": "$0<7$, so the point satisfies the inequality"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q04-b",
+          "text": "$0>7$, so the point satisfies the inequality"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q04-c",
+          "text": "$0=7$, so the point is on the boundary"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q04-d",
+          "text": "$0<5$, so the point does not satisfy the inequality"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t2-q04-a",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.3 (Linear inequalities in two variables and their graphical solutions). This is a textbook-based assessment question, not a verbatim textbook MCQ. Substituting $(0,0)$ gives $0<5(0)+7$, or $0<7$, which is true.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t2-q05",
+      "type": "single_choice",
+      "text": "Which inequality describes all ordered pairs whose $y$-coordinate is at least 5?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t2-q05-a",
+          "text": "$x\\geq5$"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q05-b",
+          "text": "$y<5$"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q05-c",
+          "text": "$y\\geq5$"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q05-d",
+          "text": "$x+y\\geq5$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t2-q05-c",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.3 (Linear inequalities in two variables and their graphical solutions). This is a textbook-based assessment question, not a verbatim textbook MCQ. The $x$-coordinate can be any real number, while the $y$-coordinate must be at least 5. Thus, the inequality is $y\\geq5$.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t2-q06",
+      "type": "single_choice",
+      "text": "For $y\\geq2x+3$, does the test point $(0,0)$ satisfy the inequality?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t2-q06-a",
+          "text": "Yes, because $0\\geq3$"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q06-b",
+          "text": "No, because $0\\geq3$ is false"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q06-c",
+          "text": "Yes, because both coordinates are zero"
+        },
+        {
+          "id": "mathematics-g12-u4-t2-q06-d",
+          "text": "No, because the boundary is vertical"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t2-q06-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.3 (Linear inequalities in two variables and their graphical solutions). This is a textbook-based assessment question, not a verbatim textbook MCQ. Substitution gives $0\\geq2(0)+3$, or $0\\geq3$, which is false. The solution region is on the opposite side from the origin.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

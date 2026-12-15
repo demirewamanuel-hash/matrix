@@ -1,0 +1,289 @@
+{
+  "id": "mathematics-g12-u4-t11",
+  "unitId": "mathematics-g12-u4",
+  "title": "Solving Linear Programming Problems with Spreadsheet Solver",
+  "description": "Set up decision variables, objective functions, and constraints in a spreadsheet, then use the Solver add-in to obtain and review an optimal solution.",
+  "learningObjectives": [
+    "Explain when a spreadsheet method is useful for linear programming",
+    "Arrange decision-variable, objective-function, and constraint cells in a spreadsheet",
+    "Configure Solver to maximize or minimize an objective cell subject to constraints",
+    "Interpret the resulting decision levels and resource-use reports"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "lp-t11-h1",
+        "level": 2,
+        "content": "4.3.2 Solving Linear Programming Problems Using Spreadsheet"
+      },
+      {
+        "type": "paragraph",
+        "id": "lp-t11-p1",
+        "content": "A mathematical model implemented in a spreadsheet is called a spreadsheet model. Major spreadsheet packages provide an optimization tool called Solver. The graphical method is useful when a model has two variables; many real-world problems involve more variables and require more complex calculations. The spreadsheet Solver approach supports these optimization problems."
+      },
+      {
+        "type": "callout",
+        "id": "lp-t11-c3",
+        "title": "Activity 4.6",
+        "content": "The textbook asks students to discuss the main features of Microsoft Excel in a group before studying spreadsheet Solver.",
+        "variant": "important"
+      },
+      {
+        "type": "heading",
+        "id": "lp-t11-h2",
+        "level": 3,
+        "content": "Installing and opening Solver"
+      },
+      {
+        "type": "paragraph",
+        "id": "lp-t11-p2",
+        "content": "The textbook’s Excel instructions are to choose File, then Excel Options, then Add-Ins. At the bottom of the window, choose Manage: Excel Add-Ins and click Go. Select Solver Add-In and click OK. The Solver command then appears in the Analysis subsection of the Data toolbar."
+      },
+      {
+        "type": "callout",
+        "id": "lp-t11-c1",
+        "title": "Historical interface note",
+        "content": "The source screenshots show an older Microsoft Excel interface. Menu names and dialog layouts may differ in current spreadsheet software. The extracted images preserve the textbook screenshots; this topic does not assume that the same interface is present in a newer version.",
+        "variant": "important"
+      },
+      {
+        "type": "heading",
+        "id": "lp-t11-h3",
+        "level": 3,
+        "content": "Spreadsheet model setup"
+      },
+      {
+        "type": "list",
+        "id": "lp-t11-l1",
+        "ordered": false,
+        "items": [
+          "Use separate cells for the decision variables.",
+          "Create a formula in one cell for the objective function.",
+          "Create a formula in a cell for the left-hand side of each constraint.",
+          "Enter the right-hand-side limits for the constraints.",
+          "Keep a clear label for each decision variable and constraint."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "lp-t11-h4",
+        "level": 3,
+        "content": "Solver procedure"
+      },
+      {
+        "type": "list",
+        "id": "lp-t11-l2",
+        "ordered": true,
+        "items": [
+          "Step 1: Enter the model data in Excel. Put objective-function coefficients in a row and constraint coefficients below; label the rows and columns. Include the right-hand side of each constraint.",
+          "Step 2: Add a row called “Variable values to manipulate” and enter initial values (the example begins with 0). These are the cells Solver will change.",
+          "Step 3: Create the spreadsheet formulas that calculate the objective function and each constraint left-hand side.",
+          "Step 4: Activate Solver from the toolbar.",
+          "Step 5: Define the objective-function cell as the Set Target Cell.",
+          "Step 6: Choose whether the target is to be maximized or minimized.",
+          "Step 7: Enter the decision-variable cell range in the By Changing Cells box.",
+          "Step 8: Add the constraint equations using the Add button and the appropriate relation.",
+          "Step 9: Review the model and click Solve.",
+          "Step 10: Excel searches for an optimal solution based on the formulas and constraints.",
+          "Step 11: Choose the desired reports, such as Answer Report and Sensitivity Report; keep the Solver solution and confirm."
+        ]
+      },
+      {
+        "type": "example",
+        "id": "lp-t11-e1",
+        "title": "Textile PLC bedsheet production",
+        "content": "A textile PLC produces bedsheets of types S and L. The wholesale prices are Birr 360 for S and Birr 800 for L. Machine M1 requires 2 minutes for S and 8 for L; machine M2 requires 5 minutes for S and 2 for L. Each machine has 60 minutes available. Let $x$ and $y$ be the number of S and L bedsheets produced per hour. Maximize $Z=360x+800y$, subject to $2x+8y\\leq60$, $5x+2y\\leq60$, and $x,y\\geq0$. The spreadsheet example uses Solver and obtains $x=10$, $y=5$, and objective value $Z=7600$. Both machine constraints are binding at 60 minutes."
+      },
+      {
+        "type": "callout",
+        "id": "lp-t11-c2",
+        "title": "Spreadsheet assets",
+        "content": "The Solver Parameters dialog, Add Constraint dialog, Solver Results dialog, and spreadsheet/report screenshots are extracted as `solver_parameters.jpg`, `solver_constraint_dialog.jpg`, `solver_results.jpg`, `solver_answer_sheet.jpg`, and `solver_report_cells.jpg`. They come from textbook pages 293–296. The spreadsheet model table and its variable labels are also transcribed in the worked example.",
+        "variant": "important"
+      },
+      {
+        "type": "heading",
+        "id": "lp-t11-h5",
+        "level": 3,
+        "content": "Exercise 4.13 and unit summary"
+      },
+      {
+        "type": "list",
+        "id": "lp-t11-l3",
+        "ordered": false,
+        "items": [
+          "Exercise 4.13(a): Maximize $z=4x_1+5x_2$ subject to $2x_1+x_2\\leq10$, $x_1\\leq4$, and $x_1,x_2\\geq0$.",
+          "Exercise 4.13(b): Maximize $z=5x_1+6x_2$ subject to $3x_1+4x_2\\leq18$, $2x_1+x_2\\leq7$, and $x_1,x_2\\geq0$.",
+          "Exercise 4.13(c): Minimize $z=2x_1+3x_2$ subject to $4x_1+2x_2\\geq12$, $x_1+4x_2\\geq6$, and $x_1,x_2\\geq0$.",
+          "The unit summary reiterates the definitions of half-plane, system of linear inequalities, vertex, maximum, minimum, optimum, linear programming problem, decision variables, feasible region, infeasible solution, and optimal solution.",
+          "The summary names four common linear programming application types: diet problems, manufacturing problems, transportation problems, and allocation problems."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u4-t11-q01",
+      "type": "single_choice",
+      "text": "In a spreadsheet linear programming model, which cell should be selected as the Solver Target Cell?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t11-q01-a",
+          "text": "The cell containing the objective function value"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q01-b",
+          "text": "A cell containing a page title"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q01-c",
+          "text": "The cell containing only a constraint label"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q01-d",
+          "text": "Any blank cell"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t11-q01-a",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. The textbook says to define the Set Target Cell as the cell where the objective function has been calculated.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t11-q02",
+      "type": "single_choice",
+      "text": "In the spreadsheet Solver setup, what belongs in the 'By Changing Cells' box?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t11-q02-a",
+          "text": "The cells containing the decision variable values"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q02-b",
+          "text": "The cells containing textbook figure numbers"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q02-c",
+          "text": "The cells containing the available resources only"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q02-d",
+          "text": "The title row of the spreadsheet"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t11-q02-a",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. The changing cells are the variable-value cells that Solver adjusts to find the optimum solution.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t11-q03",
+      "type": "single_choice",
+      "text": "Which three elements should a spreadsheet model represent using cells and formulas?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t11-q03-a",
+          "text": "Decision variables, objective function, and constraint left-hand sides"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q03-b",
+          "text": "Only the objective function and a chart title"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q03-c",
+          "text": "Only the maximum value and minimum value"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q03-d",
+          "text": "Page number, figure number, and topic title"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t11-q03-a",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. The textbook instructs students to use separate cells for decision variables, a formula for the objective function, and formulas for the left-hand side of each constraint.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t11-q04",
+      "type": "single_choice",
+      "text": "For the textile bedsheet example, what is the objective function to maximize?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t11-q04-a",
+          "text": "$Z=360x+800y$"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q04-b",
+          "text": "$Z=800x+360y$"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q04-c",
+          "text": "$Z=2x+8y$"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q04-d",
+          "text": "$Z=5x+2y$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t11-q04-a",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. Bedsheet S earns Birr 360 and bedsheet L earns Birr 800, so hourly revenue is $Z=360x+800y$.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t11-q05",
+      "type": "single_choice",
+      "text": "Which pair of constraints represents the two machine-time limits in the textile example?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t11-q05-a",
+          "text": "$2x+8y\\leq60$ and $5x+2y\\leq60$"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q05-b",
+          "text": "$2x+8y\\geq60$ and $5x+2y\\geq60$"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q05-c",
+          "text": "$8x+2y\\leq60$ and $2x+5y\\leq60$"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q05-d",
+          "text": "$x+y\\leq60$ and $x-y\\leq60$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t11-q05-a",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. Machine M1 requires 2 minutes for S and 8 for L; M2 requires 5 minutes for S and 2 for L. Each machine has 60 available minutes.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t11-q06",
+      "type": "single_choice",
+      "text": "What optimal solution does the textbook's Solver example report for the textile model?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t11-q06-a",
+          "text": "$x=5$, $y=10$, with $Z=7,600$"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q06-b",
+          "text": "$x=10$, $y=5$, with $Z=7,600$"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q06-c",
+          "text": "$x=10$, $y=10$, with $Z=11,600$"
+        },
+        {
+          "id": "mathematics-g12-u4-t11-q06-d",
+          "text": "$x=0$, $y=60$, with $Z=48,000$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t11-q06-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. The spreadsheet result sets $x=10$ and $y=5$. The objective value is $360(10)+800(5)=3,600+4,000=7,600$ Birr.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

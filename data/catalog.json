@@ -64,7 +64,7 @@
       "subjectId": "mathematics",
       "gradeNumber": 12,
       "title": "Grade 12",
-      "unitIds": ["mathematics-g12-u1", "mathematics-g12-u2", "mathematics-g12-u3"]
+      "unitIds": ["mathematics-g12-u1", "mathematics-g12-u2", "mathematics-g12-u3", "mathematics-g12-u4", "mathematics-g12-u5"]
     },
     {
       "id": "biology-g9",
@@ -235,6 +235,22 @@
       "description": "Measures of absolute and relative dispersion, frequency curves, and sampling techniques for collecting and analysing data.",
       "topicIds": ["mathematics-g12-u3-t1", "mathematics-g12-u3-t2", "mathematics-g12-u3-t3", "mathematics-g12-u3-t4"],
       "order": 3
+    },
+    {
+      "id": "mathematics-g12-u4",
+      "gradeId": "mathematics-g12",
+      "title": "Linear Programming",
+      "description": "Linear inequalities in one and two variables, systems of linear inequalities, graphical methods, and introductory linear programming problems with real-life applications.",
+      "topicIds": ["mathematics-g12-u4-t1", "mathematics-g12-u4-t2", "mathematics-g12-u4-t3", "mathematics-g12-u4-t4", "mathematics-g12-u4-t5", "mathematics-g12-u4-t6", "mathematics-g12-u4-t7", "mathematics-g12-u4-t8", "mathematics-g12-u4-t9", "mathematics-g12-u4-t10", "mathematics-g12-u4-t11" ],
+      "order": 4
+    },
+    {
+      "id": "mathematics-g12-u5",
+      "gradeId": "mathematics-g12",
+      "title": "Financial Mathematics",
+      "description": "Study of ratios, continued ratios, proportions, and indirect taxes including VAT, turnover tax, excise tax, customs duty, and stamp duty.",
+      "topicIds": ["mathematics-g12-u5-t1", "mathematics-g12-u5-t2", "mathematics-g12-u5-t3", "mathematics-g12-u5-t4", "mathematics-g12-u5-t5", "mathematics-g12-u5-t6", "mathematics-g12-u5-t7", "mathematics-g12-u5-t8", "mathematics-g12-u5-t9", "mathematics-g12-u5-t10", "mathematics-g12-u5-t11", "mathematics-g12-u5-t12", "mathematics-g12-u5-t13"],
+      "order": 5
     },
     {
       "id": "biology-g9-u1",

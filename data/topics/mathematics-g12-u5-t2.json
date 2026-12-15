@@ -1,0 +1,173 @@
+{
+  "id": "mathematics-g12-u5-t2",
+  "unitId": "mathematics-g12-u5",
+  "title": "Rates and Rates of Change",
+  "description": "Covers rates as comparisons of quantities with different units, unit rates, and the rate of change used to describe increases or decreases.",
+  "learningObjectives": [
+    "Explain how a rate differs from a ratio",
+    "Calculate and interpret a unit rate",
+    "Calculate rate of change from original and final amounts",
+    "Recognize positive and negative rates of change",
+    "Solve business problems involving production, revenue, and price changes"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t2-1",
+        "level": 2,
+        "content": "Rates and unit rates"
+      },
+      {
+        "type": "definition",
+        "id": "u5t2-2",
+        "title": "Rate",
+        "content": "A rate is a comparison of two quantities with different units of measurement."
+      },
+      {
+        "type": "formula",
+        "id": "u5t2-3",
+        "content": "rate = quantity 1 / quantity 2. A unit rate expresses the amount per one unit of the second quantity."
+      },
+      {
+        "type": "example",
+        "id": "u5t2-4",
+        "title": "Average goals per game",
+        "content": "Adane scored 12 goals in 4 Ethiopian Premier League games. His average rate is 12/4 = 3 goals per game."
+      },
+      {
+        "type": "heading",
+        "id": "u5t2-5",
+        "level": 2,
+        "content": "Rate of change"
+      },
+      {
+        "type": "formula",
+        "id": "u5t2-6",
+        "content": "rate of change = (final amount − original amount) / original amount."
+      },
+      {
+        "type": "example",
+        "id": "u5t2-7",
+        "title": "Change in coffee price",
+        "content": "The textbook gives an average price of Birr 1,277 per 17 kg in 2018/19 and Birr 1,780 per 17 kg in 2019/20. The change is Birr 503, and the rate of change is 503/1,277 ≈ 0.394, or about 39.4%."
+      },
+      {
+        "type": "example",
+        "id": "u5t2-8",
+        "title": "Average change per additional product",
+        "content": "A bakery's daily income increases from Birr 120,000 to Birr 171,000 while the number of special breads sold increases from 1,000 to 2,000. The average income increase per additional bread is (171,000 − 120,000)/(2,000 − 1,000) = Birr 51."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u5-t2-q1",
+      "type": "single_choice",
+      "text": "A typist completes 1,215 words in 15 minutes. What is the typing rate?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t2-q1-a",
+          "text": "81 words per minute"
+        },
+        {
+          "id": "mathematics-g12-u5-t2-q1-b",
+          "text": "75 words per minute"
+        },
+        {
+          "id": "mathematics-g12-u5-t2-q1-c",
+          "text": "90 words per minute"
+        },
+        {
+          "id": "mathematics-g12-u5-t2-q1-d",
+          "text": "1,215 words per minute"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t2-q1-a",
+      "explanation": "Divide the number of words by the time: 1,215/15 = 81 words per minute.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t2-q2",
+      "type": "single_choice",
+      "text": "A company's revenue increases from Birr 1,600 to Birr 2,400. What is the rate of change relative to the original revenue?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t2-q2-a",
+          "text": "25%"
+        },
+        {
+          "id": "mathematics-g12-u5-t2-q2-b",
+          "text": "33.3%"
+        },
+        {
+          "id": "mathematics-g12-u5-t2-q2-c",
+          "text": "50%"
+        },
+        {
+          "id": "mathematics-g12-u5-t2-q2-d",
+          "text": "80%"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t2-q2-c",
+      "explanation": "The increase is 2,400 − 1,600 = 800. The rate of change is 800/1,600 = 0.5 = 50%.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t2-q3",
+      "type": "single_choice",
+      "text": "A product's price rises from Birr 1,277 to Birr 1,780. What is the approximate rate of increase?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t2-q3-a",
+          "text": "29.4%"
+        },
+        {
+          "id": "mathematics-g12-u5-t2-q3-b",
+          "text": "39.4%"
+        },
+        {
+          "id": "mathematics-g12-u5-t2-q3-c",
+          "text": "49.4%"
+        },
+        {
+          "id": "mathematics-g12-u5-t2-q3-d",
+          "text": "50.3%"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t2-q3-b",
+      "explanation": "The increase is 503. Divide by the original price: 503/1,277 ≈ 0.394, or 39.4%.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t2-q4",
+      "type": "single_choice",
+      "text": "A combine harvester covers 3 hectares in 1 hour. At the same rate, how long does it take to harvest 16.5 hectares?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t2-q4-a",
+          "text": "3.5 hours"
+        },
+        {
+          "id": "mathematics-g12-u5-t2-q4-b",
+          "text": "5 hours"
+        },
+        {
+          "id": "mathematics-g12-u5-t2-q4-c",
+          "text": "5.5 hours"
+        },
+        {
+          "id": "mathematics-g12-u5-t2-q4-d",
+          "text": "6.5 hours"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t2-q4-c",
+      "explanation": "At 3 hectares per hour, time = 16.5/3 = 5.5 hours.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

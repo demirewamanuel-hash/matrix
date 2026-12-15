@@ -1,0 +1,183 @@
+{
+  "id": "mathematics-g12-u5-t12",
+  "unitId": "mathematics-g12-u5",
+  "title": "Taxation and Direct Taxes in Ethiopia",
+  "description": "Introduces the purpose of taxation, Ethiopia's federal tax structure, and the direct-tax topics and income categories discussed in the textbook.",
+  "learningObjectives": [
+    "Define tax and explain why governments collect taxes",
+    "Identify the three broad functions of government described in the unit",
+    "Describe the federal and regional allocation of tax powers",
+    "Distinguish direct taxes from indirect taxes",
+    "Recognize income sources and tax computations discussed in the textbook"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t12-1",
+        "level": 2,
+        "content": "Government and public revenue"
+      },
+      {
+        "type": "definition",
+        "id": "u5t12-2",
+        "title": "Tax",
+        "content": "A tax is a compulsory financial charge or other levy imposed on a taxpayer by a government organization to fund public spending and expenditures."
+      },
+      {
+        "type": "heading",
+        "id": "u5t12-3",
+        "level": 2,
+        "content": "Government functions"
+      },
+      {
+        "type": "list",
+        "id": "u5t12-4",
+        "ordered": false,
+        "items": [
+          "Allocation: providing public services and allocating resources to them. Distribution: redistributing income through welfare programs and progressive tax structures. Stabilization and growth: supporting economic stability and influencing economic growth."
+        ],
+        "content": "Three government functions"
+      },
+      {
+        "type": "heading",
+        "id": "u5t12-5",
+        "level": 2,
+        "content": "Tax powers in Ethiopia"
+      },
+      {
+        "type": "heading",
+        "id": "u5t12-6",
+        "level": 2,
+        "content": "Direct taxes and income categories"
+      },
+      {
+        "type": "formula",
+        "id": "u5t12-7",
+        "content": "The textbook's worked examples use: tax liability = taxable income × applicable tax rate − deduction. The applicable rate and deduction must be selected from the tax-bracket table supplied in the textbook."
+      },
+      {
+        "type": "example",
+        "id": "u5t12-8",
+        "title": "Business income tax example",
+        "content": "The textbook gives taxable income of Birr 80,000 in a bracket with a 25% rate and Birr 6,780 deduction. Tax payable = 80,000 × 0.25 − 6,780 = Birr 13,220."
+      },
+      {
+        "type": "example",
+        "id": "u5t12-9",
+        "title": "Dividend tax example",
+        "content": "The textbook example calculates dividend income as Birr 310 × 8,312 shares = Birr 2,576,720, then applies the 10% dividend tax rate stated in that example to obtain Birr 257,672 tax."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u5-t12-q1",
+      "type": "single_choice",
+      "text": "What is the primary purpose of taxation identified in the textbook?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t12-q1-a",
+          "text": "To raise government revenue"
+        },
+        {
+          "id": "mathematics-g12-u5-t12-q1-b",
+          "text": "To eliminate all private businesses"
+        },
+        {
+          "id": "mathematics-g12-u5-t12-q1-c",
+          "text": "To guarantee investment returns"
+        },
+        {
+          "id": "mathematics-g12-u5-t12-q1-d",
+          "text": "To replace money"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t12-q1-a",
+      "explanation": "The textbook states that revenue generation is the prime objective of taxation.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t12-q2",
+      "type": "single_choice",
+      "text": "Which government function involves providing public services and allocating resources to them?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t12-q2-a",
+          "text": "Distribution"
+        },
+        {
+          "id": "mathematics-g12-u5-t12-q2-b",
+          "text": "Allocation"
+        },
+        {
+          "id": "mathematics-g12-u5-t12-q2-c",
+          "text": "Stabilization"
+        },
+        {
+          "id": "mathematics-g12-u5-t12-q2-d",
+          "text": "Depreciation"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t12-q2-b",
+      "explanation": "Allocation involves providing government services and allocating resources to their production.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t12-q3",
+      "type": "single_choice",
+      "text": "Using the textbook's example, what is the tax payable on taxable income of Birr 80,000 at 25% with a deduction of Birr 6,780?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t12-q3-a",
+          "text": "Birr 6,780"
+        },
+        {
+          "id": "mathematics-g12-u5-t12-q3-b",
+          "text": "Birr 13,220"
+        },
+        {
+          "id": "mathematics-g12-u5-t12-q3-c",
+          "text": "Birr 20,000"
+        },
+        {
+          "id": "mathematics-g12-u5-t12-q3-d",
+          "text": "Birr 26,780"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t12-q3-b",
+      "explanation": "Tax = 80,000 × 0.25 − 6,780 = 20,000 − 6,780 = Birr 13,220.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t12-q4",
+      "type": "single_choice",
+      "text": "Which item is listed as an example of other taxable income in the unit?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t12-q4-a",
+          "text": "Personal study time"
+        },
+        {
+          "id": "mathematics-g12-u5-t12-q4-b",
+          "text": "Dividends"
+        },
+        {
+          "id": "mathematics-g12-u5-t12-q4-c",
+          "text": "Household chores"
+        },
+        {
+          "id": "mathematics-g12-u5-t12-q4-d",
+          "text": "Unsold inventory only"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t12-q4-b",
+      "explanation": "The textbook lists dividends, royalties, interest income, winnings, and gains on disposal of investment assets among other income sources.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

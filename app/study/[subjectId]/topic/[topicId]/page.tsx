@@ -27,7 +27,10 @@ export function generateStaticParams() {
   return getSubjects().flatMap((subject) =>
     getGradesForSubject(subject.id).flatMap((grade) =>
       getUnitsForGrade(grade.id).flatMap((unit) =>
-        getTopicsForUnit(unit.id).map((topic) => ({ subjectId: subject.id, topicId: topic.id })),
+        getTopicsForUnit(unit.id).map((topic) => ({
+          subjectId: subject.id,
+          topicId: topic.id,
+        })),
       ),
     ),
   );
@@ -46,18 +49,28 @@ export default async function TopicPage({ params }: TopicPageProps) {
   const grade = unit ? getGradeById(unit.gradeId) : undefined;
   const subject = getSubject(subjectId);
 
-  if (!topic || !subject || !grade || grade.subjectId !== subject.id) notFound();
+  if (!topic || !subject || !grade || grade.subjectId !== subject.id)
+    notFound();
 
   const courseUnits = getUnitsForGrade(grade.id).map((gradeUnit) => ({
     id: gradeUnit.id,
     order: gradeUnit.order,
     title: gradeUnit.title,
-    topics: getTopicsForUnit(gradeUnit.id).map((gradeTopic) => ({ id: gradeTopic.id, title: gradeTopic.title })),
+    topics: getTopicsForUnit(gradeUnit.id).map((gradeTopic) => ({
+      id: gradeTopic.id,
+      title: gradeTopic.title,
+    })),
   }));
   const topicSequence = courseUnits.flatMap((courseUnit) => courseUnit.topics);
-  const currentIndex = topicSequence.findIndex((courseTopic) => courseTopic.id === topic.id);
-  const previousTopic = currentIndex > 0 ? topicSequence[currentIndex - 1] : undefined;
-  const nextTopic = currentIndex >= 0 && currentIndex < topicSequence.length - 1 ? topicSequence[currentIndex + 1] : undefined;
+  const currentIndex = topicSequence.findIndex(
+    (courseTopic) => courseTopic.id === topic.id,
+  );
+  const previousTopic =
+    currentIndex > 0 ? topicSequence[currentIndex - 1] : undefined;
+  const nextTopic =
+    currentIndex >= 0 && currentIndex < topicSequence.length - 1
+      ? topicSequence[currentIndex + 1]
+      : undefined;
 
   return (
     <div className="grid gap-8 lg:grid-cols-[16rem_minmax(0,1fr)] lg:items-start">
@@ -72,8 +85,14 @@ export default async function TopicPage({ params }: TopicPageProps) {
       </aside>
 
       <div className="min-w-0 space-y-8">
-        <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 text-sm font-medium text-muted">
-          <Link href={`/study/${subject.id}`} className="underline-offset-4 hover:underline">
+        <nav
+          aria-label="Breadcrumb"
+          className="flex flex-wrap items-center gap-x-2 text-sm font-medium text-muted"
+        >
+          <Link
+            href={`/study/${subject.id}`}
+            className="underline-offset-4 hover:underline"
+          >
             {subject.name}
           </Link>
           <span aria-hidden>/</span>
@@ -83,8 +102,12 @@ export default async function TopicPage({ params }: TopicPageProps) {
         </nav>
 
         <header className="space-y-3">
-          <h1 className="text-balance text-3xl font-semibold tracking-tight text-foreground">{topic.title}</h1>
-          <p className="text-pretty leading-7 text-muted">{topic.description}</p>
+          <h1 className="text-balance text-3xl font-semibold tracking-tight text-foreground">
+            {topic.title}
+          </h1>
+          <p className="text-pretty leading-7 text-muted">
+            {topic.description}
+          </p>
         </header>
 
         <TopicTabs
@@ -94,8 +117,14 @@ export default async function TopicPage({ params }: TopicPageProps) {
               label: "Notes",
               content: (
                 <div className="space-y-8">
-                  <section aria-labelledby="objectives-heading" className="mx-auto max-w-3xl space-y-3 rounded-xl border border-border bg-surface p-5">
-                    <h2 id="objectives-heading" className="text-lg font-semibold text-foreground">
+                  <section
+                    aria-labelledby="objectives-heading"
+                    className="mx-auto max-w-3xl space-y-3 rounded-xl border border-border bg-surface p-5"
+                  >
+                    <h2
+                      id="objectives-heading"
+                      className="text-lg font-semibold text-foreground"
+                    >
                       Learning objectives
                     </h2>
                     <ul className="list-disc space-y-2 pl-5 leading-7 text-foreground">
@@ -111,17 +140,28 @@ export default async function TopicPage({ params }: TopicPageProps) {
             {
               id: "practice",
               label: "Practice",
-              content: <TopicPractice topic={toPublicTopic(topic)} subjectId={subject.id} />,
+              content: (
+                <TopicPractice
+                  topic={toPublicTopic(topic)}
+                  subjectId={subject.id}
+                />
+              ),
             },
             {
               id: "exam",
               label: "Exam",
-              content: <TopicExam unitId={topic.unitId} subjectId={subject.id} />,
+              content: (
+                <TopicExam unitId={topic.unitId} subjectId={subject.id} />
+              ),
             },
           ]}
         />
 
-        <TopicLearningActions subjectId={subject.id} previous={previousTopic} next={nextTopic} />
+        <TopicLearningActions
+          subjectId={subject.id}
+          previous={previousTopic}
+          next={nextTopic}
+        />
       </div>
     </div>
   );

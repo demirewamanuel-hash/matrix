@@ -1,0 +1,177 @@
+{
+  "id": "mathematics-g12-u5-t1",
+  "unitId": "mathematics-g12-u5",
+  "title": "Ratios and Continued Ratios",
+  "description": "Explains ratios as ordered comparisons by division, equivalent ratios, part-to-whole and part-to-part comparisons, and continued ratios involving three or more quantities.",
+  "learningObjectives": [
+    "Define a ratio and express it in fraction or colon form",
+    "Convert quantities to the same unit before comparing them",
+    "Simplify ratios and identify equivalent ratios",
+    "Distinguish part-to-whole from part-to-part ratios",
+    "Solve allocation problems using continued ratios"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t1-1",
+        "level": 2,
+        "content": "Ratio and notation"
+      },
+      {
+        "type": "definition",
+        "id": "u5t1-2",
+        "title": "Ratio",
+        "content": "A ratio is the quotient obtained when the first quantity is divided by the second quantity, with the quantities compared in a definite order."
+      },
+      {
+        "type": "callout",
+        "id": "u5t1-3",
+        "title": "Use the same units",
+        "variant": "info",
+        "content": "Before finding a ratio between measurements, express both quantities in the same unit. The textbook compares 2 miles with 1 kilometre by converting 2 miles to 3.2 kilometres, giving 3.2:1 or 16:5."
+      },
+      {
+        "type": "heading",
+        "id": "u5t1-4",
+        "level": 2,
+        "content": "Equivalent and simplified ratios"
+      },
+      {
+        "type": "heading",
+        "id": "u5t1-5",
+        "level": 2,
+        "content": "Part-to-whole and part-to-part ratios"
+      },
+      {
+        "type": "definition",
+        "id": "u5t1-6",
+        "title": "Continued ratio",
+        "content": "A continued ratio compares three or more quantities in a definite order. The length, width, and height of a rectangular box measuring 75 cm, 60 cm, and 45 cm have ratio 75:60:45 = 5:4:3."
+      },
+      {
+        "type": "example",
+        "id": "u5t1-7",
+        "title": "Allocating money in a continued ratio",
+        "content": "To allocate Birr 1,500 in the ratio 2:3:7, add the parts: 2 + 3 + 7 = 12. One part is 1,500/12 = Birr 125. The shares are Birr 250, Birr 375, and Birr 875."
+      },
+      {
+        "type": "callout",
+        "id": "u5t1-8",
+        "title": "Original textbook visual: Figure 5.1",
+        "variant": "info",
+        "content": "Textbook page 308 (PDF page 7) shows a rectangular box labelled length, width, and height. The accompanying example uses the dimensions 75 cm, 60 cm, and 45 cm to illustrate a continued ratio."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u5-t1-q1",
+      "type": "single_choice",
+      "text": "Which expression represents the ratio of 6 to 1?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t1-q1-a",
+          "text": "6:1"
+        },
+        {
+          "id": "mathematics-g12-u5-t1-q1-b",
+          "text": "1:6"
+        },
+        {
+          "id": "mathematics-g12-u5-t1-q1-c",
+          "text": "6+1"
+        },
+        {
+          "id": "mathematics-g12-u5-t1-q1-d",
+          "text": "1/6"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t1-q1-a",
+      "explanation": "A ratio preserves the order of comparison: the first quantity is divided by the second, so the ratio is 6:1.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t1-q2",
+      "type": "single_choice",
+      "text": "A school has 100 teachers, of whom 16 are female diploma holders. What is the part-to-whole ratio of female diploma holders to all teachers in simplest form?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t1-q2-a",
+          "text": "4:25"
+        },
+        {
+          "id": "mathematics-g12-u5-t1-q2-b",
+          "text": "4:21"
+        },
+        {
+          "id": "mathematics-g12-u5-t1-q2-c",
+          "text": "21:29"
+        },
+        {
+          "id": "mathematics-g12-u5-t1-q2-d",
+          "text": "16:84"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t1-q2-a",
+      "explanation": "The ratio is 16:100. Dividing both terms by 4 gives 4:25.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t1-q3",
+      "type": "single_choice",
+      "text": "A total of Birr 1,500 is divided in the ratio 2:3:7. How much does the second partner receive?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t1-q3-a",
+          "text": "Birr 250"
+        },
+        {
+          "id": "mathematics-g12-u5-t1-q3-b",
+          "text": "Birr 375"
+        },
+        {
+          "id": "mathematics-g12-u5-t1-q3-c",
+          "text": "Birr 750"
+        },
+        {
+          "id": "mathematics-g12-u5-t1-q3-d",
+          "text": "Birr 875"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t1-q3-b",
+      "explanation": "There are 12 parts. One part is 1,500/12 = 125, so the second partner receives 3 × 125 = Birr 375.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t1-q4",
+      "type": "single_choice",
+      "text": "The length, width, and height of a box are 75 cm, 60 cm, and 45 cm. What is their continued ratio in simplest form?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t1-q4-a",
+          "text": "5:4:3"
+        },
+        {
+          "id": "mathematics-g12-u5-t1-q4-b",
+          "text": "3:4:5"
+        },
+        {
+          "id": "mathematics-g12-u5-t1-q4-c",
+          "text": "15:12:9"
+        },
+        {
+          "id": "mathematics-g12-u5-t1-q4-d",
+          "text": "25:20:15"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t1-q4-a",
+      "explanation": "Dividing 75:60:45 by 15 gives 5:4:3.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

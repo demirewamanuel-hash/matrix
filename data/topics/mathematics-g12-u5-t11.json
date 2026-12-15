@@ -1,0 +1,164 @@
+{
+  "id": "mathematics-g12-u5-t11",
+  "unitId": "mathematics-g12-u5",
+  "title": "Business Financing: Equity and Debt",
+  "description": "Distinguishes equity financing from debt financing and examines their characteristics, advantages, disadvantages, and common sources.",
+  "learningObjectives": [
+    "Explain equity financing and debt financing",
+    "Identify shares as an example of equity financing",
+    "Describe the advantages and drawbacks of equity financing",
+    "Describe the advantages and risks of debt financing",
+    "Compare financing choices for a business"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t11-1",
+        "level": 2,
+        "content": "Sources of business finance"
+      },
+      {
+        "type": "definition",
+        "id": "u5t11-2",
+        "title": "Equity financing",
+        "content": "Equity financing involves raising money by giving investors an ownership percentage in the business. Issuing shares is an example."
+      },
+      {
+        "type": "heading",
+        "id": "u5t11-3",
+        "level": 2,
+        "content": "Advantages and drawbacks of equity financing"
+      },
+      {
+        "type": "definition",
+        "id": "u5t11-4",
+        "title": "Debt financing",
+        "content": "Debt financing involves borrowing money and repaying it with interest. The most common form identified in the textbook is a loan."
+      },
+      {
+        "type": "heading",
+        "id": "u5t11-5",
+        "level": 2,
+        "content": "Advantages and disadvantages of debt financing"
+      },
+      {
+        "type": "callout",
+        "id": "u5t11-6",
+        "title": "Financing decision",
+        "variant": "info",
+        "content": "The textbook asks learners to compare a Birr 40,000 loan at 12% interest with selling a 30% ownership stake for Birr 40,000. The better choice depends on the business's circumstances and the cost of each financing option."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u5-t11-q1",
+      "type": "single_choice",
+      "text": "Which is an example of equity financing?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t11-q1-a",
+          "text": "Taking a bank loan"
+        },
+        {
+          "id": "mathematics-g12-u5-t11-q1-b",
+          "text": "Issuing shares"
+        },
+        {
+          "id": "mathematics-g12-u5-t11-q1-c",
+          "text": "Paying a supplier later"
+        },
+        {
+          "id": "mathematics-g12-u5-t11-q1-d",
+          "text": "Using a short-term overdraft"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t11-q1-b",
+      "explanation": "The textbook identifies issuing a share as an example of equity financing.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t11-q2",
+      "type": "single_choice",
+      "text": "What is the central feature of debt financing?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t11-q2-a",
+          "text": "Giving away ownership"
+        },
+        {
+          "id": "mathematics-g12-u5-t11-q2-b",
+          "text": "Borrowing money and repaying it with interest"
+        },
+        {
+          "id": "mathematics-g12-u5-t11-q2-c",
+          "text": "Distributing all profits to investors"
+        },
+        {
+          "id": "mathematics-g12-u5-t11-q2-d",
+          "text": "Issuing new shares"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t11-q2-b",
+      "explanation": "Debt financing involves borrowing money and paying it back with interest.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t11-q3",
+      "type": "single_choice",
+      "text": "Which is a drawback of equity financing identified in the textbook?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t11-q3-a",
+          "text": "The lender controls the business until repayment"
+        },
+        {
+          "id": "mathematics-g12-u5-t11-q3-b",
+          "text": "The owner may have to share profits and control"
+        },
+        {
+          "id": "mathematics-g12-u5-t11-q3-c",
+          "text": "Loan payments fluctuate"
+        },
+        {
+          "id": "mathematics-g12-u5-t11-q3-d",
+          "text": "The business must pay interest on a loan"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t11-q3-b",
+      "explanation": "Equity financing can require sharing ownership, profits, and control with investors.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t11-q4",
+      "type": "single_choice",
+      "text": "Which is an advantage of debt financing described in the textbook?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t11-q4-a",
+          "text": "The lender receives permanent ownership"
+        },
+        {
+          "id": "mathematics-g12-u5-t11-q4-b",
+          "text": "The owner must share all profits"
+        },
+        {
+          "id": "mathematics-g12-u5-t11-q4-c",
+          "text": "The lender has no control over the business"
+        },
+        {
+          "id": "mathematics-g12-u5-t11-q4-d",
+          "text": "The borrowed amount never needs repayment"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t11-q4-c",
+      "explanation": "The textbook states that the lender has no control over the business; the debt must still be repaid.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

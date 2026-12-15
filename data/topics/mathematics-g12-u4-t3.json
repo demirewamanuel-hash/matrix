@@ -1,0 +1,262 @@
+{
+  "id": "mathematics-g12-u4-t3",
+  "unitId": "mathematics-g12-u4",
+  "title": "Systems of Linear Inequalities and Feasible Regions",
+  "description": "Solve two-variable systems graphically by finding the common region of the half-planes and checking whether ordered pairs satisfy every inequality.",
+  "learningObjectives": [
+    "Explain the solution of a system of linear inequalities in two variables",
+    "Graph each inequality and identify the common shaded region",
+    "Determine whether an ordered pair satisfies every inequality in a system",
+    "Interpret the feasible region as the graph of all simultaneous solutions"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "lp-t3-h1",
+        "level": 2,
+        "content": "4.1.4 Systems of Linear Inequalities in Two Variables and Graphical Solutions"
+      },
+      {
+        "type": "definition",
+        "id": "lp-t3-d1",
+        "title": "System of linear inequalities",
+        "content": "A collection of two or more linear inequalities to be solved simultaneously."
+      },
+      {
+        "type": "paragraph",
+        "id": "lp-t3-p1",
+        "content": "A graphical solution of a system is the graph of all ordered pairs $(x,y)$ that satisfy all the inequalities. The graph is called the solution region or feasible region. Each inequality contributes a half-plane, and the solution is the region common to all of them."
+      },
+      {
+        "type": "callout",
+        "id": "lp-t3-c2",
+        "title": "Activity 4.3: Breakfast budget",
+        "content": "A student wants to spend at most Birr 15 on breakfast milk and bread. Each cup of milk costs Birr 2.40 and each loaf of bread costs Birr 1.20. If $x$ is the number of cups of milk and $y$ the number of loaves of bread, write an inequality representing the combinations the student can buy.",
+        "variant": "important"
+      },
+      {
+        "type": "heading",
+        "id": "lp-t3-h2",
+        "level": 3,
+        "content": "How to solve a system graphically"
+      },
+      {
+        "type": "list",
+        "id": "lp-t3-l1",
+        "ordered": true,
+        "items": [
+          "Graph all the given inequalities using their boundary lines and appropriate half-planes.",
+          "Shade the upper side for inequalities such as $y\\geq\\cdots$ or $y>\\cdots$; shade the lower side for inequalities such as $y\\leq\\cdots$ or $y<\\cdots$.",
+          "The overlapped shaded region is the solution of the system.",
+          "A boundary line is included when the corresponding inequality uses $\\leq$ or $\\geq$; it is excluded when the sign is $<$ or $>$."
+        ]
+      },
+      {
+        "type": "example",
+        "id": "lp-t3-e1",
+        "title": "Intersection of two half-planes",
+        "content": "Find the graphical solution of $y\\geq-x+3$ and $y\\leq2x$. Draw both boundary lines in the same coordinate plane, shade above $y=-x+3$ and below $y=2x$. The lines meet at $(1,2)$, and the common shaded region satisfies both inequalities. Figure 4.8 illustrates the feasible region."
+      },
+      {
+        "type": "example",
+        "id": "lp-t3-e2",
+        "title": "A system with a strict boundary",
+        "content": "For $5x-y>-7$ and $2x+y\\geq14$, rewrite the inequalities as $y<5x+7$ and $y\\geq-2x+14$. Draw the first boundary as dashed and shade below it; draw the second boundary as solid and shade above it. Their intersection point is $(1,12)$, which is not part of the solution region because the first inequality is strict. The overlapped shaded region is shown in Figure 4.9."
+      },
+      {
+        "type": "example",
+        "id": "lp-t3-e3",
+        "title": "Testing ordered pairs in a system",
+        "content": "For the system $x+3y>3$ and $-x+y\\leq6$, the textbook tests four points. $(0,0)$ satisfies only the second inequality; $(2,3)$ satisfies both; $(-8,2)$ satisfies neither; and $(-4,6)$ satisfies only the first. Therefore, $(2,3)$ is the only listed point in the solution region."
+      },
+      {
+        "type": "callout",
+        "id": "lp-t3-c1",
+        "title": "Figures and table",
+        "content": "Figure 4.8 (p.252; `figure_4_8.jpg`) shows the common region for $y\\geq-x+3$ and $y\\leq2x$. Figure 4.9 (p.253; `figure_4_9.jpg`) shows a feasible region with one strict inequality. The point-checking table on p.254 is transcribed in the worked example above.",
+        "variant": "important"
+      },
+      {
+        "type": "heading",
+        "id": "lp-t3-h3",
+        "level": 3,
+        "content": "Exercise 4.4 and review practice"
+      },
+      {
+        "type": "list",
+        "id": "lp-t3-l2",
+        "ordered": false,
+        "items": [
+          "Exercise 4.4(1): Solve graphically the systems (a) $y\\leq2x+2$, $y\\geq-2x+6$; (b) $2x+y<8$, $x+y\\geq1$; (c) $y-2x\\leq4$, $2x+y\\geq4$; (d) $x-y<0$, $x+2y>3$; (e) $2x+3y\\geq6$, $x+5y\\leq4$; (f) $y-x\\geq0$, $2x-3y\\leq1$; (g) $y+x>0$, $y-2x<5$.",
+          "Exercise 4.4(2): Determine whether $(-2,4)$, $(3,1)$, $(1,3)$, and $(0,0)$ satisfy the system $x+4y\\geq10$ and $3x-2y<12$.",
+          "Review Exercise 3: Solve by graphing the four systems printed in the textbook (p.299), including the systems with $x>-1$, $y\\leq-\\frac12x-2$, and the other displayed linear constraints."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u4-t3-q01",
+      "type": "single_choice",
+      "text": "A system of linear inequalities is:",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t3-q01-a",
+          "text": "One linear equation with two variables"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q01-b",
+          "text": "Two or more linear inequalities to be solved simultaneously"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q01-c",
+          "text": "A pair of parallel lines only"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q01-d",
+          "text": "A list of points on one line"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t3-q01-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.4 (Systems of linear inequalities and graphical solutions). This is a textbook-based assessment question, not a verbatim textbook MCQ. A system of linear inequalities is a collection of two or more linear inequalities solved simultaneously.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t3-q02",
+      "type": "single_choice",
+      "text": "What does the feasible region of a system of inequalities represent?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t3-q02-a",
+          "text": "The intersection of the regions satisfying every inequality"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q02-b",
+          "text": "The area outside all boundary lines"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q02-c",
+          "text": "Only the points where all boundary lines meet"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q02-d",
+          "text": "The region satisfying at least one inequality"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t3-q02-a",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.4 (Systems of linear inequalities and graphical solutions). This is a textbook-based assessment question, not a verbatim textbook MCQ. The feasible region is the common region containing all ordered pairs that satisfy every inequality in the system.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t3-q03",
+      "type": "single_choice",
+      "text": "At what point do the lines $y=-x+3$ and $y=2x$ intersect?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t3-q03-a",
+          "text": "$(0,3)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q03-b",
+          "text": "$(1,2)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q03-c",
+          "text": "$(2,1)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q03-d",
+          "text": "$(3,0)$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t3-q03-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.4 (Systems of linear inequalities and graphical solutions). This is a textbook-based assessment question, not a verbatim textbook MCQ. Set $-x+3=2x$. Then $3=3x$, so $x=1$ and $y=2$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t3-q04",
+      "type": "single_choice",
+      "text": "Which ordered pair satisfies both $x+3y>3$ and $-x+y\\leq6$?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t3-q04-a",
+          "text": "$(0,0)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q04-b",
+          "text": "$(2,3)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q04-c",
+          "text": "$(-8,2)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q04-d",
+          "text": "$(-4,6)$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t3-q04-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.4 (Systems of linear inequalities and graphical solutions). This is a textbook-based assessment question, not a verbatim textbook MCQ. For $(2,3)$, $x+3y=11>3$ and $-x+y=1\\leq6$. It satisfies both inequalities.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t3-q05",
+      "type": "single_choice",
+      "text": "If a system contains the strict inequality $y<5x+7$, how is its boundary treated?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t3-q05-a",
+          "text": "The boundary is included and drawn solid"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q05-b",
+          "text": "The boundary is excluded and drawn dashed"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q05-c",
+          "text": "The boundary is always vertical"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q05-d",
+          "text": "The boundary is ignored"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t3-q05-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.4 (Systems of linear inequalities and graphical solutions). This is a textbook-based assessment question, not a verbatim textbook MCQ. A strict inequality does not include points on its boundary line, so the boundary is dashed.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t3-q06",
+      "type": "single_choice",
+      "text": "Which point is the intersection of the two boundary lines in the system $y\\geq-x+3$ and $y\\leq2x$?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t3-q06-a",
+          "text": "$(1,2)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q06-b",
+          "text": "$(0,0)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q06-c",
+          "text": "$(2,3)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t3-q06-d",
+          "text": "$(3,2)$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t3-q06-a",
+      "explanation": "Source: Unit 4 textbook, Section 4.1.4 (Systems of linear inequalities and graphical solutions). This is a textbook-based assessment question, not a verbatim textbook MCQ. The boundary equations are $y=-x+3$ and $y=2x$. Solving them simultaneously gives $(1,2)$.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

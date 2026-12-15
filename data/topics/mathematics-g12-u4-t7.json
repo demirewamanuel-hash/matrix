@@ -1,0 +1,220 @@
+{
+  "id": "mathematics-g12-u4-t7",
+  "unitId": "mathematics-g12-u4",
+  "title": "Diet Problems",
+  "description": "Formulate diet and feed-mix optimization models using nutrient requirements, ingredient costs, and graphical feasible regions.",
+  "learningObjectives": [
+    "Identify decision variables for quantities of food or feed ingredients",
+    "Translate minimum nutrient requirements and maximum limits into inequalities",
+    "Construct a cost-minimizing objective function",
+    "Use candidate corner points to compare total diet cost"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "lp-t7-h1",
+        "level": 2,
+        "content": "4.3 Applications: Diet Problems"
+      },
+      {
+        "type": "paragraph",
+        "id": "lp-t7-p1",
+        "content": "A diet problem concerns choosing quantities of foods so that nutritional requirements are satisfied and the price of the resulting diet remains within a reasonable range. One version minimizes the cost of the diet while satisfying nutritional constraints; another maximizes nutritional content subject to a budget constraint."
+      },
+      {
+        "type": "example",
+        "id": "lp-t7-e1",
+        "title": "World Food Programme special feed mix",
+        "content": "The World Food Programme needs at least 800 kg of special feed per day. One kilogram of corn contains 10% protein and 2% fiber and costs Birr 30. One kilogram of soybean meal contains 60% protein and 6% fiber and costs Birr 90. The mixture must contain at least 30% protein and at most 4% fiber. Let $x$ be kilograms of corn and $y$ kilograms of soybean meal. The objective is to minimize $Z=30x+90y$. The quantity constraint is $x+y\\geq800$. The protein requirement is $0.1x+0.6y\\geq0.3(x+y)$, and the fiber requirement is $0.02x+0.06y\\leq0.04(x+y)$. With $x,y\\geq0$, the textbook rewrites the equivalent constraints as $y\\geq-x+800$, $y\\geq\\frac23x$, and $y\\leq x$. The candidate vertices are $(400,400)$ and $(480,320)$. Their costs are Birr 48,000 and Birr 43,200; the minimum daily cost is Birr 43,200 at $(480,320)$."
+      },
+      {
+        "type": "callout",
+        "id": "lp-t7-c1",
+        "title": "Figure 4.17",
+        "content": "Figure 4.17 (textbook p.276; visual asset `figure_4_17.jpg`) shows the feasible region formed by the total quantity, protein, and fiber constraints. The candidate corner points are $(400,400)$ and $(480,320)$.",
+        "variant": "important"
+      },
+      {
+        "type": "heading",
+        "id": "lp-t7-h2",
+        "level": 3,
+        "content": "Exercise 4.9 and review practice"
+      },
+      {
+        "type": "list",
+        "id": "lp-t7-l1",
+        "ordered": false,
+        "items": [
+          "Exercise 4.9(1): A breakfast diet using cereal and milk must provide at least 60 units of iron and 70 units of protein. One unit of cereal costs Birr 120 and provides 30 units of iron and 5 units of protein. One unit of milk costs Birr 30 and provides 15 units of iron and 10 units of protein. Find the cheapest diet satisfying the minimum daily requirements.",
+          "Exercise 4.9(2): Food M provides 15 units of calcium, 6 units of iron, 7 units of cholesterol, and 9 units of vitamin A per packet. Food N provides 5 units of calcium, 22 units of iron, 4 units of cholesterol, and 3 units of vitamin A. The diet needs at least 245 calcium, at least 460 iron, and at most 300 cholesterol units. Determine the quantities that minimize vitamin A and the minimum vitamin A amount.",
+          "Review Exercise 17: A cereal mixture uses wheat and sorghum packets. The diet needs at least 15 g protein and 72 g carbohydrates; wheat provides 4 g protein and 16 g carbohydrates per packet; sorghum provides 3 g protein and 24 g carbohydrates; at most 5 packets are available. Formulate the constraints, identify the feasible region, and use the graph to examine minimum and maximum cost when each packet costs Birr 40."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u4-t7-q01",
+      "type": "single_choice",
+      "text": "In the WFP feed-mix example, what does $x$ represent?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t7-q01-a",
+          "text": "Kilograms of soybean meal"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q01-b",
+          "text": "Kilograms of corn"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q01-c",
+          "text": "Percentage of protein"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q01-d",
+          "text": "Daily cost in Birr"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t7-q01-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.1 A (Diet problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. The textbook defines $x$ as the number of kilograms of corn in the daily mix and $y$ as kilograms of soybean meal.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t7-q02",
+      "type": "single_choice",
+      "text": "Which objective function represents the daily cost when corn costs Birr 30/kg and soybean meal costs Birr 90/kg?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t7-q02-a",
+          "text": "Minimize $Z=90x+30y$"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q02-b",
+          "text": "Maximize $Z=30x+90y$"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q02-c",
+          "text": "Minimize $Z=30x+90y$"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q02-d",
+          "text": "Maximize $Z=x+y$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t7-q02-c",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.1 A (Diet problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. The daily cost is Birr 30 for each kilogram of corn and Birr 90 for each kilogram of soybean meal. The textbook seeks to minimize $Z=30x+90y$.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t7-q03",
+      "type": "single_choice",
+      "text": "What constraint represents the requirement for at least 800 kg of feed per day?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t7-q03-a",
+          "text": "$x+y\\leq800$"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q03-b",
+          "text": "$x+y\\geq800$"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q03-c",
+          "text": "$x-y\\geq800$"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q03-d",
+          "text": "$xy\\geq800$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t7-q03-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.1 A (Diet problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. The total quantity is $x+y$. At least 800 kg means $x+y\\geq800$.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t7-q04",
+      "type": "single_choice",
+      "text": "Which inequality represents the requirement that the feed contain at least 30% protein?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t7-q04-a",
+          "text": "$0.1x+0.6y\\geq0.3(x+y)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q04-b",
+          "text": "$0.1x+0.6y\\leq0.3(x+y)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q04-c",
+          "text": "$0.02x+0.06y\\geq0.3(x+y)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q04-d",
+          "text": "$x+y\\leq0.3$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t7-q04-a",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.1 A (Diet problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. Corn contributes $0.1x$ protein and soybean meal contributes $0.6y$. At least 30% of total feed gives $0.1x+0.6y\\geq0.3(x+y)$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t7-q05",
+      "type": "single_choice",
+      "text": "Which inequality expresses the requirement that fiber be at most 4% of the total feed?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t7-q05-a",
+          "text": "$0.02x+0.06y\\geq0.04(x+y)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q05-b",
+          "text": "$0.02x+0.06y\\leq0.04(x+y)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q05-c",
+          "text": "$0.1x+0.6y\\leq0.04(x+y)$"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q05-d",
+          "text": "$x+y\\geq0.04$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t7-q05-b",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.1 A (Diet problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. The fiber contribution is $0.02x+0.06y$. At most 4% of total feed means it must not exceed $0.04(x+y)$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u4-t7-q06",
+      "type": "single_choice",
+      "text": "Using the textbook's candidate mix of 480 kg corn and 320 kg soybean meal, what is the daily cost?",
+      "options": [
+        {
+          "id": "mathematics-g12-u4-t7-q06-a",
+          "text": "Birr 32,000"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q06-b",
+          "text": "Birr 40,000"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q06-c",
+          "text": "Birr 43,200"
+        },
+        {
+          "id": "mathematics-g12-u4-t7-q06-d",
+          "text": "Birr 48,000"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u4-t7-q06-c",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.1 A (Diet problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. The cost is $30(480)+90(320)=14,400+28,800=43,200$ Birr.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

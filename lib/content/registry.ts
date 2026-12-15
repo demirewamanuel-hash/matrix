@@ -53,6 +53,31 @@ import mathematicsG12U3T2 from "@/data/topics/mathematics-g12-u3-t2.json";
 import mathematicsG12U3T3 from "@/data/topics/mathematics-g12-u3-t3.json";
 import mathematicsG12U3T4 from "@/data/topics/mathematics-g12-u3-t4.json";
 
+import mathematicsG12U4T1 from "@/data/topics/mathematics-g12-u4-t1.json";
+import mathematicsG12U4T2 from "@/data/topics/mathematics-g12-u4-t2.json";
+import mathematicsG12U4T3 from "@/data/topics/mathematics-g12-u4-t3.json";
+import mathematicsG12U4T4 from "@/data/topics/mathematics-g12-u4-t4.json";
+import mathematicsG12U4T5 from "@/data/topics/mathematics-g12-u4-t5.json";
+import mathematicsG12U4T6 from "@/data/topics/mathematics-g12-u4-t6.json";
+import mathematicsG12U4T7 from "@/data/topics/mathematics-g12-u4-t7.json";
+import mathematicsG12U4T8 from "@/data/topics/mathematics-g12-u4-t8.json";
+import mathematicsG12U4T9 from "@/data/topics/mathematics-g12-u4-t9.json";
+import mathematicsG12U4T10 from "@/data/topics/mathematics-g12-u4-t10.json";  
+import mathematicsG12U4T11 from "@/data/topics/mathematics-g12-u4-t11.json";  
+
+import mathematicsG12U5T1 from "@/data/topics/mathematics-g12-u5-t1.json";
+import mathematicsG12U5T2 from "@/data/topics/mathematics-g12-u5-t2.json";
+import mathematicsG12U5T3 from "@/data/topics/mathematics-g12-u5-t3.json";
+import mathematicsG12U5T4 from "@/data/topics/mathematics-g12-u5-t4.json";
+import mathematicsG12U5T5 from "@/data/topics/mathematics-g12-u5-t5.json";
+import mathematicsG12U5T6 from "@/data/topics/mathematics-g12-u5-t6.json";
+import mathematicsG12U5T7 from "@/data/topics/mathematics-g12-u5-t7.json";
+import mathematicsG12U5T8 from "@/data/topics/mathematics-g12-u5-t8.json";
+import mathematicsG12U5T9 from "@/data/topics/mathematics-g12-u5-t9.json";
+import mathematicsG12U5T10 from "@/data/topics/mathematics-g12-u5-t10.json";
+import mathematicsG12U5T11 from "@/data/topics/mathematics-g12-u5-t11.json";
+import mathematicsG12U5T12 from "@/data/topics/mathematics-g12-u5-t12.json";
+import mathematicsG12U5T13 from "@/data/topics/mathematics-g12-u5-t13.json";
 // ============================================
 // BIOLOGY TOPICS
 // ============================================
@@ -99,6 +124,8 @@ import englishExam from "@/data/exams/english-sample-exam.json";
 import mathematicsExam from "@/data/exams/mathematics-sample-exam.json";
 import mathematicsG12Unit2Exam from "@/data/exams/mathematics-g12-unit2-exam.json";
 import mathematicsG12Unit3Exam from "@/data/exams/mathematics-g12-u3-exam.json";
+import mathematicsG12Unit4Exam from "@/data/exams/mathematics-g12-unit4-exam.json";
+import mathematicsG12Unit5Exam from "@/data/exams/mathematics-g12-unit5-exam.json";
 import physicsExam from "@/data/exams/physics-sample-exam.json";
 
 // ============================================
@@ -127,15 +154,11 @@ import type { Topic } from "@/types/topic";
 
 const topicSources: unknown[] = [
   // Mathematics Grade 9
-  mathematicsG9U1T1,
-  mathematicsG9U1T2,
-  mathematicsG9U2T1,
+
 
   // Mathematics Grade 10
-  mathematicsG10U1T1,
 
-  // Mathematics Grade 11
-  mathematicsG11U1T1,
+
 
   // Mathematics Grade 12 - Unit 1
   mathematicsG12U1T1,
@@ -179,11 +202,34 @@ const topicSources: unknown[] = [
   mathematicsG12U3T3,
   mathematicsG12U3T4,
 
-  // Biology
-  biologyG9U1T1,
-  biologyG10U1T1,
-  biologyG11U1T1,
-  biologyG12U1T1,
+  // Mathematics Grade 12 - Unit 4
+  mathematicsG12U4T1,
+  mathematicsG12U4T2,
+  mathematicsG12U4T3,
+  mathematicsG12U4T4,
+  mathematicsG12U4T5,
+  mathematicsG12U4T6,
+  mathematicsG12U4T7,
+  mathematicsG12U4T8,
+  mathematicsG12U4T9,
+  mathematicsG12U4T10,
+  mathematicsG12U4T11,
+
+// Mathematics Grade 12 - Unit 5
+  mathematicsG12U5T1,
+  mathematicsG12U5T2,
+  mathematicsG12U5T3,
+  mathematicsG12U5T4,
+  mathematicsG12U5T5,
+  mathematicsG12U5T6,
+  mathematicsG12U5T7,
+  mathematicsG12U5T8,
+  mathematicsG12U5T9,
+  mathematicsG12U5T10,
+  mathematicsG12U5T11,
+  mathematicsG12U5T13,
+
+
 
   // Chemistry
   chemistryG9U1T1,
@@ -212,6 +258,8 @@ const examSources: unknown[] = [
   mathematicsExam,
   mathematicsG12Unit2Exam,
   mathematicsG12Unit3Exam,
+  mathematicsG12Unit4Exam,
+  mathematicsG12Unit5Exam,
   biologyExam,
   chemistryExam,
   physicsExam,

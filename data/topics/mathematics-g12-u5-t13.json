@@ -1,0 +1,186 @@
+{
+  "id": "mathematics-g12-u5-t13",
+  "unitId": "mathematics-g12-u5",
+  "title": "Indirect Taxes: VAT, Turnover, Excise, Customs, and Stamp Duty",
+  "description": "Explains indirect taxes as taxes passed on to consumers and introduces the indirect-tax categories discussed in the Ethiopian context in the textbook.",
+  "learningObjectives": [
+    "Define indirect taxes and explain how they are passed to consumers",
+    "Identify VAT and calculate VAT-inclusive and VAT-exclusive amounts",
+    "Describe turnover tax and its stated rates in the unit",
+    "Identify excise tax, customs duty, and stamp duty",
+    "Solve basic VAT liability problems"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t13-1",
+        "level": 2,
+        "content": "Meaning of indirect taxes"
+      },
+      {
+        "type": "definition",
+        "id": "u5t13-2",
+        "title": "Indirect tax",
+        "content": "A tax imposed on a supplier or other entity that can be passed on to another entity or individual, often the final consumer."
+      },
+      {
+        "type": "heading",
+        "id": "u5t13-3",
+        "level": 2,
+        "content": "Types of indirect taxes in Ethiopia"
+      },
+      {
+        "type": "heading",
+        "id": "u5t13-4",
+        "level": 2,
+        "content": "Value added tax (VAT)"
+      },
+      {
+        "type": "formula",
+        "id": "u5t13-5",
+        "content": "VAT amount = VAT-exclusive price × VAT rate. VAT-inclusive price = VAT-exclusive price × (1 + VAT rate). VAT amount included in a VAT-inclusive total = total × rate/(1 + rate)."
+      },
+      {
+        "type": "example",
+        "id": "u5t13-6",
+        "title": "VAT included in a Birr 7,500 price",
+        "content": "At 15% VAT inclusive, the pre-VAT price is 7,500/1.15 = Birr 6,521.74. VAT included is 7,500 − 6,521.74 = Birr 978.26."
+      },
+      {
+        "type": "example",
+        "id": "u5t13-7",
+        "title": "VAT collected by a reseller",
+        "content": "The textbook example uses a supplier price of Birr 100, VAT of 15%, and a resale price before VAT of Birr 120 after a 20% markup. Output VAT is Birr 18 and input VAT is Birr 15, so the reseller's VAT liability is Birr 3."
+      },
+      {
+        "type": "heading",
+        "id": "u5t13-8",
+        "level": 2,
+        "content": "Turnover tax (TOT)"
+      },
+      {
+        "type": "heading",
+        "id": "u5t13-9",
+        "level": 2,
+        "content": "Excise tax"
+      },
+      {
+        "type": "heading",
+        "id": "u5t13-10",
+        "level": 2,
+        "content": "Customs duty and stamp duty"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u5-t13-q1",
+      "type": "single_choice",
+      "text": "Who ultimately bears an indirect tax when a supplier passes the tax through the product price?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t13-q1-a",
+          "text": "The final consumer"
+        },
+        {
+          "id": "mathematics-g12-u5-t13-q1-b",
+          "text": "Only the tax authority"
+        },
+        {
+          "id": "mathematics-g12-u5-t13-q1-c",
+          "text": "Only the manufacturer in every case"
+        },
+        {
+          "id": "mathematics-g12-u5-t13-q1-d",
+          "text": "The bank"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t13-q1-a",
+      "explanation": "Indirect taxes are commonly passed from suppliers or manufacturers to consumers through prices.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t13-q2",
+      "type": "single_choice",
+      "text": "A product costs Birr 7,500 including 15% VAT. What is the VAT amount included in the total?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t13-q2-a",
+          "text": "Birr 750.00"
+        },
+        {
+          "id": "mathematics-g12-u5-t13-q2-b",
+          "text": "Birr 978.26"
+        },
+        {
+          "id": "mathematics-g12-u5-t13-q2-c",
+          "text": "Birr 1,125.00"
+        },
+        {
+          "id": "mathematics-g12-u5-t13-q2-d",
+          "text": "Birr 1,304.35"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t13-q2-b",
+      "explanation": "Pre-VAT price = 7,500/1.15 = 6,521.74. VAT = 7,500 − 6,521.74 = Birr 978.26.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t13-q3",
+      "type": "single_choice",
+      "text": "According to the textbook, what is the standard VAT rate stated for Ethiopia in this unit?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t13-q3-a",
+          "text": "2%"
+        },
+        {
+          "id": "mathematics-g12-u5-t13-q3-b",
+          "text": "10%"
+        },
+        {
+          "id": "mathematics-g12-u5-t13-q3-c",
+          "text": "15%"
+        },
+        {
+          "id": "mathematics-g12-u5-t13-q3-d",
+          "text": "35%"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t13-q3-c",
+      "explanation": "The textbook states a standard VAT rate of 15%.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t13-q4",
+      "type": "single_choice",
+      "text": "A reseller pays Birr 15 input VAT and collects Birr 18 output VAT. What is the reseller's VAT liability in the textbook's example?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t13-q4-a",
+          "text": "Birr 3"
+        },
+        {
+          "id": "mathematics-g12-u5-t13-q4-b",
+          "text": "Birr 15"
+        },
+        {
+          "id": "mathematics-g12-u5-t13-q4-c",
+          "text": "Birr 18"
+        },
+        {
+          "id": "mathematics-g12-u5-t13-q4-d",
+          "text": "Birr 33"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t13-q4-a",
+      "explanation": "VAT liability is output VAT minus input VAT: 18 − 15 = Birr 3.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

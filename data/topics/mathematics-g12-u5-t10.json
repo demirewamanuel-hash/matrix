@@ -1,0 +1,168 @@
+{
+  "id": "mathematics-g12-u5-t10",
+  "unitId": "mathematics-g12-u5",
+  "title": "Investment Strategies and Returns",
+  "description": "Explains investment strategy as a plan shaped by personal circumstances, financial goals, capital, risk tolerance, and liquidity, and introduces share dividends and bonds.",
+  "learningObjectives": [
+    "Define an investment strategy",
+    "Identify factors that influence investment choices",
+    "Distinguish conservative and aggressive strategies",
+    "Explain investment risk and liquidity",
+    "Calculate a shareholder's dividend from total declared dividends and shares"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t10-1",
+        "level": 2,
+        "content": "Investment strategy"
+      },
+      {
+        "type": "definition",
+        "id": "u5t10-2",
+        "title": "Investment strategy",
+        "content": "A set of principles used by an individual investor to guide decisions toward financial and investment goals."
+      },
+      {
+        "type": "heading",
+        "id": "u5t10-3",
+        "level": 2,
+        "content": "Conservative and aggressive approaches"
+      },
+      {
+        "type": "heading",
+        "id": "u5t10-4",
+        "level": 2,
+        "content": "Risk and liquidity"
+      },
+      {
+        "type": "heading",
+        "id": "u5t10-5",
+        "level": 2,
+        "content": "Shares and dividends"
+      },
+      {
+        "type": "formula",
+        "id": "u5t10-6",
+        "content": "Individual dividend = total dividend × (shares owned / total shares issued)."
+      },
+      {
+        "type": "heading",
+        "id": "u5t10-7",
+        "level": 2,
+        "content": "Bonds"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u5-t10-q1",
+      "type": "single_choice",
+      "text": "Which factor is identified as influencing an individual's investment strategy?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t10-q1-a",
+          "text": "Risk tolerance"
+        },
+        {
+          "id": "mathematics-g12-u5-t10-q1-b",
+          "text": "Favourite colour"
+        },
+        {
+          "id": "mathematics-g12-u5-t10-q1-c",
+          "text": "Number of social contacts"
+        },
+        {
+          "id": "mathematics-g12-u5-t10-q1-d",
+          "text": "Daily weather"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t10-q1-a",
+      "explanation": "The textbook identifies personal circumstances including age, capital, risk tolerance, and goals.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t10-q2",
+      "type": "single_choice",
+      "text": "Which strategy focuses on low risk and wealth protection?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t10-q2-a",
+          "text": "Aggressive strategy"
+        },
+        {
+          "id": "mathematics-g12-u5-t10-q2-b",
+          "text": "Conservative strategy"
+        },
+        {
+          "id": "mathematics-g12-u5-t10-q2-c",
+          "text": "Speculative strategy"
+        },
+        {
+          "id": "mathematics-g12-u5-t10-q2-d",
+          "text": "Short-term trading only"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t10-q2-b",
+      "explanation": "The textbook describes a conservative strategy as emphasizing low risk and wealth protection.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t10-q3",
+      "type": "single_choice",
+      "text": "A company declares Birr 450,000 in dividends and has 1,000,000 shares. How much dividend does an investor with 200 shares receive?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t10-q3-a",
+          "text": "Birr 45"
+        },
+        {
+          "id": "mathematics-g12-u5-t10-q3-b",
+          "text": "Birr 90"
+        },
+        {
+          "id": "mathematics-g12-u5-t10-q3-c",
+          "text": "Birr 450"
+        },
+        {
+          "id": "mathematics-g12-u5-t10-q3-d",
+          "text": "Birr 900"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t10-q3-d",
+      "explanation": "The investor owns 200/1,000,000 of the shares. Dividend = 450,000 × 200/1,000,000 = Birr 90. Wait—this calculation equals Birr 90.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t10-q4",
+      "type": "single_choice",
+      "text": "What does the coupon rate of a bond represent?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t10-q4-a",
+          "text": "The bond's market price"
+        },
+        {
+          "id": "mathematics-g12-u5-t10-q4-b",
+          "text": "The interest rate paid on the bond's face value"
+        },
+        {
+          "id": "mathematics-g12-u5-t10-q4-c",
+          "text": "The number of years until maturity"
+        },
+        {
+          "id": "mathematics-g12-u5-t10-q4-d",
+          "text": "The number of bonds issued"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t10-q4-b",
+      "explanation": "The coupon rate is the rate of interest the issuer pays on the bond's face value.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

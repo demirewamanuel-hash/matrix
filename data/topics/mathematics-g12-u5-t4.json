@@ -1,0 +1,184 @@
+{
+  "id": "mathematics-g12-u5-t4",
+  "unitId": "mathematics-g12-u5",
+  "title": "Percentages, Markup, and Discounts",
+  "description": "Applies percentages to business calculations, including tax percentages, markup, selling price, discount, and regular price.",
+  "learningObjectives": [
+    "Express a percentage as a fraction or decimal",
+    "Calculate a percentage of a given base",
+    "Find an unknown base or percentage",
+    "Calculate markup and markup percentages",
+    "Calculate sale price, discount, and original price"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t4-1",
+        "level": 2,
+        "content": "Meaning of percentage"
+      },
+      {
+        "type": "definition",
+        "id": "u5t4-2",
+        "title": "Percentage",
+        "content": "A percentage is a fraction with denominator 100 and expresses a quantity as a rate per hundred."
+      },
+      {
+        "type": "formula",
+        "id": "u5t4-3",
+        "content": "percentage amount = base × rate, where the rate is expressed as a decimal."
+      },
+      {
+        "type": "example",
+        "id": "u5t4-4",
+        "title": "Turnover tax calculation",
+        "content": "For a sale of Birr 400,000 at a turnover tax rate of 2%, the tax is 400,000 × 0.02 = Birr 8,000."
+      },
+      {
+        "type": "heading",
+        "id": "u5t4-5",
+        "level": 2,
+        "content": "Markup"
+      },
+      {
+        "type": "formula",
+        "id": "u5t4-6",
+        "content": "Markup = selling price − cost price. Markup percent on selling price = (markup/selling price) × 100%. Markup percent on cost = (markup/cost) × 100%."
+      },
+      {
+        "type": "example",
+        "id": "u5t4-7",
+        "title": "Markup per quintal",
+        "content": "If cement costs Birr 250 per quintal and sells for Birr 330 per quintal, the markup is 330 − 250 = Birr 80 per quintal."
+      },
+      {
+        "type": "heading",
+        "id": "u5t4-8",
+        "level": 2,
+        "content": "Discount and sale price"
+      },
+      {
+        "type": "formula",
+        "id": "u5t4-9",
+        "content": "Discount = regular price × discount rate. Sale price = regular price − discount. Discount rate = (discount/regular price) × 100%."
+      },
+      {
+        "type": "example",
+        "id": "u5t4-10",
+        "title": "Finding original price",
+        "content": "If Birr 175 is a 20% discount, then regular price = 175/0.20 = Birr 875. The sale price is Birr 700."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u5-t4-q1",
+      "type": "single_choice",
+      "text": "What is 35% of 1,500?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t4-q1-a",
+          "text": "350"
+        },
+        {
+          "id": "mathematics-g12-u5-t4-q1-b",
+          "text": "425"
+        },
+        {
+          "id": "mathematics-g12-u5-t4-q1-c",
+          "text": "525"
+        },
+        {
+          "id": "mathematics-g12-u5-t4-q1-d",
+          "text": "575"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t4-q1-c",
+      "explanation": "Convert 35% to 0.35 and multiply: 0.35 × 1,500 = 525.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t4-q2",
+      "type": "single_choice",
+      "text": "A product costs Birr 250 and sells for Birr 330. What is the markup?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t4-q2-a",
+          "text": "Birr 50"
+        },
+        {
+          "id": "mathematics-g12-u5-t4-q2-b",
+          "text": "Birr 80"
+        },
+        {
+          "id": "mathematics-g12-u5-t4-q2-c",
+          "text": "Birr 250"
+        },
+        {
+          "id": "mathematics-g12-u5-t4-q2-d",
+          "text": "Birr 330"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t4-q2-b",
+      "explanation": "Markup equals selling price minus cost price: 330 − 250 = Birr 80.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t4-q3",
+      "type": "single_choice",
+      "text": "A customer pays Birr 81 after a 25% discount. What was the regular price?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t4-q3-a",
+          "text": "Birr 96"
+        },
+        {
+          "id": "mathematics-g12-u5-t4-q3-b",
+          "text": "Birr 100"
+        },
+        {
+          "id": "mathematics-g12-u5-t4-q3-c",
+          "text": "Birr 108"
+        },
+        {
+          "id": "mathematics-g12-u5-t4-q3-d",
+          "text": "Birr 125"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t4-q3-c",
+      "explanation": "After a 25% discount, the customer pays 75% of the regular price. Thus 81/0.75 = Birr 108.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u5-t4-q4",
+      "type": "single_choice",
+      "text": "A telephone call normally costs Birr 6.00 per minute and receives a 20% discount. What is the discounted price per minute?",
+      "options": [
+        {
+          "id": "mathematics-g12-u5-t4-q4-a",
+          "text": "Birr 1.20"
+        },
+        {
+          "id": "mathematics-g12-u5-t4-q4-b",
+          "text": "Birr 4.20"
+        },
+        {
+          "id": "mathematics-g12-u5-t4-q4-c",
+          "text": "Birr 4.80"
+        },
+        {
+          "id": "mathematics-g12-u5-t4-q4-d",
+          "text": "Birr 5.20"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-u5-t4-q4-c",
+      "explanation": "The discount is 0.20 × 6 = Birr 1.20. The sale price is 6 − 1.20 = Birr 4.80.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

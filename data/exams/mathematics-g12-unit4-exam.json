@@ -1,0 +1,1644 @@
+{
+  "id": "mathematics-g12-unit4-exam",
+  "subjectId": "mathematics",
+  "unitId": "mathematics-g12-u4",
+  "title": "Grade 12 Mathematics - Unit 4 Examination",
+  "description": "A comprehensive 60-question examination covering graphical solutions of linear inequalities, systems of inequalities and feasible regions, maximum and minimum values, linear programming applications, and solving linear programming problems using spreadsheet Solver from the Grade 12 New Curriculum Mathematics Student Textbook, Unit 4: Introduction to Linear Programming.",
+  "year": null,
+  "sourceType": "textbook",
+  "sourceLabel": "Based on Grade 12 Mathematics New Curriculum Student Textbook, Unit 4: Introduction to Linear Programming.",
+  "durationMinutes": 90,
+  "instructions": [
+    "Read each question carefully before selecting an answer.",
+    "Select the best answer from the four available options.",
+    "Each question has only one correct answer.",
+    "You may mark questions for review and return to them at any time.",
+    "The examination is submitted automatically when the timer ends."
+  ],
+  "settings": {
+    "shuffleQuestions": true,
+    "shuffleOptions": true
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-unit4-exam-q1",
+      "type": "single_choice",
+      "text": "Solve the inequality $7x+3<5x+9$.",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q1-a",
+          "text": "$x<3$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q1-b",
+          "text": "$x>3$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q1-c",
+          "text": "$x≤3$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q1-d",
+          "text": "$x≥ 3$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q1-a",
+      "explanation": "Source: Section 4.1.1, worked example. Subtract $5x$ and 3 from both sides: $2x<6$, so $x<3$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q2",
+      "type": "single_choice",
+      "text": "Solve the simultaneous inequalities $2x-3<1$ and $4x-1≥1$.",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q2-a",
+          "text": "$x<2$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q2-b",
+          "text": "$½≤x<2$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q2-c",
+          "text": "$x≥½$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q2-d",
+          "text": "$x>2$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q2-b",
+      "explanation": "Source: Section 4.1.1, Example 2. The first inequality gives $x<2$. The second gives $4x≥2$, hence $x≥½$. Their intersection is $½≤x<2$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q3",
+      "type": "single_choice",
+      "text": "Solve $-2x+5>13$.",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q3-a",
+          "text": "$x>-4$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q3-b",
+          "text": "$x<-4$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q3-c",
+          "text": "$x>4$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q3-d",
+          "text": "$x<4$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q3-b",
+      "explanation": "Source: Section 4.1.1, inequality rules. Subtract 5 to get $-2x>8$. Dividing by $-2$ reverses the inequality sign, giving $x<-4$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q4",
+      "type": "single_choice",
+      "text": "Solve $\\frac{3x-5}{2}≥\\frac{x+1}{4}-2$.",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q4-a",
+          "text": "$x≥ 3/5$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q4-b",
+          "text": "$x≤ 3/5$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q4-c",
+          "text": "$x≥-3/5$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q4-d",
+          "text": "$x<3/5$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q4-a",
+      "explanation": "Source: Section 4.1.1, Example 3. Multiply both sides by 4: $2(3x-5)≥ x+1-8$. Thus $6x-10≥ x-7$, so $5x≥3$ and $x≥ 3/5$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q5",
+      "type": "single_choice",
+      "text": "When both sides of an inequality are multiplied or divided by a negative number, what must happen?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q5-a",
+          "text": "The inequality sign is reversed."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q5-b",
+          "text": "The inequality sign stays unchanged."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q5-c",
+          "text": "Both sides must become positive."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q5-d",
+          "text": "The inequality becomes an equation."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q5-a",
+      "explanation": "Source: Section 4.1.1, Rule 2. Multiplication or division by a negative number reverses the inequality sign.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q6",
+      "type": "single_choice",
+      "text": "A student has Birr 120. Exercise books cost Birr 20 each and pens cost Birr 10 each. If $x$ is the number of books and $y$ the number of pens, which inequality models the budget?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q6-a",
+          "text": "$20x+10y≤120$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q6-b",
+          "text": "$20x+10y≥120$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q6-c",
+          "text": "$10x+20y≤120$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q6-d",
+          "text": "$20x-10y≤120$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q6-a",
+      "explanation": "Source: Section 4.1.2, Example 1. The total cost is $20x+10y$ and it cannot exceed Birr 120, so $20x+10y≤120$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q7",
+      "type": "single_choice",
+      "text": "A taxi charges a flat fee of Birr 1.75 plus Birr 0.75 per kilometre. With a maximum budget of Birr 10, what is the greatest distance that can be travelled?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q7-a",
+          "text": "9 km"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q7-b",
+          "text": "10 km"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q7-c",
+          "text": "11 km"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q7-d",
+          "text": "12 km"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q7-c",
+      "explanation": "Source: Section 4.1.2, Example 2. Let $x$ be the distance. $0.75x+1.75≤10$, so $0.75x≤8.25$ and $x≤11$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q8",
+      "type": "single_choice",
+      "text": "Two consecutive odd natural numbers are both greater than 20 and their sum is less than 80. Which list gives all possible pairs?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q8-a",
+          "text": "(19, 21), (21, 23), ..., (37, 39)"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q8-b",
+          "text": "(21, 23), (23, 25), ..., (37, 39)"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q8-c",
+          "text": "(21, 23), (23, 25), ..., (39, 41)"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q8-d",
+          "text": "(23, 25), (25, 27), ..., (39, 41)"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q8-b",
+      "explanation": "Source: Section 4.1.2, Example 3. Write the numbers as $2n-1$ and $2n+1$. The conditions give $2n-1>20$ and $4n<80$, hence $10.5<n<20$. Natural-number values are $n=11,12,\\ldots,19$, producing the listed pairs.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q9",
+      "type": "single_choice",
+      "text": "A half-plane in the Cartesian plane is:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q9-a",
+          "text": "The region on one side of a line."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q9-b",
+          "text": "The line segment between two points."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q9-c",
+          "text": "The set of points on both coordinate axes."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q9-d",
+          "text": "The region enclosed by a circle."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q9-a",
+      "explanation": "Source: Section 4.1.3, Definition 4.1. A half-plane is the region on a side of a line in the $xy$-plane.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q10",
+      "type": "single_choice",
+      "text": "When graphing $y<5x+7$, how should the boundary line be drawn?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q10-a",
+          "text": "As a solid line because the boundary is included."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q10-b",
+          "text": "As a dashed or broken line because the boundary is excluded."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q10-c",
+          "text": "As a vertical line."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q10-d",
+          "text": "The boundary line should not be drawn."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q10-b",
+      "explanation": "Source: Section 4.1.3, steps to draw the graph of inequalities. A strict inequality ($<$ or $>$) excludes points on the boundary, so the line is dashed.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q11",
+      "type": "single_choice",
+      "text": "When graphing $y≥2x+3$, which boundary-line style is correct?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q11-a",
+          "text": "Dashed line."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q11-b",
+          "text": "Dotted line that is not part of the solution."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q11-c",
+          "text": "Solid line."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q11-d",
+          "text": "No boundary line is needed."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q11-c",
+      "explanation": "Source: Section 4.1.3. The symbols $≤$ and $≥$ include points on the boundary line, so it is drawn solid.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q12",
+      "type": "single_choice",
+      "text": "The inequality $y≥5$ represents which region?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q12-a",
+          "text": "The half-plane below the horizontal line $y=5$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q12-b",
+          "text": "The half-plane above and including the horizontal line $y=5$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q12-c",
+          "text": "The vertical half-plane to the right of $x=5$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q12-d",
+          "text": "Only the line $y=5$."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q12-b",
+      "explanation": "Source: Section 4.1.3, Example 2 and Figure 4.7. All points with $y$-coordinate at least 5 lie above or on the horizontal line $y=5$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q13",
+      "type": "single_choice",
+      "text": "To decide which side of the line satisfies $y<5x+7$, a learner tests the point $(0,0)$. What is the result?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q13-a",
+          "text": "The point satisfies the inequality because $0<7$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q13-b",
+          "text": "The point does not satisfy the inequality because $0>7$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q13-c",
+          "text": "The point lies on the boundary line."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q13-d",
+          "text": "The test is invalid because the origin cannot be used."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q13-a",
+      "explanation": "Source: Section 4.1.3, Example 1. Substituting $(0,0)$ gives $0<5(0)+7$, or $0<7$, which is true. Therefore, the half-plane containing the origin is the solution region.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q14",
+      "type": "single_choice",
+      "text": "Which description represents the solution region of $x≤0$?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q14-a",
+          "text": "The half-plane to the right of the $y$-axis."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q14-b",
+          "text": "The half-plane to the left of and including the $y$-axis."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q14-c",
+          "text": "The upper half-plane above the $x$-axis."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q14-d",
+          "text": "The lower half-plane below the $x$-axis."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q14-b",
+      "explanation": "Source: Section 4.1.3, Figure 4.4. The vertical boundary is $x=0$ (the $y$-axis), and $x≤0$ selects points to its left, including the boundary.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q15",
+      "type": "single_choice",
+      "text": "For the inequality $5x+2y>6$, does the origin $(0,0)$ belong to the solution region?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q15-a",
+          "text": "Yes, because $0>6$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q15-b",
+          "text": "Yes, because the origin is always included."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q15-c",
+          "text": "No, because $0>6$ is false."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q15-d",
+          "text": "No, because the origin is on the $y$-axis."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q15-c",
+      "explanation": "Source: Section 4.1.3, test-point method. Substitution gives $5(0)+2(0)>6$, or $0>6$, which is false. The origin is not in the solution region.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q16",
+      "type": "single_choice",
+      "text": "Which sequence best describes the graphical method for a single linear inequality in two variables?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q16-a",
+          "text": "Plot the boundary line, test a point in a half-plane, then shade the side that satisfies the inequality."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q16-b",
+          "text": "Find the derivative, locate a maximum, then draw a tangent."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q16-c",
+          "text": "Solve for integer points only, then connect them."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q16-d",
+          "text": "Shade both half-planes and remove the boundary."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q16-a",
+      "explanation": "Source: Section 4.1.3, steps to draw the graph of inequalities. First graph the corresponding equality, test a point, and shade the half-plane that satisfies the inequality.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q17",
+      "type": "single_choice",
+      "text": "A system of linear inequalities in two variables is solved graphically by finding:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q17-a",
+          "text": "The region satisfying at least one inequality."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q17-b",
+          "text": "The region satisfying all inequalities simultaneously."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q17-c",
+          "text": "Only the intersection point of the boundary lines."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q17-d",
+          "text": "The region outside every boundary line."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q17-b",
+      "explanation": "Source: Section 4.1.4. A graphical solution consists of all ordered pairs that satisfy every inequality in the system.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q18",
+      "type": "single_choice",
+      "text": "When several inequalities are graphed on the same coordinate plane, the solution of the system is:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q18-a",
+          "text": "The union of all shaded regions."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q18-b",
+          "text": "The region outside the graph."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q18-c",
+          "text": "The overlapping region common to all inequalities."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q18-d",
+          "text": "Only the region above the $x$-axis."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q18-c",
+      "explanation": "Source: Section 4.1.4, How to Solve a System of Linear Inequalities. The overlapped shaded region is the solution region.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q19",
+      "type": "single_choice",
+      "text": "Which ordered pair satisfies both inequalities $y≥-x+3$ and $y≤2x$?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q19-a",
+          "text": "$(0,0)$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q19-b",
+          "text": "$(1,2)$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q19-c",
+          "text": "$(0,3)$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q19-d",
+          "text": "$(2,0)$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q19-b",
+      "explanation": "Source: Section 4.1.4, Example 1 and Figure 4.8. At $(1,2)$, $2≥-1+3$ is true and $2≤2(1)$ is also true.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q20",
+      "type": "single_choice",
+      "text": "A point is tested against a system of two inequalities. It satisfies the first inequality but fails the second. Is it a solution of the system?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q20-a",
+          "text": "Yes, because it satisfies at least one inequality."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q20-b",
+          "text": "Yes, if it lies on either boundary line."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q20-c",
+          "text": "No, because it must satisfy every inequality in the system."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q20-d",
+          "text": "No, unless both inequalities are strict."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q20-c",
+      "explanation": "Source: Section 4.1.4, Example 3. A point belongs to the solution region only when it satisfies both inequalities; failing either one excludes it.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q21",
+      "type": "single_choice",
+      "text": "In practical linear-programming models where $x$ and $y$ represent quantities that cannot be negative, which constraints are used?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q21-a",
+          "text": "$x≤0$ and $y≤0$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q21-b",
+          "text": "$x≥0$ and $y≥0$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q21-c",
+          "text": "$x+y=0$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q21-d",
+          "text": "$x>0$ and $y<0$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q21-b",
+      "explanation": "Source: Section 4.1.5. Non-negativity constraints $x≥0$ and $y≥0$ restrict the feasible region to the first quadrant, including the axes.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q22",
+      "type": "single_choice",
+      "text": "What is a vertex (corner point) of a feasible region?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q22-a",
+          "text": "Any point at the centre of the shaded region."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q22-b",
+          "text": "A point where two or more boundary lines intersect."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q22-c",
+          "text": "Any point outside the feasible region."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q22-d",
+          "text": "The point where a line crosses the $y$-axis only."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q22-b",
+      "explanation": "Source: Section 4.1.5, Definition 4.2. A vertex or corner point is a point of intersection of two or more boundary lines of a solution region.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q23",
+      "type": "single_choice",
+      "text": "Which statement correctly describes the feasible region of a system of linear inequalities?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q23-a",
+          "text": "It contains only points that satisfy all constraints."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q23-b",
+          "text": "It contains every point on the coordinate plane."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q23-c",
+          "text": "It excludes all boundary points."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q23-d",
+          "text": "It consists only of the vertices."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q23-a",
+      "explanation": "Source: Sections 4.1.4–4.1.5. The feasible region is the common region satisfying every inequality; depending on the inequalities, boundary points may also be included.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q24",
+      "type": "single_choice",
+      "text": "An optimization problem seeks to:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q24-a",
+          "text": "Solve only equations with two unknowns."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q24-b",
+          "text": "Maximize or minimize a function subject to constraints."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q24-c",
+          "text": "Find the median of a data set."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q24-d",
+          "text": "Draw a line without considering a region."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q24-b",
+      "explanation": "Source: Section 4.2, Terminologies. An optimization problem seeks the maximum or minimum value of a function subject to specified constraints.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q25",
+      "type": "single_choice",
+      "text": "In a linear programming model, the linear function to be maximized or minimized is called the:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q25-a",
+          "text": "Feasible point."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q25-b",
+          "text": "Constraint line."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q25-c",
+          "text": "Objective function."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q25-d",
+          "text": "Sampling interval."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q25-c",
+      "explanation": "Source: Section 4.2, Definition of objective function. The objective function is the linear expression whose maximum or minimum is sought.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q26",
+      "type": "single_choice",
+      "text": "In a furniture-dealer model, $x$ is the number of tables and $y$ is the number of chairs. What are $x$ and $y$ called?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q26-a",
+          "text": "Decision variables."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q26-b",
+          "text": "Vertices."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q26-c",
+          "text": "Objective values."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q26-d",
+          "text": "Half-planes."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q26-a",
+      "explanation": "Source: Section 4.2, Example 1. The variables $x$ and $y$ represent the quantities the dealer must decide to buy, so they are decision variables.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q27",
+      "type": "single_choice",
+      "text": "A furniture dealer has Birr 50,000. Tables cost Birr 2,500 each and chairs cost Birr 500 each. If $x$ and $y$ are their respective quantities, which inequality represents the investment constraint?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q27-a",
+          "text": "$2500x+500y≤50000$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q27-b",
+          "text": "$2500x+500y≥50000$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q27-c",
+          "text": "$500x+2500y≤50000$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q27-d",
+          "text": "$x+y≤50000$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q27-a",
+      "explanation": "Source: Section 4.2, Example 1. The total investment is $2500x+500y$ and cannot exceed Birr 50,000.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q28",
+      "type": "single_choice",
+      "text": "In the same furniture example, the dealer can store at most 60 items. Which constraint represents storage capacity?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q28-a",
+          "text": "$x+y≤60$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q28-b",
+          "text": "$x+y≥60$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q28-c",
+          "text": "$2500x+500y≤60$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q28-d",
+          "text": "$x-y≤60$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q28-a",
+      "explanation": "Source: Section 4.2, Example 1. The total number of tables and chairs is $x+y$, and storage is limited to at most 60 pieces, so $x+y≤60$.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q29",
+      "type": "single_choice",
+      "text": "For the furniture dealer who earns Birr 300 per table and Birr 100 per chair, which is the profit objective function?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q29-a",
+          "text": "Minimize $Z=300x+100y$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q29-b",
+          "text": "Maximize $Z=300x+100y$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q29-c",
+          "text": "Maximize $Z=100x-300y$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q29-d",
+          "text": "Minimize $Z=2500x+500y$."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q29-b",
+      "explanation": "Source: Section 4.2, Example 1. The profit is Birr 300 per table and Birr 100 per chair, so $Z=300x+100y$ is maximized.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q30",
+      "type": "single_choice",
+      "text": "A feasible region is bounded when:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q30-a",
+          "text": "It extends infinitely in at least one direction."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q30-b",
+          "text": "It can be enclosed within a finite boundary."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q30-c",
+          "text": "It contains no corner points."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q30-d",
+          "text": "It lies outside the first quadrant."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q30-b",
+      "explanation": "Source: Section 4.2.1, Definition 4.5. A feasible region is bounded if it can be enclosed within a line; otherwise it is unbounded.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q31",
+      "type": "single_choice",
+      "text": "According to the corner-point theorem, when an objective function has an optimal value over a feasible region, that value occurs at:",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q31-a",
+          "text": "Every point inside the region."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q31-b",
+          "text": "A corner point (vertex) of the feasible region."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q31-c",
+          "text": "The midpoint of every boundary line."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q31-d",
+          "text": "The origin in every problem."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q31-b",
+      "explanation": "Source: Section 4.2.1, Theorem 4.1. An optimal maximum or minimum value of a linear objective function occurs at a corner point of the feasible region.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q32",
+      "type": "single_choice",
+      "text": "If a feasible region is bounded, what does Theorem 4.2 state about a linear objective function?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q32-a",
+          "text": "It has neither a maximum nor a minimum."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q32-b",
+          "text": "It has both a maximum and a minimum, each at a corner point."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q32-c",
+          "text": "It has a maximum but never a minimum."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q32-d",
+          "text": "Its maximum and minimum must occur at the same point."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q32-b",
+      "explanation": "Source: Section 4.2.1, Theorem 4.2. For a bounded feasible region, the objective function has both maximum and minimum values, and each occurs at a corner point.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q33",
+      "type": "single_choice",
+      "text": "Which sequence gives the corner-point method for solving a linear programming problem?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q33-a",
+          "text": "Find the mean, calculate the variance, and compare the standard deviations."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q33-b",
+          "text": "Graph the feasible region, find its corner points, evaluate the objective function at each, and select the required extreme value."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q33-c",
+          "text": "Choose any feasible point and assume it is optimal."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q33-d",
+          "text": "Draw only the objective-function line and ignore the constraints."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q33-b",
+      "explanation": "Source: Section 4.2.1, Steps to solve a linear programming problem by corner-point method. The method requires graphing, finding vertices, evaluating the objective function, and selecting the largest or smallest value.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q34",
+      "type": "single_choice",
+      "text": "Using the same vertices $(0,0)$, $(1,0)$, $(0,2)$ and $(2,1)$, what is the maximum value of $Z=3x+2y$?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q34-a",
+          "text": "4"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q34-b",
+          "text": "6"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q34-c",
+          "text": "8"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q34-d",
+          "text": "10"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q34-c",
+      "explanation": "Source: Section 4.2.1, corner-point method. The objective values are 0, 3, 4 and 8 respectively. The maximum is 8 at $(2,1)$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q35",
+      "type": "single_choice",
+      "text": "A linear objective function $Z=2x+4y$ is evaluated at the vertices $(0,10)$, $(2,4)$ and $(10,0)$. What is its minimum value?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q35-a",
+          "text": "10"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q35-b",
+          "text": "20"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q35-c",
+          "text": "30"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q35-d",
+          "text": "40"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q35-b",
+      "explanation": "Source: Section 4.2, Example 2. The values are 40, 20 and 20. Thus the minimum is 20, attained at both $(2,4)$ and $(10,0)$; the minimum is not unique.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q36",
+      "type": "single_choice",
+      "text": "What can happen when a feasible region is unbounded?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q36-a",
+          "text": "Both a maximum and a minimum must always exist."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q36-b",
+          "text": "An objective function may fail to have a maximum or a minimum, although an optimum may still exist."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q36-c",
+          "text": "There can be no feasible points."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q36-d",
+          "text": "Every feasible point is automatically optimal."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q36-b",
+      "explanation": "Source: Section 4.2.1, Remark and Example 2. An unbounded region may have no maximum or no minimum; when an optimum exists, it still occurs at a corner point.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q37",
+      "type": "single_choice",
+      "text": "In the World Food Program feed-mix example, $x$ represents kilograms of corn and $y$ kilograms of soybean meal. Which objective function models the daily cost when corn costs Birr 30/kg and soybean meal Birr 90/kg?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q37-a",
+          "text": "Minimize $Z=30x+90y$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q37-b",
+          "text": "Maximize $Z=30x+90y$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q37-c",
+          "text": "Minimize $Z=90x+30y$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q37-d",
+          "text": "Maximize $Z=x+y$."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q37-a",
+      "explanation": "Source: Section 4.3.1, Diet Problems, Example 1. The total cost is $30x+90y$, and the problem asks for the minimum-cost feed mix.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q38",
+      "type": "single_choice",
+      "text": "The daily feed requirement in the WFP example is at least 800 kg. Which constraint represents this requirement?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q38-a",
+          "text": "$x+y≤800$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q38-b",
+          "text": "$x+y≥800$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q38-c",
+          "text": "$x-y≥800$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q38-d",
+          "text": "$30x+90y≥800$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q38-b",
+      "explanation": "Source: Section 4.3.1, Diet Problems, Example 1. Total feed is $x+y$ kilograms and must be at least 800 kg.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q39",
+      "type": "single_choice",
+      "text": "In the WFP feed mix, corn contains 10% protein and soybean meal 60% protein. Which inequality expresses the requirement that protein be at least 30% of the total feed?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q39-a",
+          "text": "$0.1x+0.6y≥0.3(x+y)$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q39-b",
+          "text": "$0.1x+0.6y≤0.3(x+y)$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q39-c",
+          "text": "$0.6x+0.1y≥0.3(x+y)$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q39-d",
+          "text": "$0.1x+0.6y=0.3$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q39-a",
+      "explanation": "Source: Section 4.3.1, Diet Problems, Example 1. The protein contribution is $0.1x+0.6y$ and must be at least 30% of the total feed mass, $0.3(x+y)$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q40",
+      "type": "single_choice",
+      "text": "Corn contains 2% fiber and soybean meal 6% fiber. Which inequality models the requirement that fiber be at most 4% of the total feed?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q40-a",
+          "text": "$0.02x+0.06y≥0.04(x+y)$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q40-b",
+          "text": "$0.02x+0.06y≤0.04(x+y)$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q40-c",
+          "text": "$0.2x+0.6y≤0.4(x+y)$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q40-d",
+          "text": "$0.02x+0.06y=0.04$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q40-b",
+      "explanation": "Source: Section 4.3.1, Diet Problems, Example 1. The total fiber contribution is $0.02x+0.06y$ and cannot exceed $0.04(x+y)$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q41",
+      "type": "single_choice",
+      "text": "The WFP feed-mix example compares the cost at $(400,400)$ and $(480,320)$. Which point gives the lower daily cost for $Z=30x+90y$?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q41-a",
+          "text": "$(400,400)$, costing Birr 48,000."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q41-b",
+          "text": "$(480,320)$, costing Birr 43,200."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q41-c",
+          "text": "Both points cost Birr 43,200."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q41-d",
+          "text": "Both points cost Birr 48,000."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q41-b",
+      "explanation": "Source: Section 4.3.1, Diet Problems, Example 1 and Figure 4.17. At $(400,400)$, cost is $30(400)+90(400)=48,000$. At $(480,320)$, cost is $14,400+28,800=43,200$. The lower cost is Birr 43,200.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q42",
+      "type": "single_choice",
+      "text": "A furniture company produces models A and B. Model A uses 9 fabrication hours and 1 finishing hour; model B uses 12 fabrication hours and 3 finishing hours. If 180 fabrication hours and 30 finishing hours are available, which pair of constraints is correct?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q42-a",
+          "text": "$9x+12y≤180$ and $x+3y≤30$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q42-b",
+          "text": "$9x+12y≥180$ and $x+3y≥30$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q42-c",
+          "text": "$12x+9y≤180$ and $3x+y≤30$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q42-d",
+          "text": "$9x+y≤180$ and $12x+3y≤30$."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q42-a",
+      "explanation": "Source: Section 4.3.1, Manufacturing Problems, Example 1. Multiplying each product quantity by its hours gives $9x+12y≤180$ for fabrication and $x+3y≤30$ for finishing.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q43",
+      "type": "single_choice",
+      "text": "For the furniture manufacturing model with constraints $9x+12y≤180$ and $x+3y≤30$, the textbook identifies $(12,6)$ as the optimal production combination. What maximum profit does it produce?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q43-a",
+          "text": "Birr 120,000"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q43-b",
+          "text": "Birr 150,000"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q43-c",
+          "text": "Birr 168,000"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q43-d",
+          "text": "Birr 180,000"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q43-c",
+      "explanation": "Source: Section 4.3.1, Manufacturing Problems, Example 1. Substitute $(12,6)$ into $Z=8000x+12000y$: $8,000(12)+12,000(6)=96,000+72,000=168,000$.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q44",
+      "type": "single_choice",
+      "text": "In the M13/M14 car example, the monthly maximum resources are 30,000 assembly hours, 13,000 painting and finishing hours, and 5,000 checking and testing hours. Which full set of resource constraints is correct?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q44-a",
+          "text": "$150x+60y≤30000$, $50x+40y≤13000$, $10x+20y≤5000$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q44-b",
+          "text": "$150x+60y≤13000$, $50x+40y≤30000$, $10x+20y≤5000$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q44-c",
+          "text": "$150x+60y≤30000$, $50x+40y≤5000$, $10x+20y≤13000$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q44-d",
+          "text": "$150x+60y≥30000$, $50x+40y≥13000$, $10x+20y≥5000$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q44-a",
+      "explanation": "Source: Section 4.3.1, Manufacturing Problems, Example 2. Each resource-use expression must not exceed the corresponding available monthly hours.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q45",
+      "type": "single_choice",
+      "text": "For the M13/M14 model, the textbook gives profits of Birr 20,000 and Birr 10,000 per car. At the optimal production point $(140,150)$, what is the monthly profit?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q45-a",
+          "text": "Birr 3,800,000"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q45-b",
+          "text": "Birr 4,000,000"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q45-c",
+          "text": "Birr 4,300,000"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q45-d",
+          "text": "Birr 4,500,000"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q45-c",
+      "explanation": "Source: Section 4.3.1, Manufacturing Problems, Example 2. $Z=20000(140)+10000(150)=2,800,000+1,500,000=4,300,000$ Birr.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q46",
+      "type": "single_choice",
+      "text": "A hospital needs at least 84 units of drug A and 120 units of drug B. Each gram of substance M provides 10 units of A and 8 units of B; each gram of N provides 2 units of A and 4 units of B. Which constraints model the requirements?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q46-a",
+          "text": "$10x+2y≥84$ and $8x+4y≥120$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q46-b",
+          "text": "$10x+2y≤84$ and $8x+4y≤120$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q46-c",
+          "text": "$2x+10y≥84$ and $4x+8y≥120$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q46-d",
+          "text": "$10x+2y≥120$ and $8x+4y≥84$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q46-a",
+      "explanation": "Source: Section 4.3.1, Allocation Models, Example 1. The amount of each required drug must be at least the stated minimum, producing the two greater-than-or-equal constraints.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q47",
+      "type": "single_choice",
+      "text": "In the hospital allocation problem, each gram of M contributes 3 units of undesirable drug C and each gram of N contributes 1 unit. Which objective function minimizes the undesirable drug intake?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q47-a",
+          "text": "Maximize $C=3x+y$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q47-b",
+          "text": "Minimize $C=3x+y$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q47-c",
+          "text": "Minimize $C=x+3y$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q47-d",
+          "text": "Maximize $C=x+y$."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q47-b",
+      "explanation": "Source: Section 4.3.1, Allocation Models, Example 1. The undesirable drug C contribution is $3x+y$, and the objective is to minimize it.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q48",
+      "type": "single_choice",
+      "text": "For the hospital allocation problem, the textbook identifies $(x,y)=(4,22)$ as an optimal mixture. What is the minimum amount of undesirable drug C?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q48-a",
+          "text": "25 units"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q48-b",
+          "text": "30 units"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q48-c",
+          "text": "34 units"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q48-d",
+          "text": "40 units"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q48-c",
+      "explanation": "Source: Section 4.3.1, Allocation Models, Example 1 and Figure 4.20. $C=3(4)+22=12+22=34$ units.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q49",
+      "type": "single_choice",
+      "text": "A high-school trip must accommodate at least 420 students. Each bus carries 45 students and each van carries 12. If $x$ is buses and $y$ is vans, which inequality models student accommodation?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q49-a",
+          "text": "$45x+12y≤420$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q49-b",
+          "text": "$45x+12y≥420$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q49-c",
+          "text": "$12x+45y≥420$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q49-d",
+          "text": "$45x+12y=420$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q49-b",
+      "explanation": "Source: Section 4.3.1, Transportation Problems, Example 1. The vehicles must carry at least 420 students, so total capacity $45x+12y$ must be at least 420.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q50",
+      "type": "single_choice",
+      "text": "In the same trip-planning problem, each bus needs 4 supervisors and each van needs 1. At most 48 supervisors are available. Which constraint is correct?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q50-a",
+          "text": "$4x+y≤48$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q50-b",
+          "text": "$4x+y≥48$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q50-c",
+          "text": "$x+4y≤48$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q50-d",
+          "text": "$4x+y=48$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q50-a",
+      "explanation": "Source: Section 4.3.1, Transportation Problems, Example 1. The total supervisors needed are $4x+y$ and cannot exceed 48.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q51",
+      "type": "single_choice",
+      "text": "A bus costs Birr 4,000 to rent and a van costs Birr 600. What is the transportation-cost objective function for $x$ buses and $y$ vans?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q51-a",
+          "text": "Maximize $Z=4000x+600y$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q51-b",
+          "text": "Minimize $Z=4000x+600y$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q51-c",
+          "text": "Minimize $Z=600x+4000y$."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q51-d",
+          "text": "Maximize $Z=45x+12y$."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q51-b",
+      "explanation": "Source: Section 4.3.1, Transportation Problems, Example 1. The rental cost is $4000x+600y$ and the problem seeks the minimum transportation cost.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q52",
+      "type": "single_choice",
+      "text": "Two depots supply markets A, B and C. If 8 units are available at Park 1 and variables $x$ and $y$ represent units sent from Park 1 to A and B, respectively, how many units are sent from Park 1 to C?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q52-a",
+          "text": "$8+x+y$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q52-b",
+          "text": "$8-x-y$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q52-c",
+          "text": "$x+y-8$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q52-d",
+          "text": "$8-xy$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q52-b",
+      "explanation": "Source: Section 4.3.1, Transportation Problems, Example 2 and Figure 4.22. Park 1 ships 8 units in total; after sending $x$ to A and $y$ to B, the remainder to C is $8-x-y$.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q53",
+      "type": "single_choice",
+      "text": "For the two-depot transportation example, the objective function simplifies to $Z=10x-70y+1900$. Which point gives the minimum cost in the textbook solution?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q53-a",
+          "text": "$(0,4)$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q53-b",
+          "text": "$(0,5)$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q53-c",
+          "text": "$(3,5)$"
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q53-d",
+          "text": "$(5,3)$"
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q53-b",
+      "explanation": "Source: Section 4.3.1, Transportation Problems, Example 2 and Figure 4.23. Evaluating the corner points gives the minimum value at $(0,5)$, where $Z=10(0)-70(5)+1900=1550$.",
+      "difficulty": "hard",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q54",
+      "type": "single_choice",
+      "text": "What is the purpose of the Solver tool in a spreadsheet package such as Microsoft Excel?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q54-a",
+          "text": "To format cells and change fonts only."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q54-b",
+          "text": "To find an optimal solution to an optimization model."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q54-c",
+          "text": "To convert every formula into a chart."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q54-d",
+          "text": "To sort data alphabetically only."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q54-b",
+      "explanation": "Source: Section 4.3.2, Solving Linear Programming Problems Using Spreadsheet. The Solver add-in is an optimization tool used to find an optimal solution of a model.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q55",
+      "type": "single_choice",
+      "text": "In a spreadsheet model for linear programming, which set of items should be represented using cells or formulas?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q55-a",
+          "text": "Decision variables, objective function, and constraint expressions."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q55-b",
+          "text": "Only the problem title and date."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q55-c",
+          "text": "Only the final answer."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q55-d",
+          "text": "Only the names of the decision makers."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q55-a",
+      "explanation": "Source: Section 4.3.2. The spreadsheet is organized with cells for decision variables, a formula for the objective function, and formulas for the left-hand sides of the constraints.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q56",
+      "type": "single_choice",
+      "text": "In the Solver Parameters dialog, what does the “Set Target Cell” field identify?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q56-a",
+          "text": "The cells containing the decision variables."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q56-b",
+          "text": "The spreadsheet cell containing the objective-function formula."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q56-c",
+          "text": "The cells containing the constraint limits only."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q56-d",
+          "text": "The worksheet name."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q56-b",
+      "explanation": "Source: Section 4.3.2, Solver steps. The Set Target Cell field specifies the cell in which the objective function has been calculated.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q57",
+      "type": "single_choice",
+      "text": "In Solver, what is specified in the “By Changing Cells” box?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q57-a",
+          "text": "The decision-variable cells that Solver is allowed to change."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q57-b",
+          "text": "The objective-function result cell."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q57-c",
+          "text": "The cells containing fixed resource limits only."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q57-d",
+          "text": "The chart title."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q57-a",
+      "explanation": "Source: Section 4.3.2, Solver steps. The changing cells are the spreadsheet cells representing the decision variables.",
+      "difficulty": "easy",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q58",
+      "type": "single_choice",
+      "text": "Which Solver setting indicates whether the objective function is to be maximized or minimized?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q58-a",
+          "text": "The worksheet tab name."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q58-b",
+          "text": "The “Equal To” selection under Set Target Cell."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q58-c",
+          "text": "The cell border format."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q58-d",
+          "text": "The number format menu."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q58-b",
+      "explanation": "Source: Section 4.3.2, Solver steps. The user chooses Max or Min under the Equal To options for the target cell.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q59",
+      "type": "single_choice",
+      "text": "How are model constraints entered in the Solver Parameters dialog described in the textbook?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q59-a",
+          "text": "By clicking Add in the Subject to the Constraints area and entering each constraint."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q59-b",
+          "text": "By changing the worksheet colour."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q59-c",
+          "text": "By placing all inequalities in a chart legend."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q59-d",
+          "text": "By selecting the Answer Report first."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q59-a",
+      "explanation": "Source: Section 4.3.2, Solver steps. Constraints are entered using the Add button in the Subject to the Constraints area.",
+      "difficulty": "medium",
+      "marks": 2
+    },
+    {
+      "id": "mathematics-g12-unit4-exam-q60",
+      "type": "single_choice",
+      "text": "After Solver finds a solution, which action does the textbook describe for retaining the optimal values in the spreadsheet?",
+      "options": [
+        {
+          "id": "mathematics-g12-unit4-exam-q60-a",
+          "text": "Choose Restore Original Values."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q60-b",
+          "text": "Choose Keep Solver Solution and confirm."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q60-c",
+          "text": "Close the workbook without saving."
+        },
+        {
+          "id": "mathematics-g12-unit4-exam-q60-d",
+          "text": "Delete the decision-variable cells."
+        }
+      ],
+      "correctOptionId": "mathematics-g12-unit4-exam-q60-b",
+      "explanation": "Source: Section 4.3.2, Solver results. The textbook instructs the user to select Keep Solver Solution and confirm so the optimal decision levels and resource use remain in the worksheet.",
+      "difficulty": "medium",
+      "marks": 2
+    }
+  ]
+}
