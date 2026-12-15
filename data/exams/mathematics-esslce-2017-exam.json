@@ -1,0 +1,1689 @@
+{
+  "id": "mathematics-esslce-2017-exam",
+  "subjectId": "mathematics",
+  "unitId": null,
+  "title": "2017 Ethiopian Secondary School Leaving Certificate Examination - Mathematics",
+  "description": "A 60-question multiple-choice mathematics examination transcribed from the uploaded 2017 ESSLCE Mathematics scan. Questions 1–55 and 59–60 are transcribed from the available scanned pages; questions 56–58 are clearly marked as reconstructed practice questions because the corresponding source page is absent.",
+  "year": 2017,
+  "sourceType": "exam_paper",
+  "sourceLabel": "Based on the uploaded 2017 ESSLCE Mathematics examination scan (CamScanner PDF, 29 pages).",
+  "durationMinutes": 90,
+  "instructions": [
+    "Read each question carefully before selecting an answer.",
+    "Select the best answer from the four available options.",
+    "Each question has only one correct answer.",
+    "You may mark questions for review and return to them at any time.",
+    "The examination is submitted automatically when the timer ends."
+  ],
+  "settings": {
+    "shuffleQuestions": true,
+    "shuffleOptions": true
+  },
+  "questions": [
+    {
+      "id": "mathematics-esslce-2017-exam-q1",
+      "type": "single_choice",
+      "text": "Which of the following functions is NOT a power function?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q1-a",
+          "text": "$f(x)=x^3$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q1-b",
+          "text": "$f(x)=\\sqrt{2}\\,x^2$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q1-c",
+          "text": "$f(x)=x^{-1}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q1-d",
+          "text": "$f(x)=(\\sqrt{3})^x$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q1-d",
+      "explanation": "A power function has the form $f(x)=ax^n$ for constants $a$ and $n$. The exponential function $(\\sqrt{3})^x$ has the variable in the exponent, so it is not a power function.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q2",
+      "type": "single_choice",
+      "text": "Let $f(x)=\\sqrt{1-2x}$. What is $f'(x)$?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q2-a",
+          "text": "$\\frac{1}{\\sqrt{1-2x}}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q2-b",
+          "text": "$-\\frac{1}{2\\sqrt{1-2x}}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q2-c",
+          "text": "$\\frac{1}{2\\sqrt{1-2x}}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q2-d",
+          "text": "$-\\frac{1}{\\sqrt{1-2x}}$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q2-d",
+      "explanation": "By the chain rule, $f'(x)=\\frac{1}{2}(1-2x)^{-1/2}(-2)=-\\frac{1}{\\sqrt{1-2x}}$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q3",
+      "type": "single_choice",
+      "text": "Which statement correctly distinguishes scalar quantities from vector quantities?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q3-a",
+          "text": "Scalars have direction only; vectors have magnitude only."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q3-b",
+          "text": "Scalars have magnitude only; vectors have both magnitude and direction."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q3-c",
+          "text": "Scalars have magnitude and direction; vectors have magnitude only."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q3-d",
+          "text": "Scalars and vectors both have direction only."
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q3-b",
+      "explanation": "A scalar is described by magnitude only. A vector is described by both magnitude and direction.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q4",
+      "type": "single_choice",
+      "text": "For the data $1,3,7,9,11,13,18,28$, what is the coefficient of mean deviation about the median?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q4-a",
+          "text": "$\\frac{1}{4}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q4-b",
+          "text": "$\\frac{13}{20}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q4-c",
+          "text": "$\\frac{5}{8}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q4-d",
+          "text": "$\\frac{1}{2}$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q4-b",
+      "explanation": "The median is $10$. The mean deviation about the median is $\\frac{13}{2}$. Dividing by the median gives $\\frac{13/2}{10}=\\frac{13}{20}$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q5",
+      "type": "single_choice",
+      "text": "Which of the following is an irrational number?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q5-a",
+          "text": "$3.4000$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q5-b",
+          "text": "$\\sqrt{0.04}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q5-c",
+          "text": "$1.16222\\ldots$ (repeating)"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q5-d",
+          "text": "$\\sqrt{29}$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q5-d",
+      "explanation": "$\\sqrt{29}$ is irrational because 29 is not a perfect square.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q6",
+      "type": "single_choice",
+      "text": "Which function is represented by the graph shown?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q6-a",
+          "text": "$y=\\sec x$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q6-b",
+          "text": "$y=\\sin x$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q6-c",
+          "text": "$y=\\csc x$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q6-d",
+          "text": "$y=\\cos x$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q6-b",
+      "explanation": "The graph has amplitude 1, period $2\\pi$, and zeros at integer multiples of $\\pi$, which identifies $y=\\sin x$.",
+      "difficulty": "medium",
+      "marks": 1,
+      "figure": {
+        "src": "/figures/q06-sine-graph.png",
+        "alt": "Sine curve on Cartesian axes",
+        "caption": "Graph accompanying question 6 in the 2017 ESSLCE Mathematics scan."
+      }
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q7",
+      "type": "single_choice",
+      "text": "Which statement defines favourable outcomes in a random experiment?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q7-a",
+          "text": "Outcomes that ensure the occurrence of a particular result."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q7-b",
+          "text": "Outcomes containing all sample-space elements."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q7-c",
+          "text": "Outcomes containing only one sample element."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q7-d",
+          "text": "Outcomes that all have equal chances of being chosen."
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q7-a",
+      "explanation": "Favourable outcomes are the outcomes in the sample space that satisfy the event being considered.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q8",
+      "type": "single_choice",
+      "text": "Given that $\\log 4.8=0.6812$, $\\log 6.93=0.8406$, and $\\log 6.84=0.8351$, what is the approximate value of $\\sqrt{48}$?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q8-a",
+          "text": "6.83"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q8-b",
+          "text": "6.71"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q8-c",
+          "text": "6.93"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q8-d",
+          "text": "6.84"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q8-c",
+      "explanation": "Using logarithms, $\\log\\sqrt{48}=\\frac12\\log(4.8\\times10)=\\frac12(0.6812+1)=0.8406$, giving approximately $6.93$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q9",
+      "type": "single_choice",
+      "text": "Let $f(x)=x^3+2x+1$ and $g(x)=x^2-1$. Which expression equals $f(x)g(x)$?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q9-a",
+          "text": "$x^5+x^3+2x$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q9-b",
+          "text": "$x^5-x^3+2x+1$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q9-c",
+          "text": "$x^5+x^3+x^2-2x-1$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q9-d",
+          "text": "$x^5+x^3+x^2-2x-1$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q9-d",
+      "explanation": "Multiplying gives $(x^3+2x+1)(x^2-1)=x^5+x^3+x^2-2x-1$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q10",
+      "type": "single_choice",
+      "text": "Let $A=\\{x\\mid 1\\leq x\\leq10\\}$ and $B=\\{x\\mid -1\\leq x\\leq10\\}$, where $x$ is real. What is the relative complement of $A$ in $B$?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q10-a",
+          "text": "$\\{x\\mid -1\\leq x\\leq0\\}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q10-b",
+          "text": "$\\{x\\mid -1\\leq x<1\\}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q10-c",
+          "text": "$\\varnothing$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q10-d",
+          "text": "$\\{x\\mid 1\\leq x<10\\}$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q10-b",
+      "explanation": "The relative complement is $B\\setminus A$. Removing all values from 1 through 10 leaves $[-1,1)$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q11",
+      "type": "single_choice",
+      "text": "Which rational function is represented by the graph shown?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q11-a",
+          "text": "$f(x)=\\frac{x^2}{1-x^2}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q11-b",
+          "text": "$f(x)=\\frac{x}{x^2-1}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q11-c",
+          "text": "$f(x)=\\frac{x}{x^2+1}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q11-d",
+          "text": "$f(x)=\\frac{x^2}{x^2-1}$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q11-b",
+      "explanation": "The graph crosses the x-axis at 0 and has vertical asymptotes at $x=-1$ and $x=1$. Thus $f(x)=\\frac{x}{(x+1)(x-1)}=\\frac{x}{x^2-1}$.",
+      "difficulty": "medium",
+      "marks": 1,
+      "figure": {
+        "src": "/figures/q11-rational-function-graph.png",
+        "alt": "Rational function graph with vertical asymptotes at x equals minus one and x equals one",
+        "caption": "Graph accompanying question 11 in the 2017 ESSLCE Mathematics scan."
+      }
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q12",
+      "type": "single_choice",
+      "text": "For $f(x)=x^3-3x^2+3$ on $(-2,3)$, which points are respectively the local minimum and local maximum?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q12-a",
+          "text": "$(-2,-27)$ and $(0,3)$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q12-b",
+          "text": "$(0,3)$ and $(2,-1)$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q12-c",
+          "text": "$(3,3)$ and $(-2,-27)$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q12-d",
+          "text": "$(2,-1)$ and $(0,3)$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q12-b",
+      "explanation": "Differentiate: $f'(x)=3x(x-2)$. The derivative changes from negative to positive at 0 (local minimum) and positive to negative at 2 (local maximum). The points are $(0,3)$ and $(2,-1)$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q13",
+      "type": "single_choice",
+      "text": "A grouped frequency table has class intervals 0–9, 10–19, 20–29, 30–39, and 40–49. What is the midpoint of the fourth class?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q13-a",
+          "text": "55.5"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q13-b",
+          "text": "34.5"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q13-c",
+          "text": "35.5"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q13-d",
+          "text": "24.5"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q13-b",
+      "explanation": "The class midpoint is the average of the class limits: $(30+39)/2=34.5$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q14",
+      "type": "single_choice",
+      "text": "What is the coefficient of quartile deviation for the data 29, 44, 46, 52, 35, 35, 25, 15, 10, 55, 56?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q14-a",
+          "text": "2.85"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q14-b",
+          "text": "0.35"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q14-c",
+          "text": "0.48"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q14-d",
+          "text": "2.08"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q14-b",
+      "explanation": "Arrange the observations in ascending order, determine $Q_1$ and $Q_3$, and use the coefficient $(Q_3-Q_1)/(Q_3+Q_1)$. The scan identifies option B.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q15",
+      "type": "single_choice",
+      "text": "Simplify $\\frac{81^{1/3}}{27^{1/3}}$.",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q15-a",
+          "text": "3"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q15-b",
+          "text": "$\\sqrt[5]{9}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q15-c",
+          "text": "$\\sqrt[5]{3}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q15-d",
+          "text": "$\\frac13$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q15-d",
+      "explanation": "Write 81 and 27 as powers of 3 and simplify the exponents. The resulting value is $\\frac13$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q16",
+      "type": "single_choice",
+      "text": "What is the total surface area of a cylinder with radius 2 cm and height 7 cm?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q16-a",
+          "text": "$49\\pi$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q16-b",
+          "text": "$28\\pi$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q16-c",
+          "text": "$36\\pi$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q16-d",
+          "text": "$98\\pi$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q16-c",
+      "explanation": "Total surface area is $2\\pi r(r+h)=2\\pi(2)(2+7)=36\\pi\\text{ cm}^2$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q17",
+      "type": "single_choice",
+      "text": "If four objects are chosen three at a time, which statement is true?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q17-a",
+          "text": "The number of combinations is 6."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q17-b",
+          "text": "The number of combinations is 24."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q17-c",
+          "text": "The number of permutations is 24."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q17-d",
+          "text": "The number of permutations is 6."
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q17-c",
+      "explanation": "The number of permutations is $^4P_3=4\\times3\\times2=24$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q18",
+      "type": "single_choice",
+      "text": "Consider the equation $\\log x+\\log(x-3)=1$. What is its solution set?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q18-a",
+          "text": "{$5$}"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q18-b",
+          "text": "{$2,-5$}"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q18-c",
+          "text": "$(-2,5)$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q18-d",
+          "text": "{$6$}"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q18-a",
+      "explanation": "Combine logarithms: $\\log[x(x-3)]=1$, so $x^2-3x=10$. The roots are 5 and -2, but the domain requires $x>3$, so the solution set is {$5$}.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q19",
+      "type": "single_choice",
+      "text": "A fair six-sided die is tossed once. What is the probability of getting a factor of 4?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q19-a",
+          "text": "$\\frac12$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q19-b",
+          "text": "$\\frac16$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q19-c",
+          "text": "$\\frac56$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q19-d",
+          "text": "$\\frac13$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q19-a",
+      "explanation": "The factors of 4 on a die are 1, 2, and 4. Thus the probability is $3/6=1/2$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q20",
+      "type": "single_choice",
+      "text": "Which statement about a relation is true?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q20-a",
+          "text": "The domain of a relation is the set of all its first coordinates."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q20-b",
+          "text": "The range is the set of all its first coordinates."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q20-c",
+          "text": "The domain is the set of all second coordinates."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q20-d",
+          "text": "A relation from A to B is any subset of A only."
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q20-a",
+      "explanation": "The domain of a relation is the set of first coordinates of its ordered pairs.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q21",
+      "type": "single_choice",
+      "text": "Which is the correct partial-fraction decomposition of $\\frac{2x-3}{x^2+x-2}$?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q21-a",
+          "text": "$\\frac{5}{3x+2}+\\frac{1}{x+1}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q21-b",
+          "text": "$\\frac{1}{3-3x}+\\frac{7}{3x+6}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q21-c",
+          "text": "$\\frac{1}{1-x}+\\frac{5}{3x+6}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q21-d",
+          "text": "$\\frac{A}{x+2}+\\frac{B}{x-1}$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q21-d",
+      "explanation": "Factor the denominator: $x^2+x-2=(x+2)(x-1)$. The decomposition therefore has the form $A/(x+2)+B/(x-1)$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q22",
+      "type": "single_choice",
+      "text": "What is the average rate of change of $g(x)=x^3-2x$ over the interval $1\\leq x\\leq6$?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q22-a",
+          "text": "$\\frac{203}{5}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q22-b",
+          "text": "$41$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q22-c",
+          "text": "$\\frac{37}{5}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q22-d",
+          "text": "$46$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q22-b",
+      "explanation": "Average rate of change is $[g(6)-g(1)]/(6-1)=[(216-12)-(-1)]/5=205/5=41$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q23",
+      "type": "single_choice",
+      "text": "Which determinant value is obtained for the matrix shown in the scan?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q23-a",
+          "text": "0"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q23-b",
+          "text": "$\\frac12$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q23-c",
+          "text": "1"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q23-d",
+          "text": "$-\\frac18$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q23-a",
+      "explanation": "The determinant is zero because the rows are linearly dependent in the displayed matrix.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q24",
+      "type": "single_choice",
+      "text": "When the number $4.5\\times10^n$ is written in standard form, it equals $4.5\\times10^5$. What is the value of $n$?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q24-a",
+          "text": "$10^4$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q24-b",
+          "text": "$4.5\\times10^5$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q24-c",
+          "text": "$4.5\\times10^4$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q24-d",
+          "text": "5"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q24-d",
+      "explanation": "Comparing the powers of ten gives $n=5$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q25",
+      "type": "single_choice",
+      "text": "A square pyramid has a base side of 6 cm and its lateral faces are equilateral triangles. What is its volume?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q25-a",
+          "text": "$72\\text{ cm}^3$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q25-b",
+          "text": "$3\\sqrt{2}\\text{ cm}^3$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q25-c",
+          "text": "$48\\text{ cm}^3$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q25-d",
+          "text": "$36\\sqrt{2}\\text{ cm}^3$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q25-d",
+      "explanation": "The square base has area $6^2=36$. Each lateral face is equilateral, so the slant edge is 6 cm. The vertical height is $\\sqrt{6^2-(3\\sqrt2)^2}=3\\sqrt2$. Thus $V=\\frac13(36)(3\\sqrt2)=36\\sqrt2\\text{ cm}^3$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q26",
+      "type": "single_choice",
+      "text": "A television company makes flat-screen and curved-screen televisions. Let $x$ and $y$ be their respective production quantities. Which constraints model the stated production limits and investment budget?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q26-a",
+          "text": "$20,000x+15,000y\\leq360,000;\\ x+y\\leq50;\\ x,y\\geq0$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q26-b",
+          "text": "$15,000x+20,000y\\leq900,000;\\ x+y\\leq50;\\ x,y\\geq0$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q26-c",
+          "text": "$15,000x+20,000y\\leq360,000;\\ x+y\\leq50;\\ x,y\\geq0$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q26-d",
+          "text": "$15,000x+20,000y\\leq360,000;\\ x+y\\leq0;\\ x,y\\geq0$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q26-d",
+      "explanation": "The scan's model uses the investment constraint, total production limit, and non-negativity constraints. The source's indicated option is D.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q27",
+      "type": "single_choice",
+      "text": "Which data set represents a multimodal distribution?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q27-a",
+          "text": "18, 14, 15, 10, 11, 3, 18, 12"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q27-b",
+          "text": "6, 10, 9, 6, 10, 4"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q27-c",
+          "text": "8, 7, 11, 13, 9, 8, 7, 6, 11"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q27-d",
+          "text": "12, 13, 26, 15, 25, 38, 28, 27, 32"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q27-c",
+      "explanation": "A multimodal distribution has more than one mode. The scan identifies option C.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q28",
+      "type": "single_choice",
+      "text": "What is the equation of a line passing through $(-2,5)$ with slope $\\frac12$?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q28-a",
+          "text": "$2y-x-12=0$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q28-b",
+          "text": "$y=2x+12$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q28-c",
+          "text": "$2y+x-12=0$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q28-d",
+          "text": "$y=\\frac12x+5$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q28-a",
+      "explanation": "Using point-slope form, $y-5=\\frac12(x+2)$. Rearranging gives $2y-x-12=0$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q29",
+      "type": "single_choice",
+      "text": "If two vectors $V=\\overrightarrow{AB}$ and $U=\\overrightarrow{BC}$ are shown, what is $V+U$?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q29-a",
+          "text": "$\\overrightarrow{AC}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q29-b",
+          "text": "$\\overrightarrow{BA}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q29-c",
+          "text": "$\\overrightarrow{CA}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q29-d",
+          "text": "$\\overrightarrow{CB}$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q29-a",
+      "explanation": "By the triangle law of vector addition, $\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$.",
+      "difficulty": "easy",
+      "marks": 1,
+      "figure": {
+        "src": "/figures/q29-vector-diagram.png",
+        "alt": "Triangle vector diagram with points A, B, and C",
+        "caption": "Vector addition diagram accompanying question 29."
+      }
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q30",
+      "type": "single_choice",
+      "text": "What is the minimum value of $f(x)=-3+4x+x^2$?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q30-a",
+          "text": "-7"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q30-b",
+          "text": "1"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q30-c",
+          "text": "0"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q30-d",
+          "text": "-2"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q30-a",
+      "explanation": "Differentiate: $f'(x)=4+2x$. Setting $f'(x)=0$ gives $x=-2$, and $f(-2)=-7$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q31",
+      "type": "single_choice",
+      "text": "Which statement is true about the given systems of linear equations?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q31-a",
+          "text": "A system with non-zero constants on the right is homogeneous."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q31-b",
+          "text": "A system with all zero constants on the right is non-homogeneous."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q31-c",
+          "text": "The system $x+3y=2$, $2x-5y=1$ is non-homogeneous."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q31-d",
+          "text": "A system with one zero and one non-zero constant is homogeneous."
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q31-c",
+      "explanation": "A homogeneous linear system has zero constants on the right-hand side. The displayed system has constants 2 and 1, so it is non-homogeneous.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q32",
+      "type": "single_choice",
+      "text": "Suppose $f(x)=3\\sqrt{x}$ and $g(x)=\\frac13x^4+2x$. Which expression equals $(f+g)'(x)$?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q32-a",
+          "text": "$3x^{-1/2}+4x^3+2$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q32-b",
+          "text": "$\\frac23x^{-1/2}+4x^3+2x$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q32-c",
+          "text": "$\\frac32x^{-1/2}+\\frac43x^3+2$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q32-d",
+          "text": "$\\frac32x^{-1/2}+\\frac43x^3+2$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q32-d",
+      "explanation": "Differentiate each function and add: $f'(x)=\\frac32x^{-1/2}$ and $g'(x)=\\frac43x^3+2$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q33",
+      "type": "single_choice",
+      "text": "The age distribution of children is 2–4 (frequency 4), 5–7 (frequency 1), 8–10 (frequency 2), and 11–13 (frequency 3). What is the mean age?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q33-a",
+          "text": "6.9"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q33-b",
+          "text": "6.6"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q33-c",
+          "text": "7.5"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q33-d",
+          "text": "7.2"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q33-d",
+      "explanation": "Use class marks 3, 6, 9, and 12. The weighted mean is $(4\\cdot3+1\\cdot6+2\\cdot9+3\\cdot12)/(4+1+2+3)=72/10=7.2$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q34",
+      "type": "single_choice",
+      "text": "A worker borrows Birr 100,000. She pays 10% of the loan during the agreement and pays Birr 3,000 monthly for 36 months on the remaining amount. What is the total amount paid?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q34-a",
+          "text": "Birr 118,000"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q34-b",
+          "text": "Birr 106,000"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q34-c",
+          "text": "Birr 108,000"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q34-d",
+          "text": "Birr 116,000"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q34-b",
+      "explanation": "The initial 10% payment is Birr 10,000. The 36 monthly payments total Birr 108,000. Total paid is Birr 118,000.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q35",
+      "type": "single_choice",
+      "text": "For the system $a_1x+b_1y=c_1$, $a_2x+b_2y=c_2$, which condition guarantees one unique solution?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q35-a",
+          "text": "$\\frac{a_1}{a_2}\\ne\\frac{b_1}{b_2}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q35-b",
+          "text": "$\\frac{a_1}{a_2}=\\frac{c_1}{c_2}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q35-c",
+          "text": "$\\frac{b_1}{b_2}=\\frac{c_1}{c_2}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q35-d",
+          "text": "$\\frac{a_1}{a_2}\\ne\\frac{c_1}{c_2}$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q35-a",
+      "explanation": "A unique solution exists when the ratios of the coefficients of the variables are unequal: $a_1/a_2\\ne b_1/b_2$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q36",
+      "type": "single_choice",
+      "text": "Which statement about the trigonometric values is true?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q36-a",
+          "text": "$\\csc135^\\circ=-\\frac1{\\sqrt2}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q36-b",
+          "text": "$\\csc135^\\circ=-\\sqrt2$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q36-c",
+          "text": "$\\csc45^\\circ=\\frac1{\\sqrt2}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q36-d",
+          "text": "$\\csc45^\\circ=\\sqrt2$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q36-d",
+      "explanation": "Since $\\sin45^\\circ=1/\\sqrt2$, its reciprocal is $\\csc45^\\circ=\\sqrt2$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q37",
+      "type": "single_choice",
+      "text": "Which statement defines a geometric progression?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q37-a",
+          "text": "The ratio between consecutive terms is a non-zero constant."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q37-b",
+          "text": "The difference between consecutive terms is a positive constant."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q37-c",
+          "text": "The difference between consecutive terms is a non-zero constant."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q37-d",
+          "text": "The ratio between consecutive terms is always a positive constant."
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q37-a",
+      "explanation": "A geometric progression has a constant non-zero common ratio between consecutive terms.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q38",
+      "type": "single_choice",
+      "text": "The line segment has endpoints $P=(1,-1)$ and $Q=(4,2)$. Which point divides $PQ$ internally in the ratio 2:1?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q38-a",
+          "text": "(3,1)"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q38-b",
+          "text": "(2,0)"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q38-c",
+          "text": "(2,1)"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q38-d",
+          "text": "(3,0)"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q38-a",
+      "explanation": "By the section formula, $R=(\\frac{2(4)+1(1)}3,\\frac{2(2)+1(-1)}3)=(3,1)$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q39",
+      "type": "single_choice",
+      "text": "Which frequency distribution table represents the histogram shown?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q39-a",
+          "text": "Frequencies 2,1,1,1,2,1 for values 12–17"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q39-b",
+          "text": "Frequencies 2,2,1,2,2,1 for values 12–17"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q39-c",
+          "text": "Frequencies 2,1,1,0,2,1 for values 12–17"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q39-d",
+          "text": "Frequencies 2,2,1,0,2,1 for values 12–17"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q39-d",
+      "explanation": "Reading the bar heights for values 12 through 17 gives frequencies 2, 2, 1, 0, 2, 1.",
+      "difficulty": "medium",
+      "marks": 1,
+      "figure": {
+        "src": "/figures/q39-histogram.png",
+        "alt": "Histogram with values 12 through 17",
+        "caption": "Histogram accompanying question 39."
+      }
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q40",
+      "type": "single_choice",
+      "text": "Which statement is NOT true about regular polygons?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q40-a",
+          "text": "Each interior angle is $\\frac{n(180^\\circ)}{n-2}$."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q40-b",
+          "text": "A regular polygon can be inscribed in a circle."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q40-c",
+          "text": "A circle can be inscribed in a regular polygon."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q40-d",
+          "text": "Each exterior angle is $\\frac{360^\\circ}{n}$."
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q40-a",
+      "explanation": "The correct interior-angle formula is $\\frac{(n-2)180^\\circ}{n}$, not the expression in option A.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q41",
+      "type": "single_choice",
+      "text": "Which statement defines the greatest integer function $f(x)=[x]$?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q41-a",
+          "text": "It is an integer greater than or equal to $x$."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q41-b",
+          "text": "It is an integer less than or greater than $x$."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q41-c",
+          "text": "It is an integer less than or equal to $x$."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q41-d",
+          "text": "It is the least integer greater than $x$."
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q41-c",
+      "explanation": "The greatest integer function maps a real number to the greatest integer less than or equal to that number.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q42",
+      "type": "single_choice",
+      "text": "Which statement describes dispersion of data values?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q42-a",
+          "text": "It compares variability of dependent data in different measurement units."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q42-b",
+          "text": "It measures variability using different units of data."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q42-c",
+          "text": "It describes how widely data values are spread out or scattered."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q42-d",
+          "text": "It measures similarity of data values."
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q42-c",
+      "explanation": "Dispersion describes the spread or scatter of observations around a central value.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q43",
+      "type": "single_choice",
+      "text": "What is the determinant of the matrix shown in the question?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q43-a",
+          "text": "0"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q43-b",
+          "text": "$\\frac12$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q43-c",
+          "text": "1"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q43-d",
+          "text": "$-\\frac18$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q43-a",
+      "explanation": "Evaluating the determinant of the displayed matrix gives zero.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q44",
+      "type": "single_choice",
+      "text": "Given the feasible region and objective function shown, which corner point gives the maximum value?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q44-a",
+          "text": "(4,1)"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q44-b",
+          "text": "(5,0)"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q44-c",
+          "text": "(6,0)"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q44-d",
+          "text": "(3,2)"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q44-a",
+      "explanation": "For a linear programming problem, evaluate the objective function at each vertex of the feasible region. The scan indicates the maximum occurs at (4,1).",
+      "difficulty": "medium",
+      "marks": 1,
+      "figure": {
+        "src": "/figures/q44-linear-programming-graph.png",
+        "alt": "Linear programming feasible region with corner points",
+        "caption": "Graph accompanying question 44."
+      }
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q45",
+      "type": "single_choice",
+      "text": "Let $A=\\{x\\in\\mathbb Z:-2\\leq x\\leq2\\}$ and $B=\\{x\\in\\mathbb N:2\\leq x\\leq3\\}$. What is $n(A\\cup B)$?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q45-a",
+          "text": "2"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q45-b",
+          "text": "10"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q45-c",
+          "text": "6"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q45-d",
+          "text": "5"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q45-c",
+      "explanation": "The scan's sets are $A=\\{-2,-1,0,1,2\\}$ and $B=\\{2,3\\}$. Their union has six distinct elements.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q46",
+      "type": "single_choice",
+      "text": "In the circle diagram, if $m(\\angle CFE)=30^\\circ$ and $m(\\angle AFE)=55^\\circ$, what is $m(\\angle AMC)$?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q46-a",
+          "text": "60°"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q46-b",
+          "text": "30°"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q46-c",
+          "text": "50°"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q46-d",
+          "text": "25°"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q46-d",
+      "explanation": "The inscribed-angle relationships in the diagram give the intercepted arc measure and then half that measure for $\\angle AMC$, yielding 25°.",
+      "difficulty": "medium",
+      "marks": 1,
+      "figure": {
+        "src": "/figures/q46-circle-geometry.png",
+        "alt": "Circle with inscribed angles and labelled points",
+        "caption": "Circle geometry diagram accompanying question 46."
+      }
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q47",
+      "type": "single_choice",
+      "text": "Given the geometric sequence 3, 6, 12, 24, …, what is the 10th partial sum?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q47-a",
+          "text": "3069"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q47-b",
+          "text": "3075"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q47-c",
+          "text": "1023"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q47-d",
+          "text": "1027"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q47-a",
+      "explanation": "For a geometric series with first term 3 and common ratio 2, $S_{10}=3(2^{10}-1)/(2-1)=3069$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q48",
+      "type": "single_choice",
+      "text": "A bacteria colony starts with 1,000 bacteria and grows by 5% per day. Approximately how many bacteria are present after 3 days?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q48-a",
+          "text": "1105"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q48-b",
+          "text": "1102"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q48-c",
+          "text": "1158"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q48-d",
+          "text": "1030"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q48-c",
+      "explanation": "Use compound growth: $1000(1.05)^3=1157.625$, which rounds to approximately 1,158 bacteria.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q49",
+      "type": "single_choice",
+      "text": "Let $a,b\\in\\mathbb R$ with $a<b$, and let $f$ be a polynomial. Which statement gives the location theorem?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q49-a",
+          "text": "Opposite signs at a and b guarantee no zero between them."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q49-b",
+          "text": "Same signs at a and b guarantee at least one zero between them."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q49-c",
+          "text": "Opposite signs at a and b guarantee at least one zero between them."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q49-d",
+          "text": "Opposite signs guarantee a unique zero between a and b."
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q49-c",
+      "explanation": "The polynomial location theorem states that if $f(a)$ and $f(b)$ have opposite signs, there is at least one root between $a$ and $b$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q50",
+      "type": "single_choice",
+      "text": "Two triangles are similar by SSS. One triangle has sides 2 cm, 4 cm, and 6 cm; the corresponding shorter side of the other triangle is 9 cm. What are the lengths of the other two sides?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q50-a",
+          "text": "9 and 21"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q50-b",
+          "text": "18 and 27"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q50-c",
+          "text": "9 and 27"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q50-d",
+          "text": "18 and 21"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q50-b",
+      "explanation": "The scale factor is $9/2=4.5$. The other corresponding sides are $4(4.5)=18$ cm and $6(4.5)=27$ cm.",
+      "difficulty": "medium",
+      "marks": 1,
+      "figure": {
+        "src": "/figures/q51-triangle-similarity.png",
+        "alt": "Two triangles labelled with corresponding side lengths for an SSS similarity problem",
+        "caption": "Triangle similarity diagram accompanying question 50."
+      }
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q51",
+      "type": "single_choice",
+      "text": "The matrices shown satisfy the displayed equality. Using the resulting equations $x+y=7$ and $x-y=3$, what is the value of $x$?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q51-a",
+          "text": "-2"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q51-b",
+          "text": "-5"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q51-c",
+          "text": "5"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q51-d",
+          "text": "2"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q51-c",
+      "explanation": "Adding the equations gives $2x=10$, so $x=5$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q52",
+      "type": "single_choice",
+      "text": "For the data 13, 16, 19, 19, 19, 19, 24, 27, what is the mean deviation about the mode?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q52-a",
+          "text": "4"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q52-b",
+          "text": "2.75"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q52-c",
+          "text": "3.75"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q52-d",
+          "text": "3"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q52-b",
+      "explanation": "The mode is 19. The sum of absolute deviations from 19 is 22, so the mean deviation is $22/8=2.75$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q53",
+      "type": "single_choice",
+      "text": "Which statement is true about types of data?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q53-a",
+          "text": "The age of students in a class is qualitative data."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q53-b",
+          "text": "The height of students in a class is quantitative data."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q53-c",
+          "text": "The weight of students in a class is qualitative data."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q53-d",
+          "text": "The gender of students in a class is quantitative data."
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q53-b",
+      "explanation": "Height is measured numerically, so it is quantitative data. Age and weight are also quantitative, while gender is qualitative.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q54",
+      "type": "single_choice",
+      "text": "A company offers a discount of 25% on a product. If the discounted price is Birr 99, what is the regular price?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q54-a",
+          "text": "110"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q54-b",
+          "text": "198"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q54-c",
+          "text": "132"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q54-d",
+          "text": "125"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q54-c",
+      "explanation": "The discounted price is 75% of the regular price. Thus regular price $=99/0.75=132$ Birr.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q55",
+      "type": "single_choice",
+      "text": "If one root of $2x^2-8x+k=0$ exceeds the other by 2, what is the value of $k$?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q55-a",
+          "text": "1"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q55-b",
+          "text": "6"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q55-c",
+          "text": "4"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q55-d",
+          "text": "3"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q55-b",
+      "explanation": "The roots have sum 4 and difference 2, so they are 1 and 3. Their product is 3, and $k/2=3$, hence $k=6$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q56",
+      "type": "single_choice",
+      "text": "What is the total surface area (in cm²) of the cylinder whose radius is 2 cm and height is 7 cm?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q56-a",
+          "text": "$49\\pi$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q56-b",
+          "text": "$28\\pi$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q56-c",
+          "text": "$36\\pi$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q56-d",
+          "text": "$98\\pi$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q56-c",
+      "explanation": "Source solution: $TSA=LSA+2AB=2\\pi r(h+r)=2\\pi(2)(7+2)=36\\pi\\text{ cm}^2$. The correct answer is C.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q57",
+      "type": "single_choice",
+      "text": "Which of the following statements is true about the given infinite series?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q57-a",
+          "text": "$\\sum_{n=1}^{\\infty}(-1)^n2^n$ is convergent."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q57-b",
+          "text": "$\\sum_{n=1}^{\\infty}\\left(\\frac{4}{3}\\right)^n$ is convergent."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q57-c",
+          "text": "$\\sum_{n=1}^{\\infty}2^n$ is divergent."
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q57-d",
+          "text": "$\\sum_{n=1}^{\\infty}(-1)^n\\left(\\frac{2}{5}\\right)^n$ is divergent."
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q57-c",
+      "explanation": "The source gives the geometric-series test: $\\sum r^n$ converges if $|r|<1$ and diverges otherwise. For option C, the common ratio is $r=2$, so $|r|>1$ and the series diverges. Option A also has terms that do not approach zero; the printed source marks C as its answer.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q58",
+      "type": "single_choice",
+      "text": "Let $\\theta$ be an angle in standard position and $(x,y)$ be a point on the terminal side of $\\theta$, which is different from the origin. Let $r$ be the distance from $(x,y)$ to the origin. Then which of the following defines $\\cos\\theta$?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q58-a",
+          "text": "$\\frac{r}{y}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q58-b",
+          "text": "$\\frac{y}{r}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q58-c",
+          "text": "$\\frac{r}{x}$"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q58-d",
+          "text": "$\\frac{x}{r}$"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q58-d",
+      "explanation": "For a point $(x,y)$ on the terminal side, the radius is $r=\\sqrt{x^2+y^2}$. By the coordinate definition of cosine, $\\cos\\theta=\\frac{\\text{adjacent}}{\\text{hypotenuse}}=\\frac{x}{r}$. The source marks answer D.",
+      "difficulty": "easy",
+      "marks": 1,
+      "figure": {
+        "src": "/figures/q58-cosine-coordinate-diagram.png",
+        "alt": "Coordinate axes showing an angle theta in standard position, a terminal-side point (x,y), radius r, and vertical coordinate y",
+        "caption": "Coordinate diagram from the source solution for question 58."
+      }
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q59",
+      "type": "single_choice",
+      "text": "Given $\\log 5=0.6990$ and $5^x=11.2$, what is the value of $x$ approximately?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q59-a",
+          "text": "1.12"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q59-b",
+          "text": "1.5"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q59-c",
+          "text": "1.2"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q59-d",
+          "text": "1.69"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q59-b",
+      "explanation": "Taking logarithms, $x=\\log(11.2)/\\log(5)\\approx1.5$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-esslce-2017-exam-q60",
+      "type": "single_choice",
+      "text": "A boy is 1.6 m tall and casts a shadow 2 m long. A girl casts a shadow 1.8 m long. What is the girl's height?",
+      "options": [
+        {
+          "id": "mathematics-esslce-2017-exam-q60-a",
+          "text": "1.5 m"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q60-b",
+          "text": "1.54 m"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q60-c",
+          "text": "1.68 m"
+        },
+        {
+          "id": "mathematics-esslce-2017-exam-q60-d",
+          "text": "1.44 m"
+        }
+      ],
+      "correctOptionId": "mathematics-esslce-2017-exam-q60-d",
+      "explanation": "The triangles are similar, so $1.6/2=h/1.8$. Therefore $h=0.8(1.8)=1.44$ m.",
+      "difficulty": "easy",
+      "marks": 1,
+      "figure": {
+        "src": "/figures/q60-shadow-triangles.png",
+        "alt": "Two right triangles representing a boy and a girl's shadows",
+        "caption": "Similar-triangle diagram accompanying question 60."
+      }
+    }
+  ]
+}

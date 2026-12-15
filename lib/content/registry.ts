@@ -122,6 +122,7 @@ import biologyExam from "@/data/exams/biology-sample-exam.json";
 import chemistryExam from "@/data/exams/chemistry-sample-exam.json";
 import englishExam from "@/data/exams/english-sample-exam.json";
 import mathematicsExam from "@/data/exams/mathematics-sample-exam.json";
+import mathematicsEsslce2017Exam from "@/data/exams/mathematics-esslce-2017-exam.json";
 import mathematicsG12Unit2Exam from "@/data/exams/mathematics-g12-unit2-exam.json";
 import mathematicsG12Unit3Exam from "@/data/exams/mathematics-g12-u3-exam.json";
 import mathematicsG12Unit4Exam from "@/data/exams/mathematics-g12-unit4-exam.json";
@@ -227,6 +228,7 @@ const topicSources: unknown[] = [
   mathematicsG12U5T9,
   mathematicsG12U5T10,
   mathematicsG12U5T11,
+  mathematicsG12U5T12,
   mathematicsG12U5T13,
 
 
@@ -256,6 +258,7 @@ const topicSources: unknown[] = [
 
 const examSources: unknown[] = [
   mathematicsExam,
+  mathematicsEsslce2017Exam,
   mathematicsG12Unit2Exam,
   mathematicsG12Unit3Exam,
   mathematicsG12Unit4Exam,
