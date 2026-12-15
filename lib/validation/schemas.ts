@@ -117,6 +117,7 @@ export const questionSchema = z
     type: z.literal("single_choice"),
     text: nonEmptyText,
     figure: figureSchema.optional(),
+    solutionFigure: figureSchema.optional(),
     options: z.array(optionSchema).length(4),
     correctOptionId: contentIdSchema,
     explanation: nonEmptyText,

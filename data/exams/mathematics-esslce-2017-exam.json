@@ -184,7 +184,7 @@
       "figure": {
         "src": "/figures/q06-sine-graph.png",
         "alt": "Sine curve on Cartesian axes",
-        "caption": "Graph accompanying question 6 in the 2017 ESSLCE Mathematics scan."
+        "caption": "Graph included in question 6."
       }
     },
     {
@@ -324,7 +324,7 @@
       "figure": {
         "src": "/figures/q11-rational-function-graph.png",
         "alt": "Rational function graph with vertical asymptotes at x equals minus one and x equals one",
-        "caption": "Graph accompanying question 11 in the 2017 ESSLCE Mathematics scan."
+        "caption": "Graph included in question 11."
       }
     },
     {
@@ -814,8 +814,8 @@
       "marks": 1,
       "figure": {
         "src": "/figures/q29-vector-diagram.png",
-        "alt": "Triangle vector diagram with points A, B, and C",
-        "caption": "Vector addition diagram accompanying question 29."
+        "alt": "Triangle vector diagram showing vectors AB and BC",
+        "caption": "Vector diagram included in question 29."
       }
     },
     {
@@ -1089,8 +1089,8 @@
       "marks": 1,
       "figure": {
         "src": "/figures/q39-histogram.png",
-        "alt": "Histogram with values 12 through 17",
-        "caption": "Histogram accompanying question 39."
+        "alt": "Histogram with values 12 through 17 and their frequencies",
+        "caption": "Histogram included in question 39."
       }
     },
     {
@@ -1227,10 +1227,10 @@
       "explanation": "For a linear programming problem, evaluate the objective function at each vertex of the feasible region. The scan indicates the maximum occurs at (4,1).",
       "difficulty": "medium",
       "marks": 1,
-      "figure": {
+      "solutionFigure": {
         "src": "/figures/q44-linear-programming-graph.png",
-        "alt": "Linear programming feasible region with corner points",
-        "caption": "Graph accompanying question 44."
+        "alt": "Coordinate graph showing the feasible region and its corner points",
+        "caption": "Linear programming graph shown in the worked solution."
       }
     },
     {
@@ -1288,8 +1288,8 @@
       "marks": 1,
       "figure": {
         "src": "/figures/q46-circle-geometry.png",
-        "alt": "Circle with inscribed angles and labelled points",
-        "caption": "Circle geometry diagram accompanying question 46."
+        "alt": "Circle with labelled points and inscribed chords",
+        "caption": "Circle geometry diagram included in question 46."
       }
     },
     {
@@ -1399,10 +1399,10 @@
       "explanation": "The scale factor is $9/2=4.5$. The other corresponding sides are $4(4.5)=18$ cm and $6(4.5)=27$ cm.",
       "difficulty": "medium",
       "marks": 1,
-      "figure": {
+      "solutionFigure": {
         "src": "/figures/q51-triangle-similarity.png",
-        "alt": "Two triangles labelled with corresponding side lengths for an SSS similarity problem",
-        "caption": "Triangle similarity diagram accompanying question 50."
+        "alt": "Two labelled triangles used to demonstrate SSS similarity",
+        "caption": "Triangle similarity diagram shown in the worked solution."
       }
     },
     {
@@ -1620,10 +1620,10 @@
       "explanation": "For a point $(x,y)$ on the terminal side, the radius is $r=\\sqrt{x^2+y^2}$. By the coordinate definition of cosine, $\\cos\\theta=\\frac{\\text{adjacent}}{\\text{hypotenuse}}=\\frac{x}{r}$. The source marks answer D.",
       "difficulty": "easy",
       "marks": 1,
-      "figure": {
+      "solutionFigure": {
         "src": "/figures/q58-cosine-coordinate-diagram.png",
-        "alt": "Coordinate axes showing an angle theta in standard position, a terminal-side point (x,y), radius r, and vertical coordinate y",
-        "caption": "Coordinate diagram from the source solution for question 58."
+        "alt": "Coordinate axes with angle theta, terminal-side point x y, radius r, and vertical coordinate y",
+        "caption": "Coordinate diagram shown in the worked solution."
       }
     },
     {
@@ -1679,10 +1679,10 @@
       "explanation": "The triangles are similar, so $1.6/2=h/1.8$. Therefore $h=0.8(1.8)=1.44$ m.",
       "difficulty": "easy",
       "marks": 1,
-      "figure": {
+      "solutionFigure": {
         "src": "/figures/q60-shadow-triangles.png",
-        "alt": "Two right triangles representing a boy and a girl's shadows",
-        "caption": "Similar-triangle diagram accompanying question 60."
+        "alt": "Two right triangles showing the boy's and girl's heights and shadows",
+        "caption": "Similar-triangle diagram shown in the worked solution."
       }
     }
   ]
