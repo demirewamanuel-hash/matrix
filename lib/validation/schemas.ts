@@ -44,6 +44,14 @@ export const catalogSchema = z.object({
   units: z.array(unitSchema).min(1),
 });
 
+export type Figure = z.infer<typeof figureSchema>;
+
+export const figureSchema = z.object({
+  src: z.string().regex(/^\/[^\s]+$/, "Figure paths are local and start with /"),
+  alt: nonEmptyText,
+  caption: nonEmptyText.optional(),
+});
+
 const blockId = contentIdSchema;
 
 export const noteBlockSchema = z.discriminatedUnion("type", [
@@ -53,7 +61,12 @@ export const noteBlockSchema = z.discriminatedUnion("type", [
     level: z.union([z.literal(2), z.literal(3)]),
     content: nonEmptyText,
   }),
-  z.object({ type: z.literal("paragraph"), id: blockId, content: nonEmptyText }),
+  z.object({
+    type: z.literal("paragraph"),
+    id: blockId,
+    content: nonEmptyText,
+    figure: figureSchema.optional(),
+  }),
   z.object({
     type: z.literal("definition"),
     id: blockId,
@@ -97,14 +110,6 @@ export const noteBlockSchema = z.discriminatedUnion("type", [
 
 export const notesSchema = z.object({
   sections: z.array(noteBlockSchema).min(1),
-});
-
-export type Figure = z.infer<typeof figureSchema>;
-
-export const figureSchema = z.object({
-  src: z.string().regex(/^\/[^\s]+$/, "Figure paths are local and start with /"),
-  alt: nonEmptyText,
-  caption: nonEmptyText.optional(),
 });
 
 export const optionSchema = z.object({

@@ -1,0 +1,216 @@
+{
+  "id": "biology-g12-u4-t15",
+  "unitId": "biology-g12-u4",
+  "title": "Gene Flow, Migration and Causes of Species Extinction",
+  "description": "Explains gene flow through immigration and emigration, migration and horizontal gene transfer, followed by the textbook’s overview of anthropogenic and natural causes of extinction. Printed pp.223–224.",
+  "learningObjectives": [
+    "Define gene flow and migration",
+    "Distinguish immigration from emigration",
+    "Explain how gene flow changes allele frequencies and contributes to variation",
+    "Identify the broad causes of extinction stated in the textbook"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u4t15-h1",
+        "level": 2,
+        "content": "Gene flow"
+      },
+      {
+        "type": "definition",
+        "id": "u4t15-d1",
+        "title": "Gene flow",
+        "content": "Movement of individuals and/or the genetic material they carry from one population to another."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t15-p1",
+        "content": "The textbook gives examples of gene flow such as pollen being blown to a new destination or people moving to new cities or countries. When gene versions are carried into a population where they did not previously exist, gene flow can be a source of genetic variation."
+      },
+      {
+        "type": "definition",
+        "id": "u4t15-d2",
+        "title": "Migration",
+        "content": "The permanent movement of genes into or out of a population, causing a change in allele frequency."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t15-f1",
+        "content": "The figure shows the movement of individuals between two beetle populations and illustrates how immigration can introduce alleles into another population.",
+        "figure": {
+          "src": "/figures/figure-4-42-gene-flow.png",
+          "alt": "Illustration of beetles moving between two populations, with an arrow showing immigration.",
+          "caption": "Figure 4.42. Gene flow (immigration) (printed p.223)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t15-p2",
+        "content": "Immigration occurs when new organisms join a population, changing allele frequencies. Emigration occurs when members of a population leave, taking their genes with them. The textbook also defines gene transfer as the flow of alleles from one species to another and notes that horizontal gene transfer is especially common in bacteria."
+      },
+      {
+        "type": "heading",
+        "id": "u4t15-h2",
+        "level": 2,
+        "content": "Causes of species extinction"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t15-p3",
+        "content": "The textbook states that anthropogenic effects and natural disasters have played significant roles as direct and indirect causes of species extinction."
+      },
+      {
+        "type": "callout",
+        "id": "u4t15-c1",
+        "title": "Textbook activity",
+        "content": "Activity 4.33 asks learners to explore drivers of extinction, including climate change, human activities, greenhouse gases and natural disasters, and to seek solutions to mitigate habitat loss and prevent extinction. Activity 4.34 asks learners to research gene flow and present a summary.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t15-c2",
+        "title": "Source limitation",
+        "content": "The textbook introduces the causes of extinction and names broad drivers, but this section does not provide a detailed classification or worked examples for each cause.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u4-t15-q1",
+      "type": "single_choice",
+      "text": "(Practice) What is gene flow?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t15-q1-a",
+          "text": "Movement of individuals or their genetic material from one population to another"
+        },
+        {
+          "id": "biology-g12-u4-t15-q1-b",
+          "text": "Random change in allele frequency caused only by chance"
+        },
+        {
+          "id": "biology-g12-u4-t15-q1-c",
+          "text": "The preservation of organisms in amber"
+        },
+        {
+          "id": "biology-g12-u4-t15-q1-d",
+          "text": "The change of a chromosome segment's direction"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t15-q1-a",
+      "explanation": "The textbook defines gene flow as movement of individuals and/or the genetic material they carry between populations.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t15-q2",
+      "type": "single_choice",
+      "text": "(Practice) What is immigration in relation to a population?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t15-q2-a",
+          "text": "New organisms join the population"
+        },
+        {
+          "id": "biology-g12-u4-t15-q2-b",
+          "text": "Members leave the population"
+        },
+        {
+          "id": "biology-g12-u4-t15-q2-c",
+          "text": "A population becomes fossilised"
+        },
+        {
+          "id": "biology-g12-u4-t15-q2-d",
+          "text": "A chromosome segment is deleted"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t15-q2-a",
+      "explanation": "The textbook defines immigration as new organisms joining a population and changing allele frequencies.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t15-q3",
+      "type": "single_choice",
+      "text": "(Practice) What is emigration in relation to a population?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t15-q3-a",
+          "text": "Members of a population leave, taking their genes with them"
+        },
+        {
+          "id": "biology-g12-u4-t15-q3-b",
+          "text": "New organisms join a population"
+        },
+        {
+          "id": "biology-g12-u4-t15-q3-c",
+          "text": "All individuals reproduce at the same time"
+        },
+        {
+          "id": "biology-g12-u4-t15-q3-d",
+          "text": "A population becomes geographically isolated by a mountain"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t15-q3-a",
+      "explanation": "The textbook defines emigration as members leaving a population and taking their genes with them.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t15-q4",
+      "type": "single_choice",
+      "text": "(Practice) In which group does the textbook say horizontal gene transfer is especially common?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t15-q4-a",
+          "text": "Bacteria"
+        },
+        {
+          "id": "biology-g12-u4-t15-q4-b",
+          "text": "Birds"
+        },
+        {
+          "id": "biology-g12-u4-t15-q4-c",
+          "text": "Mammals"
+        },
+        {
+          "id": "biology-g12-u4-t15-q4-d",
+          "text": "Flowering plants only"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t15-q4-a",
+      "explanation": "The textbook states that horizontal gene transfer is especially common in bacteria.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t15-q5",
+      "type": "single_choice",
+      "text": "(Practice) Which pair of broad factors is identified in the textbook as contributing to species extinction?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t15-q5-a",
+          "text": "Human (anthropogenic) effects and natural disasters"
+        },
+        {
+          "id": "biology-g12-u4-t15-q5-b",
+          "text": "Embryonic similarities and homologous limbs"
+        },
+        {
+          "id": "biology-g12-u4-t15-q5-c",
+          "text": "Random mating and large population size"
+        },
+        {
+          "id": "biology-g12-u4-t15-q5-d",
+          "text": "Use and disuse and acquired characters"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t15-q5-a",
+      "explanation": "The textbook states that anthropogenic effects and natural disasters play significant roles in direct and indirect causes of extinction.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

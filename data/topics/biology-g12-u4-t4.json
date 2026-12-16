@@ -1,0 +1,350 @@
+{
+  "id": "biology-g12-u4-t4",
+  "unitId": "biology-g12-u4",
+  "title": "Darwinism: Natural Selection and the Origin of Species",
+  "description": "Covers Darwin’s observations in the Galápagos, the finch example and the basic postulates of Darwinism: overproduction, struggle, variation, natural selection and the origin of species. Printed pp.174–176.",
+  "learningObjectives": [
+    "Summarize Darwin’s observations during the voyage of the Beagle",
+    "Explain how the Galápagos finches illustrate divergence from an ancestral form",
+    "Describe the basic postulates of Darwinism",
+    "Explain natural selection and survival of the fittest as presented in the textbook"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u4t4-h1",
+        "level": 2,
+        "content": "Darwinism: theory of natural selection"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t4-p1",
+        "content": "Charles Darwin (1809–1882) was an English naturalist. The textbook describes his voyage on H.M.S. Beagle and his exploration of South America, the Galápagos Islands and other islands. Darwin was influenced by Alfred Russel Wallace’s essay on varieties departing indefinitely from the original type and by Charles Lyell’s work on geology."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t4-f1",
+        "content": "The portrait identifies Charles Darwin, whose theory of natural selection is introduced in this section.",
+        "figure": {
+          "src": "/figures/figure-4-11-charles-darwin.png",
+          "alt": "Portrait of Charles Darwin.",
+          "caption": "Figure 4.11. Charles Darwin (printed p.174)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t4-p2",
+        "content": "Darwin visited five Galápagos Islands, made drawings and collected specimens. He studied finches on different islands and observed similarities as well as differences. He concluded that an ancestral finch from the mainland had colonized the islands; in the absence of predators, populations adapted to different conditions and eventually formed different species."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t4-f2",
+        "content": "The diagram traces different finch forms from an ancestral finch and associates their beaks with different food sources and feeding habits.",
+        "figure": {
+          "src": "/figures/figure-4-12-darwin-finches.png",
+          "alt": "Diagram of different Galápagos finches with distinct beak forms, grouped by food sources such as insects, seeds, cactus and plants.",
+          "caption": "Figure 4.12. Darwin’s theory of finches on the Galápagos Islands (printed p.175)."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u4t4-h2",
+        "level": 2,
+        "content": "Basic postulates of Darwinism"
+      },
+      {
+        "type": "heading",
+        "id": "u4t4-h3",
+        "level": 3,
+        "content": "Geometric increase"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t4-p3",
+        "content": "All species tend to produce more offspring than can possibly survive. Space and food are limited, so the number of organisms that can be supported is limited even when offspring are produced in a geometric ratio."
+      },
+      {
+        "type": "heading",
+        "id": "u4t4-h4",
+        "level": 3,
+        "content": "Struggle for existence"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t4-p4",
+        "content": "Because more individuals are produced than can be supported, there is continuing competition among organisms at all levels of life."
+      },
+      {
+        "type": "heading",
+        "id": "u4t4-h5",
+        "level": 3,
+        "content": "Variation under nature"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t4-p5",
+        "content": "No two individuals of a species are exactly similar. These differences are called variations. The textbook states that variations give rise to new characters and that heredity passes useful variations to the next generation."
+      },
+      {
+        "type": "heading",
+        "id": "u4t4-h6",
+        "level": 3,
+        "content": "Natural selection or survival of the fittest"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t4-p6",
+        "content": "Due to the struggle for existence and useful heritable variations, individuals with higher selective value are more likely to survive. Over time, they develop adaptive modifications that suit changing environmental conditions. The textbook calls this natural selection."
+      },
+      {
+        "type": "heading",
+        "id": "u4t4-h7",
+        "level": 3,
+        "content": "Origin of species"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t4-p7",
+        "content": "Over long periods, the best-fitted and suitable individuals survive and adjust to nature. As the environment changes, new adaptations appear. Descendants may become distinct from their ancestors after several generations, and new species may appear."
+      },
+      {
+        "type": "callout",
+        "id": "u4t4-c1",
+        "title": "Textbook activities",
+        "content": "Activity 4.7 asks learners to find evidence supporting and criticisms against Darwin’s theory, explain why Darwinism is called “descent with modification”, and explain the evolution of the giraffe from Darwin’s and Lamarck’s viewpoints. Activity 4.8 asks learners to compare the similarities and differences between Lamarck’s and Darwin’s theories.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t4-c2",
+        "title": "Unit review exercise",
+        "content": "The unit review asks which statement is not part of Darwin’s theory of natural selection. It also asks learners to identify natural selection’s importance and to explain selection pressures in examples such as wildebeest hunted by lions, bacteria exposed to penicillin and nettle plants with different-sized leaves in shade.",
+        "variant": "info"
+      }
+    ]
+  },
+  
+  "questions": [
+    {
+      "id": "biology-g12-u4-t4-q1",
+      "type": "single_choice",
+      "text": "(Textbook review question 1) Which of the following is not a part of Darwin’s theory of natural selection?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t4-q1-a",
+          "text": "Individuals of a population vary"
+        },
+        {
+          "id": "biology-g12-u4-t4-q1-b",
+          "text": "Organisms tend to over-reproduce themselves"
+        },
+        {
+          "id": "biology-g12-u4-t4-q1-c",
+          "text": "There are limited resources for which individuals compete"
+        },
+        {
+          "id": "biology-g12-u4-t4-q1-d",
+          "text": "Modifications an organism acquires during its lifetime can be passed to its offspring"
+        },
+        {
+          "id": "biology-g12-u4-t4-q1-e",
+          "text": "Variations possessed by individuals of a population are heritable"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t4-q1-d",
+      "explanation": "The textbook presents natural selection as acting on useful heritable variation. The inheritance of traits acquired during an individual’s lifetime is the Lamarckian idea described separately.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t4-q2",
+      "type": "single_choice",
+      "text": "(Textbook review question 10) According to the theory of evolution proposed by Charles Darwin, which is the most important driving force of evolution?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t4-q2-a",
+          "text": "Over-reproduction"
+        },
+        {
+          "id": "biology-g12-u4-t4-q2-b",
+          "text": "Natural selection"
+        },
+        {
+          "id": "biology-g12-u4-t4-q2-c",
+          "text": "Mutation"
+        },
+        {
+          "id": "biology-g12-u4-t4-q2-d",
+          "text": "Variation"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t4-q2-b",
+      "explanation": "The textbook describes natural selection as the driving force behind evolution.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t4-q3",
+      "type": "single_choice",
+      "text": "(Textbook review question 8) The many species of Galápagos finches are adapted to eat different foods. This is the result of:",
+      "options": [
+        {
+          "id": "biology-g12-u4-t4-q3-a",
+          "text": "Gene pool"
+        },
+        {
+          "id": "biology-g12-u4-t4-q3-b",
+          "text": "Genetic drift"
+        },
+        {
+          "id": "biology-g12-u4-t4-q3-c",
+          "text": "Survival of the fittest"
+        },
+        {
+          "id": "biology-g12-u4-t4-q3-d",
+          "text": "Adaptive radiation"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t4-q3-d",
+      "explanation": "The finch account describes populations from an ancestral finch adapting to different island conditions and giving rise to different species; the unit summary describes this pattern as adaptive radiation.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t4-q4",
+      "type": "single_choice",
+      "text": "(Practice) Where did Darwin make observations that contributed to his ideas about evolution?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t4-q4-a",
+          "text": "The Galápagos Islands"
+        },
+        {
+          "id": "biology-g12-u4-t4-q4-b",
+          "text": "The Arctic Circle"
+        },
+        {
+          "id": "biology-g12-u4-t4-q4-c",
+          "text": "The Himalayas"
+        },
+        {
+          "id": "biology-g12-u4-t4-q4-d",
+          "text": "The Sahara alone"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t4-q4-a",
+      "explanation": "The textbook describes Darwin's visit to the Galápagos Islands and his observations of finches on different islands.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t4-q5",
+      "type": "single_choice",
+      "text": "(Practice) What is meant by geometric increase in Darwinism?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t4-q5-a",
+          "text": "Species tend to produce more offspring than can possibly survive"
+        },
+        {
+          "id": "biology-g12-u4-t4-q5-b",
+          "text": "Every individual produces exactly one offspring"
+        },
+        {
+          "id": "biology-g12-u4-t4-q5-c",
+          "text": "Populations always remain the same size"
+        },
+        {
+          "id": "biology-g12-u4-t4-q5-d",
+          "text": "Only organisms with acquired traits reproduce"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t4-q5-a",
+      "explanation": "The textbook states that species tend to produce more offspring than can survive, while resources are limited.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t4-q6",
+      "type": "single_choice",
+      "text": "(Practice) Why does a struggle for existence occur, according to the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t4-q6-a",
+          "text": "More individuals are produced than the available resources can support"
+        },
+        {
+          "id": "biology-g12-u4-t4-q6-b",
+          "text": "All organisms have identical needs and resources are unlimited"
+        },
+        {
+          "id": "biology-g12-u4-t4-q6-c",
+          "text": "Organisms stop reproducing when the environment changes"
+        },
+        {
+          "id": "biology-g12-u4-t4-q6-d",
+          "text": "Mutations always reduce population size to zero"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t4-q6-a",
+      "explanation": "Overproduction combined with limited space and food creates competition among organisms.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t4-q7",
+      "type": "single_choice",
+      "text": "(Practice) What role does heritable variation play in Darwin's theory?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t4-q7-a",
+          "text": "It provides differences on which natural selection can act"
+        },
+        {
+          "id": "biology-g12-u4-t4-q7-b",
+          "text": "It prevents offspring from resembling their parents"
+        },
+        {
+          "id": "biology-g12-u4-t4-q7-c",
+          "text": "It makes all members of a species identical"
+        },
+        {
+          "id": "biology-g12-u4-t4-q7-d",
+          "text": "It stops populations from adapting"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t4-q7-a",
+      "explanation": "The textbook explains that variations can give rise to new characters and heredity passes them to the next generation.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t4-q8",
+      "type": "single_choice",
+      "text": "(Practice) What may happen after many generations of natural selection in changing environments?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t4-q8-a",
+          "text": "Descendants may become distinct from their ancestors and new species may appear"
+        },
+        {
+          "id": "biology-g12-u4-t4-q8-b",
+          "text": "All variation disappears immediately"
+        },
+        {
+          "id": "biology-g12-u4-t4-q8-c",
+          "text": "Every population returns to its original form"
+        },
+        {
+          "id": "biology-g12-u4-t4-q8-d",
+          "text": "All organisms become genetically identical"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t4-q8-a",
+      "explanation": "The textbook describes adaptations accumulating over generations until descendants become distinct and new species appear.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

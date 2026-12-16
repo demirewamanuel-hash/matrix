@@ -1,0 +1,316 @@
+{
+  "id": "biology-g12-u4-t8",
+  "unitId": "biology-g12-u4",
+  "title": "Evidence for Evolution: Comparative Biochemistry",
+  "description": "Explains how DNA, proteins and haemoglobin amino-acid sequences are compared to infer evolutionary relationships. Preserves the textbook’s two haemoglobin comparison tables and related figures. Printed pp.185–188 and review p.234.",
+  "learningObjectives": [
+    "Explain how DNA and protein similarities provide evidence for evolutionary relationships",
+    "Describe the textbook’s examples of DNA similarity among primates",
+    "Interpret haemoglobin amino-acid differences in the supplied tables",
+    "Explain the limitations of using one molecule in a phylogenetic comparison"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u4t8-h1",
+        "level": 2,
+        "content": "Comparative biochemistry"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t8-p1",
+        "content": "The textbook states that organisms sharing very similar molecules and biochemical pathways are closely related evolutionarily. Chemicals used for such comparisons include DNA and proteins."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t8-p2",
+        "content": "Species that are closely related are described as having more similar DNA and proteins. The textbook gives a comparison in which 98% of human DNA is stated to be the same as that of chimpanzees, identifying chimpanzees as the closest relatives of humans in the example."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t8-f1",
+        "content": "The diagram uses the listed DNA similarity percentages to show evolutionary relationships among the four primate groups.",
+        "figure": {
+          "src": "/figures/figure-4-21-dna-phylogenetic-tree.png",
+          "alt": "Phylogenetic tree comparing African monkey, gorilla, chimpanzee and human, with similarity percentages shown.",
+          "caption": "Figure 4.21. A phylogenetic (evolutionary) tree of some animals based on differences in DNA (printed p.186)."
+        }
+      },
+      {
+        "type": "definition",
+        "id": "u4t8-d1",
+        "title": "Haemoglobin",
+        "content": "A molecule found in red blood cells that carries oxygen to where it is needed."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t8-p3",
+        "content": "The textbook says the haemoglobin molecule is similar in animals that possess it, but differences occur. It describes the lamprey as having one polypeptide chain, while most animals have haemoglobin with four chains. Differences in amino-acid sequences are used to show how animals may have diverged from evolutionary lines leading to humans."
+      },
+      {
+        "type": "table",
+        "id": "u4t8-t1",
+        "headers": [
+          "Species",
+          "Alpha-haemoglobin (141 amino acids)",
+          "Beta-haemoglobin (146 amino acids)",
+          "Y-haemoglobin"
+        ],
+        "rows": [
+          [
+            "Human",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "Chimpanzee",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "Gorilla",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "Gibbon",
+            "3",
+            "3",
+            "2"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t8-p4",
+        "content": "In Table 4.1, a plus sign indicates no difference in amino-acid sequence from the human sequence; the numbers indicate the number of amino-acid differences. The textbook notes that haemoglobin contains four peptide chains made up of alpha, beta and gamma (Y) polypeptides."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t8-f2",
+        "content": "The diagram uses differences in haemoglobin amino-acid sequences to show evolutionary relationships and relative divergence among selected animals.",
+        "figure": {
+          "src": "/figures/figure-4-22-haemoglobin-evolutionary-tree.png",
+          "alt": "Evolutionary relationship diagram comparing human, macaque, dog, bird, frog and lamprey using haemoglobin sequence differences and time.",
+          "caption": "Figure 4.22. The evolutionary relationships of some animals shown by differences in haemoglobin (printed p.187)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t8-p5",
+        "content": "The textbook notes that molecules used to show evolutionary relationships should be common to large numbers of organisms. It cautions that haemoglobin analysis cannot be used to include plants and algae in a phylogenetic tree."
+      },
+      {
+        "type": "callout",
+        "id": "u4t8-c1",
+        "title": "Textbook activity",
+        "content": "Activity 4.13 asks groups representing palaeontologists, anatomists, embryologists and biochemists to find evidence that supports evolution and prepare a poster.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t8-c2",
+        "title": "Unit review exercise",
+        "content": "The review includes a table of the number of amino-acid differences from human haemoglobin and asks learners to draw a phylogenetic tree and explain why DNA hybridisation can suggest relationships between species.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t8-c3",
+        "title": "Review question requiring review",
+        "content": "The multiple-choice item asking which listed organism is most distantly related to humans includes a house mouse, but the figures and comparison table in this unit do not provide a direct value for that organism. It is retained for manual answer-key review.",
+        "variant": "info"
+      },
+      {
+        "type": "table",
+        "id": "u4t8-t2",
+        "headers": [
+          "Type of haemoglobin source",
+          "Number of amino acids different from human haemoglobin"
+        ],
+        "rows": [
+          [
+            "Human",
+            "0"
+          ],
+          [
+            "Gorilla",
+            "1"
+          ],
+          [
+            "Gibbon",
+            "2"
+          ],
+          [
+            "Rhesus monkey",
+            "8"
+          ],
+          [
+            "Horse",
+            "25"
+          ],
+          [
+            "Chicken",
+            "45"
+          ],
+          [
+            "Frog",
+            "67"
+          ],
+          [
+            "Sea slug",
+            "127"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "id": "u4t8-c4",
+        "title": "Unverified review question 7",
+        "content": "The textbook asks which listed organism is most distantly related to humans, with options Rhesus monkey, chimpanzees, house mouse and gibbon. The figures and haemoglobin tables do not provide a direct comparison for the house mouse, so no automatic answer is assigned.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u4-t8-q1",
+      "type": "single_choice",
+      "text": "(Practice) What do similarities in DNA and proteins generally suggest about two organisms?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t8-q1-a",
+          "text": "They are closely related evolutionarily"
+        },
+        {
+          "id": "biology-g12-u4-t8-q1-b",
+          "text": "They live in the same habitat"
+        },
+        {
+          "id": "biology-g12-u4-t8-q1-c",
+          "text": "They must have identical appearances"
+        },
+        {
+          "id": "biology-g12-u4-t8-q1-d",
+          "text": "They belong to different kingdoms"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t8-q1-a",
+      "explanation": "The textbook states that organisms sharing very similar molecules and biochemical pathways are closely related evolutionarily.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t8-q2",
+      "type": "single_choice",
+      "text": "(Practice) According to the textbook's example, approximately what proportion of human DNA is the same as chimpanzee DNA?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t8-q2-a",
+          "text": "98%"
+        },
+        {
+          "id": "biology-g12-u4-t8-q2-b",
+          "text": "50%"
+        },
+        {
+          "id": "biology-g12-u4-t8-q2-c",
+          "text": "75%"
+        },
+        {
+          "id": "biology-g12-u4-t8-q2-d",
+          "text": "25%"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t8-q2-a",
+      "explanation": "The textbook gives a comparison showing that 98% of human DNA is the same as chimpanzee DNA.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t8-q3",
+      "type": "single_choice",
+      "text": "(Practice) Which molecule is discussed in the textbook as a basis for comparing amino-acid sequences among animals?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t8-q3-a",
+          "text": "Haemoglobin"
+        },
+        {
+          "id": "biology-g12-u4-t8-q3-b",
+          "text": "Cellulose"
+        },
+        {
+          "id": "biology-g12-u4-t8-q3-c",
+          "text": "Chlorophyll"
+        },
+        {
+          "id": "biology-g12-u4-t8-q3-d",
+          "text": "Starch"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t8-q3-a",
+      "explanation": "The textbook compares amino-acid sequences in haemoglobin among different animals.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t8-q4",
+      "type": "single_choice",
+      "text": "(Practice) How many polypeptide chains does the textbook state are present in lamprey haemoglobin?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t8-q4-a",
+          "text": "One"
+        },
+        {
+          "id": "biology-g12-u4-t8-q4-b",
+          "text": "Two"
+        },
+        {
+          "id": "biology-g12-u4-t8-q4-c",
+          "text": "Three"
+        },
+        {
+          "id": "biology-g12-u4-t8-q4-d",
+          "text": "Four"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t8-q4-a",
+      "explanation": "The textbook states that lamprey haemoglobin has one polypeptide chain, unlike the four found in most animals discussed.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t8-q5",
+      "type": "single_choice",
+      "text": "(Practice) In the haemoglobin comparison table, what does a plus sign indicate?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t8-q5-a",
+          "text": "No amino-acid sequence differences from human haemoglobin"
+        },
+        {
+          "id": "biology-g12-u4-t8-q5-b",
+          "text": "A difference of one amino acid"
+        },
+        {
+          "id": "biology-g12-u4-t8-q5-c",
+          "text": "A missing polypeptide chain"
+        },
+        {
+          "id": "biology-g12-u4-t8-q5-d",
+          "text": "A completely unrelated protein"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t8-q5-a",
+      "explanation": "The key below Table 4.1 says a plus sign indicates no amino-acid sequence differences from the human sequence.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

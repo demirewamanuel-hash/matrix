@@ -1,0 +1,373 @@
+{
+  "id": "biology-g12-u4-t7",
+  "unitId": "biology-g12-u4",
+  "title": "Evidence for Evolution: Palaeontology and Fossil Dating",
+  "description": "Covers the fossil record, types of fossils, preservation in amber, stratigraphy, radiometric dating, half-life, radiocarbon dating and the textbook’s geological timeline. Printed pp.180–185.",
+  "learningObjectives": [
+    "Define palaeontology, fossils, fossil record and palaeontologist",
+    "Distinguish fossil remains from trace fossils",
+    "Explain relative dating through stratigraphy",
+    "Explain radiometric dating and half-life",
+    "Use the carbon-14 half-life relationship in a simple age calculation"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u4t7-h1",
+        "level": 2,
+        "content": "Palaeontology and the fossil record"
+      },
+      {
+        "type": "definition",
+        "id": "u4t7-d1",
+        "title": "Palaeontology",
+        "content": "The study of fossils."
+      },
+      {
+        "type": "definition",
+        "id": "u4t7-d2",
+        "title": "Fossils",
+        "content": "Preserved remains or impressions of once-living organisms."
+      },
+      {
+        "type": "definition",
+        "id": "u4t7-d3",
+        "title": "Fossil record",
+        "content": "An assemblage of fossils arranged in order of age, providing evidence of changes in species over time."
+      },
+      {
+        "type": "definition",
+        "id": "u4t7-d4",
+        "title": "Palaeontologist",
+        "content": "A scientist who studies ancient life by means of the fossil record."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t7-p1",
+        "content": "Fossils form when remains of organisms or plants become embedded in soil or water and are preserved. The textbook describes fossils as skeletal remains, footprints, moulds or intact structures, and explains that comparisons between fossils and living organisms can reveal similarities and differences over time."
+      },
+      {
+        "type": "heading",
+        "id": "u4t7-h2",
+        "level": 2,
+        "content": "Categories of fossils"
+      },
+      {
+        "type": "list",
+        "id": "u4t7-l1",
+        "ordered": false,
+        "items": [
+          "Category 1: remains of dead animals or plants, or imprints left by their remains. Examples include bones, teeth, skin impressions, hair and hardened shells of ancient invertebrates such as trilobites or ammonites.",
+          "Category 2: trace fossils formed by something made by an animal while it was living and later hardened into stone. Examples include footprints, burrows and coprolite (animal faeces)."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t7-p2",
+        "content": "The textbook gives an example of a spider preserved in amber. Sticky resin trapped the spider; as the resin fossilized, it protected the specimen from air and microorganisms that would otherwise have caused decomposition."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t7-f1",
+        "content": "The figure shows a spider preserved in fossilized tree resin, illustrating one way an organism can be preserved.",
+        "figure": {
+          "src": "/figures/figure-4-16-spider-in-amber.png",
+          "alt": "A spider preserved in amber.",
+          "caption": "Figure 4.16. A spider preserved in amber (printed p.181)."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u4t7-h3",
+        "level": 2,
+        "content": "Dating fossils"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t7-p3",
+        "content": "Sedimentary rocks are laid down in layers called strata. The textbook calls the study of the sequence and thickness of these layers stratigraphy. In the sequence described, older strata and fossils are found in lower layers, while more recent ones occur in layers above them."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t7-f2",
+        "content": "The diagram shows how fossils in lower and upper strata can be compared to infer relative ages and how dated volcanic layers can help establish ages.",
+        "figure": {
+          "src": "/figures/figure-4-17-stratigraphy.png",
+          "alt": "Diagram of rock layers showing relative dating, fossil types and a sequence of dated strata.",
+          "caption": "Figure 4.17. Stratigraphy and the relative age of fossils (printed p.182)."
+        }
+      },
+      {
+        "type": "definition",
+        "id": "u4t7-d5",
+        "title": "Half-life",
+        "content": "The time needed for half the atoms of a radioactive substance to decay. After two half-lives, three-quarters of the original atoms have decayed."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t7-p4",
+        "content": "Radiometric dating uses the abundance of parent and daughter isotopes in a sample to estimate its age. The half-life is the time required for half of the parent isotope to decay into daughter isotopes."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t7-f3",
+        "content": "The graph illustrates the decrease in the amount of radioactive parent material as successive half-lives pass.",
+        "figure": {
+          "src": "/figures/figure-4-18-radioactive-half-life.png",
+          "alt": "Graph showing atoms remaining as half-lives elapse, with labels at 25%, 50%, 75% and 96.88% decayed.",
+          "caption": "Figure 4.18. Half-life of a radioactive element (printed p.183)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t7-p5",
+        "content": "At time zero, the sample is composed entirely of the radioactive isotope. After one half-life, 50% of the original isotope remains; during each succeeding half-life, half of the remaining radioactive isotope is converted to decay products."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t7-f4",
+        "content": "The graph relates the percentage of carbon-14 remaining to elapsed time and marks successive intervals of 5,730 years.",
+        "figure": {
+          "src": "/figures/figure-4-19-carbon-14-dating.png",
+          "alt": "Graph of the percentage of original carbon-14 remaining against elapsed years, with 5,730-year half-life intervals marked.",
+          "caption": "Figure 4.19. Converting the percentage of carbon 14 in a fossil to an age (printed p.184)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t7-p6",
+        "content": "The textbook names radiocarbon dating and potassium–argon dating as techniques that rely on radioactive decay. Carbon-14 decays into nitrogen, while radioactive potassium decays into argon. It states that each isotope has a half-life and gives 5,730 years as the carbon-14 half-life in the review question."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t7-f5",
+        "content": "The timeline organizes selected events in the fossil record from the Precambrian to the Cenozoic and shows their relative ages.",
+        "figure": {
+          "src": "/figures/figure-4-20-fossil-record-timeline.png",
+          "alt": "Timeline of geological eras and major events, including oldest prokaryotic fossils, oxygen accumulation, eukaryotic fossils, plants on land, amphibians, insects, reptiles, dinosaurs, birds, flowering plants, mass extinction and modern humans.",
+          "caption": "Figure 4.20. Key events in the fossil record of animal evolution (printed p.185)."
+        }
+      },
+      {
+        "type": "callout",
+        "id": "u4t7-c1",
+        "title": "Textbook activities",
+        "content": "Activity 4.11 asks how scientists date rocks, determine the age of layers and define half-life. Activity 4.12 asks learners to discuss fossils found in Ethiopia and why they are important.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t7-c2",
+        "title": "Unit review exercises",
+        "content": "The review asks how the fossil record provides evidence for evolution and includes a carbon-14 calculation: a sample has one-quarter of the present-day C-14/C-12 amount and the stated half-life is 5,730 years.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t7-c3",
+        "title": "Review question requiring review",
+        "content": "The multiple-choice item asking in which geological period the extinction of dinosaurs happened is retained for review; the unit pages show a mass-extinction point on the timeline but do not name the period in the text provided.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t7-c4",
+        "title": "Unverified review question 12",
+        "content": "The textbook asks which geological period saw dinosaur extinction. The fossil timeline marks a mass-extinction event but does not identify the geological period in the supplied text; answer-key verification is required.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u4-t7-q1",
+      "type": "single_choice",
+      "text": "(Textbook review question 4) If the amount of C-14 relative to C-12 in a sample is one-quarter of that in living organisms at present, what is the age of the fossil at 5,730 half-life years?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t7-q1-a",
+          "text": "11,460 years"
+        },
+        {
+          "id": "biology-g12-u4-t7-q1-b",
+          "text": "17,190 years"
+        },
+        {
+          "id": "biology-g12-u4-t7-q1-c",
+          "text": "22,920 years"
+        },
+        {
+          "id": "biology-g12-u4-t7-q1-d",
+          "text": "50,000 years"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t7-q1-a",
+      "explanation": "One-quarter of the original carbon-14 remains after two half-lives. Two half-lives of 5,730 years equal 11,460 years.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t7-q2",
+      "type": "single_choice",
+      "text": "(Textbook review question 13) The study of fossils is:",
+      "options": [
+        {
+          "id": "biology-g12-u4-t7-q2-a",
+          "text": "Herpetology"
+        },
+        {
+          "id": "biology-g12-u4-t7-q2-b",
+          "text": "Serology"
+        },
+        {
+          "id": "biology-g12-u4-t7-q2-c",
+          "text": "Palaeontology"
+        },
+        {
+          "id": "biology-g12-u4-t7-q2-d",
+          "text": "Homology"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t7-q2-c",
+      "explanation": "Palaeontology is defined in the textbook as the study of fossils.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t7-q3",
+      "type": "single_choice",
+      "text": "(Practice) What is palaeontology?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t7-q3-a",
+          "text": "The study of fossils"
+        },
+        {
+          "id": "biology-g12-u4-t7-q3-b",
+          "text": "The study of living cell division"
+        },
+        {
+          "id": "biology-g12-u4-t7-q3-c",
+          "text": "The study of animal behaviour only"
+        },
+        {
+          "id": "biology-g12-u4-t7-q3-d",
+          "text": "The study of atmospheric gases"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t7-q3-a",
+      "explanation": "The textbook defines palaeontology as the study of fossils.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t7-q4",
+      "type": "single_choice",
+      "text": "(Practice) Which of the following is classified as a trace fossil in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t7-q4-a",
+          "text": "A footprint"
+        },
+        {
+          "id": "biology-g12-u4-t7-q4-b",
+          "text": "A complete living organism"
+        },
+        {
+          "id": "biology-g12-u4-t7-q4-c",
+          "text": "A blood cell"
+        },
+        {
+          "id": "biology-g12-u4-t7-q4-d",
+          "text": "A newly formed crystal"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t7-q4-a",
+      "explanation": "The textbook lists footprints, burrows and coprolite as trace fossils.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t7-q5",
+      "type": "single_choice",
+      "text": "(Practice) What does stratigraphy use to help determine the relative ages of fossils?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t7-q5-a",
+          "text": "The sequence of sedimentary rock layers"
+        },
+        {
+          "id": "biology-g12-u4-t7-q5-b",
+          "text": "The colour of an organism's eyes"
+        },
+        {
+          "id": "biology-g12-u4-t7-q5-c",
+          "text": "The number of offspring in a population"
+        },
+        {
+          "id": "biology-g12-u4-t7-q5-d",
+          "text": "The shape of an embryo"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t7-q5-a",
+      "explanation": "The textbook explains that sedimentary rock strata help establish relative ages; older strata are generally lower.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t7-q6",
+      "type": "single_choice",
+      "text": "(Practice) What is the half-life of a radioactive isotope?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t7-q6-a",
+          "text": "The time needed for half of its radioactive atoms to decay"
+        },
+        {
+          "id": "biology-g12-u4-t7-q6-b",
+          "text": "The time needed for all atoms to disappear"
+        },
+        {
+          "id": "biology-g12-u4-t7-q6-c",
+          "text": "The age of the oldest fossil in a rock layer"
+        },
+        {
+          "id": "biology-g12-u4-t7-q6-d",
+          "text": "The time needed for a population to double"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t7-q6-a",
+      "explanation": "The textbook defines half-life as the time needed for half the atoms of a radioactive substance to decay.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t7-q7",
+      "type": "single_choice",
+      "text": "(Practice) Which two dating techniques are named in the textbook for determining the age of rocks or fossils?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t7-q7-a",
+          "text": "Radiocarbon dating and potassium–argon dating"
+        },
+        {
+          "id": "biology-g12-u4-t7-q7-b",
+          "text": "Embryological dating and anatomical dating"
+        },
+        {
+          "id": "biology-g12-u4-t7-q7-c",
+          "text": "Gene-flow dating and genetic-drift dating"
+        },
+        {
+          "id": "biology-g12-u4-t7-q7-d",
+          "text": "Mating-system dating and fossil-colour dating"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t7-q7-a",
+      "explanation": "The textbook names radiocarbon dating and potassium–argon dating as techniques based on radioactive decay.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

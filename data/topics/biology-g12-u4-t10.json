@@ -1,0 +1,418 @@
+{
+  "id": "biology-g12-u4-t10",
+  "unitId": "biology-g12-u4",
+  "title": "Evolutionary Patterns and Speciation",
+  "description": "Covers divergent, convergent and parallel evolution; the formation of new species; allopatric and sympatric speciation; population isolation; and polyploidy in plant evolution. Printed pp.191–195 and unit summary pp.227–228.",
+  "learningObjectives": [
+    "Compare divergent, convergent and parallel evolution",
+    "Define speciation and species using the textbook description",
+    "Distinguish allopatric from sympatric speciation",
+    "Explain why population isolation, mutations and different selection pressures contribute to speciation",
+    "Describe the role of polyploidy in plant evolution"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u4t10-h1",
+        "level": 2,
+        "content": "Patterns of evolution"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t10-p1",
+        "content": "The textbook describes three main patterns of evolution: divergent, convergent and parallel evolution. Environmental factors and predation pressure may affect the way species evolve."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t10-f1",
+        "content": "The diagrams compare three evolutionary patterns: one ancestral lineage branching, separate lineages becoming similar, and lineages evolving in parallel.",
+        "figure": {
+          "src": "/figures/figure-4-25-patterns-of-evolution.png",
+          "alt": "Three branching diagrams labeled A, B and C illustrating divergent, convergent and parallel evolution over time.",
+          "caption": "Figure 4.25. Types of evolution: A) Divergent, B) Convergent, C) Parallel (printed p.192)."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u4t10-h2",
+        "level": 3,
+        "content": "Divergent evolution"
+      },
+      {
+        "type": "definition",
+        "id": "u4t10-d1",
+        "title": "Divergent evolution",
+        "content": "Evolution in which two species gradually become increasingly different. The textbook says it commonly occurs when closely related species diversify into new habitats."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t10-p2",
+        "content": "The textbook describes divergent evolution as contributing to the diversity of life from early living cells and, on a smaller scale, to the evolution of humans and apes from a common primate ancestor."
+      },
+      {
+        "type": "heading",
+        "id": "u4t10-h3",
+        "level": 3,
+        "content": "Convergent evolution"
+      },
+      {
+        "type": "definition",
+        "id": "u4t10-d2",
+        "title": "Convergent evolution",
+        "content": "The development of superficially similar structures in unrelated organisms, usually because the organisms live in similar environments."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t10-p3",
+        "content": "The textbook explains that species of different ancestry may develop analogous traits because of a shared environment or selection pressure. It gives whales and fish as an example of organisms with some similar characteristics associated with movement through water."
+      },
+      {
+        "type": "heading",
+        "id": "u4t10-h4",
+        "level": 3,
+        "content": "Parallel evolution"
+      },
+      {
+        "type": "definition",
+        "id": "u4t10-d3",
+        "title": "Parallel evolution",
+        "content": "The development of related organisms along similar evolutionary paths because similar selection pressures act on them."
+      },
+      {
+        "type": "heading",
+        "id": "u4t10-h5",
+        "level": 2,
+        "content": "Speciation"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t10-p4",
+        "content": "Speciation is the formation of new species. The textbook explains that when two populations become so different that they can no longer interbreed to produce fertile offspring, they are considered distinct species."
+      },
+      {
+        "type": "definition",
+        "id": "u4t10-d4",
+        "title": "Allopatric speciation",
+        "content": "Speciation that occurs when a population becomes geographically isolated from other members of the original species and develops into a new species."
+      },
+      {
+        "type": "definition",
+        "id": "u4t10-d5",
+        "title": "Sympatric speciation",
+        "content": "Speciation that occurs when a population develops into a new species without becoming geographically isolated from other members of the original species."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t10-p5",
+        "content": "The textbook explains that both allopatric and sympatric speciation require isolation mechanisms that prevent interbreeding for a period. Mutations arising in one population are not passed to the other; differing selection pressures can increase genetic differences until the populations become reproductively isolated."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t10-f2",
+        "content": "The diagram contrasts geographic separation before speciation with reproductive isolation arising within the same geographic area.",
+        "figure": {
+          "src": "/figures/figure-4-26-allopatric-sympatric-speciation.png",
+          "alt": "Illustration comparing allopatric speciation, with geographic isolation first, and sympatric speciation, with reproductive isolation first.",
+          "caption": "Figure 4.26. The difference between allopatric and sympatric speciation (printed p.194)."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u4t10-h6",
+        "level": 2,
+        "content": "Polyploidy and plant evolution"
+      },
+      {
+        "type": "definition",
+        "id": "u4t10-d6",
+        "title": "Polyploidy",
+        "content": "A condition in which an organism has more than two sets of homologous chromosomes."
+      },
+      {
+        "type": "definition",
+        "id": "u4t10-d7",
+        "title": "Tetraploid",
+        "content": "An organism or cell with four sets of homologous chromosomes."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t10-p6",
+        "content": "The textbook states that polyploidy has been important in plant evolution because it has allowed infertile hybrids to become fertile. When chromosome number doubles, homologous pairs may form and meiosis and sex-cell formation can take place."
+      },
+      {
+        "type": "callout",
+        "id": "u4t10-c1",
+        "title": "Textbook activities",
+        "content": "Activity 4.17 asks learners to define a species, distinguish reproduction from speciation, explain evolution’s role in speciation and compare allopatric and sympatric speciation. Activity 4.18 asks learners to investigate allopatric and sympatric speciation and explain polyploidy in plant evolution.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t10-c2",
+        "title": "Unit review exercises",
+        "content": "The unit review asks learners to define convergent and divergent evolution, compare allopatric and sympatric speciation, explain the importance of population isolation, mutation, selection pressures and reproductive isolation, and explain the king-cheetah example in terms of variation and species identity.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t10-c3",
+        "title": "Review item",
+        "content": "The textbook asks whether the evolution of Galápagos finches into forms adapted to different food sources is adaptive radiation. The unit summary describes adaptive radiation as the evolution of one basic type into several types under different selection pressures.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t10-c4",
+        "title": "Review question 17",
+        "content": "The textbook asks what similarities in organisms with different genotypes indicate. The options are microevolution, macroevolution, convergent evolution and divergent evolution. The unit explains that analogous similarities can arise in organisms of different ancestry through convergent evolution.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u4-t10-q1",
+      "type": "single_choice",
+      "text": "(Textbook review question 15) Species occurring in different geographical areas are called:",
+      "options": [
+        {
+          "id": "biology-g12-u4-t10-q1-a",
+          "text": "Sympatric"
+        },
+        {
+          "id": "biology-g12-u4-t10-q1-b",
+          "text": "Allopatric"
+        },
+        {
+          "id": "biology-g12-u4-t10-q1-c",
+          "text": "Sibling"
+        },
+        {
+          "id": "biology-g12-u4-t10-q1-d",
+          "text": "Neopatric"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t10-q1-b",
+      "explanation": "The textbook defines allopatric speciation as arising when a population becomes geographically isolated from other members of the original species.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t10-q2",
+      "type": "single_choice",
+      "text": "(Textbook review question 18) Which of the following is most important for speciation?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t10-q2-a",
+          "text": "Seasonal isolation"
+        },
+        {
+          "id": "biology-g12-u4-t10-q2-b",
+          "text": "Reproductive isolation"
+        },
+        {
+          "id": "biology-g12-u4-t10-q2-c",
+          "text": "Behavioral isolation"
+        },
+        {
+          "id": "biology-g12-u4-t10-q2-d",
+          "text": "Tropical isolation"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t10-q2-b",
+      "explanation": "The textbook states that populations must be prevented from interbreeding and describes reproductive isolation as essential to speciation.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t10-q3",
+      "type": "single_choice",
+      "text": "(Textbook review question 19) Adaptive radiation refers to:",
+      "options": [
+        {
+          "id": "biology-g12-u4-t10-q3-a",
+          "text": "Evolution of different species from a common ancestor"
+        },
+        {
+          "id": "biology-g12-u4-t10-q3-b",
+          "text": "Migration of members of a species to different geographical areas"
+        },
+        {
+          "id": "biology-g12-u4-t10-q3-c",
+          "text": "Power of adaptation in an individual to a variety of environments"
+        },
+        {
+          "id": "biology-g12-u4-t10-q3-d",
+          "text": "Adaptations due to geographical isolation"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t10-q3-a",
+      "explanation": "The unit summary describes adaptive radiation as the evolution of one basic type into several different forms; the finch discussion traces different species to an ancestral finch.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t10-q4",
+      "type": "single_choice",
+      "text": "(Textbook review question 17) Similarities in organisms with different genotypes indicate:",
+      "options": [
+        {
+          "id": "biology-g12-u4-t10-q4-a",
+          "text": "Microevolution"
+        },
+        {
+          "id": "biology-g12-u4-t10-q4-b",
+          "text": "Macroevolution"
+        },
+        {
+          "id": "biology-g12-u4-t10-q4-c",
+          "text": "Convergent evolution"
+        },
+        {
+          "id": "biology-g12-u4-t10-q4-d",
+          "text": "Divergent evolution"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t10-q4-c",
+      "explanation": "The textbook explains that unrelated organisms may develop analogous similarities through convergent evolution.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t10-q5",
+      "type": "single_choice",
+      "text": "(Practice) What is divergent evolution?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t10-q5-a",
+          "text": "Related species become increasingly different over time"
+        },
+        {
+          "id": "biology-g12-u4-t10-q5-b",
+          "text": "Unrelated species develop similar traits because of similar pressures"
+        },
+        {
+          "id": "biology-g12-u4-t10-q5-c",
+          "text": "Two species remain unchanged forever"
+        },
+        {
+          "id": "biology-g12-u4-t10-q5-d",
+          "text": "Individuals move from one population to another"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t10-q5-a",
+      "explanation": "The textbook defines divergent evolution as a pattern in which species become increasingly different.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t10-q6",
+      "type": "single_choice",
+      "text": "(Practice) What is convergent evolution?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t10-q6-a",
+          "text": "Different ancestral groups develop superficially similar traits"
+        },
+        {
+          "id": "biology-g12-u4-t10-q6-b",
+          "text": "One species divides after geographical isolation only"
+        },
+        {
+          "id": "biology-g12-u4-t10-q6-c",
+          "text": "A population loses all genetic variation"
+        },
+        {
+          "id": "biology-g12-u4-t10-q6-d",
+          "text": "Two related species become identical in every feature"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t10-q6-a",
+      "explanation": "The textbook describes convergent evolution as unrelated lineages developing similar traits under similar environments or selection pressures.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t10-q7",
+      "type": "single_choice",
+      "text": "(Practice) What distinguishes sympatric speciation from allopatric speciation?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t10-q7-a",
+          "text": "Sympatric speciation occurs without geographical isolation"
+        },
+        {
+          "id": "biology-g12-u4-t10-q7-b",
+          "text": "Sympatric speciation always requires a mountain barrier"
+        },
+        {
+          "id": "biology-g12-u4-t10-q7-c",
+          "text": "Allopatric speciation occurs without any isolation"
+        },
+        {
+          "id": "biology-g12-u4-t10-q7-d",
+          "text": "Allopatric and sympatric speciation are identical"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t10-q7-a",
+      "explanation": "The textbook defines sympatric speciation as the development of a new species without geographical isolation.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t10-q8",
+      "type": "single_choice",
+      "text": "(Practice) What is polyploidy?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t10-q8-a",
+          "text": "Having more than two sets of homologous chromosomes"
+        },
+        {
+          "id": "biology-g12-u4-t10-q8-b",
+          "text": "Having only one chromosome in a cell"
+        },
+        {
+          "id": "biology-g12-u4-t10-q8-c",
+          "text": "The movement of individuals between populations"
+        },
+        {
+          "id": "biology-g12-u4-t10-q8-d",
+          "text": "A change in a single DNA base"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t10-q8-a",
+      "explanation": "The textbook defines polyploidy as having more than two sets of homologous chromosomes.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t10-q9",
+      "type": "single_choice",
+      "text": "(Practice) According to the textbook, when is a population considered to have formed a new species?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t10-q9-a",
+          "text": "When it can no longer interbreed with the original population to produce fertile offspring"
+        },
+        {
+          "id": "biology-g12-u4-t10-q9-b",
+          "text": "When it moves to a different feeding site for one day"
+        },
+        {
+          "id": "biology-g12-u4-t10-q9-c",
+          "text": "When one individual changes its behaviour"
+        },
+        {
+          "id": "biology-g12-u4-t10-q9-d",
+          "text": "When all its members have the same phenotype"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t10-q9-a",
+      "explanation": "The textbook explains that a new species forms when a population can no longer breed with the rest and produce fertile offspring.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

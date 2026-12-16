@@ -1,0 +1,354 @@
+{
+  "id": "biology-g12-u4-t1",
+  "unitId": "biology-g12-u4",
+  "title": "Evolution and Theories of the Origin of Life",
+  "description": "Introduces the textbook definition of evolution and the historical and proposed explanations for the origin of life, including experiments that challenged spontaneous generation. Covers printed pp.162–166.",
+  "learningObjectives": [
+    "Define evolution as a change in the genetic composition of a population over generations",
+    "Explain the textbook meaning of the origin of life",
+    "Describe special creationism, spontaneous generation, eternity of life and cosmozoan theory",
+    "Explain the experiments of Redi and Pasteur that challenged spontaneous generation"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u4t1-h1",
+        "level": 2,
+        "content": "Evolution"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t1-p1",
+        "content": "Evolution is a change in the genetic composition of a population over successive generations. The textbook states that this change may be caused by meiosis, hybridization, natural selection or mutation. Over time, the population may diverge from other populations of the same species and may eventually give rise to a new species."
+      },
+      {
+        "type": "definition",
+        "id": "u4t1-d1",
+        "title": "Origin of life",
+        "content": "The origin of life means the emergence of heritable and evolvable self-reproduction. The textbook describes it as a complex and often controversial subject."
+      },
+      {
+        "type": "heading",
+        "id": "u4t1-h2",
+        "level": 2,
+        "content": "Theories of the origin of life"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t1-p2",
+        "content": "The textbook introduces several explanations for the origin of life. It distinguishes special creationism from scientific explanations and describes the historical theories below."
+      },
+      {
+        "type": "heading",
+        "id": "u4t1-h3",
+        "level": 3,
+        "content": "Special creationism"
+      },
+      {
+        "type": "definition",
+        "id": "u4t1-d2",
+        "title": "Special creationism",
+        "content": "A theory claiming that the different forms of life on Earth were created by a supreme being. The textbook describes the formation of life as resulting from supernatural or divine forces and notes that versions of the theory are linked with different religions."
+      },
+      {
+        "type": "heading",
+        "id": "u4t1-h4",
+        "level": 3,
+        "content": "Spontaneous generation (abiogenesis)"
+      },
+      {
+        "type": "definition",
+        "id": "u4t1-d3",
+        "title": "Spontaneous generation",
+        "content": "A theory claiming that some types of organisms could come into being almost instantly from non-living materials. Historical examples cited in the textbook include beliefs that mice came from corn, flies from bovine manure, maggots from rotting meat and fish from mud."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t1-p3",
+        "content": "Aristotle (384–322 BC) was one of the early scholars who articulated spontaneous generation. The theory was later tested through experiments involving meat, broth and sterilized flasks."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t1-p4",
+        "content": "In 1668, Francesco Redi placed fresh meat in jars. One jar was left open, while other jars were covered with cloth. Maggots appeared in the open jar; no maggots appeared in the covered jars, although maggots were found on the outside of the cloth. Redi concluded that maggots came from fly eggs."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t1-f1",
+        "content": "The diagram compares the outcomes in an unsealed flask, a sealed flask and a flask covered with gauze. It illustrates Redi’s observation that maggots developed where flies could reach the meat or lay eggs on the gauze.",
+        "figure": {
+          "src": "/figures/figure-4-1-redis-experiment.png",
+          "alt": "Three jars containing meat: an unsealed flask, a sealed flask, and a flask covered with gauze; flies and maggots are shown around the open and gauze-covered jars.",
+          "caption": "Figure 4.1. Francesco Redi’s experimental set-up (printed p.164)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t1-p5",
+        "content": "John Needham boiled mutton broth and tightly stoppered flasks. Some later became cloudy and contained microorganisms. He interpreted this as evidence for a vital force in organic matter. Lazzaro Spallanzani improved the design by sealing flasks containing water and seeds and boiling them for three-quarters of an hour; no growth occurred while the flasks remained sealed. Supporters of spontaneous generation argued that heating had destroyed a vital force or the air’s ability to support life."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t1-p6",
+        "content": "Louis Pasteur used flasks with long, twisted “swan-neck” openings. Boiled broth remained sterile while the necks were intact because airborne microorganisms were trapped in the bends. When a flask was tilted so broth contacted the trapped material, microorganisms grew. Pasteur’s experiments disproved spontaneous generation and supported the statement “Omne vivum ex vivo” (“Life only comes from life”)."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t1-f2",
+        "content": "The sequence shows that sterilized broth remained free of microbial growth while airborne dust and microbes were trapped in the curved neck; growth occurred after the flask was tilted.",
+        "figure": {
+          "src": "/figures/figure-4-2-pasteur-swan-neck-flasks.png",
+          "alt": "Sequence of Pasteur’s swan-neck flask experiment showing boiling, cooling, sterile broth, tilting the flask and microbial growth.",
+          "caption": "Figure 4.2. Louis Pasteur’s experimental set-up to disprove spontaneous generation (printed p.165)."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u4t1-h5",
+        "level": 3,
+        "content": "Eternity of life"
+      },
+      {
+        "type": "definition",
+        "id": "u4t1-d4",
+        "title": "Eternity of life theory",
+        "content": "A theory claiming that life has no beginning and no end on Earth. Supporters believed life was an inherent property of the Universe and had always existed as long as the Universe."
+      },
+      {
+        "type": "heading",
+        "id": "u4t1-h6",
+        "level": 3,
+        "content": "Cosmozoan theory, panspermia or spore-broth theory"
+      },
+      {
+        "type": "definition",
+        "id": "u4t1-d5",
+        "title": "Cosmozoan theory",
+        "content": "A theory claiming that life on Earth originally came from elsewhere in the Universe, possibly from another planet. The textbook says Richter proposed the theory in 1865 and describes the arrival of “protoplasm” as spores or germs carried by cosmic dust or meteorites."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t1-f3",
+        "content": "The image accompanies the cosmozoan or panspermia discussion, which proposes that life or its precursors reached Earth from elsewhere in the Universe.",
+        "figure": {
+          "src": "/figures/figure-4-3-meteorite-fall.png",
+          "alt": "An illustration of a meteorite approaching or falling toward Earth.",
+          "caption": "Figure 4.3. A meteorite fall to Earth (printed p.166)."
+        }
+      },
+      {
+        "type": "callout",
+        "id": "u4t1-c1",
+        "title": "Textbook activities",
+        "content": "Activity 4.1 asks learners to compare forms of creationism, including Young Earth, Old Earth, Day-age and gap creationism, progressive creationism, theistic evolution, evolutionary creationism and intelligent design. Activity 4.2 asks learners to report how experiments showed that spontaneous generation does not occur. Activity 4.3 asks learners to investigate panspermia and pseudo-panspermia and consider evidence against the theory.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t1-c2",
+        "title": "Review exercise",
+        "content": "The unit review asks learners to give at least one argument for and one against special creation, spontaneous generation, eternity of life, cosmozoan theory and biochemical origin. It also asks learners to describe how Redi’s and Pasteur’s experiments disproved spontaneous generation.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t1-c3",
+        "title": "Unverified review question 3",
+        "content": "The textbook review asks: “In the Miller and Urey’s simulation experiment to study organic molecules formation in the primeval atmosphere of the earth, all the following gases were used except which?” Options shown: ammonia, nitrogen, methane, oxygen and hydrogen. The apparatus figure labels methane, ammonia, water and hydrogen; the supplied unit does not resolve the nitrogen/oxygen ambiguity, so no automatic answer is assigned.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u4-t1-q1",
+      "type": "single_choice",
+      "text": "(Textbook review question 2) Why did Pasteur bend the neck of the flask?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t1-q1-a",
+          "text": "To make the flask airtight"
+        },
+        {
+          "id": "biology-g12-u4-t1-q1-b",
+          "text": "To trap dust and microbes"
+        },
+        {
+          "id": "biology-g12-u4-t1-q1-c",
+          "text": "To enable the steam to come out easily"
+        },
+        {
+          "id": "biology-g12-u4-t1-q1-d",
+          "text": "To make dust and microbes pass in and out"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t1-q1-b",
+      "explanation": "The curved neck trapped airborne dust and microorganisms. The broth remained sterile until the flask was tilted and the broth contacted the trapped material.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t1-q2",
+      "type": "single_choice",
+      "text": "(Textbook review question 20) Which theory of the origin of life states that a supreme being was involved in the creation of life?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t1-q2-a",
+          "text": "Eternity of life"
+        },
+        {
+          "id": "biology-g12-u4-t1-q2-b",
+          "text": "Cosmozoan theory"
+        },
+        {
+          "id": "biology-g12-u4-t1-q2-c",
+          "text": "Special creationism"
+        },
+        {
+          "id": "biology-g12-u4-t1-q2-d",
+          "text": "Spontaneous generation"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t1-q2-c",
+      "explanation": "The textbook defines special creationism as the view that life forms were created by a supreme being.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t1-q3",
+      "type": "single_choice",
+      "text": "(Practice) Which statement best matches the textbook's definition of evolution?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t1-q3-a",
+          "text": "A change in the genetic composition of a population over successive generations"
+        },
+        {
+          "id": "biology-g12-u4-t1-q3-b",
+          "text": "A temporary change in the behaviour of one organism"
+        },
+        {
+          "id": "biology-g12-u4-t1-q3-c",
+          "text": "The appearance of an organism from non-living material in a single moment"
+        },
+        {
+          "id": "biology-g12-u4-t1-q3-d",
+          "text": "The movement of individuals from one habitat to another"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t1-q3-a",
+      "explanation": "The textbook defines evolution as a change in the genetic composition of a population over successive generations.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t1-q4",
+      "type": "single_choice",
+      "text": "(Practice) Which theory claims that forms of life on Earth were created by a supreme being?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t1-q4-a",
+          "text": "Spontaneous generation"
+        },
+        {
+          "id": "biology-g12-u4-t1-q4-b",
+          "text": "Special creationism"
+        },
+        {
+          "id": "biology-g12-u4-t1-q4-c",
+          "text": "Eternity of life"
+        },
+        {
+          "id": "biology-g12-u4-t1-q4-d",
+          "text": "Cosmozoan theory"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t1-q4-b",
+      "explanation": "Special creationism is described as the belief that a supreme being created the different forms of life on Earth.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t1-q5",
+      "type": "single_choice",
+      "text": "(Practice) What did spontaneous generation propose?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t1-q5-a",
+          "text": "Life can arise spontaneously from non-living objects"
+        },
+        {
+          "id": "biology-g12-u4-t1-q5-b",
+          "text": "All organisms share a common ancestor"
+        },
+        {
+          "id": "biology-g12-u4-t1-q5-c",
+          "text": "Species change only through natural selection"
+        },
+        {
+          "id": "biology-g12-u4-t1-q5-d",
+          "text": "Life was carried to Earth by meteorites"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t1-q5-a",
+      "explanation": "The textbook describes spontaneous generation as the claim that some life can arise spontaneously from non-living objects.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t1-q6",
+      "type": "single_choice",
+      "text": "(Practice) What did Francesco Redi observe in his meat-jar experiment?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t1-q6-a",
+          "text": "Maggots appeared in every jar, including sealed jars"
+        },
+        {
+          "id": "biology-g12-u4-t1-q6-b",
+          "text": "Maggots appeared in the open jar, while covered jars had no maggots on the meat"
+        },
+        {
+          "id": "biology-g12-u4-t1-q6-c",
+          "text": "Meat produced flies without any parent organisms"
+        },
+        {
+          "id": "biology-g12-u4-t1-q6-d",
+          "text": "Boiling meat prevented all later observations"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t1-q6-b",
+      "explanation": "The open jar contained maggots, while covered jars did not; maggots were also seen on the outside of the covering cloth.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t1-q7",
+      "type": "single_choice",
+      "text": "(Practice) What is the central claim of the eternity-of-life theory as presented in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t1-q7-a",
+          "text": "Life has always existed in the Universe"
+        },
+        {
+          "id": "biology-g12-u4-t1-q7-b",
+          "text": "Life was created only once on Earth by a supreme being"
+        },
+        {
+          "id": "biology-g12-u4-t1-q7-c",
+          "text": "Life first arrived on Earth in meteorites"
+        },
+        {
+          "id": "biology-g12-u4-t1-q7-d",
+          "text": "Life appeared from non-living matter in sealed jars"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t1-q7-a",
+      "explanation": "The theory claims that the Universe and life have always existed, with no beginning or end to life on Earth.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

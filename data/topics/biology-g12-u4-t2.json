@@ -1,0 +1,393 @@
+{
+  "id": "biology-g12-u4-t2",
+  "unitId": "biology-g12-u4",
+  "title": "Biochemical Origin of Life and Early Life Forms",
+  "description": "Covers the Oparin–Haldane hypothesis, pre-cell structures, the Miller experiment, the earliest prokaryotes, the emergence of major organism groups, atmospheric oxygen change and autotrophic nutrition. Printed pp.167–171.",
+  "learningObjectives": [
+    "Describe the biochemical-origin hypothesis associated with Oparin and Haldane",
+    "Explain the role of the primitive atmosphere and energy sources in the proposed formation of organic molecules",
+    "Describe the Miller spark-discharge apparatus and its purpose",
+    "Distinguish prokaryotes, eukaryotes, autotrophs and heterotrophs",
+    "Compare chemoautotrophs and photoautotrophs"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u4t2-h1",
+        "level": 2,
+        "content": "Biochemical origin of life"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t2-p1",
+        "content": "The textbook describes the current explanation of how life may have evolved on Earth as the result of biochemical reactions, sometimes called abiogenesis. It attributes the early formulation of this explanation to Aleksandr Oparin and John Haldane."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t2-f1",
+        "content": "The portraits identify the two biologists associated in the textbook with the biochemical-origin hypothesis.",
+        "figure": {
+          "src": "/figures/figure-4-4-oparin-and-haldane.png",
+          "alt": "Portraits of J. B. S. Haldane and A. I. Oparin.",
+          "caption": "Figure 4.4. J. B. S. Haldane and A. I. Oparin (printed p.167)."
+        }
+      },
+      {
+        "type": "definition",
+        "id": "u4t2-d1",
+        "title": "Biochemical theory",
+        "content": "The theory suggests that life on Earth originated through biochemical reactions that produced organic molecules, which later associated to form cells."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t2-p2",
+        "content": "Oparin first proposed his ideas in 1924. Haldane independently put forward almost identical ideas in 1929. Both proposed that organic molecules could form from abiogenic materials in the presence of an external energy source such as ultraviolet radiation."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t2-f2",
+        "content": "The image accompanies the discussion of organic molecules and the proposed chemical conditions associated with the origin of life.",
+        "figure": {
+          "src": "/figures/figure-4-5-interstellar-gas-clouds.png",
+          "alt": "A coloured image of an interstellar gas cloud.",
+          "caption": "Figure 4.5. Clouds of inter-stellar gas have been shown to contain organic molecules (printed p.167)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t2-p3",
+        "content": "The textbook describes the primitive atmosphere as reducing, with very low amounts of free oxygen and gases including ammonia and water vapour. The first life-forms were proposed to have appeared in the warm, primitive ocean and to have been heterotrophic, obtaining preformed nutrients from compounds already present on early Earth."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t2-p4",
+        "content": "In the proposed sequence, common gases in the early atmosphere combined to form simple organic chemicals. These combined into more complex molecules. The complex molecules became separated from the surrounding medium and acquired some characteristics of living organisms."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t2-f3",
+        "content": "The image shows coacervate droplets used in the textbook’s account of pre-cell structures. The accompanying text says they could absorb nutrients, grow and divide.",
+        "figure": {
+          "src": "/figures/figure-4-6-coacervate-droplets.png",
+          "alt": "Microscopic coacervate droplets shown as rounded, cell-like structures.",
+          "caption": "Figure 4.6. Coacervate droplets – pre-cells (printed p.168)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t2-p5",
+        "content": "The textbook states that later, Miller used the Oparin–Haldane model by mixing basic elements to produce simple organic compounds and then combining these to produce building blocks of proteins and nucleic acids."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t2-f4",
+        "content": "The labeled apparatus circulates water vapour and gases through a spark chamber and condenser, with a trap collecting water containing organic compounds.",
+        "figure": {
+          "src": "/figures/figure-4-7-miller-spark-discharge.png",
+          "alt": "Miller’s apparatus showing boiling water, a gas chamber with electrodes and spark discharge, a condenser, and a trap for collecting samples.",
+          "caption": "Figure 4.7. Stanley Miller’s spark-discharge experiment (printed p.169)."
+        }
+      },
+      {
+        "type": "callout",
+        "id": "u4t2-c1",
+        "title": "Textbook activity",
+        "content": "Activity 4.4 asks learners to investigate Stanley Miller’s experiment and other scientists’ attempts to generate evidence supporting the biochemical origin of life.",
+        "variant": "info"
+      },
+      {
+        "type": "heading",
+        "id": "u4t2-h2",
+        "level": 2,
+        "content": "Early organisms and autotrophs"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t2-p6",
+        "content": "The textbook states that the first organisms appeared about 4 billion years ago and were prokaryotes. They had no true nucleus. It also says it seems likely that they had RNA rather than DNA as their genetic material."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t2-f5",
+        "content": "The image is presented as a question about what dividing pre-cell structures might have looked like.",
+        "figure": {
+          "src": "/figures/figure-4-8-possible-pre-cells.png",
+          "alt": "A micrograph-like image of clustered cell-like structures.",
+          "caption": "Figure 4.8. Could pre-cells have looked like this when they were dividing? (printed p.170)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t2-p7",
+        "content": "The textbook describes three distinct lines of evolution: Archaebacteria, Eubacteria and Eukaryotes. Archaebacteria include prokaryotes such as thermophilic sulphobacteria, methanobacteria and halophilic bacteria. Eubacteria include ordinary bacteria and cyanobacteria. Eukaryotes eventually evolved into protoctists, fungi, plants and animals."
+      },
+      {
+        "type": "list",
+        "id": "u4t2-l1",
+        "ordered": false,
+        "items": [
+          "Archaebacteria – prokaryotes including thermophilic sulphobacteria, methanobacteria and halophilic bacteria.",
+          "Eubacteria – prokaryotes including ordinary bacteria and cyanobacteria (blue-green bacteria and sometimes known as blue-green algae).",
+          "Eukaryotes – organisms that eventually gave rise to protoctists, fungi, plants and animals."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t2-p8",
+        "content": "One major change affecting early life was the shift from a reducing atmosphere to an atmosphere containing oxygen. The textbook places this change at about 2.4 billion years ago and describes the oldest photoautotrophs as cyanobacteria, which contributed to the increase in free oxygen."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t2-f6",
+        "content": "The graph links atmospheric oxygen accumulation with milestones including the first living cells, photosynthetic cells releasing oxygen, widespread aerobic respiration, multicellular organisms and vertebrates.",
+        "figure": {
+          "src": "/figures/figure-4-9-life-on-earth-timeline.png",
+          "alt": "Graph of oxygen levels in the atmosphere against time in billions of years, with milestones in the evolution of life.",
+          "caption": "Figure 4.9. Life on Earth has evolved over billions of years (printed p.171)."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u4t2-h3",
+        "level": 3,
+        "content": "Types of autotrophs"
+      },
+      {
+        "type": "definition",
+        "id": "u4t2-d2",
+        "title": "Autotrophs",
+        "content": "Organisms that produce organic molecules from inorganic material."
+      },
+      {
+        "type": "definition",
+        "id": "u4t2-d3",
+        "title": "Heterotrophs",
+        "content": "Organisms that consume producers or other consumers."
+      },
+      {
+        "type": "definition",
+        "id": "u4t2-d4",
+        "title": "Aerobic respiration",
+        "content": "A means by which cells release energy from organic molecules using oxygen."
+      },
+      {
+        "type": "definition",
+        "id": "u4t2-d5",
+        "title": "Prokaryote",
+        "content": "An organism consisting of a prokaryotic cell. The textbook identifies all bacteria as prokaryotes."
+      },
+      {
+        "type": "definition",
+        "id": "u4t2-d6",
+        "title": "Eukaryote",
+        "content": "An organism consisting of one or more eukaryotic cells. The textbook states that organisms other than bacteria are eukaryotes."
+      },
+      {
+        "type": "definition",
+        "id": "u4t2-d7",
+        "title": "Archaebacterium",
+        "content": "The textbook describes archaebacteria as the first bacteria and thus the first living organisms to develop on Earth; it says they are now found only in extreme conditions."
+      },
+      {
+        "type": "definition",
+        "id": "u4t2-d8",
+        "title": "Eubacterium",
+        "content": "A bacterium that is not an archaebacterium."
+      },
+      {
+        "type": "heading",
+        "id": "u4t2-h4",
+        "level": 3,
+        "content": "Chemoautotrophs"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t2-p9",
+        "content": "Chemoautotrophs obtain energy from a chemical reaction (chemotrophs) and use carbon dioxide as their carbon source. The textbook identifies chemolithoautotrophs as organisms using inorganic energy sources such as ferrous iron, hydrogen, hydrogen sulfide, elemental sulfur or ammonia. It states that known chemoautotrophs are prokaryotes belonging to the Archaea or Bacteria domains and have been found in extreme habitats, including deep-sea vents and deep biospheric or acidic environments."
+      },
+      {
+        "type": "heading",
+        "id": "u4t2-h5",
+        "level": 3,
+        "content": "Photoautotrophs"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t2-p10",
+        "content": "Photoautotrophs use light energy and inorganic carbon to produce organic materials. Eukaryotic photoautotrophs absorb energy through chlorophyll molecules in their chloroplasts."
+      },
+      {
+        "type": "callout",
+        "id": "u4t2-c2",
+        "title": "Self-questioning",
+        "content": "The textbook asks learners to explain what chemoautotrophs are and how they differ from photoautotrophs.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u4-t2-q1",
+      "type": "single_choice",
+      "text": "(Textbook review question 22) The scientist who tested the biochemical hypothesis of the origin of life was:",
+      "options": [
+        {
+          "id": "biology-g12-u4-t2-q1-a",
+          "text": "Oparin"
+        },
+        {
+          "id": "biology-g12-u4-t2-q1-b",
+          "text": "Miller"
+        },
+        {
+          "id": "biology-g12-u4-t2-q1-c",
+          "text": "Pasteur"
+        },
+        {
+          "id": "biology-g12-u4-t2-q1-d",
+          "text": "Redi"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t2-q1-b",
+      "explanation": "The textbook describes Stanley Miller’s experiment as testing the Oparin–Haldane biochemical-origin model.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t2-q2",
+      "type": "single_choice",
+      "text": "(Practice) Who independently proposed ideas similar to Oparin's biochemical-origin hypothesis in 1929?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t2-q2-a",
+          "text": "John Haldane"
+        },
+        {
+          "id": "biology-g12-u4-t2-q2-b",
+          "text": "Francesco Redi"
+        },
+        {
+          "id": "biology-g12-u4-t2-q2-c",
+          "text": "Louis Pasteur"
+        },
+        {
+          "id": "biology-g12-u4-t2-q2-d",
+          "text": "Charles Darwin"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t2-q2-a",
+      "explanation": "The textbook states that Aleksandr Oparin proposed his ideas in 1924 and John Haldane independently proposed similar ideas in 1929.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t2-q3",
+      "type": "single_choice",
+      "text": "(Practice) According to the Oparin–Haldane explanation in the textbook, what was a feature of the primitive atmosphere?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t2-q3-a",
+          "text": "It contained very low amounts of free oxygen"
+        },
+        {
+          "id": "biology-g12-u4-t2-q3-b",
+          "text": "It contained abundant free oxygen"
+        },
+        {
+          "id": "biology-g12-u4-t2-q3-c",
+          "text": "It contained no water vapour"
+        },
+        {
+          "id": "biology-g12-u4-t2-q3-d",
+          "text": "It was made entirely of nitrogen"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t2-q3-a",
+      "explanation": "The textbook describes the primitive atmosphere as reducing, with very low amounts of free oxygen and gases including ammonia and water vapour.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t2-q4",
+      "type": "single_choice",
+      "text": "(Practice) Where did the textbook propose that the first life-forms appeared?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t2-q4-a",
+          "text": "In the warm, primitive ocean"
+        },
+        {
+          "id": "biology-g12-u4-t2-q4-b",
+          "text": "In dry mountain rocks"
+        },
+        {
+          "id": "biology-g12-u4-t2-q4-c",
+          "text": "Inside modern animal cells"
+        },
+        {
+          "id": "biology-g12-u4-t2-q4-d",
+          "text": "On the surface of glaciers"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t2-q4-a",
+      "explanation": "Oparin and Haldane proposed that the first life-forms appeared in the warm, primitive ocean and were heterotrophic.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t2-q5",
+      "type": "single_choice",
+      "text": "(Practice) What did the Miller spark-discharge apparatus model?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t2-q5-a",
+          "text": "Conditions and energy sources proposed for the early Earth atmosphere"
+        },
+        {
+          "id": "biology-g12-u4-t2-q5-b",
+          "text": "The movement of fossils between rock layers"
+        },
+        {
+          "id": "biology-g12-u4-t2-q5-c",
+          "text": "The formation of a swan-neck flask"
+        },
+        {
+          "id": "biology-g12-u4-t2-q5-d",
+          "text": "The inheritance of acquired characters"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t2-q5-a",
+      "explanation": "The apparatus used a mixture of gases, water vapour and electrical sparks to model aspects of the proposed early-Earth conditions.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t2-q6",
+      "type": "single_choice",
+      "text": "(Practice) Which major change in Earth's atmosphere is identified as affecting early life forms?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t2-q6-a",
+          "text": "A shift from a reducing atmosphere to one containing oxygen"
+        },
+        {
+          "id": "biology-g12-u4-t2-q6-b",
+          "text": "A shift from an oxygen-rich atmosphere to no gases"
+        },
+        {
+          "id": "biology-g12-u4-t2-q6-c",
+          "text": "The disappearance of all water vapour"
+        },
+        {
+          "id": "biology-g12-u4-t2-q6-d",
+          "text": "A permanent loss of sunlight"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t2-q6-a",
+      "explanation": "The textbook identifies the shift from a reducing atmosphere to an oxygen-containing atmosphere, about 2.4 billion years ago, as a major change.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

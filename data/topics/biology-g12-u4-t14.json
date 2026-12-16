@@ -1,0 +1,391 @@
+{
+  "id": "biology-g12-u4-t14",
+  "unitId": "biology-g12-u4",
+  "title": "Genetic Drift and Hardy–Weinberg Equilibrium",
+  "description": "Explains chance changes in allele frequencies, the rabbit example, Hardy–Weinberg assumptions and equations, and the bottleneck and founder effects. Printed pp.215–222.",
+  "learningObjectives": [
+    "Define genetic drift and explain why it has a greater effect in small populations",
+    "Explain the rabbit example of random allele-frequency change",
+    "Describe Hardy–Weinberg equilibrium and its five assumptions",
+    "Use p + q = 1 and p² + 2pq + q² = 1 to calculate allele and genotype frequencies",
+    "Compare the bottleneck and founder effects"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u4t14-h1",
+        "level": 2,
+        "content": "Genetic drift"
+      },
+      {
+        "type": "definition",
+        "id": "u4t14-d1",
+        "title": "Genetic drift",
+        "content": "A mechanism of evolution in which allele frequencies in a population change over generations due to chance events. The textbook describes it as a change caused by sampling error when alleles for the next generation are selected from the current gene pool."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t14-p1",
+        "content": "Allele frequencies can change due to chance alone. The textbook explains genetic drift as a binomial sampling error in the gene pool. The alleles forming the next generation are a sample of those in the current generation, so frequencies in that sample may differ by chance from frequencies in the population as a whole."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t14-p2",
+        "content": "The expected average change in allele frequency due to drift is zero because increasing or decreasing in frequency is equally probable. The textbook says that small populations are more strongly affected by sampling variation than large populations."
+      },
+      {
+        "type": "heading",
+        "id": "u4t14-h2",
+        "level": 2,
+        "content": "Rabbit population example"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t14-p3",
+        "content": "The textbook gives a small rabbit population with eight brown individuals (genotype BB or Bb) and two white individuals (genotype bb). Initially, B and b allele frequencies are equal. By chance, five rabbits reproduce, and the sample changes the allele frequencies to 0.7 for B and 0.3 for b. If only two BB offspring reproduce in the following generation, the b allele may be lost from the population."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t14-f1",
+        "content": "The figure shows random changes in allele frequencies across generations, including the loss of the b allele after only selected rabbits reproduce.",
+        "figure": {
+          "src": "/figures/figure-4-39-genetic-drift-rabbits.png",
+          "alt": "Three-generation diagram of a rabbit population showing genotype frequencies and changing B and b allele frequencies.",
+          "caption": "Figure 4.39. Example of genetic drift in a rabbit population (printed p.216)."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u4t14-h3",
+        "level": 2,
+        "content": "Hardy–Weinberg equilibrium"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t14-p4",
+        "content": "The textbook describes Hardy–Weinberg equilibrium as a situation in which allele and genotype frequencies do not change from one generation to the next. It says this highly unlikely situation occurs only when specified assumptions are met."
+      },
+      {
+        "type": "list",
+        "id": "u4t14-l1",
+        "ordered": false,
+        "items": [
+          "Natural selection does not occur.",
+          "Mutations do not occur, so no new alleles arise.",
+          "The population is infinitely large, or large enough to eliminate random changes in allele frequencies.",
+          "Individuals mate at random.",
+          "Individuals do not migrate into or out of the population."
+        ]
+      },
+      {
+        "type": "formula",
+        "id": "u4t14-fm1",
+        "content": "p + q = 1"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t14-p5",
+        "content": "The first equation represents the frequencies of two possible alleles in a population. The textbook’s example uses a dominant dark-fur allele D with frequency p = 0.6 and an alternative tan-fur allele d with frequency q = 0.4."
+      },
+      {
+        "type": "formula",
+        "id": "u4t14-fm2",
+        "content": "p² + 2pq + q² = 1"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t14-p6",
+        "content": "The second equation represents genotype frequencies: p² is the frequency of the homozygous dominant genotype DD, 2pq is the frequency of the heterozygous genotype Dd, and q² is the frequency of the homozygous recessive genotype dd."
+      },
+      {
+        "type": "example",
+        "id": "u4t14-e1",
+        "title": "Hardy–Weinberg frequency example",
+        "content": "For p = 0.6 and q = 0.4: p² = 0.36, 2pq = 0.48 and q² = 0.16. The genotype frequencies sum to 1: 0.36 + 0.48 + 0.16 = 1."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t14-p7",
+        "content": "At Hardy–Weinberg equilibrium, allele frequencies remain constant from one generation to the next; the textbook states that evolution does not occur under this equilibrium."
+      },
+      {
+        "type": "table",
+        "id": "u4t14-t1",
+        "headers": [
+          "Condition for Hardy–Weinberg equilibrium",
+          "Consequence if the condition does not hold"
+        ],
+        "rows": [
+          [
+            "No mutations",
+            "The gene pool is modified if mutations occur or if entire genes are deleted or duplicated."
+          ],
+          [
+            "Random mating",
+            "If individuals mate within a subset of the population, random mixing of gametes does not occur and genotype frequencies change."
+          ],
+          [
+            "No natural selection",
+            "Allele frequencies change when individuals with different genotypes show consistent differences in survival or reproductive success."
+          ],
+          [
+            "Extremely large population size",
+            "In small populations, allele frequencies fluctuate by chance over time (genetic drift)."
+          ],
+          [
+            "No gene flow",
+            "Moving alleles into or out of populations can alter allele frequencies."
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "u4t14-h4",
+        "level": 2,
+        "content": "The genetic bottleneck effect"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t14-p8",
+        "content": "The bottleneck effect is described as an extreme example of genetic drift that occurs when population size is severely reduced. Natural disasters such as earthquakes, floods and fires may leave a small random group of survivors. Allele frequencies after the event may differ from those before it, and some alleles may be lost entirely."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t14-f2",
+        "content": "The image illustrates how a severe reduction in population size leaves a random subset of the original genetic variation.",
+        "figure": {
+          "src": "/figures/figure-4-40-bottleneck-effect.png",
+          "alt": "Diagram of a parent population passing through a bottleneck, leaving a small group of survivors that produce the next generation.",
+          "caption": "Figure 4.40. Bottleneck effect eliminates genes from a population (printed p.221)."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u4t14-h5",
+        "level": 2,
+        "content": "The founder effect"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t14-p9",
+        "content": "The founder effect is another example of genetic drift. It occurs when a small group breaks away from a larger population to establish a colony. The new colony is isolated, and the founding individuals may not represent the full genetic diversity or allele frequencies of the original population."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t14-f3",
+        "content": "The diagram shows how new small populations formed by founders can carry only a subset of the original population’s alleles.",
+        "figure": {
+          "src": "/figures/figure-4-41-founder-effect.png",
+          "alt": "Diagram showing a diverse original population giving rise to several smaller isolated groups with different allele compositions.",
+          "caption": "Figure 4.41. Founder effect eliminates genes from a population (printed p.222)."
+        }
+      },
+      {
+        "type": "callout",
+        "id": "u4t14-c1",
+        "title": "Textbook activities",
+        "content": "Activity 4.31 asks learners how a bottleneck event can reduce genetic diversity. Activity 4.32 asks learners to investigate Ellis–Van Creveld syndrome in relation to genetic drift.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t14-c2",
+        "title": "Unit review exercise",
+        "content": "The review asks learners to explain the importance of mutation and population isolation in speciation, and to work with Hardy–Weinberg allele and genotype frequencies.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u4-t14-q1",
+      "type": "single_choice",
+      "text": "(Practice) What causes genetic drift?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t14-q1-a",
+          "text": "Chance changes in allele frequencies between generations"
+        },
+        {
+          "id": "biology-g12-u4-t14-q1-b",
+          "text": "Only the deliberate selection of a mate"
+        },
+        {
+          "id": "biology-g12-u4-t14-q1-c",
+          "text": "The movement of fossils between rock layers"
+        },
+        {
+          "id": "biology-g12-u4-t14-q1-d",
+          "text": "The use and disuse of organs"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t14-q1-a",
+      "explanation": "The textbook defines genetic drift as allele-frequency change due to chance events or sampling error.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t14-q2",
+      "type": "single_choice",
+      "text": "(Practice) Why can genetic drift have a stronger effect in small populations?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t14-q2-a",
+          "text": "Random sampling represents a larger fraction of the population"
+        },
+        {
+          "id": "biology-g12-u4-t14-q2-b",
+          "text": "Small populations always contain more alleles"
+        },
+        {
+          "id": "biology-g12-u4-t14-q2-c",
+          "text": "Natural selection cannot occur in small populations"
+        },
+        {
+          "id": "biology-g12-u4-t14-q2-d",
+          "text": "Every individual in a small population has the same genotype"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t14-q2-a",
+      "explanation": "The textbook explains that the variance in the rate of allele-frequency change is greater in small populations.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t14-q3",
+      "type": "single_choice",
+      "text": "(Practice) What is the bottleneck effect?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t14-q3-a",
+          "text": "A drastic reduction in population size that leaves a small random sample of survivors"
+        },
+        {
+          "id": "biology-g12-u4-t14-q3-b",
+          "text": "The arrival of new alleles through immigration"
+        },
+        {
+          "id": "biology-g12-u4-t14-q3-c",
+          "text": "The development of a new species without isolation"
+        },
+        {
+          "id": "biology-g12-u4-t14-q3-d",
+          "text": "A mutation that changes one DNA base"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t14-q3-a",
+      "explanation": "The textbook describes the bottleneck effect as a severe reduction that leaves a limited, random assortment of survivors.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t14-q4",
+      "type": "single_choice",
+      "text": "(Practice) What is the founder effect?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t14-q4-a",
+          "text": "A small group breaks away from a larger population to establish a colony"
+        },
+        {
+          "id": "biology-g12-u4-t14-q4-b",
+          "text": "A large population gains all possible alleles"
+        },
+        {
+          "id": "biology-g12-u4-t14-q4-c",
+          "text": "A species reproduces at different times"
+        },
+        {
+          "id": "biology-g12-u4-t14-q4-d",
+          "text": "A radioactive isotope loses half its atoms"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t14-q4-a",
+      "explanation": "The textbook defines the founder effect as genetic drift when a small group establishes a new colony, carrying only part of the original diversity.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t14-q5",
+      "type": "single_choice",
+      "text": "(Practice) Which equation represents allele frequencies in the Hardy–Weinberg model for two alleles?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t14-q5-a",
+          "text": "p + q = 1"
+        },
+        {
+          "id": "biology-g12-u4-t14-q5-b",
+          "text": "p² + 2pq + q² = 0"
+        },
+        {
+          "id": "biology-g12-u4-t14-q5-c",
+          "text": "p − q = 1"
+        },
+        {
+          "id": "biology-g12-u4-t14-q5-d",
+          "text": "p × q = 1"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t14-q5-a",
+      "explanation": "The textbook gives p + q = 1 as the equation for the frequencies of two alleles.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t14-q6",
+      "type": "single_choice",
+      "text": "(Practice) Which equation represents genotype frequencies in the Hardy–Weinberg model?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t14-q6-a",
+          "text": "p² + 2pq + q² = 1"
+        },
+        {
+          "id": "biology-g12-u4-t14-q6-b",
+          "text": "p + q = 0"
+        },
+        {
+          "id": "biology-g12-u4-t14-q6-c",
+          "text": "p² + q² = 0"
+        },
+        {
+          "id": "biology-g12-u4-t14-q6-d",
+          "text": "2p + q = 1"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t14-q6-a",
+      "explanation": "The textbook gives p² + 2pq + q² = 1 for the frequencies of the two homozygotes and the heterozygote.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t14-q7",
+      "type": "single_choice",
+      "text": "(Practice) Which condition is required for Hardy–Weinberg equilibrium?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t14-q7-a",
+          "text": "Random mating"
+        },
+        {
+          "id": "biology-g12-u4-t14-q7-b",
+          "text": "Frequent migration into and out of the population"
+        },
+        {
+          "id": "biology-g12-u4-t14-q7-c",
+          "text": "Natural selection acting on the alleles"
+        },
+        {
+          "id": "biology-g12-u4-t14-q7-d",
+          "text": "A very small population"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t14-q7-a",
+      "explanation": "The five conditions in the textbook include random mating, no mutation, no natural selection, a very large population and no gene flow.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

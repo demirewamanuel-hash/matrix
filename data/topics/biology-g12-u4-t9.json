@@ -1,0 +1,297 @@
+{
+  "id": "biology-g12-u4-t9",
+  "unitId": "biology-g12-u4",
+  "title": "Natural Selection: Definition, Types and Examples",
+  "description": "Explains the role of natural selection in changing allele frequencies, the species definition used in the section, the three forms of selection and antibiotic resistance as an example. Printed pp.188–191.",
+  "learningObjectives": [
+    "Define natural selection",
+    "Explain how natural selection changes allele frequencies in a population",
+    "Compare directional, stabilizing and disruptive selection",
+    "Explain antibiotic resistance as an example of natural selection"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u4t9-h1",
+        "level": 2,
+        "content": "Natural selection: definition"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t9-p1",
+        "content": "The textbook calls natural selection the driving force behind evolution. It describes natural selection as a process that brings changes over time in populations and may eventually lead populations of the same species to become different species. Individuals best adapted to their environment survive and reproduce in greater numbers than those less well adapted. Their advantageous alleles are passed to offspring, and their frequency increases in the gene pool over successive generations."
+      },
+      {
+        "type": "definition",
+        "id": "u4t9-d1",
+        "title": "Species",
+        "content": "A group of similar organisms with similar biochemistry, physiology and evolutionary history that can interbreed to produce fertile offspring."
+      },
+      {
+        "type": "heading",
+        "id": "u4t9-h2",
+        "level": 2,
+        "content": "Types of natural selection"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t9-p2",
+        "content": "The textbook identifies three types of natural selection: directional selection, stabilizing selection and disruptive selection. The accompanying diagram also shows a “no selection” reference distribution."
+      },
+      {
+        "type": "list",
+        "id": "u4t9-l1",
+        "ordered": false,
+        "items": [
+          "Directional selection: one extreme of a range of values has a survival advantage, so the distribution shifts toward that extreme and the average value changes.",
+          "Stabilizing selection: extreme phenotypes are selected against, reducing variation around the mean.",
+          "Disruptive selection: both extremes have a selective advantage over intermediate phenotypes, so two or more peaks may appear."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t9-f1",
+        "content": "The figure contrasts the phenotype distributions associated with no selection, stabilizing, directional and disruptive selection.",
+        "figure": {
+          "src": "/figures/figure-4-23-types-of-natural-selection.png",
+          "alt": "Four panel graph comparing no selection, stabilizing selection, directional selection and disruptive selection using phenotype distributions.",
+          "caption": "Figure 4.23. A summary of the different types of natural selection (printed p.190)."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u4t9-h3",
+        "level": 2,
+        "content": "Antibiotic resistance as natural selection"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t9-p3",
+        "content": "The textbook describes antibiotic resistance in pathogenic bacteria as an example of evolutionary adaptation by natural selection. Bacteria may become resistant through mutations that alter cellular targets of antibiotics. The acquisition of resistance is described as rare, but resistant bacteria can continue to grow and reproduce when antibiotic treatment kills susceptible bacteria."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t9-f2",
+        "content": "The sequence illustrates how antibiotic exposure selects for bacteria with a resistance mutation while susceptible bacteria are killed or inhibited.",
+        "figure": {
+          "src": "/figures/figure-4-24-antibiotic-resistance.png",
+          "alt": "Sequence diagram showing non-resistant bacteria, multiplication, a resistance mutation and the growth of drug-resistant bacteria under antibiotic treatment.",
+          "caption": "Figure 4.24. Drug resistance in bacteria is often the result of a genetic mutation (printed p.191)."
+        }
+      },
+      {
+        "type": "callout",
+        "id": "u4t9-c1",
+        "title": "Textbook activities",
+        "content": "Activity 4.14 asks why natural selection is a key force for adaptation, how it operates on population phenotypes and for practical examples of selection types. Activity 4.15 asks learners to discuss directional, stabilizing and disruptive selection. Activity 4.16 asks learners to observe plants and animals in a nearby natural forest or grassland and discuss natural selection.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t9-c2",
+        "title": "Review question requiring review",
+        "content": "The textbook review asks whether human birth mass is an example of one of the selection types. The unit explains stabilizing selection conceptually but does not give this specific birth-mass example, so it is retained for manual answer-key review.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t9-c3",
+        "title": "Unverified review question 6",
+        "content": "The textbook asks whether human birth mass is an example of disruptive, directional, stabilizing or diversifying selection. The section explains the three selection patterns but does not give this specific example; answer-key verification is required.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u4-t9-q1",
+      "type": "single_choice",
+      "text": "(Textbook review question 5) Which one of the following includes all the others?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t9-q1-a",
+          "text": "Natural selection"
+        },
+        {
+          "id": "biology-g12-u4-t9-q1-b",
+          "text": "Disruptive selection"
+        },
+        {
+          "id": "biology-g12-u4-t9-q1-c",
+          "text": "Directional selection"
+        },
+        {
+          "id": "biology-g12-u4-t9-q1-d",
+          "text": "Stabilizing selection"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t9-q1-a",
+      "explanation": "Directional, stabilizing and disruptive selection are described as types of natural selection.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t9-q2",
+      "type": "single_choice",
+      "text": "(Textbook review question 9) A bell-shaped curve in a variable indicates which kind of selection?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t9-q2-a",
+          "text": "Stabilizing selection"
+        },
+        {
+          "id": "biology-g12-u4-t9-q2-b",
+          "text": "Unidirectional selection"
+        },
+        {
+          "id": "biology-g12-u4-t9-q2-c",
+          "text": "Divergent selection"
+        },
+        {
+          "id": "biology-g12-u4-t9-q2-d",
+          "text": "Disruptive selection"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t9-q2-a",
+      "explanation": "The textbook explains that stabilizing selection reduces variation around the mean and retains a distribution concentrated around average values.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t9-q3",
+      "type": "single_choice",
+      "text": "(Practice) How does natural selection affect a population over generations?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t9-q3-a",
+          "text": "It can increase the frequency of advantageous alleles"
+        },
+        {
+          "id": "biology-g12-u4-t9-q3-b",
+          "text": "It makes every allele disappear"
+        },
+        {
+          "id": "biology-g12-u4-t9-q3-c",
+          "text": "It changes the genes of an individual because it needs to"
+        },
+        {
+          "id": "biology-g12-u4-t9-q3-d",
+          "text": "It prevents reproduction in all organisms"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t9-q3-a",
+      "explanation": "The textbook explains that advantageous alleles are passed to offspring and increase in frequency over successive generations.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t9-q4",
+      "type": "single_choice",
+      "text": "(Practice) Which organisms are more likely to survive and reproduce in the textbook's definition of natural selection?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t9-q4-a",
+          "text": "Those best adapted to their environment"
+        },
+        {
+          "id": "biology-g12-u4-t9-q4-b",
+          "text": "Those that produce no offspring"
+        },
+        {
+          "id": "biology-g12-u4-t9-q4-c",
+          "text": "Those with no heritable variation"
+        },
+        {
+          "id": "biology-g12-u4-t9-q4-d",
+          "text": "Those that never experience environmental pressures"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t9-q4-a",
+      "explanation": "The textbook states that individuals best adapted to their environment survive and reproduce in greater numbers.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t9-q5",
+      "type": "single_choice",
+      "text": "(Practice) In stabilizing selection, what happens to variation around the mean phenotype?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t9-q5-a",
+          "text": "It is reduced as extreme phenotypes are selected against"
+        },
+        {
+          "id": "biology-g12-u4-t9-q5-b",
+          "text": "It increases because both extremes are favoured"
+        },
+        {
+          "id": "biology-g12-u4-t9-q5-c",
+          "text": "The population shifts entirely to one extreme"
+        },
+        {
+          "id": "biology-g12-u4-t9-q5-d",
+          "text": "All phenotypes become equally common"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t9-q5-a",
+      "explanation": "Figure 4.23 and the accompanying text describe stabilizing selection as favouring intermediate values and reducing variation.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t9-q6",
+      "type": "single_choice",
+      "text": "(Practice) What happens to the population average in directional selection?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t9-q6-a",
+          "text": "It shifts toward one extreme phenotype"
+        },
+        {
+          "id": "biology-g12-u4-t9-q6-b",
+          "text": "It remains centred while both extremes disappear"
+        },
+        {
+          "id": "biology-g12-u4-t9-q6-c",
+          "text": "It splits into two peaks"
+        },
+        {
+          "id": "biology-g12-u4-t9-q6-d",
+          "text": "It becomes unrelated to the selected trait"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t9-q6-a",
+      "explanation": "The textbook states that directional selection shifts the curve in one direction and changes the average value of the character.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t9-q7",
+      "type": "single_choice",
+      "text": "(Practice) Why is antibiotic resistance in bacteria an example of natural selection?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t9-q7-a",
+          "text": "Resistant bacteria survive treatment and reproduce while susceptible bacteria are killed or impaired"
+        },
+        {
+          "id": "biology-g12-u4-t9-q7-b",
+          "text": "Antibiotics deliberately create the exact mutation needed by each bacterium"
+        },
+        {
+          "id": "biology-g12-u4-t9-q7-c",
+          "text": "All bacteria become resistant at the same time"
+        },
+        {
+          "id": "biology-g12-u4-t9-q7-d",
+          "text": "Bacteria stop reproducing when antibiotics are present"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t9-q7-a",
+      "explanation": "The textbook explains that rare resistance mutations allow some bacteria to survive antibiotic treatment and reproduce.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

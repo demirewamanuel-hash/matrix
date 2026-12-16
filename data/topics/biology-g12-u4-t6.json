@@ -1,0 +1,280 @@
+{
+  "id": "biology-g12-u4-t6",
+  "unitId": "biology-g12-u4",
+  "title": "Evidence for Evolution: Comparative Anatomy and Embryology",
+  "description": "Explains homologous and analogous structures, the pentadactyl limb and similarities in vertebrate embryonic development as evidence for evolutionary relationships. Printed pp.177–180.",
+  "learningObjectives": [
+    "Explain how comparative anatomy is used as evidence for evolution",
+    "Distinguish homologous structures from analogous structures",
+    "Describe the pentadactyl limb and the mammalian forelimb comparison",
+    "Explain how comparative embryology supports common ancestry"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u4t6-h1",
+        "level": 2,
+        "content": "Comparative anatomy"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t6-p1",
+        "content": "Comparative anatomy examines structural similarities among organisms and uses them to infer possible evolutionary relationships. The textbook states that organisms with similar anatomical features may be closely related and may share a common ancestor."
+      },
+      {
+        "type": "definition",
+        "id": "u4t6-d1",
+        "title": "Homologous structures",
+        "content": "Structures with the same basic anatomy and a common evolutionary origin, but with different functions."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t6-p2",
+        "content": "The textbook gives mammalian forelimbs as an example. Human, cat, whale and bat forelimbs have similar basic arrangements of bones, although they perform different functions: manipulation in humans, running in cats, swimming in whales and flying in bats. The common pattern is described as a pentadactyl limb."
+      },
+      {
+        "type": "definition",
+        "id": "u4t6-d2",
+        "title": "Pentadactyl limb",
+        "content": "A limb with five digits."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t6-f1",
+        "content": "The figure compares the same basic arrangement of forelimb bones in four mammals, despite different functions in manipulation, running, swimming and flying.",
+        "figure": {
+          "src": "/figures/figure-4-13-homologous-forelimbs.png",
+          "alt": "Comparative drawings of human, cat, whale and bat forelimbs showing humerus, radius, ulna, carpal, metacarpal and phalangeal bones.",
+          "caption": "Figure 4.13. The homologous forelimbs of mammals (printed p.178)."
+        }
+      },
+      {
+        "type": "definition",
+        "id": "u4t6-d3",
+        "title": "Analogous structures",
+        "content": "Structures that have the same function but different anatomy and different evolutionary origin."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t6-p3",
+        "content": "Comparative anatomy must be used carefully. The textbook gives the wings of bats, birds and mosquitoes as structures serving a similar function but having different anatomy. The bird wing has bones and feathers, while the mosquito wing has neither; these are analogous structures that evolved separately."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t6-f2",
+        "content": "The figure illustrates wings used for flight in animals with different structural forms, supporting the textbook’s explanation of analogous structures.",
+        "figure": {
+          "src": "/figures/figure-4-14-analogous-wings.png",
+          "alt": "Photographs of a bat, a bird and a butterfly showing different wings.",
+          "caption": "Figure 4.14. Analogy in animals (printed p.179)."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u4t6-h2",
+        "level": 2,
+        "content": "Comparative embryology"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t6-p4",
+        "content": "Comparative embryology studies the way vertebrate embryos develop before hatching or birth. Similarities in early development are presented as evidence supporting a common ancestry."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t6-f3",
+        "content": "The illustration compares early vertebrate embryos. The textbook notes that early embryos have gill slits and tails; these structures change or disappear during later development in many species.",
+        "figure": {
+          "src": "/figures/figure-4-15-vertebrate-embryos.png",
+          "alt": "Embryos of fish, reptile, bird and human, with gill slits and tails labeled.",
+          "caption": "Figure 4.15. Similarities in development of embryos (printed p.180)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t6-p5",
+        "content": "The textbook explains that early vertebrate embryos have gill slits and tails. In fish and larval amphibians, the gill structures contribute to gill development. In humans, the embryonic tail is reduced during development to the coccyx or tailbone. It states that the more similar the patterns of embryonic development, the more closely related the species are assumed to be."
+      },
+      {
+        "type": "callout",
+        "id": "u4t6-c1",
+        "title": "Textbook activities",
+        "content": "Activity 4.10 asks learners to explain why homology implies identity and analogy implies similarity. Another Activity 4.10 asks learners whether an embryo retraces its evolutionary history and to discuss similarities in vertebrate embryo development.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t6-c2",
+        "title": "Unit review exercise",
+        "content": "The unit review asks learners to identify homologous organs and explain why comparative anatomy and embryology provide evidence for evolution.",
+        "variant": "info"
+      }
+    ]
+  },
+  
+  "questions": [
+    {
+      "id": "biology-g12-u4-t6-q1",
+      "type": "single_choice",
+      "text": "(Textbook review question 16) Which of the following are homologous organs?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t6-q1-a",
+          "text": "Wings of bird and hands of human"
+        },
+        {
+          "id": "biology-g12-u4-t6-q1-b",
+          "text": "Wings of bird and wings of insect"
+        },
+        {
+          "id": "biology-g12-u4-t6-q1-c",
+          "text": "Nails of human being and claws in animals"
+        },
+        {
+          "id": "biology-g12-u4-t6-q1-d",
+          "text": "Wings of bat and wings of cockroach"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t6-q1-a",
+      "explanation": "Homologous structures share a basic anatomical plan and evolutionary origin but may have different functions. The textbook illustrates this principle with modified vertebrate forelimbs; the bird wing and human hand are modified forelimbs.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t6-q2",
+      "type": "single_choice",
+      "text": "(Practice) What do homologous structures indicate when they share the same basic anatomical plan?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t6-q2-a",
+          "text": "A common evolutionary origin"
+        },
+        {
+          "id": "biology-g12-u4-t6-q2-b",
+          "text": "The same function in every organism"
+        },
+        {
+          "id": "biology-g12-u4-t6-q2-c",
+          "text": "No relationship between the organisms"
+        },
+        {
+          "id": "biology-g12-u4-t6-q2-d",
+          "text": "A recent mutation in every species"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t6-q2-a",
+      "explanation": "The textbook says homologous structures have similar basic anatomy and indicate an evolutionary relationship and common ancestor.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t6-q3",
+      "type": "single_choice",
+      "text": "(Practice) Which set of structures is given as an example of homologous forelimbs in mammals?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t6-q3-a",
+          "text": "Human arm, cat foreleg, whale flipper and bat wing"
+        },
+        {
+          "id": "biology-g12-u4-t6-q3-b",
+          "text": "Bird wing, insect wing and butterfly wing"
+        },
+        {
+          "id": "biology-g12-u4-t6-q3-c",
+          "text": "Fish gill, reptile scale and bird feather"
+        },
+        {
+          "id": "biology-g12-u4-t6-q3-d",
+          "text": "Spider leg, insect wing and fish fin"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t6-q3-a",
+      "explanation": "Figure 4.13 compares the forelimbs of humans, cats, whales and bats, showing a shared basic bone arrangement.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t6-q4",
+      "type": "single_choice",
+      "text": "(Practice) What is a pentadactyl limb?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t6-q4-a",
+          "text": "A limb with five digits"
+        },
+        {
+          "id": "biology-g12-u4-t6-q4-b",
+          "text": "A limb with two bones only"
+        },
+        {
+          "id": "biology-g12-u4-t6-q4-c",
+          "text": "A limb used only for swimming"
+        },
+        {
+          "id": "biology-g12-u4-t6-q4-d",
+          "text": "A limb without joints"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t6-q4-a",
+      "explanation": "The textbook defines a pentadactyl limb as a limb with five digits.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t6-q5",
+      "type": "single_choice",
+      "text": "(Practice) How do analogous structures differ from homologous structures?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t6-q5-a",
+          "text": "Analogous structures have similar functions but different anatomy and evolutionary origin"
+        },
+        {
+          "id": "biology-g12-u4-t6-q5-b",
+          "text": "Analogous structures always share the same basic anatomy and origin"
+        },
+        {
+          "id": "biology-g12-u4-t6-q5-c",
+          "text": "Homologous structures have no anatomical similarities"
+        },
+        {
+          "id": "biology-g12-u4-t6-q5-d",
+          "text": "The two terms mean exactly the same thing"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t6-q5-a",
+      "explanation": "The textbook states that analogous structures have similar functions but differ in anatomy and evolutionary origin.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t6-q6",
+      "type": "single_choice",
+      "text": "(Practice) What similarities are described in early vertebrate embryos?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t6-q6-a",
+          "text": "Gill slits and tails"
+        },
+        {
+          "id": "biology-g12-u4-t6-q6-b",
+          "text": "Fully developed wings and limbs"
+        },
+        {
+          "id": "biology-g12-u4-t6-q6-c",
+          "text": "Adult teeth and scales"
+        },
+        {
+          "id": "biology-g12-u4-t6-q6-d",
+          "text": "Identical adult body shapes"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t6-q6-a",
+      "explanation": "The textbook explains that early vertebrate embryos have gill slits and tails, which support a common ancestry.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

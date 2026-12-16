@@ -1,0 +1,234 @@
+{
+  "id": "biology-g12-u4-t11",
+  "unitId": "biology-g12-u4",
+  "title": "Reproductive Isolation and Isolating Mechanisms",
+  "description": "Explains prezygotic and postzygotic barriers that prevent interbreeding or the production of viable, fertile offspring, with examples from beetles, frogs, birds, mules and mosquitoes. Printed pp.195–198.",
+  "learningObjectives": [
+    "Explain reproductive isolation and its role in speciation",
+    "Distinguish prezygotic from postzygotic barriers",
+    "Describe habitat, temporal, behavioural, mechanical and gametic isolation",
+    "Describe hybrid inviability, hybrid sterility and hybrid breakdown"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u4t11-h1",
+        "level": 2,
+        "content": "Reproductive isolation"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t11-p1",
+        "content": "The textbook explains that a population can become reproductively isolated when individuals can no longer interbreed. Reproductive barriers may interrupt courtship, fertilization, embryo formation or offspring development. They are grouped into prezygotic and postzygotic barriers."
+      },
+      {
+        "type": "heading",
+        "id": "u4t11-h2",
+        "level": 2,
+        "content": "Prezygotic reproductive barriers"
+      },
+      {
+        "type": "definition",
+        "id": "u4t11-d1",
+        "title": "Prezygotic barriers",
+        "content": "Barriers that act before fertilization and prevent individuals of different species or populations from mating or combining gametes."
+      },
+      {
+        "type": "list",
+        "id": "u4t11-l1",
+        "ordered": false,
+        "items": [
+          "Ecological or habitat isolation: different habitat preferences separate populations in the same geographic area. The textbook gives related beetles feeding on different host plants as an example.",
+          "Temporal isolation: species sharing a habitat do not mate because they are active at different times of day or reach reproductive maturity at different times of year.",
+          "Behavioral isolation: differences in courtship behaviour prevent mating. Examples include distinct calls in tree frogs and mating dances in birds.",
+          "Mechanical isolation: structural differences in reproductive organs or gamete-delivery structures prevent mating or transfer of gametes.",
+          "Gametic isolation: sperm and egg cells are chemically incompatible, so fertilization does not occur."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "u4t11-h3",
+        "level": 2,
+        "content": "Postzygotic reproductive barriers"
+      },
+      {
+        "type": "definition",
+        "id": "u4t11-d2",
+        "title": "Postzygotic barriers",
+        "content": "Barriers that act after fertilization, preventing the development of viable offspring or reducing the fertility of hybrid offspring."
+      },
+      {
+        "type": "list",
+        "id": "u4t11-l2",
+        "ordered": false,
+        "items": [
+          "Hybrid inviability: a hybrid embryo dies before reaching reproductive maturity, often because the genes inherited from its parents are incompatible.",
+          "Hybrid sterility (infertility): the hybrid survives but cannot reproduce successfully. The textbook gives the mule, a hybrid of a female horse and a male donkey, as an example.",
+          "Hybrid breakdown: first-generation hybrids may be fertile, but their offspring can have abnormalities that reduce fitness."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t11-p2",
+        "content": "The textbook explains that the mule is infertile because the horse’s egg has one more chromosome than the donkey’s sperm cell. The animal develops, but meiosis does not occur in the mule’s germ cells because the chromosomes are not homologous."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t11-p3",
+        "content": "Hybrid breakdown is described with an example involving second-generation hybrids of the mosquito species Aedes aegypti and Aedes mascarensis. Abnormal genitalia can make mating difficult, and selection against hybrid offspring limits gene flow between the species."
+      },
+      {
+        "type": "callout",
+        "id": "u4t11-c1",
+        "title": "Textbook activities",
+        "content": "Activity 4.19 asks learners to compare temporal with habitat isolation and gametic with mechanical isolation. Activity 4.20 asks what would happen if a mule interbred with a horse and/or donkey and produced viable offspring.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t11-c2",
+        "title": "Self-assessment",
+        "content": "The unit review asks learners to explain the importance of reproductive isolation in speciation and to give similarities and differences between allopatric and sympatric speciation.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u4-t11-q1",
+      "type": "single_choice",
+      "text": "(Practice) What do prezygotic reproductive barriers prevent?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t11-q1-a",
+          "text": "Mating or fertilization before a zygote forms"
+        },
+        {
+          "id": "biology-g12-u4-t11-q1-b",
+          "text": "The survival of every adult organism"
+        },
+        {
+          "id": "biology-g12-u4-t11-q1-c",
+          "text": "The formation of fossils"
+        },
+        {
+          "id": "biology-g12-u4-t11-q1-d",
+          "text": "The mutation of all genes"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t11-q1-a",
+      "explanation": "The textbook states that prezygotic barriers act before fertilization to prevent individuals from mating or forming a zygote.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t11-q2",
+      "type": "single_choice",
+      "text": "(Practice) Which is an example of temporal isolation?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t11-q2-a",
+          "text": "Two species reproduce at different times"
+        },
+        {
+          "id": "biology-g12-u4-t11-q2-b",
+          "text": "Two species have incompatible gametes"
+        },
+        {
+          "id": "biology-g12-u4-t11-q2-c",
+          "text": "A hybrid embryo dies early"
+        },
+        {
+          "id": "biology-g12-u4-t11-q2-d",
+          "text": "A hybrid adult is sterile"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t11-q2-a",
+      "explanation": "The textbook describes temporal isolation as occurring when similar species are active or reach reproductive maturity at different times.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t11-q3",
+      "type": "single_choice",
+      "text": "(Practice) How can behavioural isolation prevent reproduction?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t11-q3-a",
+          "text": "Different courtship signals or behaviours prevent mates from recognising one another"
+        },
+        {
+          "id": "biology-g12-u4-t11-q3-b",
+          "text": "The chromosome number doubles in every individual"
+        },
+        {
+          "id": "biology-g12-u4-t11-q3-c",
+          "text": "A fossil becomes embedded in sediment"
+        },
+        {
+          "id": "biology-g12-u4-t11-q3-d",
+          "text": "A population experiences random allele sampling"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t11-q3-a",
+      "explanation": "The textbook gives distinct frog calls and bird mating dances as examples of behavioural isolation.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t11-q4",
+      "type": "single_choice",
+      "text": "(Practice) Which example is a postzygotic barrier?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t11-q4-a",
+          "text": "Hybrid inviability"
+        },
+        {
+          "id": "biology-g12-u4-t11-q4-b",
+          "text": "Temporal isolation"
+        },
+        {
+          "id": "biology-g12-u4-t11-q4-c",
+          "text": "Habitat isolation"
+        },
+        {
+          "id": "biology-g12-u4-t11-q4-d",
+          "text": "Behavioural isolation"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t11-q4-a",
+      "explanation": "Postzygotic barriers act after fertilization and may prevent a hybrid from developing into a viable or fertile offspring.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t11-q5",
+      "type": "single_choice",
+      "text": "(Practice) Why is a mule described as an example of hybrid sterility?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t11-q5-a",
+          "text": "It can grow and develop but is unable to reproduce successfully"
+        },
+        {
+          "id": "biology-g12-u4-t11-q5-b",
+          "text": "It cannot form from a horse and donkey cross"
+        },
+        {
+          "id": "biology-g12-u4-t11-q5-c",
+          "text": "It is a fossil of an extinct species"
+        },
+        {
+          "id": "biology-g12-u4-t11-q5-d",
+          "text": "It reproduces only at a different time of year"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t11-q5-a",
+      "explanation": "The textbook explains that a mule can develop but meiosis does not occur normally in its germ cells because the parental chromosomes are not homologous.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

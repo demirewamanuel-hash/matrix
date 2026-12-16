@@ -1,0 +1,210 @@
+{
+  "id": "biology-g12-u4-t5",
+  "unitId": "biology-g12-u4",
+  "title": "Neo-Darwinism and the Gene Pool",
+  "description": "Explains the modern synthesis presented in the textbook, the role of genetics and alleles in populations, the gene pool and the three postulates of Neo-Darwinism. Printed pp.176–177.",
+  "learningObjectives": [
+    "Define Neo-Darwinism and gene pool",
+    "Explain how genetics extends Darwin’s original theory",
+    "List the three postulates of Neo-Darwinism"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u4t5-h1",
+        "level": 2,
+        "content": "Neo-Darwinism theory"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t5-p1",
+        "content": "Darwin knew little about genetics when he published his theory. Mendel’s work on inheritance had not yet been incorporated into Darwin’s explanation. The textbook describes Neo-Darwinism as combining Darwin’s original theory, genetic theory and theories about animal behaviour."
+      },
+      {
+        "type": "definition",
+        "id": "u4t5-d1",
+        "title": "Neo-Darwinism",
+        "content": "A revised version of Darwin’s theory of evolution by natural selection. The textbook states that it combines Darwin’s original theory, genetic theory and theories about animal behaviour."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t5-p2",
+        "content": "Genes determine features. To understand how a population might evolve into a new species, the textbook says to consider all the alleles available in the population, not only the alleles carried by one individual. The sum of all alleles in a population is called its gene pool."
+      },
+      {
+        "type": "definition",
+        "id": "u4t5-d2",
+        "title": "Gene pool",
+        "content": "The sum of all the alleles (all the genes) available in a population."
+      },
+      {
+        "type": "heading",
+        "id": "u4t5-h2",
+        "level": 2,
+        "content": "Postulates of Neo-Darwinism"
+      },
+      {
+        "type": "list",
+        "id": "u4t5-l1",
+        "ordered": false,
+        "items": [
+          "Genetic variability",
+          "Natural selection",
+          "Reproductive isolation"
+        ]
+      },
+      {
+        "type": "callout",
+        "id": "u4t5-c1",
+        "title": "Textbook activity",
+        "content": "Activity 4.9 asks learners to discuss Neo-Darwinism and the details of its three postulates.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t5-c2",
+        "title": "Unit review exercise",
+        "content": "The unit review asks learners to explain how Neo-Darwinism has modified Darwin’s original theory of natural selection.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u4-t5-q1",
+      "type": "single_choice",
+      "text": "(Practice) What is the gene pool of a population?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t5-q1-a",
+          "text": "All the alleles of all the genes in the population"
+        },
+        {
+          "id": "biology-g12-u4-t5-q1-b",
+          "text": "Only the dominant allele in one individual"
+        },
+        {
+          "id": "biology-g12-u4-t5-q1-c",
+          "text": "The set of fossils found in one rock layer"
+        },
+        {
+          "id": "biology-g12-u4-t5-q1-d",
+          "text": "All the habitats occupied by a species"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t5-q1-a",
+      "explanation": "The textbook defines the gene pool as all the alleles (all the genes) available in a population.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t5-q2",
+      "type": "single_choice",
+      "text": "(Practice) Neo-Darwinism combines Darwin's original theory with which additional ideas, as described in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t5-q2-a",
+          "text": "Genetic theory and theories about animal behaviour"
+        },
+        {
+          "id": "biology-g12-u4-t5-q2-b",
+          "text": "Special creation and spontaneous generation"
+        },
+        {
+          "id": "biology-g12-u4-t5-q2-c",
+          "text": "Stratigraphy and radiometric dating"
+        },
+        {
+          "id": "biology-g12-u4-t5-q2-d",
+          "text": "Embryology and fossil preservation only"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t5-q2-a",
+      "explanation": "The textbook describes Neo-Darwinism as combining Darwin's theory, genetic theory and theories about animal behaviour.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t5-q3",
+      "type": "single_choice",
+      "text": "(Practice) Which of the following is listed as a postulate of Neo-Darwinism?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t5-q3-a",
+          "text": "Genetic variability"
+        },
+        {
+          "id": "biology-g12-u4-t5-q3-b",
+          "text": "Spontaneous generation"
+        },
+        {
+          "id": "biology-g12-u4-t5-q3-c",
+          "text": "Inheritance of acquired characters"
+        },
+        {
+          "id": "biology-g12-u4-t5-q3-d",
+          "text": "Eternity of life"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t5-q3-a",
+      "explanation": "The three postulates listed are genetic variability, natural selection and reproductive isolation.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t5-q4",
+      "type": "single_choice",
+      "text": "(Practice) Which set contains all three postulates of Neo-Darwinism listed in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t5-q4-a",
+          "text": "Genetic variability, natural selection and reproductive isolation"
+        },
+        {
+          "id": "biology-g12-u4-t5-q4-b",
+          "text": "Use and disuse, new needs and acquired traits"
+        },
+        {
+          "id": "biology-g12-u4-t5-q4-c",
+          "text": "Overproduction, fossilisation and stratigraphy"
+        },
+        {
+          "id": "biology-g12-u4-t5-q4-d",
+          "text": "Mutation, spontaneous generation and special creation"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t5-q4-a",
+      "explanation": "The textbook explicitly lists genetic variability, natural selection and reproductive isolation.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t5-q5",
+      "type": "single_choice",
+      "text": "(Practice) Why does Neo-Darwinism consider alleles in a population rather than only the alleles of one individual?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t5-q5-a",
+          "text": "Evolution concerns changes in the population's gene pool"
+        },
+        {
+          "id": "biology-g12-u4-t5-q5-b",
+          "text": "Individuals contain no genes"
+        },
+        {
+          "id": "biology-g12-u4-t5-q5-c",
+          "text": "Alleles occur only in fossils"
+        },
+        {
+          "id": "biology-g12-u4-t5-q5-d",
+          "text": "The gene pool is identical to a habitat"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t5-q5-a",
+      "explanation": "The textbook explains that population evolution must be considered in terms of all alleles available in the population.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

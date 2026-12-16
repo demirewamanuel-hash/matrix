@@ -23,9 +23,14 @@ export function HeadingBlock({ block }: { block: BlockOfType<"heading"> }) {
 
 export function ParagraphBlock({ block }: { block: BlockOfType<"paragraph"> }) {
   return (
-    <p className="text-pretty leading-7 text-foreground">
-      <RichText text={block.content} />
-    </p>
+    <div className="space-y-2">
+      <p className="text-pretty leading-7 text-foreground">
+        <RichText text={block.content} />
+      </p>
+      {block.figure && (
+        <NoteImage src={block.figure.src} alt={block.figure.alt} caption={block.figure.caption} />
+      )}
+    </div>
   );
 }
 

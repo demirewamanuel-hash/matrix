@@ -1,0 +1,228 @@
+{
+  "id": "biology-g12-u4-t16",
+  "unitId": "biology-g12-u4",
+  "title": "Renowned Ethiopian Anthropologists and Evolutionists; Unit Summary",
+  "description": "Preserves the two Ethiopia-focused sections and the textbook’s unit-summary coverage. The textbook provides learning objectives and research activities but no named scientist profiles in the supplied pages. Printed pp.224–228.",
+  "learningObjectives": [
+    "Identify the learning objectives of the Ethiopia-focused anthropology and evolution sections",
+    "Use the textbook’s research activities to investigate Ethiopian contributions to anthropology and evolutionary studies",
+    "Review the main concepts and evidence covered across Unit 4"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u4t16-h1",
+        "level": 2,
+        "content": "Renowned anthropologists in Ethiopia"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t16-p1",
+        "content": "Section 4.2 is titled “Renowned Anthropologists in Ethiopia”. Its learning objective is to appreciate the work of renowned anthropologists in Ethiopia. The pages provided introduce an activity asking learners to research the work of Ethiopian anthropologists, but they do not provide names, biographies or descriptions of individual contributions."
+      },
+      {
+        "type": "callout",
+        "id": "u4t16-c1",
+        "title": "Textbook activity",
+        "content": "Activity 4.35 asks learners to find information about the work of renowned Ethiopian anthropologists.",
+        "variant": "info"
+      },
+      {
+        "type": "heading",
+        "id": "u4t16-h2",
+        "level": 2,
+        "content": "Renowned evolutionists in Ethiopia"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t16-p2",
+        "content": "Section 4.3 is titled “Renowned Evolutionists in Ethiopia”. Its learning objective is to appreciate the work of renowned evolutionists in Ethiopia. The supplied pages provide a research activity but do not list individual scientists or explain their contributions."
+      },
+      {
+        "type": "callout",
+        "id": "u4t16-c2",
+        "title": "Textbook activity",
+        "content": "Activity 4.36 asks learners to research human-evolution discoveries in Ethiopia and the work of Ethiopian scientists involved in those discoveries, then prepare a report.",
+        "variant": "info"
+      },
+      {
+        "type": "heading",
+        "id": "u4t16-h3",
+        "level": 2,
+        "content": "Unit summary"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t16-p3",
+        "content": "The unit summary on printed pp.225–228 reviews the definition of evolution as a change in genetic composition over successive generations; the main origin-of-life theories; Oparin–Haldane biochemical origin; Miller’s spark-discharge experiment; early photoautotrophs and oxygen accumulation; Lamarckism; Darwin’s natural selection; Neo-Darwinism; the main evidence for evolution; fossil dating; natural selection types; speciation; human common ancestry; and the significance of Lucy and Ardi."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t16-p4",
+        "content": "The unit summary lists palaeontology (fossil records), comparative anatomy, comparative embryology and comparative biochemistry as evidence for evolution. It also revisits stratigraphy and radioactive carbon-14 dating as ways of dating fossils."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t16-p5",
+        "content": "The summary states that homologous structures are evidence of common origin and divergent evolution, while analogous structures are evidence of different origin and convergent evolution. Similar patterns of vertebrate embryological development suggest a common origin. Differences in molecules shared by many species, including DNA, cytochrome c and haemoglobin, are presented as measures of relatedness."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t16-p6",
+        "content": "The summary describes a gene pool as all alleles of all genes in a population. It explains that mutation introduces new alleles and natural selection can change their frequencies over generations. It also describes directional, stabilizing and disruptive selection and distinguishes allopatric from sympatric speciation."
+      },
+      {
+        "type": "callout",
+        "id": "u4t16-c3",
+        "title": "Important source limitation",
+        "content": "This topic is limited to what the textbook actually supplies. The two Ethiopia-focused sections are activity prompts rather than detailed profiles; no scientist names or individual contributions have been added from outside sources.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t16-c4",
+        "title": "Unit review questions",
+        "content": "The final pages contain 22 “Choose the best answer” questions and written exercises. Verified multiple-choice items have been placed with their relevant topics. Items whose correct answer is not supported clearly by the supplied text are retained as manual-review prompts in the relevant topic files.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u4-t16-q1",
+      "type": "single_choice",
+      "text": "(Practice) What is the stated learning objective of section 4.2, 'Renowned Anthropologists in Ethiopia'?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t16-q1-a",
+          "text": "Appreciate the work of renowned anthropologists in Ethiopia"
+        },
+        {
+          "id": "biology-g12-u4-t16-q1-b",
+          "text": "Calculate allele frequencies using p and q"
+        },
+        {
+          "id": "biology-g12-u4-t16-q1-c",
+          "text": "Compare the three types of natural selection"
+        },
+        {
+          "id": "biology-g12-u4-t16-q1-d",
+          "text": "Describe the structure of haemoglobin"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t16-q1-a",
+      "explanation": "The section's learning objective is to appreciate the works of renowned anthropologists in Ethiopia.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t16-q2",
+      "type": "single_choice",
+      "text": "(Practice) What is the stated learning objective of section 4.3, 'Renowned Evolutionists in Ethiopia'?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t16-q2-a",
+          "text": "Appreciate the works of renowned evolutionists in Ethiopia"
+        },
+        {
+          "id": "biology-g12-u4-t16-q2-b",
+          "text": "Explain the Hardy–Weinberg equation"
+        },
+        {
+          "id": "biology-g12-u4-t16-q2-c",
+          "text": "Describe the Miller spark-discharge apparatus"
+        },
+        {
+          "id": "biology-g12-u4-t16-q2-d",
+          "text": "Classify all types of chromosomal mutations"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t16-q2-a",
+      "explanation": "The section's learning objective is to appreciate the works of renowned evolutionists in Ethiopia.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t16-q3",
+      "type": "single_choice",
+      "text": "(Practice) According to Activity 4.36, what are students asked to investigate?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t16-q3-a",
+          "text": "Human-evolution discoveries from Ethiopia and Ethiopian scientists involved in them"
+        },
+        {
+          "id": "biology-g12-u4-t16-q3-b",
+          "text": "The half-life of every radioactive isotope"
+        },
+        {
+          "id": "biology-g12-u4-t16-q3-c",
+          "text": "The anatomy of the Galápagos finches only"
+        },
+        {
+          "id": "biology-g12-u4-t16-q3-d",
+          "text": "The chemical structure of all amino acids"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t16-q3-a",
+      "explanation": "Activity 4.36 directs students to explore human-evolution discoveries from Ethiopia and the work of Ethiopian scientists involved in those discoveries.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t16-q4",
+      "type": "single_choice",
+      "text": "(Practice) Which set is listed in the unit summary as evidence supporting evolution?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t16-q4-a",
+          "text": "Palaeontology, comparative anatomy, comparative embryology and comparative biochemistry"
+        },
+        {
+          "id": "biology-g12-u4-t16-q4-b",
+          "text": "Only spontaneous generation and special creation"
+        },
+        {
+          "id": "biology-g12-u4-t16-q4-c",
+          "text": "Only migration and extinction"
+        },
+        {
+          "id": "biology-g12-u4-t16-q4-d",
+          "text": "Only use and disuse of organs"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t16-q4-a",
+      "explanation": "The unit summary lists the fossil record, comparative anatomy, comparative embryology and comparative biochemistry as evidence for evolution.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t16-q5",
+      "type": "single_choice",
+      "text": "(Practice) Which two methods of fossil dating are highlighted in the unit summary?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t16-q5-a",
+          "text": "Stratigraphy and radioactive carbon-14 dating"
+        },
+        {
+          "id": "biology-g12-u4-t16-q5-b",
+          "text": "Natural selection and genetic drift"
+        },
+        {
+          "id": "biology-g12-u4-t16-q5-c",
+          "text": "Allopatric and sympatric speciation"
+        },
+        {
+          "id": "biology-g12-u4-t16-q5-d",
+          "text": "Substitution and translocation"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t16-q5-a",
+      "explanation": "The summary identifies stratigraphy and radioactive carbon-14 dating as methods for dating fossils.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

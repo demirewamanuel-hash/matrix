@@ -1,0 +1,293 @@
+{
+  "id": "biology-g12-u4-t3",
+  "unitId": "biology-g12-u4",
+  "title": "Lamarckism: Use, Disuse and Inheritance of Acquired Traits",
+  "description": "Explains Lamarck’s theory, its four central postulates, the giraffe example, its stated significance and the genetic criticism described by the textbook. Printed pp.171–174.",
+  "learningObjectives": [
+    "Describe Lamarck’s theory of inheritance of acquired characters",
+    "Explain new needs, use and disuse, inheritance of acquired traits and speciation as presented by Lamarck",
+    "Use the giraffe example to explain the theory",
+    "Identify the textbook’s stated significance and criticism of Lamarckism"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u4t3-h1",
+        "level": 2,
+        "content": "Lamarckism"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t3-p1",
+        "content": "Jean-Baptiste de Lamarck (1744–1829) was a French naturalist who sought a naturalistic explanation for the diversity of modern organisms and animals in the fossil record. He proposed the theory of inheritance of acquired characters in 1809."
+      },
+      {
+        "type": "definition",
+        "id": "u4t3-d1",
+        "title": "Lamarckism",
+        "content": "A theory developed by Jean-Baptiste Lamarck claiming that organisms passed on to subsequent generations traits acquired during their lifetime."
+      },
+      {
+        "type": "heading",
+        "id": "u4t3-h2",
+        "level": 2,
+        "content": "Main postulates of Lamarckism"
+      },
+      {
+        "type": "heading",
+        "id": "u4t3-h3",
+        "level": 3,
+        "content": "New needs"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t3-p2",
+        "content": "Changes in environmental factors such as light, temperature, medium, food, air or migration were proposed to lead to new needs in living organisms. To fulfil these needs, organisms were said to exert special efforts, such as changes in habits or behaviour."
+      },
+      {
+        "type": "heading",
+        "id": "u4t3-h4",
+        "level": 3,
+        "content": "Use and disuse of organs"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t3-p3",
+        "content": "Lamarck suggested that when a structure or process is continually used, it becomes enlarged or more developed. Conversely, a structure or process that is not used, or is rarely used, becomes reduced in size or less developed."
+      },
+      {
+        "type": "heading",
+        "id": "u4t3-h5",
+        "level": 3,
+        "content": "Inheritance of acquired traits"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t3-p4",
+        "content": "Lamarck believed that traits changed or acquired during an individual’s lifetime could be passed on to offspring. In his giraffe example, individuals that strained to reach higher leaves were proposed to develop longer necks and pass this acquired trait to their offspring."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t3-f1",
+        "content": "The illustration presents Lamarck’s explanation that repeated stretching lengthens a giraffe’s neck and that the acquired trait is inherited by offspring.",
+        "figure": {
+          "src": "/figures/figure-4-10-lamarck-giraffe.png",
+          "alt": "Illustration of Lamarck’s giraffe explanation, showing giraffes stretching their necks toward higher leaves and a later generation with longer necks.",
+          "caption": "Figure 4.10. Lamarck’s ideas of use and disuse and the inheritance of acquired traits (printed p.173)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t3-p5",
+        "content": "The textbook states that Lamarckian inheritance has since been disproved by discoveries in genetics. It also notes that Lamarck believed evolutionary change took place gradually and constantly."
+      },
+      {
+        "type": "heading",
+        "id": "u4t3-h6",
+        "level": 2,
+        "content": "Significance of Lamarckism"
+      },
+      {
+        "type": "list",
+        "id": "u4t3-l1",
+        "ordered": false,
+        "items": [
+          "It was the first comprehensive theory of biological evolution.",
+          "It attempted to explain vestigial organs through continuous disuse. The textbook describes vestigial organs as structures that are no longer in use.",
+          "It used examples of body structures becoming more developed through continued use, such as strong jaw muscles and claws in carnivores.",
+          "It stimulated other biologists to look for mechanisms of organic change."
+        ]
+      },
+      {
+        "type": "callout",
+        "id": "u4t3-c1",
+        "title": "Textbook activities",
+        "content": "Activity 4.6 asks learners to search for evidence used to support Lamarck’s theory and criticisms of it. Activity 4.5 is a class debate about theories of the origin of life; its listed groups include creationists, spontaneous-generation supporters, eternalists, cosmozoans and abiogenesis supporters.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t3-c2",
+        "title": "Unit review question requiring care",
+        "content": "The unit review asks which evolutionary ideas Lamarck and Darwin fully agreed on. The textbook pages examined do not state a definitive shared proposition, so this item is not assigned an automatic answer.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t3-c3",
+        "title": "Unverified review question 21",
+        "content": "The textbook asks which evolutionary idea Lamarck and Darwin fully agree on. The supplied discussion explains their theories separately but does not state a definitive shared proposition; no automatic answer is assigned.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u4-t3-q1",
+      "type": "single_choice",
+      "text": "(Textbook review question 11) The theory of inheritance of acquired characters was given by:",
+      "options": [
+        {
+          "id": "biology-g12-u4-t3-q1-a",
+          "text": "Wallace"
+        },
+        {
+          "id": "biology-g12-u4-t3-q1-b",
+          "text": "Darwin"
+        },
+        {
+          "id": "biology-g12-u4-t3-q1-c",
+          "text": "Lamarck"
+        },
+        {
+          "id": "biology-g12-u4-t3-q1-d",
+          "text": "Hugo de Vries"
+        },
+        {
+          "id": "biology-g12-u4-t3-q1-e",
+          "text": "Mendel"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t3-q1-c",
+      "explanation": "The textbook identifies Lamarck as the proposer of inheritance of acquired characters in 1809.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t3-q2",
+      "type": "single_choice",
+      "text": "(Practice) Which Lamarckian postulate states that frequently used structures become more developed?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t3-q2-a",
+          "text": "Use and disuse"
+        },
+        {
+          "id": "biology-g12-u4-t3-q2-b",
+          "text": "Natural selection"
+        },
+        {
+          "id": "biology-g12-u4-t3-q2-c",
+          "text": "Genetic drift"
+        },
+        {
+          "id": "biology-g12-u4-t3-q2-d",
+          "text": "Reproductive isolation"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t3-q2-a",
+      "explanation": "Lamarck proposed that continuous use enlarges or develops a structure, while disuse reduces it.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t3-q3",
+      "type": "single_choice",
+      "text": "(Practice) In Lamarck's explanation of giraffe evolution, what caused an individual giraffe's neck to become longer?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t3-q3-a",
+          "text": "Repeated stretching to reach higher leaves"
+        },
+        {
+          "id": "biology-g12-u4-t3-q3-b",
+          "text": "Random mating between separate populations"
+        },
+        {
+          "id": "biology-g12-u4-t3-q3-c",
+          "text": "A sudden change in chromosome number"
+        },
+        {
+          "id": "biology-g12-u4-t3-q3-d",
+          "text": "The loss of all neck muscles"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t3-q3-a",
+      "explanation": "The textbook's illustration shows giraffes stretching to reach higher branches; Lamarck proposed that use lengthened the neck.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t3-q4",
+      "type": "single_choice",
+      "text": "(Practice) What did Lamarck believe about acquired characters?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t3-q4-a",
+          "text": "They could be transmitted from parents to offspring"
+        },
+        {
+          "id": "biology-g12-u4-t3-q4-b",
+          "text": "They could never affect an organism"
+        },
+        {
+          "id": "biology-g12-u4-t3-q4-c",
+          "text": "They were always caused by radioactive decay"
+        },
+        {
+          "id": "biology-g12-u4-t3-q4-d",
+          "text": "They occurred only in fossils"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t3-q4-a",
+      "explanation": "Lamarck believed that characters acquired during an individual's lifetime could be inherited by offspring.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t3-q5",
+      "type": "single_choice",
+      "text": "(Practice) According to the textbook, what happened to the theory of inheritance of acquired traits after discoveries in genetics?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t3-q5-a",
+          "text": "It was disproved"
+        },
+        {
+          "id": "biology-g12-u4-t3-q5-b",
+          "text": "It became the basis of DNA sequencing"
+        },
+        {
+          "id": "biology-g12-u4-t3-q5-c",
+          "text": "It replaced all evidence from fossils"
+        },
+        {
+          "id": "biology-g12-u4-t3-q5-d",
+          "text": "It was renamed genetic drift"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t3-q5-a",
+      "explanation": "The textbook states that Lamarckian inheritance has since been disproved by discoveries in genetics.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t3-q6",
+      "type": "single_choice",
+      "text": "(Practice) Which contribution of Lamarckism is highlighted in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t3-q6-a",
+          "text": "It was the first comprehensive theory of biological evolution"
+        },
+        {
+          "id": "biology-g12-u4-t3-q6-b",
+          "text": "It established the Hardy–Weinberg equations"
+        },
+        {
+          "id": "biology-g12-u4-t3-q6-c",
+          "text": "It discovered the structure of DNA"
+        },
+        {
+          "id": "biology-g12-u4-t3-q6-d",
+          "text": "It explained radiometric dating"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t3-q6-a",
+      "explanation": "The textbook lists its significance as the first comprehensive theory of biological evolution, among other points.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

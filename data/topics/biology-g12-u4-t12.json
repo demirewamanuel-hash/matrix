@@ -1,0 +1,375 @@
+{
+  "id": "biology-g12-u4-t12",
+  "unitId": "biology-g12-u4",
+  "title": "Human Evolution and Ethiopian Fossil Discoveries",
+  "description": "Covers primate evolutionary trees, common ancestry, the human lineage, Lucy and Ardi, brain-size changes, migration from Africa and adaptations described in the Grade 12 textbook. Printed pp.200–208.",
+  "learningObjectives": [
+    "Outline the evolutionary relationships of modern primates and humans",
+    "Explain the meaning of branching points and common ancestors in evolutionary trees",
+    "Describe the discoveries and significance of Lucy and Ardi",
+    "Explain the changes in brain size and bipedalism described in the textbook",
+    "Describe the migration of modern humans and selected adaptations to different environments"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u4t12-h1",
+        "level": 2,
+        "content": "Human evolution"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-p1",
+        "content": "The textbook explains that the human evolutionary lineage has continued for millions of years and has given rise to old-world monkeys, new-world monkeys, great apes and different species of humans. It cautions against saying that modern humans evolved directly from modern monkeys, apes or chimpanzees. Modern humans belong to Homo sapiens."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-p2",
+        "content": "The textbook identifies two features that distinguish modern humans from other primates: a very large brain and bipedalism, the ability to walk upright on two legs."
+      },
+      {
+        "type": "callout",
+        "id": "u4t12-c1",
+        "title": "Key terms as used in the textbook",
+        "content": "Genus (plural genera): a group of closely related species. Hominin: the textbook uses this term for members of the genus Homo, including modern humans, Neanderthals and Homo erectus. Hominid: the textbook describes this as including species in the genus Homo together with species such as Ardipithecus ramidus and Australopithecus afarensis (Lucy).",
+        "variant": "info"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-f1",
+        "content": "The tree shows branching relationships among modern primate groups and a time scale extending from the Eocene toward the present.",
+        "figure": {
+          "src": "/figures/figure-4-27-modern-primate-tree.png",
+          "alt": "Branching evolutionary tree of modern primates, including lemur, tarsius, galago, saimiri, pithecia, lagothrix, macaque, colobus, hylobates, pongo, gorilla, pan and Homo.",
+          "caption": "Figure 4.27. The evolutionary tree for modern primates (printed p.201)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-p3",
+        "content": "The textbook explains that branching points in an evolutionary tree represent ancestors. At a branching point, an ancestral type is assumed to have divided into populations that later evolved along different lines. It gives humans and chimpanzees as having evolved from a common ancestor that lived about six million years ago."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-f2",
+        "content": "The diagram identifies branching points representing extinct common ancestors of the great apes and humans.",
+        "figure": {
+          "src": "/figures/figure-4-28-humans-and-great-apes-tree.png",
+          "alt": "Diagram showing the evolutionary relationships among orangutan, gorilla, chimpanzee, bonobo and human, with estimated ancestral branches and chromosome numbers.",
+          "caption": "Figure 4.28. The evolutionary tree of humans and the great apes (printed p.202)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-f3",
+        "content": "The timeline places major primate and human-lineage groups along a geological time scale.",
+        "figure": {
+          "src": "/figures/figure-4-29-hominin-hominid-timeline.png",
+          "alt": "Timeline showing major hominin and hominid groups, including Old World monkeys, apes, Ardipithecus and Homo over millions of years.",
+          "caption": "Figure 4.29. A timeline for the major hominin and hominid species (printed p.203)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-f4",
+        "content": "The figure organizes selected fossils of the human family along geological time and labels discoveries and taxa.",
+        "figure": {
+          "src": "/figures/figure-4-30-human-fossil-timeline.png",
+          "alt": "Timeline and fossil images showing members of the human family, including Sahelanthropus, Orrorin, Ardipithecus, Australopithecus and Homo species.",
+          "caption": "Figure 4.30. A timeline for the fossils of the human family (printed p.203)."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u4t12-h2",
+        "level": 2,
+        "content": "Lucy and Ardi"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-p4",
+        "content": "Lucy was discovered by Donald Johanson and Tom Gray in 1974 at Hadar, Ethiopia. The textbook dates Lucy to about 3.2 million years ago and identifies her as an adult female of Australopithecus afarensis. Her skeleton was about 40% complete. The pelvis, femur and tibia indicate bipedal walking, although the textbook also notes evidence of partly arboreal (tree-dwelling) life."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-f5",
+        "content": "The figure shows fossil remains and a reconstructed display of Lucy, Australopithecus afarensis.",
+        "figure": {
+          "src": "/figures/figure-4-31-lucy-fossil.png",
+          "alt": "The original Lucy fossil bones and a museum display with a reconstructed skeleton.",
+          "caption": "Figure 4.31. A – The original Lucy fossil; B – The Lucy display including reconstructed parts (printed p.204)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-p5",
+        "content": "The textbook states that Lucy was about 107 cm tall and weighed about 28 kg. Her humerus and femur proportions were midway between those of modern humans and chimpanzees. Lucy had a brain about the same size as a chimpanzee, and the text says her discovery helped establish that bipedalism came before large brains."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-p6",
+        "content": "The Ardi fossil, along with similar fossils, was first discovered in 1992 in the Afar desert in Ethiopia. After years of analysis, research papers were published in 2009. Ardi was a female Ardipithecus ramidus, about 4.4 million years old and 1.2 million years older than Lucy. The textbook describes Ardi as bipedal and also adapted for arboreal life."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-f6",
+        "content": "The figure combines fossil remains and a reconstruction showing the textbook’s interpretation of Ardipithecus as adapted for both upright walking and tree-dwelling.",
+        "figure": {
+          "src": "/figures/figure-4-32-ardi-fossil.png",
+          "alt": "Image of Ardipithecus fossil bones beside a reconstruction of the animal in a wooded environment.",
+          "caption": "Figure 4.32. A relatively complete skeleton of Ardipithecus, which lived 4.4 million years ago; B shows adaptations for bipedal walking and arboreal life (printed p.205)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-p7",
+        "content": "The textbook describes Ardi as the nearest fossil to the common ancestor of humans and chimpanzees found so far. It says this finding suggests that the common ancestor could not have resembled a chimpanzee, because chimpanzees are not truly bipedal."
+      },
+      {
+        "type": "heading",
+        "id": "u4t12-h3",
+        "level": 2,
+        "content": "Changes in brain size during human evolution"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-p8",
+        "content": "The textbook says brain size increased during human evolution. It gives a brain-to-body-mass proportion of 0.7%–1.0% for Australopithecus and 1.8%–2.3% for modern humans. It also states that the brain of Homo sapiens uses 25% of resting energy requirements, compared with 8% in great apes."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-p9",
+        "content": "The textbook lists advantages associated with a larger brain: running faster and in a more upright posture, planning in advance to avoid attack, and developing and using tools and weapons. It notes that these abilities also depend on physical adaptations such as longer legs, more nimble fingers and a straighter spine."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-f7",
+        "content": "The graph compares cranial capacity in a sequence of hominid forms and shows an increase toward modern Homo sapiens.",
+        "figure": {
+          "src": "/figures/figure-4-33-brain-size-hominids.png",
+          "alt": "Graph comparing cranial capacity in different hominids over millions of years, with skull illustrations.",
+          "caption": "Figure 4.33. Brain size in different hominids (printed p.206)."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u4t12-h4",
+        "level": 2,
+        "content": "Migration of modern humans and adaptation"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-p10",
+        "content": "The textbook states that Homo sapiens first appeared in Africa and later migrated to other parts of the world. Figure 4.34 shows migration routes and estimated times, with the caption noting that migration began in East Africa."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-f8",
+        "content": "The map shows dispersal routes from Africa and dates associated with different stages of migration.",
+        "figure": {
+          "src": "/figures/figure-4-34-out-of-africa-migration.png",
+          "alt": "World map showing routes and dates for the migration of modern humans out of Africa, with genetic admixture symbols.",
+          "caption": "Figure 4.34. The migration of modern humans out of Africa – it all begins in East Africa (printed p.207)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t12-p11",
+        "content": "As human populations moved into different environments, different selection pressures influenced their evolution. The textbook gives examples of features associated with colder climates: a shorter, more compact body shape that reduces heat loss, increased adipose tissue under the skin as insulation, and increased hairiness that reduces heat loss by convection. It notes that classification of human “races” is difficult and that there is disagreement about its exact nature."
+      },
+      {
+        "type": "callout",
+        "id": "u4t12-c2",
+        "title": "Textbook activities",
+        "content": "Activity 4.21 asks learners to discuss tool use by early hominids, the Homo sapiens evolutionary tree, preservation of non-human primates and the common ancestor of humans and chimpanzees. Activity 4.23 asks learners to research human evolution. Activities 4.24–4.27 address differences among human populations and the discoveries of Lucy, Ardi and Selam in Ethiopia.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t12-c3",
+        "title": "Unit review exercise",
+        "content": "The final essay asks learners to discuss the common ancestor with chimpanzees, early humans, the importance of bipedalism and large brain size, and the significance of Lucy, Ardi and Selam fossils.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t12-c4",
+        "title": "Review question requiring review",
+        "content": "The multiple-choice question asking for the direct ancestor of Homo sapiens is retained for manual review because the textbook presents a branching evolutionary tree and several human-lineage fossils but does not name one direct ancestor in the reviewed text.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t12-c5",
+        "title": "Unverified review question 14",
+        "content": "The textbook asks for the direct ancestor of Homo sapiens. The supplied section presents a branching tree and several fossil species, but does not identify one direct ancestor; answer-key verification is required.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u4-t12-q1",
+      "type": "single_choice",
+      "text": "(Practice) Which two features does the textbook identify as particularly distinguishing modern humans from other primates?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t12-q1-a",
+          "text": "A very large brain and bipedalism"
+        },
+        {
+          "id": "biology-g12-u4-t12-q1-b",
+          "text": "Wings and gill slits"
+        },
+        {
+          "id": "biology-g12-u4-t12-q1-c",
+          "text": "A tail and four walking legs"
+        },
+        {
+          "id": "biology-g12-u4-t12-q1-d",
+          "text": "A shell and external gills"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t12-q1-a",
+      "explanation": "The textbook identifies a very large brain and the ability to walk truly upright on two legs as distinguishing features.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t12-q2",
+      "type": "single_choice",
+      "text": "(Practice) Which species did Lucy belong to?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t12-q2-a",
+          "text": "Australopithecus afarensis"
+        },
+        {
+          "id": "biology-g12-u4-t12-q2-b",
+          "text": "Ardipithecus ramidus"
+        },
+        {
+          "id": "biology-g12-u4-t12-q2-c",
+          "text": "Homo erectus"
+        },
+        {
+          "id": "biology-g12-u4-t12-q2-d",
+          "text": "Homo sapiens"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t12-q2-a",
+      "explanation": "The textbook identifies Lucy as an adult female Australopithecus afarensis.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t12-q3",
+      "type": "single_choice",
+      "text": "(Practice) Where was the Lucy fossil discovered?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t12-q3-a",
+          "text": "Hadar, Ethiopia"
+        },
+        {
+          "id": "biology-g12-u4-t12-q3-b",
+          "text": "The Galápagos Islands"
+        },
+        {
+          "id": "biology-g12-u4-t12-q3-c",
+          "text": "The Arctic"
+        },
+        {
+          "id": "biology-g12-u4-t12-q3-d",
+          "text": "The island of Java"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t12-q3-a",
+      "explanation": "The textbook states that Donald Johanson and Tom Gray discovered Lucy in 1974 at Hadar, Ethiopia.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t12-q4",
+      "type": "single_choice",
+      "text": "(Practice) How old is the Ardi fossil according to the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t12-q4-a",
+          "text": "About 4.4 million years"
+        },
+        {
+          "id": "biology-g12-u4-t12-q4-b",
+          "text": "About 3.2 million years"
+        },
+        {
+          "id": "biology-g12-u4-t12-q4-c",
+          "text": "About 2.4 million years"
+        },
+        {
+          "id": "biology-g12-u4-t12-q4-d",
+          "text": "About 100,000 years"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t12-q4-a",
+      "explanation": "The textbook identifies Ardi as approximately 4.4 million years old.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t12-q5",
+      "type": "single_choice",
+      "text": "(Practice) Which species did Ardi belong to?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t12-q5-a",
+          "text": "Ardipithecus ramidus"
+        },
+        {
+          "id": "biology-g12-u4-t12-q5-b",
+          "text": "Australopithecus afarensis"
+        },
+        {
+          "id": "biology-g12-u4-t12-q5-c",
+          "text": "Homo erectus"
+        },
+        {
+          "id": "biology-g12-u4-t12-q5-d",
+          "text": "Homo sapiens"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t12-q5-a",
+      "explanation": "The textbook identifies Ardi as a female belonging to Ardipithecus ramidus.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t12-q6",
+      "type": "single_choice",
+      "text": "(Practice) What does the textbook say about the sequence of bipedalism and large brain size?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t12-q6-a",
+          "text": "Bipedalism appeared before large brains"
+        },
+        {
+          "id": "biology-g12-u4-t12-q6-b",
+          "text": "Large brains appeared before bipedalism"
+        },
+        {
+          "id": "biology-g12-u4-t12-q6-c",
+          "text": "They appeared only in modern humans at the same time"
+        },
+        {
+          "id": "biology-g12-u4-t12-q6-d",
+          "text": "The textbook gives no relationship between them"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t12-q6-a",
+      "explanation": "The discussion of Lucy states that bipedalism came before large brains.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "id": "biology-g12-u4-t13",
+  "unitId": "biology-g12-u4",
+  "title": "Mutation: Point Mutations and Chromosomal Mutations",
+  "description": "Covers mutation, mutagens, spontaneous and induced changes, point mutations, substitution/addition/deletion, frameshifts, sickle-cell anaemia and structural or numerical chromosome changes. Printed pp.208–215.",
+  "learningObjectives": [
+    "Define mutation and distinguish spontaneous from induced mutation",
+    "Identify common mutagens listed in the textbook",
+    "Describe substitution, addition and deletion mutations",
+    "Distinguish silent, missense and nonsense mutations",
+    "Describe structural and numerical chromosomal mutations and selected effects"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u4t13-h1",
+        "level": 2,
+        "content": "Mutation"
+      },
+      {
+        "type": "definition",
+        "id": "u4t13-d1",
+        "title": "Mutation",
+        "content": "A random change in genetic information."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t13-p1",
+        "content": "The textbook divides mutations into spontaneous and induced mutations. If the agent causing the mutation cannot be identified, it is called a spontaneous mutation. If the cause can be identified, it is called an induced mutation."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t13-p2",
+        "content": "The textbook lists radiation, X-rays, ultraviolet radiation, nuclear radiation and certain chemical substances as agents that can cause mutations. Such agents are also called mutagenic agents or mutagens."
+      },
+      {
+        "type": "heading",
+        "id": "u4t13-h2",
+        "level": 2,
+        "content": "Point mutations"
+      },
+      {
+        "type": "definition",
+        "id": "u4t13-d2",
+        "title": "Point mutation",
+        "content": "A change involving a single nucleotide in DNA. The textbook says point mutations commonly occur when one base in a DNA sequence is altered, often through an error during DNA replication."
+      },
+      {
+        "type": "list",
+        "id": "u4t13-l1",
+        "ordered": false,
+        "items": [
+          "Substitution – one base is replaced by another.",
+          "Addition – an extra base is added.",
+          "Deletion – a base is omitted from the sequence."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t13-p3",
+        "content": "The textbook explains that a point mutation can change the codon and may result in a different protein or no protein being made. It gives the example of a codon changing from UUU to UCU."
+      },
+      {
+        "type": "table",
+        "id": "u4t13-t1",
+        "headers": [
+          "Type",
+          "Description",
+          "Example shown in the textbook",
+          "Effect"
+        ],
+        "rows": [
+          [
+            "Silent",
+            "The mutated codon codes for the same amino acid.",
+            "CAA (glutamine) → CAG (glutamine)",
+            "None"
+          ],
+          [
+            "Missense",
+            "The mutated codon codes for a different amino acid.",
+            "CAA (glutamine) → CCA (proline)",
+            "Variable"
+          ],
+          [
+            "Nonsense",
+            "The mutated codon is a premature stop codon.",
+            "CAA (glutamine) → UAA (stop), usually",
+            "Serious"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t13-f1",
+        "content": "The figure compares an original sequence with a mutated sequence in which one base in a triplet is replaced.",
+        "figure": {
+          "src": "/figures/figure-4-35-substitution-mutation.png",
+          "alt": "Comparison of original and mutated DNA triplet sequences showing a base substitution and the amino acids encoded.",
+          "caption": "Figure 4.35. A substitution mutation (printed p.210)."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t13-p4",
+        "content": "The textbook gives an example in which a triplet ATT changes to ATG. The original triplet codes for isoleucine, while ATG codes for methionine. The text notes that one amino-acid change does not always make a functional change."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t13-p5",
+        "content": "A substitution in the gene coding for haemoglobin can change the triplet from GAG to GTG. This results in valine replacing glutamate in the polypeptide chain and produces the haemoglobin molecule associated with sickle-cell anaemia."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t13-f2",
+        "content": "The figure shows the amino-acid sequence difference described in the textbook for normal haemoglobin and sickle-cell haemoglobin.",
+        "figure": {
+          "src": "/figures/figure-4-36-sickle-cell-anaemia.png",
+          "alt": "Comparison of normal and sickle-cell haemoglobin amino-acid sequences, highlighting glutamic acid replaced by valine.",
+          "caption": "Figure 4.36. Sickle-cell anaemia (printed p.210)."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u4t13-h3",
+        "level": 2,
+        "content": "Addition, deletion and frameshift mutations"
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t13-p6",
+        "content": "In a deletion mutation, a base is missed out during replication; in an addition mutation, an extra base is inserted. The textbook explains that additions and deletions can shift the reading frame, changing the sequence of triplets after the mutation and potentially producing a different mRNA and non-functional protein."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t13-f3",
+        "content": "The diagram illustrates how substitution, addition and deletion affect the DNA sequence and may cause a frameshift.",
+        "figure": {
+          "src": "/figures/figure-4-37-point-mutation-types.png",
+          "alt": "Diagram comparing original DNA sequence, base substitution, base addition and base deletion, with reading-frame changes indicated.",
+          "caption": "Figure 4.37. Types of point mutation (printed p.211)."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u4t13-h4",
+        "level": 2,
+        "content": "Chromosomal mutations"
+      },
+      {
+        "type": "definition",
+        "id": "u4t13-d3",
+        "title": "Chromosomal mutation",
+        "content": "A mutation involving a long segment of DNA and a change in the arrangement or structure of chromosomes."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t13-p7",
+        "content": "The textbook states that chromosomal mutations most often occur during meiosis at crossing over in prophase I. Structural types include duplication, deletion, inversion and translocation. The text describes these as larger events than point mutations and notes that they may cause cell death or affect the whole organism."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t13-f4",
+        "content": "The figure compares four changes in chromosome structure: duplication, deletion, inversion and translocation.",
+        "figure": {
+          "src": "/figures/figure-4-38-chromosomal-mutation-types.png",
+          "alt": "Four diagrams showing duplication, deletion, inversion and translocation in chromosome segments.",
+          "caption": "Figure 4.38. Types of chromosomal mutations (printed p.212)."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u4t13-h5",
+        "level": 3,
+        "content": "Structural chromosomal mutations"
+      },
+      {
+        "type": "list",
+        "id": "u4t13-l2",
+        "ordered": false,
+        "items": [
+          "Inversion: a chromosome segment is removed and reattached in the opposite direction. The textbook distinguishes paracentric and pericentric inversion according to whether the centromere is included.",
+          "Deletion: a chromosome segment is removed. The textbook mentions terminal deletion, interstitial deletion and microdeletions.",
+          "Duplication or amplification: an extra copy of a chromosome segment or the entire chromosome is present.",
+          "Translocation: a chromosome segment breaks off and relocates to a different chromosome. Reciprocal and Robertsonian translocations are described."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "u4t13-h6",
+        "level": 3,
+        "content": "Chromosomal mutations that change chromosome number"
+      },
+      {
+        "type": "list",
+        "id": "u4t13-l3",
+        "ordered": false,
+        "items": [
+          "Aneuploidy: loss or addition of a chromosome, which the textbook associates with nondisjunction during meiosis or mitosis.",
+          "Polyploidy: the creation of more than two sets of genomes within an organism. The textbook says it is observed in some plants and may be associated with gigantism and reduced fertility."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t13-p8",
+        "content": "The textbook gives examples of genetic disorders associated with chromosome-number changes: trisomy 21 (Down syndrome), trisomy 18, trisomy 13, Klinefelter syndrome, XYY syndrome, Turner syndrome and Triple X syndrome."
+      },
+      {
+        "type": "paragraph",
+        "id": "u4t13-p9",
+        "content": "The textbook notes that mutations may sometimes benefit an organism, giving lactose tolerance as an example of a trait that can provide an advantage in populations that depend on cows and goats for food. It also states that chromosomal mutations may be dangerous or detrimental and can cause problems in animals, plants and humans."
+      },
+      {
+        "type": "callout",
+        "id": "u4t13-c1",
+        "title": "Textbook activities",
+        "content": "Activity 4.28 asks learners to discuss causes and effects of mutation. Activity 4.29 asks learners to investigate possible causes and consequences of gene mutations. Activity 4.30 asks learners to report on types of chromosome mutations, including inversion, deletion, insertion and duplication.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "u4t13-c2",
+        "title": "Unit review exercise",
+        "content": "The unit review asks learners to explain how mutation contributes to speciation and to describe the importance of mutation among the factors that separate populations.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u4-t13-q1",
+      "type": "single_choice",
+      "text": "(Practice) What is a mutation?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t13-q1-a",
+          "text": "A random change in genetic information"
+        },
+        {
+          "id": "biology-g12-u4-t13-q1-b",
+          "text": "A movement of individuals between populations"
+        },
+        {
+          "id": "biology-g12-u4-t13-q1-c",
+          "text": "A preserved impression of an organism"
+        },
+        {
+          "id": "biology-g12-u4-t13-q1-d",
+          "text": "A change in habitat preference only"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t13-q1-a",
+      "explanation": "The textbook defines mutation as a random change in genetic information.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t13-q2",
+      "type": "single_choice",
+      "text": "(Practice) What is an induced mutation?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t13-q2-a",
+          "text": "A mutation for which the causative agent can be identified"
+        },
+        {
+          "id": "biology-g12-u4-t13-q2-b",
+          "text": "A mutation with no possible cause"
+        },
+        {
+          "id": "biology-g12-u4-t13-q2-c",
+          "text": "A change that occurs only during fossilisation"
+        },
+        {
+          "id": "biology-g12-u4-t13-q2-d",
+          "text": "A change caused only by natural selection"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t13-q2-a",
+      "explanation": "The textbook calls a mutation induced when the agent causing it can be identified.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t13-q3",
+      "type": "single_choice",
+      "text": "(Practice) Which group contains the three point-mutation types listed in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t13-q3-a",
+          "text": "Substitution, addition and deletion"
+        },
+        {
+          "id": "biology-g12-u4-t13-q3-b",
+          "text": "Inversion, stratigraphy and migration"
+        },
+        {
+          "id": "biology-g12-u4-t13-q3-c",
+          "text": "Bottleneck, founder and gene flow"
+        },
+        {
+          "id": "biology-g12-u4-t13-q3-d",
+          "text": "Homology, analogy and embryology"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t13-q3-a",
+      "explanation": "The textbook lists substitution, addition and deletion as point mutations.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t13-q4",
+      "type": "single_choice",
+      "text": "(Practice) What is a frameshift mutation commonly associated with?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t13-q4-a",
+          "text": "The addition or deletion of a base that alters the reading frame"
+        },
+        {
+          "id": "biology-g12-u4-t13-q4-b",
+          "text": "A change in the location of an entire population"
+        },
+        {
+          "id": "biology-g12-u4-t13-q4-c",
+          "text": "A fossil being dated by rock strata"
+        },
+        {
+          "id": "biology-g12-u4-t13-q4-d",
+          "text": "A protein gaining an extra organ"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t13-q4-a",
+      "explanation": "The textbook explains that addition or deletion of a base can shift the reading frame and alter the downstream sequence.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t13-q5",
+      "type": "single_choice",
+      "text": "(Practice) Which type of chromosomal mutation reverses a segment of a chromosome?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t13-q5-a",
+          "text": "Inversion"
+        },
+        {
+          "id": "biology-g12-u4-t13-q5-b",
+          "text": "Deletion"
+        },
+        {
+          "id": "biology-g12-u4-t13-q5-c",
+          "text": "Duplication"
+        },
+        {
+          "id": "biology-g12-u4-t13-q5-d",
+          "text": "Translocation"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t13-q5-a",
+      "explanation": "The textbook defines inversion as a chromosome segment being reversed from end to end.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t13-q6",
+      "type": "single_choice",
+      "text": "(Practice) Which chromosomal mutation occurs when a segment moves to a different chromosome?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t13-q6-a",
+          "text": "Translocation"
+        },
+        {
+          "id": "biology-g12-u4-t13-q6-b",
+          "text": "Substitution"
+        },
+        {
+          "id": "biology-g12-u4-t13-q6-c",
+          "text": "Silent mutation"
+        },
+        {
+          "id": "biology-g12-u4-t13-q6-d",
+          "text": "Polyploidy"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t13-q6-a",
+      "explanation": "The textbook describes translocation as a chromosome segment breaking off and relocating to a different chromosome.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u4-t13-q7",
+      "type": "single_choice",
+      "text": "(Practice) What is aneuploidy, as described in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u4-t13-q7-a",
+          "text": "A loss or addition of a chromosome"
+        },
+        {
+          "id": "biology-g12-u4-t13-q7-b",
+          "text": "A change in one DNA base only"
+        },
+        {
+          "id": "biology-g12-u4-t13-q7-c",
+          "text": "The formation of a fossil impression"
+        },
+        {
+          "id": "biology-g12-u4-t13-q7-d",
+          "text": "The movement of alleles between populations"
+        }
+      ],
+      "correctOptionId": "biology-g12-u4-t13-q7-a",
+      "explanation": "The textbook describes aneuploidy as a loss or addition of a chromosome, often due to nondisjunction.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}
