@@ -1,0 +1,201 @@
+{
+  "id": "biology-g12-u1-t4",
+  "unitId": "biology-g12-u1",
+  "title": "Food and Nutrition Security",
+  "description": "Explains food security and nutrition security, the consequences of food and nutrition insecurity, the contribution of Biology to food production, and the malnutrition types illustrated in the textbook. Based on section 1.2, printed pp. 11–13.",
+  "learningObjectives": [
+    "Define food security and nutrition security",
+    "Describe conditions needed to achieve food security",
+    "Identify forms of malnutrition and explain Biology’s contribution to food security"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t4-h1",
+        "level": 2,
+        "content": "Food security"
+      },
+      {
+        "type": "definition",
+        "id": "t4-d1",
+        "title": "Food security",
+        "content": "A state in which all people have physical, social and economic access to sufficient, safe and nutritious food that meets their food preferences and dietary needs for an active and healthy life at all times."
+      },
+      {
+        "type": "paragraph",
+        "id": "t4-p1",
+        "content": "The textbook attributes this definition to the United Nations Committee on World Food Security. It notes that food insecurity is rooted in poverty and has long-term effects on families, communities and countries. Prolonged undernourishment can stunt growth, slow cognitive development and increase susceptibility to illness."
+      },
+      {
+        "type": "heading",
+        "id": "t4-h2",
+        "level": 2,
+        "content": "Nutrition security"
+      },
+      {
+        "type": "definition",
+        "id": "t4-d2",
+        "title": "Nutrition security",
+        "content": "A situation in which individuals have access to sufficient, safe and nutritious foods; safe water and adequate sanitation; health-care services; and knowledge of sound household and community practices in child care, food storage and preparation, and hygiene."
+      },
+      {
+        "type": "paragraph",
+        "id": "t4-p2",
+        "content": "The textbook states that food security is ensured when enough food is available for everyone in a country, individuals can buy food of acceptable quality, and there is no barrier to accessing it."
+      },
+      {
+        "type": "heading",
+        "id": "t4-h3",
+        "level": 2,
+        "content": "Types of malnutrition shown in the textbook"
+      },
+      {
+        "type": "table",
+        "id": "t4-t1",
+        "headers": [
+          "Status shown",
+          "Description in the figure"
+        ],
+        "rows": [
+          [
+            "Overnutrition",
+            "Too fat for height and age."
+          ],
+          [
+            "Wasting",
+            "Too thin for height."
+          ],
+          [
+            "Stunting",
+            "Too short for age."
+          ],
+          [
+            "Good nutritional status",
+            "May still suffer micronutrient deficiencies."
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "t4-h4",
+        "level": 2,
+        "content": "The role of Biology in food security"
+      },
+      {
+        "type": "paragraph",
+        "id": "t4-p3",
+        "content": "Biology contributes by producing high-nutrient staple crops and developing new products that can combat malnutrition and improve food utilization. Biotechnologists design food-processing methods and machinery. The textbook also notes that innovations can support consistent flavour, colour and texture and large-scale production."
+      },
+      {
+        "type": "callout",
+        "id": "t4-c1",
+        "title": "Textbook activity 1.3a",
+        "content": "Write notes addressing: What factors influence food availability? What is the difference between food security, nutritional security and food insecurity? What are the effects of food and nutritional insecurity?",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "t4-c2",
+        "title": "Textbook activity 1.3b",
+        "content": "In a group of 5–10 students, grow different vegetables in the school compound or in pots to demonstrate how food can be secured in a small area.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "t4-c3",
+        "title": "Self-questioning",
+        "content": "Which biological application is important for maintaining food security?",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t4-q1",
+      "type": "single_choice",
+      "text": "Which statement matches the textbook definition of food security?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t4-q1-a",
+          "text": "Having access only to any quantity of food"
+        },
+        {
+          "id": "biology-g12-u1-t4-q1-b",
+          "text": "Physical, social and economic access to sufficient, safe and nutritious food"
+        },
+        {
+          "id": "biology-g12-u1-t4-q1-c",
+          "text": "Having food available only during harvest seasons"
+        },
+        {
+          "id": "biology-g12-u1-t4-q1-d",
+          "text": "Having access to food without considering dietary needs"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t4-q1-b",
+      "explanation": "Food security is defined as physical, social and economic access to sufficient, safe and nutritious food that meets food preferences and dietary needs at all times.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t4-q2",
+      "type": "single_choice",
+      "text": "Which additional conditions are included in the textbook's description of nutrition security?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t4-q2-a",
+          "text": "Safe water, adequate sanitation and access to health-care services"
+        },
+        {
+          "id": "biology-g12-u1-t4-q2-b",
+          "text": "Access to imported foods only"
+        },
+        {
+          "id": "biology-g12-u1-t4-q2-c",
+          "text": "Ownership of agricultural machinery"
+        },
+        {
+          "id": "biology-g12-u1-t4-q2-d",
+          "text": "Use of food supplements instead of meals"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t4-q2-a",
+      "explanation": "Nutrition security includes access to safe water, adequate sanitation, health-care services, and knowledge of sound care, storage, preparation and hygiene practices.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t4-q3",
+      "type": "single_choice",
+      "text": "Which is identified as a possible effect of prolonged undernourishment?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t4-q3-a",
+          "text": "Increased height in all children"
+        },
+        {
+          "id": "biology-g12-u1-t4-q3-b",
+          "text": "Stunted growth and slower cognitive development"
+        },
+        {
+          "id": "biology-g12-u1-t4-q3-c",
+          "text": "Complete protection from illness"
+        },
+        {
+          "id": "biology-g12-u1-t4-q3-d",
+          "text": "Improved nutrient absorption in every case"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t4-q3-b",
+      "explanation": "The textbook says prolonged undernourishment can stunt growth, slow cognitive development and increase susceptibility to illness.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-1-03.png",
+    "alt": "Four human silhouettes illustrating overnutrition, wasting, stunting, and good nutritional status with possible micronutrient deficiencies.",
+    "caption": "Figure 1.3. Types of malnutrition (source: FAO, 2015). Source: Grade 12 Biology, Unit 1, printed p. 12 (PDF p. 7)."
+  }
+}

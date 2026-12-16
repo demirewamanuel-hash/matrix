@@ -1,0 +1,138 @@
+{
+  "id": "biology-g12-u1-t9",
+  "unitId": "biology-g12-u1",
+  "title": "Tissue Culture",
+  "description": "Explains tissue culture as a method for propagating plant material in an artificial environment and describes its use in producing many uniform, high-quality plants. Based on the tissue-culture subsection, printed p. 20.",
+  "learningObjectives": [
+    "Define tissue culture",
+    "Describe the basic tissue-culture process described in the textbook",
+    "Identify benefits and examples of plants propagated by tissue culture"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t9-h1",
+        "level": 2,
+        "content": "Meaning and method"
+      },
+      {
+        "type": "definition",
+        "id": "t9-d1",
+        "title": "Tissue culture",
+        "content": "A method of biological research in which fragments of tissue from an animal or plant are transferred to an artificial environment in which they can continue to survive and function."
+      },
+      {
+        "type": "paragraph",
+        "id": "t9-p1",
+        "content": "The cultured tissue may consist of a single cell, a population of cells, or a whole or part of an organ. The figure shows a tissue sample taken from a parent plant, placed in agar growth medium containing nutrients and auxins, developing into tiny plantlets, and then being planted into compost."
+      },
+      {
+        "type": "heading",
+        "id": "t9-h2",
+        "level": 2,
+        "content": "Uses and benefits"
+      },
+      {
+        "type": "paragraph",
+        "id": "t9-p2",
+        "content": "Plants that the textbook identifies as being produced in large amounts using tissue culture include palm trees, orchids, bananas and carrots. The method can produce food with desired quality in a reasonably small area. The textbook presents tissue culture as important for developing countries because it supports disease-free, high-quality planting material and rapid production of many uniform plants."
+      },
+      {
+        "type": "callout",
+        "id": "t9-c1",
+        "title": "Key point",
+        "content": "Tissue culture is presented as a way to propagate plants quickly and in large quantities while maintaining uniformity.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t9-q1",
+      "type": "single_choice",
+      "text": "What is tissue culture?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t9-q1-a",
+          "text": "Growing whole forests from seeds only"
+        },
+        {
+          "id": "biology-g12-u1-t9-q1-b",
+          "text": "Transferring tissue fragments to an artificial environment where they can survive and function"
+        },
+        {
+          "id": "biology-g12-u1-t9-q1-c",
+          "text": "Breeding animals by selecting desirable parents"
+        },
+        {
+          "id": "biology-g12-u1-t9-q1-d",
+          "text": "Removing all microorganisms from soil"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t9-q1-b",
+      "explanation": "The textbook defines tissue culture as transferring fragments of animal or plant tissue to an artificial environment in which they can continue to survive and function.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t9-q2",
+      "type": "single_choice",
+      "text": "What is shown as the growth medium for plant tissue samples in Figure 1.7?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t9-q2-a",
+          "text": "Agar medium containing nutrients and auxins"
+        },
+        {
+          "id": "biology-g12-u1-t9-q2-b",
+          "text": "Dry sand without nutrients"
+        },
+        {
+          "id": "biology-g12-u1-t9-q2-c",
+          "text": "Pure distilled water only"
+        },
+        {
+          "id": "biology-g12-u1-t9-q2-d",
+          "text": "Molten metal"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t9-q2-a",
+      "explanation": "Figure 1.7 shows tissue samples placed in agar growth medium containing nutrients and auxins before they develop into tiny plantlets.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t9-q3",
+      "type": "single_choice",
+      "text": "Which benefit of tissue culture is emphasized in the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t9-q3-a",
+          "text": "It produces many uniform plants rapidly"
+        },
+        {
+          "id": "biology-g12-u1-t9-q3-b",
+          "text": "It always produces genetically unrelated plants"
+        },
+        {
+          "id": "biology-g12-u1-t9-q3-c",
+          "text": "It requires large areas of farmland"
+        },
+        {
+          "id": "biology-g12-u1-t9-q3-d",
+          "text": "It prevents plants from developing roots"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t9-q3-a",
+      "explanation": "The textbook presents tissue culture as a way to produce large numbers of uniform, high-quality planting materials, including disease-free plants.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-1-07.png",
+    "alt": "Diagram of plant tissue culture: a leaf sample is placed on nutrient and auxin agar, plantlets develop, and the plantlets are transferred to compost.",
+    "caption": "Figure 1.7. Tissue culture. Source: Grade 12 Biology, Unit 1, printed p. 20 (PDF p. 15)."
+  }
+}

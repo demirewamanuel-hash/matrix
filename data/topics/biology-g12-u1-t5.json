@@ -1,0 +1,176 @@
+{
+  "id": "biology-g12-u1-t5",
+  "unitId": "biology-g12-u1",
+  "title": "Conscious Citizens and Sustainable Development",
+  "description": "Explains the textbook definition of a conscious citizen, the role of Biology in citizenship, and the social, economic and environmental dimensions of sustainable development. Based on section 1.3, printed pp. 13–14.",
+  "learningObjectives": [
+    "Define a conscious citizen",
+    "Explain how Biology contributes to conscious global citizenship",
+    "Describe the social, economic and environmental dimensions of sustainable development"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t5-h1",
+        "level": 2,
+        "content": "Conscious citizenship"
+      },
+      {
+        "type": "definition",
+        "id": "t5-d1",
+        "title": "Conscious citizen",
+        "content": "A person who places value on being fully human while connecting with a higher purpose."
+      },
+      {
+        "type": "paragraph",
+        "id": "t5-p1",
+        "content": "The textbook further describes a conscious citizen as someone who values human life and relationships with all living things and accepts responsibility for turning skills into action through ethical decision-making to improve life and living on the planet."
+      },
+      {
+        "type": "paragraph",
+        "id": "t5-p2",
+        "content": "Biology supports conscious citizenship by expanding awareness of social, global and environmental conditions. Biology empowers people to take personal responsibility and initiate positive impact."
+      },
+      {
+        "type": "heading",
+        "id": "t5-h2",
+        "level": 2,
+        "content": "Biology and sustainable development"
+      },
+      {
+        "type": "paragraph",
+        "id": "t5-p3",
+        "content": "The textbook describes biotechnology as an important part of the relationship between Biology and technology. Conscious citizens can use biotechnology applications to improve life and living on the planet. Bio-based technologies may consume fewer resources, incorporate recycling, reuse components, reduce waste, support a greener environment and improve food production."
+      },
+      {
+        "type": "heading",
+        "id": "t5-h3",
+        "level": 2,
+        "content": "Three dimensions of sustainability"
+      },
+      {
+        "type": "list",
+        "id": "t5-l1",
+        "ordered": false,
+        "items": [
+          "Social equity: benefits to local society, employment, income, quality of life, public participation, respect for socio-cultural values and personal development.",
+          "Economic efficiency: viability of a tourism destination or area, viability of companies and demand satisfaction.",
+          "Preserving the environment: preserving biodiversity, rational use and conservation of natural resources, and conserving resources for later generations."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "t5-p4",
+        "content": "Figure 1.4 presents these dimensions as overlapping circles. Their intersections include an economy based on the local community, conservation with equity, and integration of the economy and environment; the central overlap is labelled sustainable tourism."
+      },
+      {
+        "type": "paragraph",
+        "id": "t5-p5",
+        "content": "The textbook describes conscious global citizens (biologists) in Ethiopia as participating in sustainable development by protecting, managing and monitoring land resources. This includes analysing soil, water and air for chemical pollution, finding ways to clean pollution, and identifying, recording and monitoring plants and animals sharing the land."
+      },
+      {
+        "type": "callout",
+        "id": "t5-c1",
+        "title": "Textbook activity 1.3c",
+        "content": "In a group of 5–10 students, discuss how students can become conscious global citizens. Prepare a report and present it to the class.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "t5-c2",
+        "title": "Self-questioning",
+        "content": "Why do we need to be conscious global citizens? How can we become conscious citizens?",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t5-q1",
+      "type": "single_choice",
+      "text": "How does the textbook describe a conscious citizen?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t5-q1-a",
+          "text": "A person who avoids responsibility for society"
+        },
+        {
+          "id": "biology-g12-u1-t5-q1-b",
+          "text": "A person who values being fully human while connecting with a higher purpose"
+        },
+        {
+          "id": "biology-g12-u1-t5-q1-c",
+          "text": "A person concerned only with economic efficiency"
+        },
+        {
+          "id": "biology-g12-u1-t5-q1-d",
+          "text": "A person who rejects relationships with living things"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t5-q1-b",
+      "explanation": "The textbook defines a conscious citizen as a person who places value on being fully human while connecting with a higher purpose.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t5-q2",
+      "type": "single_choice",
+      "text": "Which set correctly identifies the three dimensions of sustainability in Figure 1.4?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t5-q2-a",
+          "text": "Agriculture, industry and transport"
+        },
+        {
+          "id": "biology-g12-u1-t5-q2-b",
+          "text": "Social equity, economic efficiency and preserving the environment"
+        },
+        {
+          "id": "biology-g12-u1-t5-q2-c",
+          "text": "Health, education and tourism"
+        },
+        {
+          "id": "biology-g12-u1-t5-q2-d",
+          "text": "Energy, mining and manufacturing"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t5-q2-b",
+      "explanation": "Figure 1.4 and the accompanying text identify social equity, economic efficiency and environmental preservation as the three dimensions.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t5-q3",
+      "type": "single_choice",
+      "text": "What is labelled at the central overlap of the three circles in Figure 1.4?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t5-q3-a",
+          "text": "Industrial development"
+        },
+        {
+          "id": "biology-g12-u1-t5-q3-b",
+          "text": "Sustainable tourism"
+        },
+        {
+          "id": "biology-g12-u1-t5-q3-c",
+          "text": "Non-renewable energy"
+        },
+        {
+          "id": "biology-g12-u1-t5-q3-d",
+          "text": "Urban expansion"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t5-q3-b",
+      "explanation": "The central overlap in the textbook's Venn diagram is labelled sustainable tourism.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-1-04.png",
+    "alt": "Three overlapping circles representing social equity, economic efficiency and preservation of the environment, with sustainable tourism at the central intersection.",
+    "caption": "Figure 1.4. A model for sustainable development. Source: Grade 12 Biology, Unit 1, printed p. 14 (PDF p. 9)."
+  }
+}

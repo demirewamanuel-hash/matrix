@@ -1,0 +1,203 @@
+{
+  "id": "biology-g12-u1-t2",
+  "unitId": "biology-g12-u1",
+  "title": "Natural Resources and Their Classification",
+  "description": "Covers the meaning of natural resources, examples found in Ethiopia, and the distinction between renewable and non-renewable resources. Based on section 1.1, printed pp. 8–9.",
+  "learningObjectives": [
+    "Define natural resources and conservation",
+    "Identify examples of natural resources found in Ethiopia",
+    "Distinguish renewable from non-renewable resources"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t2-h1",
+        "level": 2,
+        "content": "Key terms"
+      },
+      {
+        "type": "definition",
+        "id": "t2-d1",
+        "title": "Natural resources",
+        "content": "Resources, actual and potential, supplied by nature."
+      },
+      {
+        "type": "definition",
+        "id": "t2-d2",
+        "title": "Renewable resource",
+        "content": "A resource capable of being produced indefinitely; the textbook describes it as not being used up because more will always be available."
+      },
+      {
+        "type": "definition",
+        "id": "t2-d3",
+        "title": "Non-renewable resource",
+        "content": "A resource for which a definite amount is available; once used, it cannot easily be made or replaced."
+      },
+      {
+        "type": "definition",
+        "id": "t2-d4",
+        "title": "Extinct",
+        "content": "No longer in existence."
+      },
+      {
+        "type": "definition",
+        "id": "t2-d5",
+        "title": "Conservation",
+        "content": "The act of preserving, guarding or protecting."
+      },
+      {
+        "type": "heading",
+        "id": "t2-h2",
+        "level": 2,
+        "content": "Natural resources in Ethiopia"
+      },
+      {
+        "type": "paragraph",
+        "id": "t2-p1",
+        "content": "Natural resources are physical supplies that exist in nature. The textbook identifies soil, water, air, plants, animals and energy, as well as minerals and fossil fuels. Examples mentioned for Ethiopia include gold, platinum, potash, limestone, natural gas and coal; lakes, volcanic landscapes and waterfalls; timber, crop plants, coffee plantations, birds and other animals."
+      },
+      {
+        "type": "paragraph",
+        "id": "t2-p2",
+        "content": "Figure 1.1 presents examples of Ethiopian natural landscapes: Hawassa Lake, volcanoes with sulfur deposits in Ethiopia (Erta Ale), and Tis Abay."
+      },
+      {
+        "type": "heading",
+        "id": "t2-h3",
+        "level": 3,
+        "content": "Resource categories"
+      },
+      {
+        "type": "table",
+        "id": "t2-t1",
+        "headers": [
+          "Category",
+          "Description in the textbook",
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Renewable",
+            "Resources that can be used, reused and replaced when managed carefully.",
+            "Sun, wind, water, geothermal heat, biomass, crop plants, trees, cattle and chickens."
+          ],
+          [
+            "Non-renewable",
+            "Finite natural substances that are not replaced at the same rate at which they are used.",
+            "Metals such as gold and iron; fossil fuels such as oil, natural gas and coal."
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "id": "t2-c1",
+        "title": "Textbook activity 1.1",
+        "content": "Work in a group and report the natural resources of Ethiopia and discuss their economic importance.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "t2-c2",
+        "title": "Textbook activity 1.2",
+        "content": "Brainstorm natural resources of Ethiopia, give specific examples and locations, classify them as renewable or non-renewable, and prepare a poster or collage divided into the two categories.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "t2-c3",
+        "title": "Self-questioning",
+        "content": "Do you agree with the conservation of natural resources? Why? Explain why people should practise sustainable management of natural resources. How is conservation knowledge critical to the survival of people?",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t2-q1",
+      "type": "single_choice",
+      "text": "What are natural resources?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t2-q1-a",
+          "text": "Products manufactured only in factories"
+        },
+        {
+          "id": "biology-g12-u1-t2-q1-b",
+          "text": "Actual and potential resources supplied by nature"
+        },
+        {
+          "id": "biology-g12-u1-t2-q1-c",
+          "text": "Only metals found underground"
+        },
+        {
+          "id": "biology-g12-u1-t2-q1-d",
+          "text": "Only living organisms"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t2-q1-b",
+      "explanation": "The textbook defines natural resources as actual and potential resources supplied by nature.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t2-q2",
+      "type": "single_choice",
+      "text": "Which group consists entirely of renewable resources listed in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t2-q2-a",
+          "text": "Gold, iron and coal"
+        },
+        {
+          "id": "biology-g12-u1-t2-q2-b",
+          "text": "Sun, wind and water"
+        },
+        {
+          "id": "biology-g12-u1-t2-q2-c",
+          "text": "Oil, natural gas and platinum"
+        },
+        {
+          "id": "biology-g12-u1-t2-q2-d",
+          "text": "Coal, limestone and gold"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t2-q2-b",
+      "explanation": "Sun, wind and water are identified as renewable resources. Gold, iron, coal and oil are non-renewable examples.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t2-q3",
+      "type": "single_choice",
+      "text": "Which statement best describes a non-renewable resource?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t2-q3-a",
+          "text": "It is always replaced as quickly as it is used"
+        },
+        {
+          "id": "biology-g12-u1-t2-q3-b",
+          "text": "It is a finite resource that is not easily replaced once used"
+        },
+        {
+          "id": "biology-g12-u1-t2-q3-c",
+          "text": "It must be a living organism"
+        },
+        {
+          "id": "biology-g12-u1-t2-q3-d",
+          "text": "It can only be obtained from water"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t2-q3-b",
+      "explanation": "The textbook describes non-renewable resources as finite natural substances that are not replaced at the same rate at which they are used.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-1-01.png",
+    "alt": "Photographic panel showing Hawassa Lake, volcanoes with sulfur deposits at Erta Ale, and Tis Abay waterfall.",
+    "caption": "Figure 1.1. Natural landscapes in Ethiopia. Source: Grade 12 Biology, Unit 1, printed p. 9 (PDF p. 4)."
+  }
+}

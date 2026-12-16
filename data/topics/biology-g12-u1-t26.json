@@ -1,0 +1,140 @@
+{
+  "id": "biology-g12-u1-t26",
+  "unitId": "biology-g12-u1",
+  "title": "Biological Warfare",
+  "description": "Defines biological warfare and biological weapons at a high level and summarizes the concerns described in the textbook. Based on the biological-warfare section, printed p. 37.",
+  "learningObjectives": [
+    "Define biological warfare",
+    "Identify the broad categories of biological agents named in the textbook",
+    "Explain why biological warfare and bioterrorism raise serious concerns"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t26-h1",
+        "level": 2,
+        "content": "Meaning of biological warfare"
+      },
+      {
+        "type": "definition",
+        "id": "t26-d1",
+        "title": "Biological warfare",
+        "content": "Also known as germ warfare; the use of biological toxins or infectious agents such as bacteria, viruses and fungi with the intent to kill or incapacitate humans, animals or plants as an act of war."
+      },
+      {
+        "type": "paragraph",
+        "id": "t26-p1",
+        "content": "The textbook describes biological weapons as microorganisms, such as bacteria, viruses or fungi, or toxins (poisonous compounds produced by microorganisms) that occur in nature and can be used to kill or injure people."
+      },
+      {
+        "type": "heading",
+        "id": "t26-h2",
+        "level": 2,
+        "content": "Bioterrorism and concerns"
+      },
+      {
+        "type": "paragraph",
+        "id": "t26-p2",
+        "content": "The text says that bioterrorism can range from a hoax to actual use of biological agents. It notes concerns that terrorist groups or individuals might acquire the technology and expertise to use destructive agents. Biological agents may cause harm to people and can contaminate the environment, creating a long-term threat to a population."
+      },
+      {
+        "type": "callout",
+        "id": "t26-c1",
+        "title": "Self-questioning",
+        "content": "What is biological warfare? Why is the use of biological warfare not allowed?",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "t26-c2",
+        "title": "Safety framing",
+        "content": "This topic is presented only at the definitional and societal-impact level found in the textbook. The learning notes do not add operational, cultivation or deployment instructions.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t26-q1",
+      "type": "single_choice",
+      "text": "What is biological warfare, according to the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t26-q1-a",
+          "text": "Using biological toxins or infectious agents to kill or incapacitate humans, animals or plants as an act of war"
+        },
+        {
+          "id": "biology-g12-u1-t26-q1-b",
+          "text": "Using bacteria to produce yogurt"
+        },
+        {
+          "id": "biology-g12-u1-t26-q1-c",
+          "text": "Using fungi to make compost"
+        },
+        {
+          "id": "biology-g12-u1-t26-q1-d",
+          "text": "Using microorganisms to remove pollutants"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t26-q1-a",
+      "explanation": "The textbook defines biological warfare, also called germ warfare, as the use of biological toxins or infectious agents with intent to kill or incapacitate organisms as an act of war.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t26-q2",
+      "type": "single_choice",
+      "text": "Which types of agents are included in the textbook's description of biological weapons?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t26-q2-a",
+          "text": "Bacteria, viruses, fungi and toxins produced by microorganisms"
+        },
+        {
+          "id": "biology-g12-u1-t26-q2-b",
+          "text": "Only minerals and metals"
+        },
+        {
+          "id": "biology-g12-u1-t26-q2-c",
+          "text": "Only plant nutrients"
+        },
+        {
+          "id": "biology-g12-u1-t26-q2-d",
+          "text": "Only non-living plastic materials"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t26-q2-a",
+      "explanation": "The unit identifies bacteria, viruses, fungi and toxins (poisonous compounds produced by microorganisms) as biological agents.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t26-q3",
+      "type": "single_choice",
+      "text": "What long-term concern does the textbook raise about environmental contamination by biological agents?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t26-q3-a",
+          "text": "It could create a long-term threat to the population"
+        },
+        {
+          "id": "biology-g12-u1-t26-q3-b",
+          "text": "It always improves soil fertility"
+        },
+        {
+          "id": "biology-g12-u1-t26-q3-c",
+          "text": "It removes all infectious diseases"
+        },
+        {
+          "id": "biology-g12-u1-t26-q3-d",
+          "text": "It guarantees clean water supplies"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t26-q3-a",
+      "explanation": "The textbook warns that if the environment is contaminated, a long-term threat to the population could be created.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

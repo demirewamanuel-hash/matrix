@@ -1,0 +1,153 @@
+{
+  "id": "biology-g12-u1-t21",
+  "unitId": "biology-g12-u1",
+  "title": "Biopesticides and Biological Control",
+  "description": "Explains the use of bacteria, viruses and fungi as biological agents to control susceptible insect pests. Based on the agricultural-application subsection, printed p. 32.",
+  "learningObjectives": [
+    "Define biopesticides and bioinsecticides",
+    "Identify bacterial, viral and fungal biological-control agents in the textbook",
+    "Give examples of insects and crops for which the agents are used"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t21-h1",
+        "level": 2,
+        "content": "Biopesticides"
+      },
+      {
+        "type": "definition",
+        "id": "t21-d1",
+        "title": "Biopesticides / bioinsecticides",
+        "content": "Biological agents such as bacteria, fungi, viruses or their components that can be used to kill a susceptible insect."
+      },
+      {
+        "type": "paragraph",
+        "id": "t21-p1",
+        "content": "The textbook describes long-standing interest in using bacteria, fungi and viruses as biological insect-control agents."
+      },
+      {
+        "type": "heading",
+        "id": "t21-h2",
+        "level": 2,
+        "content": "Bacterial agents"
+      },
+      {
+        "type": "paragraph",
+        "id": "t21-p2",
+        "content": "Bacillus thuringiensis and Bacillus popilliae are identified as two major bacteria of interest. B. thuringiensis is used on vegetable and field crops, fruits, shade trees and ornamentals. B. popilliae is used primarily against Japanese beetle larvae."
+      },
+      {
+        "type": "paragraph",
+        "id": "t21-p3",
+        "content": "The textbook also mentions Pseudomonas fluorescens containing a toxin-producing gene from B. thuringiensis, used on maize to suppress black cutworms. It describes the two bacteria mentioned above as harmless to humans."
+      },
+      {
+        "type": "heading",
+        "id": "t21-h3",
+        "level": 2,
+        "content": "Viral agents"
+      },
+      {
+        "type": "paragraph",
+        "id": "t21-p4",
+        "content": "Three virus groups listed are nuclear polyhedrosis virus (NPV), granulosis virus (GV) and cytoplasmic polyhedrosis virus (CPV). The textbook states that these occluded viruses do not appear to replicate in warm-blooded animals and are more protected in the environment."
+      },
+      {
+        "type": "heading",
+        "id": "t21-h4",
+        "level": 2,
+        "content": "Fungal agents"
+      },
+      {
+        "type": "paragraph",
+        "id": "t21-p5",
+        "content": "The textbook says that more than 500 fungi are associated with insects and that infection and disease occur primarily through the insect cuticle. Beauveria bassiana and Metarhizium anisopliae are associated with control of the Colorado potato beetle and the froghopper in sugarcane plantations, respectively. Verticillium lecanii and Entomophthora species are associated with control of aphids in greenhouse and field environments."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t21-q1",
+      "type": "single_choice",
+      "text": "What are biopesticides as described in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t21-q1-a",
+          "text": "Biological agents such as bacteria, fungi, viruses or their components used against susceptible insects"
+        },
+        {
+          "id": "biology-g12-u1-t21-q1-b",
+          "text": "Synthetic fertilizers used to increase soil acidity"
+        },
+        {
+          "id": "biology-g12-u1-t21-q1-c",
+          "text": "Minerals added to animal feed"
+        },
+        {
+          "id": "biology-g12-u1-t21-q1-d",
+          "text": "Antibiotics used only in human medicine"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t21-q1-a",
+      "explanation": "The unit describes biopesticides or bioinsecticides as biological agents such as bacteria, fungi, viruses or their components that can kill a susceptible insect.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t21-q2",
+      "type": "single_choice",
+      "text": "Which bacterium is used on a wide variety of crops as a biological insect-control agent?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t21-q2-a",
+          "text": "Bacillus thuringiensis"
+        },
+        {
+          "id": "biology-g12-u1-t21-q2-b",
+          "text": "Lactobacillus bulgaricus"
+        },
+        {
+          "id": "biology-g12-u1-t21-q2-c",
+          "text": "Streptococcus thermophilus"
+        },
+        {
+          "id": "biology-g12-u1-t21-q2-d",
+          "text": "Thiobacillus ferrooxidans"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t21-q2-a",
+      "explanation": "The textbook identifies Bacillus thuringiensis as a major bacterium used on vegetable and field crops, fruits, shade trees and ornamentals.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t21-q3",
+      "type": "single_choice",
+      "text": "How do the fungal agents discussed in the unit primarily infect insects?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t21-q3-a",
+          "text": "Through the insect cuticle"
+        },
+        {
+          "id": "biology-g12-u1-t21-q3-b",
+          "text": "Through the plant roots only"
+        },
+        {
+          "id": "biology-g12-u1-t21-q3-c",
+          "text": "By producing methane in the soil"
+        },
+        {
+          "id": "biology-g12-u1-t21-q3-d",
+          "text": "By entering through mammalian lungs"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t21-q3-a",
+      "explanation": "The textbook states that fungal infection and disease in insects occur primarily through the insect cuticle.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

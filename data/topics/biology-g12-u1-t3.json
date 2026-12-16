@@ -1,0 +1,154 @@
+{
+  "id": "biology-g12-u1-t3",
+  "unitId": "biology-g12-u1",
+  "title": "Conservation of Renewable and Non-renewable Resources",
+  "description": "Explains why resources need careful management, the economic and environmental considerations around resource use, and the role of Biology and biologists in conservation. Based on section 1.1, printed pp. 9–10.",
+  "learningObjectives": [
+    "Explain why renewable and non-renewable resources need conservation",
+    "Describe examples of conservation practices",
+    "Discuss the role of Biology in protecting biodiversity and habitats"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t3-h1",
+        "level": 2,
+        "content": "Why natural resources must be conserved"
+      },
+      {
+        "type": "definition",
+        "id": "t3-d1",
+        "title": "Conservation biology",
+        "content": "A mission-oriented science that focuses on protecting and restoring biodiversity, or the diversity of life on Earth."
+      },
+      {
+        "type": "paragraph",
+        "id": "t3-p1",
+        "content": "Conservation is the careful maintenance and wise use of natural resources to prevent them from disappearing. Non-renewable resources can be economically valuable to mine, but mining metals and fossil fuels can have negative environmental effects, including effects associated with climate change. The textbook contrasts this with conserving resources and using renewable energy sources."
+      },
+      {
+        "type": "paragraph",
+        "id": "t3-p2",
+        "content": "Renewable resources can also be lost if they are not managed carefully. The textbook gives tree coppicing and continually planting trees to replace those cut down as an example, while noting that replacement trees need time to grow."
+      },
+      {
+        "type": "heading",
+        "id": "t3-h2",
+        "level": 2,
+        "content": "Role of biologists and conservation actions"
+      },
+      {
+        "type": "list",
+        "id": "t3-l1",
+        "ordered": false,
+        "items": [
+          "Conserve species and help prevent extinction.",
+          "Preserve animals and plants through measures such as zoos and seed banks.",
+          "Prevent destruction of natural habitats so populations can thrive.",
+          "Promote careful use of non-renewable resources and appropriate management of renewable resources."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "t3-p2b",
+        "content": "Figure 1.2 illustrates examples of renewable resources in Ethiopia: coffee, the Walia ibex, sunlight as an energy source, and the Ethiopian bush crow."
+      },
+      {
+        "type": "callout",
+        "id": "t3-c1",
+        "title": "Key point",
+        "content": "Conservation protects and preserves the natural environment. Non-renewable resources should be used sparingly, while renewable resources should be managed appropriately so they remain available into the future.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t3-q1",
+      "type": "single_choice",
+      "text": "What is conservation biology concerned with?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t3-q1-a",
+          "text": "Increasing the extraction of fossil fuels"
+        },
+        {
+          "id": "biology-g12-u1-t3-q1-b",
+          "text": "Protecting and restoring biodiversity"
+        },
+        {
+          "id": "biology-g12-u1-t3-q1-c",
+          "text": "Replacing all renewable resources with minerals"
+        },
+        {
+          "id": "biology-g12-u1-t3-q1-d",
+          "text": "Studying only domesticated animals"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t3-q1-b",
+      "explanation": "The textbook describes conservation biology as a mission-oriented science focused on protecting and restoring biodiversity.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t3-q2",
+      "type": "single_choice",
+      "text": "Which action is given as an example of conserving trees?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t3-q2-a",
+          "text": "Cutting trees without replanting"
+        },
+        {
+          "id": "biology-g12-u1-t3-q2-b",
+          "text": "Coppicing and continually planting replacement trees"
+        },
+        {
+          "id": "biology-g12-u1-t3-q2-c",
+          "text": "Replacing forests with mining sites"
+        },
+        {
+          "id": "biology-g12-u1-t3-q2-d",
+          "text": "Removing young trees before they grow"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t3-q2-b",
+      "explanation": "The textbook gives coppicing and continual planting to replace cut trees as a conservation measure, while noting that replacement trees need time to grow.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t3-q3",
+      "type": "single_choice",
+      "text": "Which measures do biologists use to help protect species from extinction?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t3-q3-a",
+          "text": "Destroying habitats to create more farmland"
+        },
+        {
+          "id": "biology-g12-u1-t3-q3-b",
+          "text": "Preserving plants and animals through measures such as zoos and seed banks"
+        },
+        {
+          "id": "biology-g12-u1-t3-q3-c",
+          "text": "Using non-renewable resources without restriction"
+        },
+        {
+          "id": "biology-g12-u1-t3-q3-d",
+          "text": "Removing all species from their natural habitats"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t3-q3-b",
+      "explanation": "The unit identifies zoos, seed banks and preventing habitat destruction as conservation measures that help populations thrive.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-1-02.png",
+    "alt": "Four-panel photograph showing coffee, a Walia ibex, sunlight over a field, and an Ethiopian bush crow.",
+    "caption": "Figure 1.2. Some important renewable resources in Ethiopia: coffee (a), Walia ibex (b), sunlight as a source of energy (c), and Ethiopian bush crow (d). Source: Grade 12 Biology, Unit 1, printed p. 10 (PDF p. 5)."
+  }
+}

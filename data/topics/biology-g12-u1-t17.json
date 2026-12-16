@@ -1,0 +1,155 @@
+{
+  "id": "biology-g12-u1-t17",
+  "unitId": "biology-g12-u1",
+  "title": "Bioremediation and Biodegradation",
+  "description": "Defines bioremediation and explains biodegradation and biotransformation, including the use of microorganisms or their products to detoxify environmental pollutants. Based on the bioremediation subsection, printed pp. 27–28.",
+  "learningObjectives": [
+    "Define bioremediation, biodegradation and biotransformation",
+    "Explain how microbes and engineered bacteria can reduce environmental pollutants",
+    "Describe the textbook examples involving mercury and plant residues"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t17-h1",
+        "level": 2,
+        "content": "Bioremediation"
+      },
+      {
+        "type": "definition",
+        "id": "t17-d1",
+        "title": "Bioremediation",
+        "content": "The use of living organisms or their products for the detoxification and degradation of environmental pollutants."
+      },
+      {
+        "type": "paragraph",
+        "id": "t17-p1",
+        "content": "The textbook states that pollutants may be degraded with the help of saprophytic microbes; this process is also known as biodegradation. Genetically engineered bacteria may be used to clean pollutants from the environment by metabolically breaking toxic pollutants down into harmless compounds."
+      },
+      {
+        "type": "paragraph",
+        "id": "t17-p2",
+        "content": "One example in the textbook is mercury-resistant bacteria processing metallic mercury, which damages the nervous system, into a non-toxic compound."
+      },
+      {
+        "type": "heading",
+        "id": "t17-h2",
+        "level": 2,
+        "content": "Biotransformation and biodegradation"
+      },
+      {
+        "type": "definition",
+        "id": "t17-d2",
+        "title": "Biotransformation",
+        "content": "An event in which enzymes produced by a microorganism modify a toxic pollutant by altering or transforming its structure."
+      },
+      {
+        "type": "paragraph",
+        "id": "t17-p3",
+        "content": "In many cases, biotransformation results in biodegradation, in which a toxic pollutant is degraded into less complex, non-toxic metabolites. The textbook notes that biotransformation can also occur without biodegradation. For example, toxic heavy metals can sometimes be rendered less toxic through oxidation or reduction reactions carried out by microorganisms."
+      },
+      {
+        "type": "heading",
+        "id": "t17-h3",
+        "level": 2,
+        "content": "Plant residues and microbial enzymes"
+      },
+      {
+        "type": "paragraph",
+        "id": "t17-p4",
+        "content": "The textbook describes crop residues as plant material left in the field after harvest. They contain cellulose and hemicellulose, which are polysaccharides made from several sugars. It notes research into microorganisms and engineered strains that can ferment sugars such as xylose and into enzymes that degrade cellulose and hemicellulose to release their constituent sugars."
+      },
+      {
+        "type": "callout",
+        "id": "t17-c1",
+        "title": "Textbook review question 7",
+        "content": "Describe how bioremediation is helpful to humans.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t17-q1",
+      "type": "single_choice",
+      "text": "What is bioremediation?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t17-q1-a",
+          "text": "Using living organisms or their products to detoxify and degrade environmental pollutants"
+        },
+        {
+          "id": "biology-g12-u1-t17-q1-b",
+          "text": "Using metals to produce enzymes"
+        },
+        {
+          "id": "biology-g12-u1-t17-q1-c",
+          "text": "Adding more pollutants to contaminated land"
+        },
+        {
+          "id": "biology-g12-u1-t17-q1-d",
+          "text": "Separating alcohol from fermented juice"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t17-q1-a",
+      "explanation": "The textbook defines bioremediation as the use of living organisms or their products for detoxification and degradation of environmental pollutants.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t17-q2",
+      "type": "single_choice",
+      "text": "What is biodegradation in the context of the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t17-q2-a",
+          "text": "The breakdown of pollutants with the help of saprophytic microbes"
+        },
+        {
+          "id": "biology-g12-u1-t17-q2-b",
+          "text": "The production of metals from ores"
+        },
+        {
+          "id": "biology-g12-u1-t17-q2-c",
+          "text": "The conversion of grain into malt"
+        },
+        {
+          "id": "biology-g12-u1-t17-q2-d",
+          "text": "The fusion of an egg and a donor cell"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t17-q2-a",
+      "explanation": "The textbook states that pollutants degraded with the help of saprophytic microbes undergo biodegradation.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t17-q3",
+      "type": "single_choice",
+      "text": "What is biotransformation?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t17-q3-a",
+          "text": "A microbial-enzyme process that alters or transforms the structure of a toxic pollutant"
+        },
+        {
+          "id": "biology-g12-u1-t17-q3-b",
+          "text": "The physical screening of wastewater"
+        },
+        {
+          "id": "biology-g12-u1-t17-q3-c",
+          "text": "The production of methane by distillation"
+        },
+        {
+          "id": "biology-g12-u1-t17-q3-d",
+          "text": "The growth of plantlets in agar"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t17-q3-a",
+      "explanation": "The unit defines biotransformation as an event in which enzymes produced by a microorganism modify a toxic pollutant by altering or transforming its structure.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

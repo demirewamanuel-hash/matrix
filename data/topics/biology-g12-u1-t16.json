@@ -1,0 +1,224 @@
+{
+  "id": "biology-g12-u1-t16",
+  "unitId": "biology-g12-u1",
+  "title": "Wastewater Treatment",
+  "description": "Explains wastewater sources, biochemical oxygen demand, primary and secondary treatment, microbial oxidation, sludge handling and disinfection before discharge. Based on the environmental-application subsection, printed pp. 26–27.",
+  "learningObjectives": [
+    "Define sewage and biochemical oxygen demand",
+    "Describe primary and secondary wastewater treatment",
+    "Explain the roles of microorganisms in wastewater treatment"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t16-h1",
+        "level": 2,
+        "content": "Wastewater and sewage"
+      },
+      {
+        "type": "paragraph",
+        "id": "t16-p1",
+        "content": "Wastewater may come from domestic or commercial sources. Highly toxic industrial effluents may require pretreatment before entering a water-treatment system."
+      },
+      {
+        "type": "definition",
+        "id": "t16-d1",
+        "title": "Sewage",
+        "content": "The term used for liquid wastes that contain faecal matter from humans or animals."
+      },
+      {
+        "type": "definition",
+        "id": "t16-d2",
+        "title": "Biochemical oxygen demand (BOD)",
+        "content": "A measure of the amount of oxygen needed by microorganisms to oxidize the organic content of wastewater."
+      },
+      {
+        "type": "paragraph",
+        "id": "t16-p2",
+        "content": "The effectiveness of wastewater treatment is judged chiefly by reduction of BOD. A high BOD leads to removal of oxygen from water and is an indicator of pollution."
+      },
+      {
+        "type": "heading",
+        "id": "t16-h2",
+        "level": 2,
+        "content": "Primary treatment"
+      },
+      {
+        "type": "paragraph",
+        "id": "t16-p3",
+        "content": "Primary treatment is physical. It removes floating objects, followed by sedimentation, which the textbook says can remove up to one-third of the BOD value."
+      },
+      {
+        "type": "heading",
+        "id": "t16-h3",
+        "level": 2,
+        "content": "Secondary treatment"
+      },
+      {
+        "type": "paragraph",
+        "id": "t16-p4",
+        "content": "Secondary treatment involves microbial oxidation and leads to a further reduction in BOD. The textbook describes two aerobic forms: the traditional trickling filter and the activated-sludge process."
+      },
+      {
+        "type": "list",
+        "id": "t16-l1",
+        "ordered": false,
+        "items": [
+          "In a trickling filter, wastewater passes slowly over beds of stones or moulded plastic. A biofilm forms, comprising bacteria, protozoans, fungi and algae. The textbook states that treated water can have its BOD reduced by about 80–85%.",
+          "In an activated-sludge facility, wastewater is aerated in tanks seeded with mixed microbial sludge. Zoogloea is identified as a major bacterium; it secretes slime and forms aggregates called flocs to which other microorganisms attach."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "t16-p5",
+        "content": "After a few hours in the tank, sludge is allowed to settle and treated water passes out. Before discharge to a watercourse, the water is treated with chlorine to remove pathogenic microorganisms that may remain."
+      },
+      {
+        "type": "heading",
+        "id": "t16-h4",
+        "level": 2,
+        "content": "Operational issues and sludge management"
+      },
+      {
+        "type": "paragraph",
+        "id": "t16-p6",
+        "content": "The textbook identifies bulking as a principal operating problem with activated sludge. It is caused by filamentous bacteria such as Sphaerotilus natans and results in sludge not settling properly, allowing it to pass out with treated water."
+      },
+      {
+        "type": "paragraph",
+        "id": "t16-p7",
+        "content": "Surplus sludge undergoes anaerobic digestion, producing methane and carbon dioxide. Methane can be used as fuel to power the plant. Remaining sludge can be dewatered and used as a soil conditioner, provided it does not contain toxic heavy metals."
+      },
+      {
+        "type": "callout",
+        "id": "t16-c1",
+        "title": "Textbook activity 1.8",
+        "content": "Explain the importance of microorganisms in wastewater treatment.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "t16-c2",
+        "title": "Self-questioning",
+        "content": "What are the three stages of wastewater treatment? Why are they important? The body text describes primary and secondary biological treatment and subsequent disinfection before discharge.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t16-q1",
+      "type": "single_choice",
+      "text": "What does the term sewage describe in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t16-q1-a",
+          "text": "Liquid waste containing faecal matter from humans or animals"
+        },
+        {
+          "id": "biology-g12-u1-t16-q1-b",
+          "text": "Clean water from natural springs"
+        },
+        {
+          "id": "biology-g12-u1-t16-q1-c",
+          "text": "A solid mineral deposit"
+        },
+        {
+          "id": "biology-g12-u1-t16-q1-d",
+          "text": "Air released during composting"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t16-q1-a",
+      "explanation": "The textbook defines sewage as liquid wastes that contain faecal matter (human or animal).",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t16-q2",
+      "type": "single_choice",
+      "text": "What does biochemical oxygen demand (BOD) measure?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t16-q2-a",
+          "text": "The amount of oxygen needed by microorganisms to oxidize organic content"
+        },
+        {
+          "id": "biology-g12-u1-t16-q2-b",
+          "text": "The amount of carbon dioxide in clean air"
+        },
+        {
+          "id": "biology-g12-u1-t16-q2-c",
+          "text": "The temperature of wastewater"
+        },
+        {
+          "id": "biology-g12-u1-t16-q2-d",
+          "text": "The total mass of metal in sludge"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t16-q2-a",
+      "explanation": "The unit defines BOD as a measure of the oxygen needed by microorganisms to oxidize the organic content of wastewater.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t16-q3",
+      "type": "single_choice",
+      "text": "What is the first stage of wastewater treatment described in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t16-q3-a",
+          "text": "Primary treatment, involving physical removal and sedimentation"
+        },
+        {
+          "id": "biology-g12-u1-t16-q3-b",
+          "text": "Anaerobic digestion only"
+        },
+        {
+          "id": "biology-g12-u1-t16-q3-c",
+          "text": "Chlorination before screening"
+        },
+        {
+          "id": "biology-g12-u1-t16-q3-d",
+          "text": "Composting of all liquid waste"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t16-q3-a",
+      "explanation": "The textbook states that wastewater treatment usually occurs in stages and that primary treatment is purely physical, removing floating objects followed by sedimentation.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t16-q4",
+      "type": "single_choice",
+      "text": "Which two aerobic processes are identified as forms of secondary wastewater treatment?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t16-q4-a",
+          "text": "Trickling filter and activated sludge"
+        },
+        {
+          "id": "biology-g12-u1-t16-q4-b",
+          "text": "Landfill and compost heap"
+        },
+        {
+          "id": "biology-g12-u1-t16-q4-c",
+          "text": "Fermentation and distillation"
+        },
+        {
+          "id": "biology-g12-u1-t16-q4-d",
+          "text": "Shredding and grinding"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t16-q4-a",
+      "explanation": "The textbook identifies the traditional trickling filter and activated sludge process as two forms of aerobic secondary treatment involving microbial oxidation.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-1-11.png",
+    "alt": "Flow diagram showing primary treatment, secondary microbial oxidation by trickling filters or activated sludge, sludge digestion to carbon dioxide and methane, water chlorination or UV treatment, and discharge.",
+    "caption": "Figure 1.11. The role of microorganisms in wastewater treatment. Source: Grade 12 Biology, Unit 1, printed p. 27 (PDF p. 22)."
+  }
+}

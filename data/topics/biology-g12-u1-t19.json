@@ -1,0 +1,166 @@
+{
+  "id": "biology-g12-u1-t19",
+  "unitId": "biology-g12-u1",
+  "title": "Composting Processes",
+  "description": "Explains composting as an aerobic microbial process and describes feedstock preparation, aeration, composting arrangements, stabilization and storage. Based on the composting subsection, printed pp. 29–30.",
+  "learningObjectives": [
+    "Define composting",
+    "Describe the biological conditions and stages of composting",
+    "Identify composting plant arrangements and the purpose of pre-treatment and stabilization"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t19-h1",
+        "level": 2,
+        "content": "Composting"
+      },
+      {
+        "type": "definition",
+        "id": "t19-d1",
+        "title": "Composting",
+        "content": "An aerobic microbial process that converts solid organic wastes into a stable, sanitary, humus-like material that has been considerably reduced in bulk and can be safely returned to the environment."
+      },
+      {
+        "type": "paragraph",
+        "id": "t19-p1",
+        "content": "The textbook says that in large-scale operations using domestic solid organic wastes, the final product is mostly used for soil improvement. In specialized operations using specific organic raw materials such as straw and animal manures, the final product may become a substrate for commercial mushroom production, including Agaricus bisporus."
+      },
+      {
+        "type": "paragraph",
+        "id": "t19-p2",
+        "content": "A primary aim of a composting operation is to obtain a desired final product quality within a limited time and a limited composting area. A composting plant must operate under environmentally safe conditions."
+      },
+      {
+        "type": "heading",
+        "id": "t19-h2",
+        "level": 2,
+        "content": "Conditions and arrangements"
+      },
+      {
+        "type": "paragraph",
+        "id": "t19-p3",
+        "content": "Composting is carried out in packed beds of solid organic particles in which indigenous microbes grow and reproduce. Free access to air is an essential requirement. Arrangements described include static piles (windrows), aerated piles, covered tunnels and rotating bioreactors (drums or cylinders)."
+      },
+      {
+        "type": "paragraph",
+        "id": "t19-p4",
+        "content": "Some form of pre-treatment may be required, such as reducing particle size by shredding or grinding. The basic biological reaction is oxidation of mixed organic substrates with oxygen to produce carbon dioxide, water and other organic by-products. After composting, the final product may need to be left for variable periods to stabilize."
+      },
+      {
+        "type": "heading",
+        "id": "t19-h3",
+        "level": 2,
+        "content": "Process stages shown in the flow chart"
+      },
+      {
+        "type": "list",
+        "id": "t19-l1",
+        "ordered": true,
+        "items": [
+          "Pre-treatment: shredding or grinding wastes and additives.",
+          "Composting process: aerobic pile, tunnel or rotating process, with air intake.",
+          "Off-gas treatment to support environmental acceptability.",
+          "Post-treatment stabilization.",
+          "Storage."
+        ]
+      },
+      {
+        "type": "callout",
+        "id": "t19-c1",
+        "title": "Key observation",
+        "content": "Access to air is essential because the process described in this section is aerobic. The final product is stabilized before storage or use.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t19-q1",
+      "type": "single_choice",
+      "text": "What type of microbial process is composting?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t19-q1-a",
+          "text": "An aerobic process"
+        },
+        {
+          "id": "biology-g12-u1-t19-q1-b",
+          "text": "An anaerobic process only"
+        },
+        {
+          "id": "biology-g12-u1-t19-q1-c",
+          "text": "A process that uses no microorganisms"
+        },
+        {
+          "id": "biology-g12-u1-t19-q1-d",
+          "text": "A process that converts metals into gases"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t19-q1-a",
+      "explanation": "The textbook defines composting as an aerobic microbial process that converts solid organic waste into stable, humus-like material.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t19-q2",
+      "type": "single_choice",
+      "text": "Why is free access to air essential during composting?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t19-q2-a",
+          "text": "Because the process described is aerobic"
+        },
+        {
+          "id": "biology-g12-u1-t19-q2-b",
+          "text": "Because air prevents all microbial growth"
+        },
+        {
+          "id": "biology-g12-u1-t19-q2-c",
+          "text": "Because air converts compost into metal"
+        },
+        {
+          "id": "biology-g12-u1-t19-q2-d",
+          "text": "Because composting requires anaerobic methane production"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t19-q2-a",
+      "explanation": "The textbook states that free access to air is essential and describes oxidation of organic substrates with oxygen.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t19-q3",
+      "type": "single_choice",
+      "text": "Which products are formed by the basic biological reaction of composting described in the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t19-q3-a",
+          "text": "Carbon dioxide, water and other organic by-products"
+        },
+        {
+          "id": "biology-g12-u1-t19-q3-b",
+          "text": "Methane and pure oxygen only"
+        },
+        {
+          "id": "biology-g12-u1-t19-q3-c",
+          "text": "Ethanol and copper"
+        },
+        {
+          "id": "biology-g12-u1-t19-q3-d",
+          "text": "Protein and starch only"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t19-q3-a",
+      "explanation": "The unit states that oxidation of mixed organic substrates with oxygen produces carbon dioxide, water and other organic by-products.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-1-13.png",
+    "alt": "Flow chart showing waste and additives moving through pre-treatment, aerobic composting, off-gas treatment, post-treatment stabilization and storage.",
+    "caption": "Figure 1.13. Flow chart of composting plant processes. Source: Grade 12 Biology, Unit 1, printed p. 30 (PDF p. 25)."
+  }
+}

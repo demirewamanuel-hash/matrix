@@ -1,0 +1,212 @@
+{
+  "id": "biology-g12-u1-t10",
+  "unitId": "biology-g12-u1",
+  "title": "Biotechnology in Health and Well-being",
+  "description": "Covers the production of therapeutic substances, antibiotics and vaccines using microorganisms and fermentation, including examples of antibacterial action. Based on section 1.6 and the health-related biotechnology pages, printed pp. 20–22.",
+  "learningObjectives": [
+    "Describe how biotechnology is used to produce human and animal drugs",
+    "Explain the role of microorganisms in antibiotic and vaccine production",
+    "Distinguish bacteriostatic from bactericidal antibiotic action"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t10-h1",
+        "level": 2,
+        "content": "Biotechnology and medicines"
+      },
+      {
+        "type": "paragraph",
+        "id": "t10-p1",
+        "content": "The textbook lists insulin for people with diabetes, growth hormone for individuals with pituitary dwarfism, and tissue plasminogen activator for heart-attack victims as examples of human drugs. It also names animal drugs such as bovine or porcine growth hormones (somatotropin). These substances are described as being produced by fermentation of transgenic bacteria that have received the appropriate gene from a human, cow or pig."
+      },
+      {
+        "type": "heading",
+        "id": "t10-h2",
+        "level": 2,
+        "content": "Manufacture of antibiotics"
+      },
+      {
+        "type": "paragraph",
+        "id": "t10-p2",
+        "content": "When microorganisms are used to produce antibiotics, the desired products are complex organic compounds synthesized by the organisms. Many antibiotics come from bacteria or fungi that live in soil. Actinomycetes are described as filamentous bacteria resembling microscopic moulds and as prolific sources of antibiotics."
+      },
+      {
+        "type": "paragraph",
+        "id": "t10-p3",
+        "content": "Antibiotics may disrupt cell-wall production, preventing bacteria from reproducing or causing them to burst, or may interfere with protein synthesis and arrest bacterial growth. The textbook notes that animal cells do not have cell walls and have different protein-production structures."
+      },
+      {
+        "type": "table",
+        "id": "t10-t1",
+        "headers": [
+          "Term",
+          "Meaning in the textbook"
+        ],
+        "rows": [
+          [
+            "Bacteriostatic",
+            "An antibiotic action that stops bacteria from reproducing."
+          ],
+          [
+            "Bactericidal",
+            "An antibiotic action that kills bacteria."
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "t10-p4",
+        "content": "The actinomycete Streptomyces produces streptomycin. Penicillin is produced by the mould fungus Penicillium and was discovered by Sir Alexander Fleming in 1928. The text names ampicillin, methicillin and oxacillin as examples of penicillin types chemically altered in laboratories."
+      },
+      {
+        "type": "callout",
+        "id": "t10-c1",
+        "title": "Side effects",
+        "content": "Although antibiotics are described as not damaging human cells in the same way they affect bacteria, the textbook notes that they may cause side effects such as allergic reactions.",
+        "variant": "info"
+      },
+      {
+        "type": "heading",
+        "id": "t10-h3",
+        "level": 2,
+        "content": "Vaccine production"
+      },
+      {
+        "type": "paragraph",
+        "id": "t10-p5",
+        "content": "Some vaccines can be adapted to mass production through fermentation. The textbook lists vaccines for Bordetella pertussis, Salmonella typhi, Vibrio cholerae and Mycobacterium tuberculosis as being produced in large-batch cultures. Corynebacterium diphtheriae and Clostridium tetani are propagated for synthesis of their toxins, from which toxoids for DT vaccines are prepared."
+      },
+      {
+        "type": "callout",
+        "id": "t10-c2",
+        "title": "Textbook review questions 6, 9 and 10",
+        "content": "6. Explain some medical applications of DNA technology. 9. Why has production of human insulin by recombinant DNA methods had significant medical advantages for diabetics? 10. How are the two fusion proteins used to make human insulin? The body text names insulin and transgenic-bacteria production, but it does not explain the two-fusion-protein procedure.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "t10-c3",
+        "title": "Coverage limitation: gene therapy",
+        "content": "Gene therapy appears in the unit learning outcomes and review questions, but the supplied unit pages do not provide a detailed process or worked explanation of gene therapy. No missing procedure has been reconstructed.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t10-q1",
+      "type": "single_choice",
+      "text": "Which microorganism produces penicillin according to the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t10-q1-a",
+          "text": "The mould fungus Penicillium"
+        },
+        {
+          "id": "biology-g12-u1-t10-q1-b",
+          "text": "The bacterium Agrobacterium tumefaciens"
+        },
+        {
+          "id": "biology-g12-u1-t10-q1-c",
+          "text": "The cyanobacterium Spirulina"
+        },
+        {
+          "id": "biology-g12-u1-t10-q1-d",
+          "text": "The bacterium Thiobacillus ferrooxidans"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t10-q1-a",
+      "explanation": "The textbook states that penicillin is produced by the mould fungus Penicillium and notes its discovery by Alexander Fleming in 1928.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t10-q2",
+      "type": "single_choice",
+      "text": "Which organism is identified as producing streptomycin?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t10-q2-a",
+          "text": "Streptomyces"
+        },
+        {
+          "id": "biology-g12-u1-t10-q2-b",
+          "text": "Lactobacillus bulgaricus"
+        },
+        {
+          "id": "biology-g12-u1-t10-q2-c",
+          "text": "Bacillus popilliae"
+        },
+        {
+          "id": "biology-g12-u1-t10-q2-d",
+          "text": "Fusarium venenatum"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t10-q2-a",
+      "explanation": "The unit identifies the actinomycete Streptomyces as the producer of streptomycin.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t10-q3",
+      "type": "single_choice",
+      "text": "How can some antibiotics affect bacteria, according to the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t10-q3-a",
+          "text": "By disrupting cell-wall production or interfering with protein synthesis"
+        },
+        {
+          "id": "biology-g12-u1-t10-q3-b",
+          "text": "By strengthening the bacterial cell wall"
+        },
+        {
+          "id": "biology-g12-u1-t10-q3-c",
+          "text": "By converting bacteria into plant cells"
+        },
+        {
+          "id": "biology-g12-u1-t10-q3-d",
+          "text": "By increasing bacterial reproduction"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t10-q3-a",
+      "explanation": "The textbook explains that some antibiotics disrupt cell-wall production while others interfere with protein synthesis and arrest bacterial growth.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t10-q4",
+      "type": "single_choice",
+      "text": "Which group of organisms is named for large-batch vaccine production in the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t10-q4-a",
+          "text": "Bordetella pertussis, Salmonella typhi, Vibrio cholerae and Mycobacterium tuberculosis"
+        },
+        {
+          "id": "biology-g12-u1-t10-q4-b",
+          "text": "Only fungi that grow on country hams"
+        },
+        {
+          "id": "biology-g12-u1-t10-q4-c",
+          "text": "Only methanogenic archaea"
+        },
+        {
+          "id": "biology-g12-u1-t10-q4-d",
+          "text": "Only plant viruses"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t10-q4-a",
+      "explanation": "The textbook lists vaccines for these four organisms as being produced in large-batch cultures.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-1-08.png",
+    "alt": "Diagram of a fermenter used to produce penicillin, showing culture input, air supply, temperature control and culture removal.",
+    "caption": "Figure 1.8. A fermenter used for producing penicillin. Source: Grade 12 Biology, Unit 1, printed p. 21 (PDF p. 16)."
+  }
+}

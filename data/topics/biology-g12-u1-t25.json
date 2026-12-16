@@ -1,0 +1,149 @@
+{
+  "id": "biology-g12-u1-t25",
+  "unitId": "biology-g12-u1",
+  "title": "Cloning",
+  "description": "Defines cloning and explains the textbook descriptions of plant and animal cloning, including the Dolly sheep example. Based on the cloning subsection, printed pp. 36–37.",
+  "learningObjectives": [
+    "Define cloning and clone",
+    "Explain the advantages of cloning stated in the textbook",
+    "Describe the sequence illustrated for reproductive cloning of Dolly the sheep"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t25-h1",
+        "level": 2,
+        "content": "Meaning of cloning"
+      },
+      {
+        "type": "definition",
+        "id": "t25-d1",
+        "title": "Cloning",
+        "content": "A method of producing identical copies of genes, cells or organisms."
+      },
+      {
+        "type": "definition",
+        "id": "t25-d2",
+        "title": "Clone",
+        "content": "A group of genetically identical organisms or cells produced either by asexual reproduction or artificially by cloning techniques."
+      },
+      {
+        "type": "paragraph",
+        "id": "t25-p1",
+        "content": "The textbook states that cloning can produce exact copies of a parent with desirable characteristics. It may be used to make large numbers of plants or animals and may also be used to produce skin or other tissues needed to treat a patient."
+      },
+      {
+        "type": "heading",
+        "id": "t25-h2",
+        "level": 2,
+        "content": "Animal cloning and Dolly the sheep"
+      },
+      {
+        "type": "paragraph",
+        "id": "t25-p2",
+        "content": "The textbook explains that animals cannot be cloned in the same way as plants by taking parts of their bodies. If animal embryos are divided at an early stage into several pieces, each piece can develop into a separate animal. However, it is difficult to predict which embryos will develop into animals with desirable characteristics."
+      },
+      {
+        "type": "paragraph",
+        "id": "t25-p3",
+        "content": "The textbook identifies Dolly the sheep as the first successful reproductive cloning of an adult with known characteristics. Figure 1.18 illustrates the process: udder cells are taken from a donor sheep; an unfertilized egg cell from another sheep has its nucleus removed; the donor cell and egg are fused using an electric pulse; the fused cells develop as an embryo; and the embryo is implanted into another sheep acting as a surrogate mother."
+      },
+      {
+        "type": "callout",
+        "id": "t25-c1",
+        "title": "Unit summary point",
+        "content": "The unit summary states that genes, cells, tissues and even whole animals can be cloned, and that some clones already exist in nature, such as single-celled organisms making copies of themselves when they reproduce.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t25-q1",
+      "type": "single_choice",
+      "text": "What is cloning?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t25-q1-a",
+          "text": "Producing identical copies of genes, cells or organisms"
+        },
+        {
+          "id": "biology-g12-u1-t25-q1-b",
+          "text": "Mixing two unrelated organisms in soil"
+        },
+        {
+          "id": "biology-g12-u1-t25-q1-c",
+          "text": "The breakdown of organic waste by microbes"
+        },
+        {
+          "id": "biology-g12-u1-t25-q1-d",
+          "text": "The production of ethanol from plant material"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t25-q1-a",
+      "explanation": "The textbook defines cloning as a method of producing identical copies of genes, cells or organisms.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t25-q2",
+      "type": "single_choice",
+      "text": "In the process illustrated for Dolly the sheep, what is removed from the unfertilized egg cell?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t25-q2-a",
+          "text": "Its nucleus"
+        },
+        {
+          "id": "biology-g12-u1-t25-q2-b",
+          "text": "Its cell membrane"
+        },
+        {
+          "id": "biology-g12-u1-t25-q2-c",
+          "text": "Its cytoplasm"
+        },
+        {
+          "id": "biology-g12-u1-t25-q2-d",
+          "text": "Its mitochondria"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t25-q2-a",
+      "explanation": "Figure 1.18 shows the nucleus being removed from the unfertilized egg cell before it is fused with the donor udder cell.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t25-q3",
+      "type": "single_choice",
+      "text": "What role does the surrogate mother play in the cloning process shown in Figure 1.18?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t25-q3-a",
+          "text": "The embryo is implanted in her so it can develop"
+        },
+        {
+          "id": "biology-g12-u1-t25-q3-b",
+          "text": "She provides the donor nucleus from an udder cell"
+        },
+        {
+          "id": "biology-g12-u1-t25-q3-c",
+          "text": "She supplies the electric pulse used for fusion"
+        },
+        {
+          "id": "biology-g12-u1-t25-q3-d",
+          "text": "She removes the nucleus from the egg cell"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t25-q3-a",
+      "explanation": "The textbook diagram shows embryos implanted into another sheep, which becomes the surrogate mother.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-1-18.png",
+    "alt": "Diagram showing the production of Dolly the sheep using a donor udder cell, an enucleated egg cell, electrical fusion, embryo development and implantation into a surrogate sheep.",
+    "caption": "Figure 1.18. Biotechnologically producing an identical-copy sheep from an udder cell. Source: Grade 12 Biology, Unit 1, printed p. 37 (PDF p. 32)."
+  }
+}

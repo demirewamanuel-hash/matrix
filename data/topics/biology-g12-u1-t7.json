@@ -1,0 +1,254 @@
+{
+  "id": "biology-g12-u1-t7",
+  "unitId": "biology-g12-u1",
+  "title": "Traditional and Industrial Fermentation in Food Production",
+  "description": "Describes microorganisms used in dairy products, fermented meats, beer, wine, spirits and bread, and preserves the textbook activity on Ethiopian traditional fermented foods. Based on section 1.4, printed pp. 16–19.",
+  "learningObjectives": [
+    "Explain how microorganisms are used to make dairy products and fermented meats",
+    "Describe the main stages of beer, wine and spirits production as presented in the textbook",
+    "Explain the role of microorganisms in bread making and traditional fermentation"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t7-h1",
+        "level": 2,
+        "content": "Dairy products"
+      },
+      {
+        "type": "paragraph",
+        "id": "t7-p1",
+        "content": "Microorganisms are used to make a wide variety of dairy products. Cultured buttermilk is made by adding Streptococcus cremoris to pasteurized skim milk and allowing fermentation until the desired consistency, flavour and acidity are reached. The textbook also lists Streptococcus lactis, S. diacetylactis, Leuconostoc citrovorum, L. cremoris and L. dextranicum as organisms associated with different buttermilk flavours."
+      },
+      {
+        "type": "paragraph",
+        "id": "t7-p2",
+        "content": "Sour cream is made by adding one of these organisms to cream. Yogurt is made by adding Streptococcus thermophilus and Lactobacillus bulgaricus to milk. The organisms release additional products that give yogurt a different texture and flavour."
+      },
+      {
+        "type": "paragraph",
+        "id": "t7-p3",
+        "content": "Acidophilus milk is made by adding Lactobacillus acidophilus to sterile milk. Sterilization prevents uncontrolled fermentation by organisms that might already be present in non-sterilized milk. Bulgarian milk is made by L. bulgaricus; the textbook describes it as more acidic and lacking the flavour imparted by leuconostocs."
+      },
+      {
+        "type": "heading",
+        "id": "t7-h2",
+        "level": 2,
+        "content": "Fermented meats"
+      },
+      {
+        "type": "paragraph",
+        "id": "t7-p4",
+        "content": "Lactobacillus plantarum and Pediococcus cerevisiae are used to ferment meats such as salami, summer sausage and Lebanon bologna. Heterolactic acid fermentation helps preserve the meat and gives it a tangy flavour. Penicillium and Aspergillus growing naturally on country hams contribute to their distinctive flavour."
+      },
+      {
+        "type": "heading",
+        "id": "t7-h3",
+        "level": 2,
+        "content": "Beer, wine and spirits"
+      },
+      {
+        "type": "paragraph",
+        "id": "t7-p5",
+        "content": "Beer and wine are made by fermenting sugary juices. Spirits such as whiskey, gin and rum are made by fermenting a product and then distilling it. The textbook identifies strains of Saccharomyces as fermenters for alcoholic beverages. Distillation separates alcohol and other volatile substances from solid and non-volatile substances."
+      },
+      {
+        "type": "heading",
+        "id": "t7-h4",
+        "level": 3,
+        "content": "Beer production"
+      },
+      {
+        "type": "list",
+        "id": "t7-l1",
+        "ordered": true,
+        "items": [
+          "Cereal grains, usually barley, are malted (partially germinated) to increase starch-digesting enzymes.",
+          "The malted grain is crushed and mixed with hot water at about 65°C to produce mash.",
+          "After several hours, the liquid extract called wort is separated from the mix.",
+          "Hops are added for flavour and the mixture is boiled to stop enzyme action and precipitate proteins.",
+          "A strain of Saccharomyces is added. Fermentation produces ethyl alcohol, carbon dioxide and other substances that contribute to flavour.",
+          "After fermentation, yeast is removed; the beer is filtered, pasteurized and bottled."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "t7-h5",
+        "level": 3,
+        "content": "Wine and spirits"
+      },
+      {
+        "type": "paragraph",
+        "id": "t7-p6",
+        "content": "Most wine is made from grape juice, although the textbook says it can also be made from other fruits and even from nuts or dandelion blossoms. Juice is treated with sulfur dioxide, then sugar and a strain of Saccharomyces are added. After fermentation, the wine is siphoned away from yeast sediment, may be clarified with agents such as charcoal, and is bottled and aged in a cool place."
+      },
+      {
+        "type": "paragraph",
+        "id": "t7-p7",
+        "content": "The textbook lists malted barley, rye, corn, wine or fruit juice, and molasses as starting materials for different spirits. It gives alcohol contents of about 40–50% for spirits, compared with about 12% for wine and 6% for beer."
+      },
+      {
+        "type": "heading",
+        "id": "t7-h6",
+        "level": 2,
+        "content": "Bread making"
+      },
+      {
+        "type": "paragraph",
+        "id": "t7-p8",
+        "content": "Microorganisms perform three functions in bread making: leavening flour-based dough, imparting flavour and odour, and conditioning the dough so it is workable. Leavening occurs when gas is released, producing a porous, spongy product. Without leavening, the dough remains dense, flat and hard."
+      },
+      {
+        "type": "paragraph",
+        "id": "t7-p9",
+        "content": "The most common leavening organisms are strains of baker’s yeast, Saccharomyces cerevisiae. Other organisms named in the text include coliform bacteria, certain Clostridium species, heterofermentative lactic acid bacteria and wild yeasts. Yeast uses fermentable sugars such as maltose or glucose. In bread dough, the textbook identifies carbon dioxide and water as the chief products of maltose fermentation rather than alcohol."
+      },
+      {
+        "type": "paragraph",
+        "id": "t7-p10",
+        "content": "Kneading incorporates air into the dough. Microbial enzymes break down flour proteins (gluten) and contribute to dough elasticity. Fermentation also produces volatile organic acids and alcohols that impart delicate flavours and aromas. The textbook identifies lactic-acid bacteria associated with rye bread and Lactobacillus sanfranciscis with sourdough bread."
+      },
+      {
+        "type": "heading",
+        "id": "t7-h7",
+        "level": 2,
+        "content": "Traditional fermentation in Ethiopia"
+      },
+      {
+        "type": "paragraph",
+        "id": "t7-p11",
+        "content": "The textbook asks learners to investigate traditional fermentation recipes and the microorganisms involved. The listed products are injera, areki, tej and tella. The accompanying self-questioning also asks about microbial metabolites and the practice of back-slopping; the text does not provide a complete recipe or organism-by-organism account for each of these four products."
+      },
+      {
+        "type": "callout",
+        "id": "t7-c1",
+        "title": "Textbook activity 1.4",
+        "content": "In groups, discuss the ingredients, recipe and biotechnology of making: (i) injera, (ii) areki, (iii) tej and (iv) tella.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "t7-c2",
+        "title": "Self-questioning",
+        "content": "List microorganisms used in each fermentation product and explain why. What types of metabolites or bio-products are produced by those microorganisms? What is back-slopping in traditional food fermentation? Give one example.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t7-q1",
+      "type": "single_choice",
+      "text": "Which pair of microorganisms is used to make yogurt according to the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t7-q1-a",
+          "text": "Streptococcus thermophilus and Lactobacillus bulgaricus"
+        },
+        {
+          "id": "biology-g12-u1-t7-q1-b",
+          "text": "Bacillus thuringiensis and Bacillus popilliae"
+        },
+        {
+          "id": "biology-g12-u1-t7-q1-c",
+          "text": "Penicillium and Aspergillus"
+        },
+        {
+          "id": "biology-g12-u1-t7-q1-d",
+          "text": "Streptomyces and Escherichia coli"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t7-q1-a",
+      "explanation": "The textbook states that yogurt is made by adding Streptococcus thermophilus and Lactobacillus bulgaricus to milk.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t7-q2",
+      "type": "single_choice",
+      "text": "Which organisms are named for fermenting meats such as salami and summer sausage?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t7-q2-a",
+          "text": "Lactobacillus plantarum and Pediococcus cerevisiae"
+        },
+        {
+          "id": "biology-g12-u1-t7-q2-b",
+          "text": "Saccharomyces cerevisiae and Spirulina"
+        },
+        {
+          "id": "biology-g12-u1-t7-q2-c",
+          "text": "Agrobacterium tumefaciens and Bacillus subtilis"
+        },
+        {
+          "id": "biology-g12-u1-t7-q2-d",
+          "text": "Beauveria bassiana and Metarhizium anisopliae"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t7-q2-a",
+      "explanation": "The textbook identifies Lactobacillus plantarum and Pediococcus cerevisiae as organisms used in fermented meats.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t7-q3",
+      "type": "single_choice",
+      "text": "What is the liquid extract separated from the malted-grain mash during beer production called?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t7-q3-a",
+          "text": "Callus"
+        },
+        {
+          "id": "biology-g12-u1-t7-q3-b",
+          "text": "Wort"
+        },
+        {
+          "id": "biology-g12-u1-t7-q3-c",
+          "text": "Slurry"
+        },
+        {
+          "id": "biology-g12-u1-t7-q3-d",
+          "text": "Sewage"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t7-q3-b",
+      "explanation": "During beer production, the crushed malted grain is mixed with hot water to produce mash; the liquid extract separated from it is called wort.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t7-q4",
+      "type": "single_choice",
+      "text": "Which microorganism is most commonly used as baker's yeast in bread making?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t7-q4-a",
+          "text": "Saccharomyces cerevisiae"
+        },
+        {
+          "id": "biology-g12-u1-t7-q4-b",
+          "text": "Thiobacillus ferrooxidans"
+        },
+        {
+          "id": "biology-g12-u1-t7-q4-c",
+          "text": "Lactobacillus acidophilus"
+        },
+        {
+          "id": "biology-g12-u1-t7-q4-d",
+          "text": "Penicillium notatum"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t7-q4-a",
+      "explanation": "The textbook identifies strains of Saccharomyces cerevisiae as the most common baker's yeast used for leavening bread dough.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-1-05.png",
+    "alt": "Photograph of assorted sourdough breads, loaves and sliced bread.",
+    "caption": "Figure 1.5. Sourdough bread. Source: Grade 12 Biology, Unit 1, printed p. 19 (PDF p. 14)."
+  }
+}

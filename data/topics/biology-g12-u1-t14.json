@@ -1,0 +1,143 @@
+{
+  "id": "biology-g12-u1-t14",
+  "unitId": "biology-g12-u1",
+  "title": "Microbiological Mining (Biomining)",
+  "description": "Explains biohydrometallurgy and the use of microorganisms to extract metals from low-grade ores and other mineral sources. Based on the microbiological-mining subsection, printed pp. 24–25.",
+  "learningObjectives": [
+    "Define microbiological mining or biohydrometallurgy",
+    "Explain how Thiobacillus ferrooxidans assists metal extraction",
+    "Identify other microorganisms and minerals mentioned in the textbook"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t14-h1",
+        "level": 2,
+        "content": "Microbiological mining"
+      },
+      {
+        "type": "definition",
+        "id": "t14-d1",
+        "title": "Biohydrometallurgy",
+        "content": "The use of microbes to extract metals from ores; the textbook describes this as a new discipline developed in response to decreasing availability of mineral-rich ores."
+      },
+      {
+        "type": "paragraph",
+        "id": "t14-p1",
+        "content": "As mineral-rich ores become less available, methods are needed to extract minerals from less concentrated sources. Microbiological mining uses microorganisms to help release metals from ores."
+      },
+      {
+        "type": "heading",
+        "id": "t14-h2",
+        "level": 2,
+        "content": "Role of sulfur-oxidizing bacteria"
+      },
+      {
+        "type": "paragraph",
+        "id": "t14-p2",
+        "content": "The textbook explains that Thiobacillus ferrooxidans obtains energy by using oxygen from the atmosphere to oxidize sulfur atoms in sulfide ores to sulfate. The bacterium does not use the copper; it converts the metal into a water-soluble form that can be recovered and used by people."
+      },
+      {
+        "type": "paragraph",
+        "id": "t14-p3",
+        "content": "Other minerals can also be degraded by microbes. T. ferrooxidans releases iron from iron sulfide by a similar process. T. thiooxidans can act with T. ferrooxidans to degrade some copper and iron ores more rapidly than either organism alone."
+      },
+      {
+        "type": "paragraph",
+        "id": "t14-p4",
+        "content": "The textbook also names Leptospirillum ferrooxidans and T. organoparus in combination for degrading pyrite (FeS₂) and chalcopyrite (CuFeS₂). It notes that other bacteria can be used in uranium mining and that bacteria may eventually be used to remove arsenic, lead, zinc, cobalt and gold."
+      },
+      {
+        "type": "callout",
+        "id": "t14-c1",
+        "title": "Source qualification",
+        "content": "The textbook notes that, at the time of writing, fewer mining companies were actually using microbes in their processing.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t14-q1",
+      "type": "single_choice",
+      "text": "What is microbiological mining (biohydrometallurgy)?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t14-q1-a",
+          "text": "Using microorganisms to extract metals from ores"
+        },
+        {
+          "id": "biology-g12-u1-t14-q1-b",
+          "text": "Using plants to produce bread"
+        },
+        {
+          "id": "biology-g12-u1-t14-q1-c",
+          "text": "Using enzymes to digest stains"
+        },
+        {
+          "id": "biology-g12-u1-t14-q1-d",
+          "text": "Using animals to clone tissues"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t14-q1-a",
+      "explanation": "The textbook describes biohydrometallurgy as the use of microbes to extract metals from ores.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t14-q2",
+      "type": "single_choice",
+      "text": "Which bacterium is described as oxidizing sulfur in sulfide ores during biomining?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t14-q2-a",
+          "text": "Thiobacillus ferrooxidans"
+        },
+        {
+          "id": "biology-g12-u1-t14-q2-b",
+          "text": "Lactobacillus acidophilus"
+        },
+        {
+          "id": "biology-g12-u1-t14-q2-c",
+          "text": "Streptococcus cremoris"
+        },
+        {
+          "id": "biology-g12-u1-t14-q2-d",
+          "text": "Bacillus popilliae"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t14-q2-a",
+      "explanation": "The unit identifies Thiobacillus ferrooxidans as an acidophilic bacterium that obtains energy by oxidizing sulfur in sulfide ores.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t14-q3",
+      "type": "single_choice",
+      "text": "What is the role of T. ferrooxidans in copper biomining as described in the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t14-q3-a",
+          "text": "It converts copper into a water-soluble form that can be recovered"
+        },
+        {
+          "id": "biology-g12-u1-t14-q3-b",
+          "text": "It consumes copper as its food source"
+        },
+        {
+          "id": "biology-g12-u1-t14-q3-c",
+          "text": "It turns copper into plant tissue"
+        },
+        {
+          "id": "biology-g12-u1-t14-q3-d",
+          "text": "It makes copper completely disappear"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t14-q3-a",
+      "explanation": "The textbook explains that the bacterium does not use the copper; it converts it into a water-soluble form that humans can retrieve.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

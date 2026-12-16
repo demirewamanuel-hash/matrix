@@ -1,0 +1,241 @@
+{
+  "id": "biology-g12-u1-t18",
+  "unitId": "biology-g12-u1",
+  "title": "Biofuels and Biogas Production",
+  "description": "Explains ethanol biofuel production from plant material and anaerobic biogas production from organic waste, including the three microbial communities and methane-forming reactions. Based on the environmental-application subsection, printed pp. 28–29.",
+  "learningObjectives": [
+    "Describe how biofuel ethanol is produced from plant material",
+    "Explain how anaerobic microorganisms produce biogas",
+    "Identify the inputs, outputs and advantages of biogas"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t18-h1",
+        "level": 2,
+        "content": "Biofuels"
+      },
+      {
+        "type": "definition",
+        "id": "t18-d1",
+        "title": "Biofuel",
+        "content": "Fuel obtained from biological material; the textbook describes ethanol fuel obtained by fermentation of plant material."
+      },
+      {
+        "type": "paragraph",
+        "id": "t18-p1",
+        "content": "The textbook links interest in biofuels to political and environmental concerns and the need to become independent of fossil fuels. It identifies corn as the current substrate of choice and notes that using crop residues could significantly boost biofuel yields."
+      },
+      {
+        "type": "paragraph",
+        "id": "t18-p2",
+        "content": "Crop residues contain plant material such as cellulose and hemicellulose. The text describes research into engineered Saccharomyces cerevisiae strains that can ferment xylose and an Escherichia coli strain expressing Zymomonas mobilis genes that can ferment the sugars described in the passage."
+      },
+      {
+        "type": "heading",
+        "id": "t18-h2",
+        "level": 2,
+        "content": "Biogas production"
+      },
+      {
+        "type": "definition",
+        "id": "t18-d2",
+        "title": "Biogas",
+        "content": "A combustible gas produced by the anaerobic breakdown of organic matter by microorganisms; the textbook says it is mostly methane with some carbon dioxide, although other gases may be present."
+      },
+      {
+        "type": "paragraph",
+        "id": "t18-p3",
+        "content": "Biogas is produced by bacteria and archaea from organic matter in fermenters. Inputs described in the textbook include sewage, animal manure, farm waste, crop residues and garden waste. The resulting slurry can be used as a fertilizer or soil conditioner."
+      },
+      {
+        "type": "heading",
+        "id": "t18-h3",
+        "level": 2,
+        "content": "The three microbial communities"
+      },
+      {
+        "type": "list",
+        "id": "t18-l1",
+        "ordered": true,
+        "items": [
+          "The first group converts raw organic waste into a mixture of organic acids, alcohol, hydrogen and carbon dioxide.",
+          "The second group uses the organic acids and alcohol from the first stage to produce acetate, carbon dioxide and hydrogen.",
+          "The final group consists of Archaea called methanogens, which produce methane."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "t18-h4",
+        "level": 3,
+        "content": "Methane-forming reactions"
+      },
+      {
+        "type": "formula",
+        "id": "t18-f1",
+        "content": "CO₂ + 4H₂ → CH₄ + 2H₂O"
+      },
+      {
+        "type": "paragraph",
+        "id": "t18-p4",
+        "content": "The textbook labels the first reaction as reduction of carbon dioxide to methane."
+      },
+      {
+        "type": "formula",
+        "id": "t18-f2",
+        "content": "CH₃COOH → CH₄ + CO₂"
+      },
+      {
+        "type": "paragraph",
+        "id": "t18-p5",
+        "content": "The textbook describes the second reaction as splitting ethanoic acid to form methane and carbon dioxide."
+      },
+      {
+        "type": "heading",
+        "id": "t18-h5",
+        "level": 2,
+        "content": "Advantages of biogas listed in the textbook"
+      },
+      {
+        "type": "list",
+        "id": "t18-l2",
+        "ordered": false,
+        "items": [
+          "Biogas can be used as a fuel to cook food and light lamps.",
+          "The slurry left after biogas production forms a soil conditioner (manure).",
+          "The textbook states that biogas is much cheaper than liquefied petroleum gas for home use."
+        ]
+      },
+      {
+        "type": "callout",
+        "id": "t18-c1",
+        "title": "Textbook activity 1.8",
+        "content": "Describe how biofuel is produced.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "t18-c2",
+        "title": "Textbook review questions 5 and 11",
+        "content": "5. What are the different communities of anaerobic microbes involved in biogas production? 11. Write the benefits of biofuels. The body text explains ethanol fermentation and lists the advantages of biogas; it does not provide a separate comprehensive list of biofuel benefits.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t18-q1",
+      "type": "single_choice",
+      "text": "How is the ethanol biofuel described in the textbook obtained?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t18-q1-a",
+          "text": "By fermentation of plant material"
+        },
+        {
+          "id": "biology-g12-u1-t18-q1-b",
+          "text": "By melting mineral ores"
+        },
+        {
+          "id": "biology-g12-u1-t18-q1-c",
+          "text": "By distilling seawater"
+        },
+        {
+          "id": "biology-g12-u1-t18-q1-d",
+          "text": "By burning plastic waste"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t18-q1-a",
+      "explanation": "The textbook describes biofuel as fuel, chiefly ethanol, obtained by fermentation of plant material.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t18-q2",
+      "type": "single_choice",
+      "text": "What is biogas produced from?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t18-q2-a",
+          "text": "Anaerobic breakdown of organic matter by microorganisms"
+        },
+        {
+          "id": "biology-g12-u1-t18-q2-b",
+          "text": "Aerobic breakdown of pure metals"
+        },
+        {
+          "id": "biology-g12-u1-t18-q2-c",
+          "text": "Distillation of fruit juice"
+        },
+        {
+          "id": "biology-g12-u1-t18-q2-d",
+          "text": "Photosynthesis in animal cells"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t18-q2-a",
+      "explanation": "The unit defines biogas as a combustible gas produced by anaerobic breakdown of organic matter by microorganisms.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t18-q3",
+      "type": "single_choice",
+      "text": "Which group of microorganisms produces methane in the final stage of biogas production?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t18-q3-a",
+          "text": "Archaea called methanogens"
+        },
+        {
+          "id": "biology-g12-u1-t18-q3-b",
+          "text": "Lactic acid bacteria"
+        },
+        {
+          "id": "biology-g12-u1-t18-q3-c",
+          "text": "Mould fungi"
+        },
+        {
+          "id": "biology-g12-u1-t18-q3-d",
+          "text": "Photosynthetic algae"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t18-q3-a",
+      "explanation": "The textbook identifies the final microbial community as Archaea called methanogens, which produce methane.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t18-q4",
+      "type": "single_choice",
+      "text": "Which equation is given in the textbook for reducing carbon dioxide to methane?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t18-q4-a",
+          "text": "CO₂ + 4H₂ → CH₄ + 2H₂O"
+        },
+        {
+          "id": "biology-g12-u1-t18-q4-b",
+          "text": "CH₄ + 2O₂ → CO₂ + 2H₂O"
+        },
+        {
+          "id": "biology-g12-u1-t18-q4-c",
+          "text": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O"
+        },
+        {
+          "id": "biology-g12-u1-t18-q4-d",
+          "text": "2H₂O → 2H₂ + O₂"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t18-q4-a",
+      "explanation": "The textbook gives CO₂ + 4H₂ → CH₄ + 2H₂O as one of the methane-forming reactions carried out by methanogens.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-1-12.png",
+    "alt": "Diagram of an anaerobic methane generator, showing sewage, manure, farm waste and garden waste entering; methane and slurry leaving.",
+    "caption": "Figure 1.12. Methane generator. Conditions inside must be anaerobic. Source: Grade 12 Biology, Unit 1, printed p. 29 (PDF p. 24)."
+  }
+}

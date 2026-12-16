@@ -1,0 +1,210 @@
+{
+  "id": "biology-g12-u1-t6",
+  "unitId": "biology-g12-u1",
+  "title": "Biotechnology in Food Processing and Production",
+  "description": "Introduces biotechnology and genetically modified organisms, then explains the use of microorganisms and microbial products to increase food productivity, including single-cell protein, mycoprotein, Spirulina and vitamins. Based on section 1.4, printed p. 15 and the following food-processing pages.",
+  "learningObjectives": [
+    "Define biotechnology, GMO, transgenic organism and transgene",
+    "Explain the use of microorganisms in food productivity",
+    "Describe examples of microbial protein and vitamin production"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t6-h1",
+        "level": 2,
+        "content": "Biotechnology and genetic modification"
+      },
+      {
+        "type": "definition",
+        "id": "t6-d1",
+        "title": "Biotechnology",
+        "content": "The application of technologies that involve the use of living organisms, or products from living organisms, for the development of products that benefit humans."
+      },
+      {
+        "type": "definition",
+        "id": "t6-d2",
+        "title": "Genetically modified organism (GMO)",
+        "content": "An organism that has received genetic material via recombinant DNA technology."
+      },
+      {
+        "type": "definition",
+        "id": "t6-d3",
+        "title": "Transgenic organism",
+        "content": "An organism that has received genetic material from a different species."
+      },
+      {
+        "type": "definition",
+        "id": "t6-d4",
+        "title": "Transgene",
+        "content": "A gene from one species that is introduced into another species."
+      },
+      {
+        "type": "paragraph",
+        "id": "t6-p1",
+        "content": "The textbook explains that organisms may be genetically modified to make them more suitable. Crops can be modified to increase yields and obtain novel products. Biotechnology may also be used in preventing or mitigating contamination from industrial, agricultural and municipal wastes, and in diagnosing and treating disease."
+      },
+      {
+        "type": "heading",
+        "id": "t6-h2",
+        "level": 2,
+        "content": "Microorganisms and food productivity"
+      },
+      {
+        "type": "paragraph",
+        "id": "t6-p2",
+        "content": "The food-processing application described in the textbook increases food productivity using microorganisms. One example is single-cell protein (SCP), which can be produced from waste materials such as molasses from sugar refining, petroleum by-products and agricultural wastes."
+      },
+      {
+        "type": "definition",
+        "id": "t6-d5",
+        "title": "Single-cell protein (SCP)",
+        "content": "Protein-rich material produced from microbial biomass; the textbook describes it as a product made using microorganisms grown on waste materials."
+      },
+      {
+        "type": "paragraph",
+        "id": "t6-p3",
+        "content": "The textbook gives Pruteen, an animal feed, as a product made by mass culture of the bacterium Methylophilus methylotrophus. It also describes mycoprotein made from the fungus Fusarium venenatum. Its filamentous texture makes it a candidate for meat substitutes for human consumption."
+      },
+      {
+        "type": "paragraph",
+        "id": "t6-p4",
+        "content": "Spirulina is described as a spiral-shaped cyanobacterium harvested from the surfaces of lakes and ponds, where it grows in large mats. It may be eaten naturally or added to other foods and beverages; the textbook describes it as an alternative nutrient source."
+      },
+      {
+        "type": "heading",
+        "id": "t6-h3",
+        "level": 2,
+        "content": "Microbial vitamin production"
+      },
+      {
+        "type": "list",
+        "id": "t6-l1",
+        "ordered": false,
+        "items": [
+          "Vitamin C was the first vitamin produced during a fermentation process using bacteria.",
+          "Vitamin B₁₂ (cyanocobalamin) and vitamin B₂ (riboflavin) were previously obtained from animal liver extract; the textbook describes current B₁₂ production using propionic bacteria.",
+          "Vitamin B₂ occurs naturally in cereals, vegetables and yeast. Its yield can be increased by 100 to 300 fold using microbes."
+        ]
+      },
+      {
+        "type": "callout",
+        "id": "t6-c1",
+        "title": "Textbook review question 4",
+        "content": "What is single-cell protein?",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t6-q1",
+      "type": "single_choice",
+      "text": "What is biotechnology according to the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t6-q1-a",
+          "text": "The study of rocks and minerals"
+        },
+        {
+          "id": "biology-g12-u1-t6-q1-b",
+          "text": "The use of living organisms or their products to develop products that benefit humans"
+        },
+        {
+          "id": "biology-g12-u1-t6-q1-c",
+          "text": "The use of machines without biological materials"
+        },
+        {
+          "id": "biology-g12-u1-t6-q1-d",
+          "text": "The study of weather and climate only"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t6-q1-b",
+      "explanation": "The textbook defines biotechnology as applying technologies that use living organisms or products from living organisms to develop products that benefit humans.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t6-q2",
+      "type": "single_choice",
+      "text": "What makes an organism a transgenic organism in the textbook's definition?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t6-q2-a",
+          "text": "It has received genetic material from a different species"
+        },
+        {
+          "id": "biology-g12-u1-t6-q2-b",
+          "text": "It has grown in soil for many years"
+        },
+        {
+          "id": "biology-g12-u1-t6-q2-c",
+          "text": "It has been exposed to sunlight"
+        },
+        {
+          "id": "biology-g12-u1-t6-q2-d",
+          "text": "It has reproduced by ordinary cell division"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t6-q2-a",
+      "explanation": "The textbook states that an organism receiving genetic material from a different species is called a transgenic organism.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t6-q3",
+      "type": "single_choice",
+      "text": "Which is an example of a material used to produce single-cell protein (SCP)?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t6-q3-a",
+          "text": "Molasses from sugar refining"
+        },
+        {
+          "id": "biology-g12-u1-t6-q3-b",
+          "text": "Pure sand"
+        },
+        {
+          "id": "biology-g12-u1-t6-q3-c",
+          "text": "Metallic iron"
+        },
+        {
+          "id": "biology-g12-u1-t6-q3-d",
+          "text": "Distilled water alone"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t6-q3-a",
+      "explanation": "The unit says SCP can be produced from waste materials such as molasses from sugar refining, petroleum by-products and agricultural wastes.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t6-q4",
+      "type": "single_choice",
+      "text": "Which microorganism is identified as the source of mycoprotein?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t6-q4-a",
+          "text": "Fusarium venenatum"
+        },
+        {
+          "id": "biology-g12-u1-t6-q4-b",
+          "text": "Bacillus popilliae"
+        },
+        {
+          "id": "biology-g12-u1-t6-q4-c",
+          "text": "Agrobacterium tumefaciens"
+        },
+        {
+          "id": "biology-g12-u1-t6-q4-d",
+          "text": "Streptococcus cremoris"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t6-q4-a",
+      "explanation": "The textbook describes mycoprotein as a product made from the fungus Fusarium venenatum.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

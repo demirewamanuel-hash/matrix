@@ -1,0 +1,150 @@
+{
+  "id": "biology-g12-u1-t8",
+  "unitId": "biology-g12-u1",
+  "title": "Genetic Engineering and Animal Breeding",
+  "description": "Defines genetic engineering and outlines selective animal breeding and the use of transgenic animals in livestock production. Based on section 1.5 and the animal-breeding subsection, printed pp. 19–20.",
+  "learningObjectives": [
+    "Define genetic engineering",
+    "Explain how selective breeding improves livestock traits",
+    "Describe potential uses of transgenic animals in livestock production"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t8-h1",
+        "level": 2,
+        "content": "Genetic engineering"
+      },
+      {
+        "type": "definition",
+        "id": "t8-d1",
+        "title": "Genetic engineering",
+        "content": "The process of transferring DNA from one organism into another, resulting in a genetic modification and the production of a transgenic organism."
+      },
+      {
+        "type": "paragraph",
+        "id": "t8-p1",
+        "content": "The textbook states that applications of genetic engineering are abundant and increasing. It identifies the production of pharmaceuticals, gene therapy, and the development of transgenic plants and animals as applications."
+      },
+      {
+        "type": "heading",
+        "id": "t8-h2",
+        "level": 2,
+        "content": "Animal breeding"
+      },
+      {
+        "type": "paragraph",
+        "id": "t8-p2",
+        "content": "Animal breeding addresses the genetic value of livestock. Selecting animals with superior traits in growth rate, egg, meat, milk or wool production, or other desirable characteristics, has improved livestock and plant production."
+      },
+      {
+        "type": "paragraph",
+        "id": "t8-p3",
+        "content": "The textbook lists possible applications of transgenic methods in livestock: enhancing prolificacy and reproductive performance, increasing feed utilization and growth rate, improving carcass composition, improving milk production and/or composition, modifying hair or fibre, and increasing disease resistance."
+      },
+      {
+        "type": "callout",
+        "id": "t8-c1",
+        "title": "Textbook review questions 1–2",
+        "content": "1. Define genetic engineering. 2. Differentiate between gene cloning and gene therapy. The unit introduces genetic engineering and names gene therapy as an application, but it does not provide a detailed explanation of gene therapy or a comparison procedure in the body text.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "t8-c2",
+        "title": "Source note",
+        "content": "Figure 1.6 compares a Borana bull and dairy cattle under the caption “Biotechnology improves the quality of breeds.” The figure illustrates breeding quality; it does not itself demonstrate a gene-transfer procedure.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t8-q1",
+      "type": "single_choice",
+      "text": "What is genetic engineering as defined in the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t8-q1-a",
+          "text": "The transfer of DNA from one organism into another, resulting in genetic modification"
+        },
+        {
+          "id": "biology-g12-u1-t8-q1-b",
+          "text": "The selection of soil for crop planting"
+        },
+        {
+          "id": "biology-g12-u1-t8-q1-c",
+          "text": "The natural breakdown of organic waste"
+        },
+        {
+          "id": "biology-g12-u1-t8-q1-d",
+          "text": "The separation of alcohol by distillation"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t8-q1-a",
+      "explanation": "The textbook defines genetic engineering as transferring DNA from one organism into another, resulting in genetic modification and production of a transgenic organism.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t8-q2",
+      "type": "single_choice",
+      "text": "What is the main idea of animal breeding described in the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t8-q2-a",
+          "text": "Selecting livestock with superior desirable traits"
+        },
+        {
+          "id": "biology-g12-u1-t8-q2-b",
+          "text": "Choosing animals only by coat colour"
+        },
+        {
+          "id": "biology-g12-u1-t8-q2-c",
+          "text": "Preventing animals from reproducing"
+        },
+        {
+          "id": "biology-g12-u1-t8-q2-d",
+          "text": "Using microorganisms to treat sewage"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t8-q2-a",
+      "explanation": "Animal breeding addresses the genetic value of livestock by selecting animals with desirable traits such as growth rate and egg, meat, milk or wool production.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t8-q3",
+      "type": "single_choice",
+      "text": "Which is a potential application of transgenic methods in livestock production listed in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t8-q3-a",
+          "text": "Reducing all feed utilization"
+        },
+        {
+          "id": "biology-g12-u1-t8-q3-b",
+          "text": "Increasing growth rate and improving milk production"
+        },
+        {
+          "id": "biology-g12-u1-t8-q3-c",
+          "text": "Eliminating the need for reproduction"
+        },
+        {
+          "id": "biology-g12-u1-t8-q3-d",
+          "text": "Making all animals genetically identical"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t8-q3-b",
+      "explanation": "The textbook lists increased feed utilization and growth rate, improved carcass composition and milk production, and increased disease resistance among potential applications.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-1-06.png",
+    "alt": "Photographs of a Borana bull and dairy cattle used to illustrate improvement in breed quality.",
+    "caption": "Figure 1.6. Biotechnology improves the quality of breeds. Source: Grade 12 Biology, Unit 1, printed p. 20 (PDF p. 15)."
+  }
+}

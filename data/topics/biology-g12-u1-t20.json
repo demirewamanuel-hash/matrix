@@ -1,0 +1,201 @@
+{
+  "id": "biology-g12-u1-t20",
+  "unitId": "biology-g12-u1",
+  "title": "Industrial Biotechnology: Enzyme Production and Biological Washing Powders",
+  "description": "Describes commercial microbial production of enzymes, extraction of extracellular and intracellular enzymes, industrial uses and the role of enzymes in biological washing powders. Based on the industry-application subsection, printed pp. 31–32.",
+  "learningObjectives": [
+    "Explain how microorganisms are used to produce industrial enzymes",
+    "Distinguish extraction of extracellular and intracellular enzymes",
+    "Identify the industrial uses of proteases, lipases, pectinases and amylases"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t20-h1",
+        "level": 2,
+        "content": "Commercial production of enzymes"
+      },
+      {
+        "type": "paragraph",
+        "id": "t20-p1",
+        "content": "Enzymes can be produced by commercial fermentation using readily available feedstocks such as corn-steep liquor or molasses. The textbook names fungi such as Aspergillus and bacteria such as Bacillus as common organisms used to produce enzymes. These organisms are selected because they are non-pathogenic and do not produce antibiotics."
+      },
+      {
+        "type": "paragraph",
+        "id": "t20-p2",
+        "content": "The fermentation process is described as similar to that used for penicillin. If enzymes are extracellular, the liquid feedstock is filtered from the organism and the enzyme is extracted. If enzymes are intracellular, microorganisms are filtered from the feedstock, crushed, and the enzymes are extracted with water or other solvents."
+      },
+      {
+        "type": "heading",
+        "id": "t20-h2",
+        "level": 2,
+        "content": "Commercial uses of enzymes"
+      },
+      {
+        "type": "table",
+        "id": "t20-t1",
+        "headers": [
+          "Enzyme",
+          "Uses listed in the textbook"
+        ],
+        "rows": [
+          [
+            "Proteases",
+            "Washing powders for dissolving protein stains such as egg, milk and blood; removing hair from animal hides; cheese manufacture; tenderising meat."
+          ],
+          [
+            "Lipases",
+            "Flavour enhancement in cheese and removal of fatty stains in washing powders."
+          ],
+          [
+            "Pectinases",
+            "Clarification of fruit juices and maximizing juice extraction."
+          ],
+          [
+            "Amylases",
+            "Production of glucose from starch."
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "t20-h3",
+        "level": 2,
+        "content": "Biological washing powders"
+      },
+      {
+        "type": "paragraph",
+        "id": "t20-p3",
+        "content": "The textbook says most commercial enzyme production for biological washing powders involves protein-digesting enzymes (proteases) and fat-digesting enzymes (lipases). These enzymes help remove stains caused by proteins, such as blood, egg and gravy, and fats, such as grease."
+      },
+      {
+        "type": "paragraph",
+        "id": "t20-p4",
+        "content": "After digestion, the products are small, soluble molecules that can pass out of cloth. Biological washing powders can be used at lower temperatures, saving energy because there is no need to boil water. At higher temperatures, enzymes become denatured and lose effectiveness."
+      },
+      {
+        "type": "callout",
+        "id": "t20-c1",
+        "title": "Key point",
+        "content": "The figure illustrates the production and separation of extracellular and intracellular enzymes from microorganisms.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t20-q1",
+      "type": "single_choice",
+      "text": "Which organisms are listed as common producers of commercial enzymes?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t20-q1-a",
+          "text": "Aspergillus and Bacillus"
+        },
+        {
+          "id": "biology-g12-u1-t20-q1-b",
+          "text": "Only methanogenic archaea"
+        },
+        {
+          "id": "biology-g12-u1-t20-q1-c",
+          "text": "Only mammals"
+        },
+        {
+          "id": "biology-g12-u1-t20-q1-d",
+          "text": "Agrobacterium and Spirulina"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t20-q1-a",
+      "explanation": "The textbook identifies fungi such as Aspergillus and bacteria such as Bacillus as common organisms used for commercial enzyme production.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t20-q2",
+      "type": "single_choice",
+      "text": "How are extracellular enzymes recovered according to the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t20-q2-a",
+          "text": "The liquid feedstock is filtered from the organism and the enzyme is extracted"
+        },
+        {
+          "id": "biology-g12-u1-t20-q2-b",
+          "text": "The microorganisms are always crushed before filtration"
+        },
+        {
+          "id": "biology-g12-u1-t20-q2-c",
+          "text": "The enzymes are collected from animal blood"
+        },
+        {
+          "id": "biology-g12-u1-t20-q2-d",
+          "text": "The feedstock is distilled into alcohol"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t20-q2-a",
+      "explanation": "For extracellular enzymes, the textbook states that the liquid feedstock is filtered from the organism and the enzyme is extracted.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t20-q3",
+      "type": "single_choice",
+      "text": "Which enzyme is used for clarifying fruit juices and maximizing juice extraction?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t20-q3-a",
+          "text": "Pectinases"
+        },
+        {
+          "id": "biology-g12-u1-t20-q3-b",
+          "text": "Proteases"
+        },
+        {
+          "id": "biology-g12-u1-t20-q3-c",
+          "text": "Lipases"
+        },
+        {
+          "id": "biology-g12-u1-t20-q3-d",
+          "text": "Amylases"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t20-q3-a",
+      "explanation": "The enzyme-use table in the unit identifies pectinases for clarification of fruit juices and maximizing juice extraction.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t20-q4",
+      "type": "single_choice",
+      "text": "Why can biological washing powders work at lower temperatures?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t20-q4-a",
+          "text": "Enzymes digest stain molecules into small soluble molecules"
+        },
+        {
+          "id": "biology-g12-u1-t20-q4-b",
+          "text": "Enzymes become more effective when boiled"
+        },
+        {
+          "id": "biology-g12-u1-t20-q4-c",
+          "text": "The powder contains no biological material"
+        },
+        {
+          "id": "biology-g12-u1-t20-q4-d",
+          "text": "Lower temperatures turn fats into proteins"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t20-q4-a",
+      "explanation": "The textbook explains that proteases and lipases digest stains into small soluble molecules and that the powders can be used at lower temperatures, saving energy.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-1-14.png",
+    "alt": "Diagram showing a fermenter and filtration system used to separate microorganisms and extract intracellular or extracellular enzymes.",
+    "caption": "Figure 1.14. Principles of enzyme production from microorganisms. Source: Grade 12 Biology, Unit 1, printed p. 31 (PDF p. 26)."
+  }
+}

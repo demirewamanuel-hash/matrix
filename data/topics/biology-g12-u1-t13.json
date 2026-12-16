@@ -1,0 +1,131 @@
+{
+  "id": "biology-g12-u1-t13",
+  "unitId": "biology-g12-u1",
+  "title": "Gel Electrophoresis and Paternity Testing",
+  "description": "Explains the textbook example of comparing DNA banding patterns to eliminate suspects and identify a possible biological father. Based on the forensic-science discussion, printed p. 24.",
+  "learningObjectives": [
+    "Explain how gel electrophoresis patterns are compared in the textbook example",
+    "Describe the use of DNA profiling in paternity testing",
+    "Interpret the conclusion stated in the textbook figure"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t13-h1",
+        "level": 2,
+        "content": "Comparing DNA patterns"
+      },
+      {
+        "type": "paragraph",
+        "id": "t13-p1",
+        "content": "The textbook describes comparing DNA profiles using the banding patterns produced by gel electrophoresis. When a set of variable-number tandem repeat loci is examined, individuals whose patterns do not match the relevant sample can be eliminated from further enquiries."
+      },
+      {
+        "type": "paragraph",
+        "id": "t13-p2",
+        "content": "In the example described in the text, individuals A and C can be eliminated, while individual B remains a clear suspect. The textbook states that a similar approach is routinely used for paternity testing."
+      },
+      {
+        "type": "paragraph",
+        "id": "t13-p3",
+        "content": "Figure 1.10 shows the DNA of a victim and two suspected persons. Its caption states that the DNA pattern of suspected person 2 identifies that person as the father of the baby (the victim)."
+      },
+      {
+        "type": "callout",
+        "id": "t13-c1",
+        "title": "Interpretation note",
+        "content": "The conclusion above is the conclusion printed with Figure 1.10; it is not an independent analysis of a new DNA sample.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t13-q1",
+      "type": "single_choice",
+      "text": "In the suspect-comparison example described in the text, which individuals can be eliminated from further enquiries?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t13-q1-a",
+          "text": "Individuals A and C"
+        },
+        {
+          "id": "biology-g12-u1-t13-q1-b",
+          "text": "Individuals A and B"
+        },
+        {
+          "id": "biology-g12-u1-t13-q1-c",
+          "text": "Individuals B and C"
+        },
+        {
+          "id": "biology-g12-u1-t13-q1-d",
+          "text": "All three individuals"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t13-q1-a",
+      "explanation": "The textbook states that individuals A and C can be eliminated, whereas individual B remains a clear suspect.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t13-q2",
+      "type": "single_choice",
+      "text": "Which individual remains a clear suspect in the example discussed on the page?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t13-q2-a",
+          "text": "Individual A"
+        },
+        {
+          "id": "biology-g12-u1-t13-q2-b",
+          "text": "Individual B"
+        },
+        {
+          "id": "biology-g12-u1-t13-q2-c",
+          "text": "Individual C"
+        },
+        {
+          "id": "biology-g12-u1-t13-q2-d",
+          "text": "The forensic analyst"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t13-q2-b",
+      "explanation": "According to the textbook's interpretation of the DNA band patterns, individual B remains a clear suspect.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t13-q3",
+      "type": "single_choice",
+      "text": "What conclusion is printed with Figure 1.10?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t13-q3-a",
+          "text": "Suspected person 2 is identified as the father of the baby"
+        },
+        {
+          "id": "biology-g12-u1-t13-q3-b",
+          "text": "Both suspects are excluded as possible fathers"
+        },
+        {
+          "id": "biology-g12-u1-t13-q3-c",
+          "text": "The victim's DNA is identical to both suspects"
+        },
+        {
+          "id": "biology-g12-u1-t13-q3-d",
+          "text": "The figure demonstrates bacterial fermentation"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t13-q3-a",
+      "explanation": "The caption of Figure 1.10 states that the DNA of suspected person 2 identifies that person as the father of the baby (the victim).",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-1-10.png",
+    "alt": "Gel electrophoresis image showing DNA bands for a victim and two suspected persons, with the figure caption identifying suspected person 2 as the father.",
+    "caption": "Figure 1.10. PCR in forensic application; the textbook caption identifies suspected person 2 as the father of the baby (victim). Source: Grade 12 Biology, Unit 1, printed p. 24 (PDF p. 19)."
+  }
+}

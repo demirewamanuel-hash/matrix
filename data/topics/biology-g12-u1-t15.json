@@ -1,0 +1,156 @@
+{
+  "id": "biology-g12-u1-t15",
+  "unitId": "biology-g12-u1",
+  "title": "Solid Waste, Landfills and Organic Waste Management",
+  "description": "Describes landfill disposal, the persistence of non-biodegradable waste, decomposition of biodegradable waste and the role of composting in reducing organic waste. Based on the environmental-application subsection, printed pp. 25–26 and 29–30.",
+  "learningObjectives": [
+    "Distinguish biodegradable from non-biodegradable waste",
+    "Describe the decomposition of waste in landfill sites",
+    "Explain how composting can reduce organic waste and improve soil"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t15-h1",
+        "level": 2,
+        "content": "Landfill and solid waste"
+      },
+      {
+        "type": "paragraph",
+        "id": "t15-p1",
+        "content": "The textbook states that much waste ends up in landfill sites: large holes in the ground where refuse is deposited to prevent it becoming a hazard. Non-biodegradable materials such as metals, plastics and rubble remain for a very long time, while biodegradable materials such as food waste, textiles and paper undergo decomposition."
+      },
+      {
+        "type": "definition",
+        "id": "t15-d1",
+        "title": "Biodegradable material",
+        "content": "Material that can undergo decomposition; the textbook examples include food waste, textiles and paper."
+      },
+      {
+        "type": "definition",
+        "id": "t15-d2",
+        "title": "Non-biodegradable material",
+        "content": "Material such as metals, plastics and rubble that remains in landfill sites for a very long time or indefinitely."
+      },
+      {
+        "type": "paragraph",
+        "id": "t15-p2",
+        "content": "The rate of decomposition depends on the nature of the waste and landfill conditions and may take several decades. Aerobic processes give way to anaerobic processes; a significant product of the latter is methane. Modern landfill sites incorporate systems to remove methane to prevent a fire or explosion hazard and may put the gas to useful work as a fuel source."
+      },
+      {
+        "type": "heading",
+        "id": "t15-h2",
+        "level": 2,
+        "content": "Organic waste and compost"
+      },
+      {
+        "type": "paragraph",
+        "id": "t15-p3",
+        "content": "Households may separate organic waste such as vegetable peelings and grass cuttings and use them to make compost. The textbook says this practice reduces the volume of waste requiring disposal by other means and provides a useful gardening supplement."
+      },
+      {
+        "type": "paragraph",
+        "id": "t15-p4",
+        "content": "Fungi and bacteria, particularly actinomycetes, break down organic matter to produce carbon dioxide, water and humus, a relatively stable organic end product. Compost is not described as a full fertilizer because its nitrogen content is not high, but it provides nutrients and generally improves soil condition."
+      },
+      {
+        "type": "callout",
+        "id": "t15-c1",
+        "title": "Textbook activity 1.8",
+        "content": "Distinguish between biodegradable and non-biodegradable substances.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "t15-c2",
+        "title": "Key point",
+        "content": "The textbook links landfill management with methane control and describes composting as a way of diverting suitable organic wastes into a useful soil-conditioning product.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t15-q1",
+      "type": "single_choice",
+      "text": "Which materials are described as non-biodegradable components of landfill waste?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t15-q1-a",
+          "text": "Metals, plastics and rubble"
+        },
+        {
+          "id": "biology-g12-u1-t15-q1-b",
+          "text": "Food waste, textiles and paper"
+        },
+        {
+          "id": "biology-g12-u1-t15-q1-c",
+          "text": "Leaves and grass only"
+        },
+        {
+          "id": "biology-g12-u1-t15-q1-d",
+          "text": "Crop residues and manure only"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t15-q1-a",
+      "explanation": "The textbook lists metals, plastics and rubble as non-biodegradable components that remain in landfill sites for a very long time.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t15-q2",
+      "type": "single_choice",
+      "text": "What may happen as biodegradable material decomposes in landfill sites?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t15-q2-a",
+          "text": "Aerobic processes may give way to anaerobic processes that generate methane"
+        },
+        {
+          "id": "biology-g12-u1-t15-q2-b",
+          "text": "All decomposition stops immediately"
+        },
+        {
+          "id": "biology-g12-u1-t15-q2-c",
+          "text": "The material becomes metallic ore"
+        },
+        {
+          "id": "biology-g12-u1-t15-q2-d",
+          "text": "Oxygen production increases without limit"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t15-q2-a",
+      "explanation": "The textbook explains that aerobic processes give way to anaerobic processes and that a significant result is methane generation.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t15-q3",
+      "type": "single_choice",
+      "text": "Which organisms are mentioned as breaking down organic matter in landfill sites?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t15-q3-a",
+          "text": "Fungi and bacteria, particularly actinomycetes"
+        },
+        {
+          "id": "biology-g12-u1-t15-q3-b",
+          "text": "Only mammals"
+        },
+        {
+          "id": "biology-g12-u1-t15-q3-c",
+          "text": "Only flowering plants"
+        },
+        {
+          "id": "biology-g12-u1-t15-q3-d",
+          "text": "Only viruses"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t15-q3-a",
+      "explanation": "The text identifies fungi and bacteria, particularly actinomycetes, as organisms that break down organic matter.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

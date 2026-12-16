@@ -1,0 +1,149 @@
+{
+  "id": "biology-g12-u1-t11",
+  "unitId": "biology-g12-u1",
+  "title": "Biosensors",
+  "description": "Explains how biological components are linked with electrodes to produce electrical signals and describes examples of food, environmental and medical uses. Based on the biosensors subsection, printed pp. 22–23.",
+  "learningObjectives": [
+    "Define a biosensor using the textbook description",
+    "Explain how a biosensor converts a biological reaction into an electrical signal",
+    "Identify applications of biosensors in food quality, pollution monitoring and medicine"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t11-h1",
+        "level": 2,
+        "content": "Meaning and operation"
+      },
+      {
+        "type": "definition",
+        "id": "t11-d1",
+        "title": "Biosensor",
+        "content": "A device in which living microorganisms, or their enzymes or organelles, are linked with electrodes so that biological reactions are converted into electrical currents."
+      },
+      {
+        "type": "paragraph",
+        "id": "t11-p1",
+        "content": "The textbook describes biosensor production as a rapidly developing area of biotechnology. Biosensors are being developed to measure specific components in beer, monitor pollutants and detect flavour compounds in food. They can measure concentrations of substances in different environments."
+      },
+      {
+        "type": "heading",
+        "id": "t11-h2",
+        "level": 2,
+        "content": "Applications"
+      },
+      {
+        "type": "list",
+        "id": "t11-l1",
+        "ordered": false,
+        "items": [
+          "Detection or measurement of glucose, acetic acid, glutamic acid, ethanol and biochemical oxygen demand.",
+          "Measurement of cephalosporin, nicotinic acid and several B vitamins.",
+          "Detection of pathogens, herbicides, toxins, proteins and DNA using immunochemical-based systems.",
+          "Monitoring food quality, including the detection of aflatoxins."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "t11-p2",
+        "content": "The textbook describes a handheld aflatoxin detection system based on a column-based immunoaffinity fluorometric procedure. It can be used for 100 measurements before recharging and can detect 0.1 to 50 ppb of aflatoxins in a 1.0 ml sample in less than two minutes."
+      },
+      {
+        "type": "paragraph",
+        "id": "t11-p3",
+        "content": "The text notes that improvements in biosensor technology include increased stability and durability, portability and sensitivity. It also states that measurement of microorganisms and metabolites such as glucose can meet critical needs in modern medicine."
+      },
+      {
+        "type": "callout",
+        "id": "t11-c1",
+        "title": "Textbook activity 1.5",
+        "content": "What are biosensors? Where do we apply biosensors?",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t11-q1",
+      "type": "single_choice",
+      "text": "What is a biosensor in the textbook's description?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t11-q1-a",
+          "text": "A device linking microorganisms or their components with electrodes to convert biological reactions into electrical currents"
+        },
+        {
+          "id": "biology-g12-u1-t11-q1-b",
+          "text": "A device used only to measure temperature"
+        },
+        {
+          "id": "biology-g12-u1-t11-q1-c",
+          "text": "A type of fertilizer made from manure"
+        },
+        {
+          "id": "biology-g12-u1-t11-q1-d",
+          "text": "A microscope used only to view plant cells"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t11-q1-a",
+      "explanation": "The unit defines biosensors as systems in which microorganisms, enzymes or organelles are linked with electrodes and biological reactions are converted into electrical currents.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t11-q2",
+      "type": "single_choice",
+      "text": "Which of the following is an application of biosensors described in the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t11-q2-a",
+          "text": "Detecting glucose and monitoring pollutants"
+        },
+        {
+          "id": "biology-g12-u1-t11-q2-b",
+          "text": "Producing rainfall"
+        },
+        {
+          "id": "biology-g12-u1-t11-q2-c",
+          "text": "Separating metals by melting"
+        },
+        {
+          "id": "biology-g12-u1-t11-q2-d",
+          "text": "Growing replacement trees"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t11-q2-a",
+      "explanation": "The textbook lists glucose detection and pollutant monitoring among biosensor applications.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t11-q3",
+      "type": "single_choice",
+      "text": "What substance is detected by the handheld food-quality system described in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t11-q3-a",
+          "text": "Aflatoxins"
+        },
+        {
+          "id": "biology-g12-u1-t11-q3-b",
+          "text": "Cellulose"
+        },
+        {
+          "id": "biology-g12-u1-t11-q3-c",
+          "text": "Chlorophyll"
+        },
+        {
+          "id": "biology-g12-u1-t11-q3-d",
+          "text": "Methane"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t11-q3-a",
+      "explanation": "The unit describes a handheld aflatoxin detection system used for monitoring food quality.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

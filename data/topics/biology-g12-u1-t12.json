@@ -1,0 +1,156 @@
+{
+  "id": "biology-g12-u1-t12",
+  "unitId": "biology-g12-u1",
+  "title": "Forensic Science and DNA Profiling",
+  "description": "Describes how forensic biologists examine biological evidence and use DNA analysis, PCR and fingerprints to support criminal investigations. Based on the forensic-science subsection, printed pp. 23–24.",
+  "learningObjectives": [
+    "Describe the role of forensic biologists",
+    "Identify biological evidence used in forensic investigations",
+    "Explain how DNA profiling and computational tools support forensic analysis"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t12-h1",
+        "level": 2,
+        "content": "Forensic biological evidence"
+      },
+      {
+        "type": "paragraph",
+        "id": "t12-p1",
+        "content": "Forensic biologists inspect crime scenes for possible evidence such as blood, saliva and hair. They analyse specimens in a laboratory, focusing on DNA analysis. Fingerprints are also important tools for investigating crime and identifying individuals."
+      },
+      {
+        "type": "paragraph",
+        "id": "t12-p2",
+        "content": "The textbook explains that forensic biologists prepare technical reports and may be called upon to testify in court. Their findings can help investigators examine a related transgression and present evidence in court. It states that bioinformatics and computational tools have made evidence gathering easier and more reliable."
+      },
+      {
+        "type": "heading",
+        "id": "t12-h2",
+        "level": 2,
+        "content": "PCR and DNA profiling"
+      },
+      {
+        "type": "paragraph",
+        "id": "t12-p3",
+        "content": "Figure 1.9 illustrates PCR-based forensic analysis. DNA patterns from different individuals and a forensic sample are compared across variable-number tandem repeat (VNTR) loci. The diagram links PCR analysis with gel electrophoresis patterns."
+      },
+      {
+        "type": "paragraph",
+        "id": "t12-p4",
+        "content": "The following page explains that examination of variability at 5–10 different VNTR loci can be used to compare samples. The textbook states that the chance of two random individuals sharing the same genetic pattern can be approximately 1 in 10 billion."
+      },
+      {
+        "type": "callout",
+        "id": "t12-c1",
+        "title": "Textbook activity 1.6",
+        "content": "Where is forensic science applied? Why does the textbook describe forensic science as more reliable than other investigative approaches? What tools are used in forensic science?",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "t12-c2",
+        "title": "Textbook activity 1.7",
+        "content": "In a group, discuss the role of biological knowledge in forensic science.",
+        "variant": "info"
+      },
+      {
+        "type": "callout",
+        "id": "t12-c3",
+        "title": "Textbook review question 8",
+        "content": "Explain how the practical application of DNA-based biotechnology affects human lives in many ways.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u1-t12-q1",
+      "type": "single_choice",
+      "text": "Which biological materials may forensic biologists collect from a crime scene?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t12-q1-a",
+          "text": "Blood, saliva and hair"
+        },
+        {
+          "id": "biology-g12-u1-t12-q1-b",
+          "text": "Only soil and rocks"
+        },
+        {
+          "id": "biology-g12-u1-t12-q1-c",
+          "text": "Only leaves and roots"
+        },
+        {
+          "id": "biology-g12-u1-t12-q1-d",
+          "text": "Only drinking water"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t12-q1-a",
+      "explanation": "The textbook says forensic biologists inspect crime scenes for evidence such as blood, saliva and hair, then analyse specimens in a laboratory.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t12-q2",
+      "type": "single_choice",
+      "text": "What genetic regions are compared in the textbook's DNA profiling example?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t12-q2-a",
+          "text": "Variable Number of Tandem Repeat (VNTR) loci"
+        },
+        {
+          "id": "biology-g12-u1-t12-q2-b",
+          "text": "Chloroplast pigments"
+        },
+        {
+          "id": "biology-g12-u1-t12-q2-c",
+          "text": "Cell-wall fibres"
+        },
+        {
+          "id": "biology-g12-u1-t12-q2-d",
+          "text": "Protein-digesting enzymes"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t12-q2-a",
+      "explanation": "The unit describes comparing DNA patterns across VNTR loci in its PCR-based forensic example.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u1-t12-q3",
+      "type": "single_choice",
+      "text": "Approximately how likely does the textbook say it is for two random individuals to share the same genetic pattern across the loci examined?",
+      "options": [
+        {
+          "id": "biology-g12-u1-t12-q3-a",
+          "text": "1 in 10"
+        },
+        {
+          "id": "biology-g12-u1-t12-q3-b",
+          "text": "1 in 100"
+        },
+        {
+          "id": "biology-g12-u1-t12-q3-c",
+          "text": "1 in 10 billion"
+        },
+        {
+          "id": "biology-g12-u1-t12-q3-d",
+          "text": "1 in 2"
+        }
+      ],
+      "correctOptionId": "biology-g12-u1-t12-q3-c",
+      "explanation": "The textbook states that the chance of two random individuals sharing the same genetic pattern can be approximately 1 in 10 billion.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-1-09.png",
+    "alt": "PCR forensic comparison diagram showing DNA loci from individuals A, B and C and a forensic sample, linked to electrophoresis band patterns.",
+    "caption": "Figure 1.9. PCR as forensic science tools. Source: Grade 12 Biology, Unit 1, printed p. 23 (PDF p. 18)."
+  }
+}
