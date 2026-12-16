@@ -1,5 +1,6 @@
 import { RichText } from "@/components/math/rich-text";
 import { OptionList } from "@/components/quiz/option-list";
+import { QuestionFigureImage } from "@/components/quiz/question-figure";
 import type { ReviewItem } from "@/types/attempt";
 
 type AnswerReviewProps = {
@@ -26,20 +27,6 @@ export function AnswerReview({ review }: AnswerReviewProps) {
             <div className="flex flex-wrap items-center justify-between gap-3">
               <h3 className="text-sm font-semibold uppercase tracking-wide text-muted">
                 Question {item.position}
-                {item.figure && (
-                  <img
-                    src={item.figure.src}
-                    alt={item.figure.alt}
-                    className="ml-2 inline-block h-6 w-6"
-                  />
-                )}
-                {item.solutionFigure && (
-                  <img
-                    src={item.solutionFigure.src}
-                    alt={item.solutionFigure.alt}
-                    className="ml-2 inline-block h-6 w-6"
-                  />
-                )}
               </h3>
               <span className="text-sm font-semibold text-foreground">
                 {outcomeLabel(item)} · {item.earnedMarks} of {item.totalMarks}{" "}
@@ -49,6 +36,7 @@ export function AnswerReview({ review }: AnswerReviewProps) {
             <div className="text-pretty leading-7 text-foreground">
               <RichText text={item.text} />
             </div>
+            {item.figure ? <QuestionFigureImage figure={item.figure} /> : null}
             <OptionList
               name={`review-${item.questionId}`}
               options={item.options}
@@ -58,14 +46,10 @@ export function AnswerReview({ review }: AnswerReviewProps) {
             />
             <div className="text-pretty rounded-lg bg-background p-4 leading-7 text-foreground">
               <p className="font-semibold">Explanation</p>
-              {item.solutionFigure && (
-                <img
-                  src={item.solutionFigure.src}
-                  alt={item.solutionFigure.alt}
-                  className="ml-2 inline-block h-6 w-6"
-                />
-              )}
               <RichText text={item.explanation} />
+              {item.solutionFigure ? (
+                <QuestionFigureImage figure={item.solutionFigure} />
+              ) : null}
             </div>
           </li>
         ))}
