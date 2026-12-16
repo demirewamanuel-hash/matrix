@@ -200,6 +200,8 @@ export const reviewItemSchema = z.object({
   questionId: contentIdSchema,
   position: z.number().int().positive(),
   text: nonEmptyText,
+  figure: figureSchema.optional(),
+  solutionFigure: figureSchema.optional(),
   options: z.array(
     z.object({
       id: contentIdSchema,

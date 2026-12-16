@@ -50,6 +50,7 @@ export function QuestionCard({
       </div>
 
       {question.figure ? <QuestionFigureImage figure={question.figure} /> : null}
+      {question.solutionFigure ? <QuestionFigureImage figure={question.solutionFigure} /> : null}
 
       <OptionList
         name={`question-${question.id}`}

@@ -23,6 +23,8 @@ function questionsFromAttempt(attempt: QuizAttempt): PublicQuestion[] {
     .map((item) => ({
       id: item.questionId,
       text: item.text,
+      figure: item.figure,
+      solutionFigure: item.solutionFigure,
       options: item.options.map((option) => ({ id: option.id, text: option.text })),
     }));
 }
