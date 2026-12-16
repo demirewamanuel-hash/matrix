@@ -103,6 +103,42 @@ import biologyG12U1T24 from "@/data/topics/biology-g12-u1-t24.json";
 import biologyG12U1T25 from "@/data/topics/biology-g12-u1-t25.json";
 import biologyG12U1T26 from "@/data/topics/biology-g12-u1-t26.json";
 
+import biologyG12U2T1 from "@/data/topics/biology-g12-u2-t1.json";
+import biologyG12U2T2 from "@/data/topics/biology-g12-u2-t2.json";
+import biologyG12U2T3 from "@/data/topics/biology-g12-u2-t3.json";
+import biologyG12U2T4 from "@/data/topics/biology-g12-u2-t4.json";
+import biologyG12U2T5 from "@/data/topics/biology-g12-u2-t5.json";
+import biologyG12U2T6 from "@/data/topics/biology-g12-u2-t6.json";
+import biologyG12U2T7 from "@/data/topics/biology-g12-u2-t7.json";
+import biologyG12U2T8 from "@/data/topics/biology-g12-u2-t8.json";
+import biologyG12U2T9 from "@/data/topics/biology-g12-u2-t9.json";
+
+import biologyG12U3T1 from "@/data/topics/biology-g12-u3-t1.json";
+import biologyG12U3T2 from "@/data/topics/biology-g12-u3-t2.json";
+import biologyG12U3T3 from "@/data/topics/biology-g12-u3-t3.json";
+import biologyG12U3T4 from "@/data/topics/biology-g12-u3-t4.json";
+import biologyG12U3T5 from "@/data/topics/biology-g12-u3-t5.json";
+import biologyG12U3T6 from "@/data/topics/biology-g12-u3-t6.json";
+import biologyG12U3T7 from "@/data/topics/biology-g12-u3-t7.json";
+import biologyG12U3T8 from "@/data/topics/biology-g12-u3-t8.json";
+import biologyG12U3T9 from "@/data/topics/biology-g12-u3-t9.json";
+import biologyG12U3T10 from "@/data/topics/biology-g12-u3-t10.json";
+import biologyG12U3T11 from "@/data/topics/biology-g12-u3-t11.json";
+import biologyG12U3T12 from "@/data/topics/biology-g12-u3-t12.json";
+import biologyG12U3T13 from "@/data/topics/biology-g12-u3-t13.json";
+import biologyG12U3T14 from "@/data/topics/biology-g12-u3-t14.json";
+import biologyG12U3T15 from "@/data/topics/biology-g12-u3-t15.json";
+import biologyG12U3T16 from "@/data/topics/biology-g12-u3-t16.json";
+import biologyG12U3T17 from "@/data/topics/biology-g12-u3-t17.json";
+import biologyG12U3T18 from "@/data/topics/biology-g12-u3-t18.json";
+import biologyG12U3T19 from "@/data/topics/biology-g12-u3-t19.json";
+import biologyG12U3T20 from "@/data/topics/biology-g12-u3-t20.json";
+import biologyG12U3T21 from "@/data/topics/biology-g12-u3-t21.json";
+import biologyG12U3T22 from "@/data/topics/biology-g12-u3-t22.json";
+import biologyG12U3T23 from "@/data/topics/biology-g12-u3-t23.json";
+import biologyG12U3T24 from "@/data/topics/biology-g12-u3-t24.json";
+import biologyG12U3T25 from "@/data/topics/biology-g12-u3-t25.json";
+
 // ============================================
 // CHEMISTRY TOPICS
 // ============================================
@@ -294,6 +330,44 @@ const topicSources: unknown[] = [
   biologyG12U1T24,
   biologyG12U1T25,
   biologyG12U1T26,
+
+  // Biology Grade 12 - Unit 2
+  biologyG12U2T1,
+  biologyG12U2T2,
+  biologyG12U2T3,
+  biologyG12U2T4,
+  biologyG12U2T5,
+  biologyG12U2T6,
+  biologyG12U2T7,
+  biologyG12U2T8,
+  biologyG12U2T9,
+
+  // Biology Grade 12 - Unit 3
+  biologyG12U3T1,
+  biologyG12U3T2,
+  biologyG12U3T3,
+  biologyG12U3T4,
+  biologyG12U3T5,
+  biologyG12U3T6,
+  biologyG12U3T7,
+  biologyG12U3T8,
+  biologyG12U3T9,
+  biologyG12U3T10,
+  biologyG12U3T11,
+  biologyG12U3T12,
+  biologyG12U3T13,
+  biologyG12U3T14,
+  biologyG12U3T15,
+  biologyG12U3T16,
+  biologyG12U3T17,
+  biologyG12U3T18,
+  biologyG12U3T19,
+  biologyG12U3T20,
+  biologyG12U3T21,
+  biologyG12U3T22,
+  biologyG12U3T23,
+  biologyG12U3T24,
+  biologyG12U3T25,
 ];
 
 // ============================================

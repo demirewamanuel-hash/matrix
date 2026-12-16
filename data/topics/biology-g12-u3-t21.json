@@ -1,0 +1,133 @@
+{
+  "id": "biology-g12-u3-t21",
+  "unitId": "biology-g12-u3",
+  "title": "Energy Yield from the Complete Oxidation of Glucose",
+  "description": "Summarizes the ATP yield shown in the Grade 12 textbook for the breakdown of one glucose molecule. Based on printed pp. 147–148; includes Figure 3.19.",
+  "learningObjectives": [
+    "Summarize the energy yield shown for glycolysis, the citric acid cycle and oxidative phosphorylation.",
+    "Explain why two turns of the citric acid cycle occur for each glucose molecule."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t21-s1",
+        "level": 2,
+        "content": "Energy budget for one glucose molecule"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t21-s2",
+        "content": "The textbook’s energy-yield diagram summarizes the ATP formed during glycolysis, the citric acid cycle and oxidative phosphorylation. It shows ATP formed directly by substrate-level phosphorylation during glycolysis and the citric acid cycle, and ATP formed by oxidative phosphorylation using energy from NADH and FADH₂."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t21-s3",
+        "content": "The diagram gives a total net yield of 36 ATP per glucose molecule. This is the value shown in the supplied textbook figure and is preserved as printed."
+      },
+      {
+        "type": "callout",
+        "id": "biology-g12-u3-t21-s4",
+        "title": "Source-specific value",
+        "content": "The output preserves the textbook’s stated total of 36 ATP per glucose molecule; it does not replace this textbook value with a different estimate.",
+        "variant": "info"
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t21-s5",
+        "ordered": false,
+        "items": [
+          "Textbook review question (printed p. 160): Justify why oxidation of glucose involving mitochondria is more efficient."
+        ]
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-19-energy-yield-glucose.png",
+    "alt": "Diagram showing ATP, NADH and FADH₂ yields from glycolysis and the citric acid cycle, and the textbook total net yield of 36 ATP per glucose molecule.",
+    "caption": "Figure 3.19. Energy yield per glucose molecule breakdown (printed p. 148)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t21-q1",
+      "type": "single_choice",
+      "text": "What total net ATP yield per glucose molecule is shown in the textbook energy-yield figure?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t21-q1-a",
+          "text": "2 ATP"
+        },
+        {
+          "id": "biology-g12-u3-t21-q1-b",
+          "text": "18 ATP"
+        },
+        {
+          "id": "biology-g12-u3-t21-q1-c",
+          "text": "36 ATP"
+        },
+        {
+          "id": "biology-g12-u3-t21-q1-d",
+          "text": "100 ATP"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t21-q1-c",
+      "explanation": "Figure 3.19 gives a total net yield of 36 ATP per glucose molecule; this preserves the value printed in the supplied textbook.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t21-q2",
+      "type": "single_choice",
+      "text": "Which processes produce ATP directly by substrate-level phosphorylation in the energy-yield summary?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t21-q2-a",
+          "text": "Glycolysis and the citric acid cycle"
+        },
+        {
+          "id": "biology-g12-u3-t21-q2-b",
+          "text": "Only oxidative phosphorylation"
+        },
+        {
+          "id": "biology-g12-u3-t21-q2-c",
+          "text": "Only the electron transport chain"
+        },
+        {
+          "id": "biology-g12-u3-t21-q2-d",
+          "text": "Photolysis and the Calvin cycle"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t21-q2-a",
+      "explanation": "The unit's energy-yield summary shows direct ATP formation during glycolysis and the citric acid cycle.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t21-q3",
+      "type": "single_choice",
+      "text": "Which molecules provide electrons whose energy is used in oxidative phosphorylation?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t21-q3-a",
+          "text": "NADH and FADH₂"
+        },
+        {
+          "id": "biology-g12-u3-t21-q3-b",
+          "text": "Glucose and starch"
+        },
+        {
+          "id": "biology-g12-u3-t21-q3-c",
+          "text": "O₂ and CO₂"
+        },
+        {
+          "id": "biology-g12-u3-t21-q3-d",
+          "text": "ATP and ADP"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t21-q3-a",
+      "explanation": "NADH and FADH₂ carry high-energy electrons to the electron transport chain for oxidative phosphorylation.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

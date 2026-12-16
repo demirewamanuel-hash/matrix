@@ -1,0 +1,133 @@
+{
+  "id": "biology-g12-u3-t12",
+  "unitId": "biology-g12-u3",
+  "title": "Photosynthesis, Atmospheric Oxygen and Carbon Dioxide Balance",
+  "description": "Explains the contribution of photosynthesis to the continuity of life, atmospheric oxygen, the carbon cycle and global warming. Based on section 3.3, printed p. 134; includes Figure 3.11.",
+  "learningObjectives": [
+    "Explain how photosynthesis replenishes atmospheric oxygen.",
+    "Describe the relationship among photosynthesis, respiration and carbon dioxide.",
+    "Interpret the textbook graph relating photosynthesis, respiration and dissolved gases."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t12-s1",
+        "level": 2,
+        "content": "Contribution of photosynthesis to continuity of life"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t12-s2",
+        "content": "The unit states that oxygen in the air comes from photosynthesis and that plants continue to replenish atmospheric oxygen. Food comes directly or indirectly from photosynthesis. Human fuel sources such as fossil fuels, natural gas, coal and petroleum are described as ancient products of photosynthesis."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t12-s3",
+        "content": "Carbon, oxygen and hydrogen atoms are recycled in the environment. A constant input of solar energy is needed for energy to continue flowing and support life. The unit states that removing carbon dioxide from the atmosphere inhibits global warming."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t12-s4",
+        "content": "Figure 3.11 presents idealized daily rates of gross primary production (GPP), respiration (ER) and diffusion, together with the resulting dissolved oxygen and carbon dioxide concentrations at 20 °C."
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t12-s5",
+        "ordered": false,
+        "items": [
+          "Textbook review question (printed p. 160): Justify how the processes of photosynthesis and cellular respiration help maintain the balance of CO₂ and O₂ in the atmosphere.",
+          "Textbook review question (printed p. 160): Compare the process of photosynthesis and cellular respiration."
+        ]
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-11-atmospheric-o2-co2-balance.png",
+    "alt": "Two graphs showing idealized daily patterns of gross primary production, respiration and diffusion, and corresponding dissolved oxygen and carbon dioxide concentrations.",
+    "caption": "Figure 3.11. Carbon dioxide–oxygen balance in the atmosphere (printed p. 134)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t12-q1",
+      "type": "single_choice",
+      "text": "According to the unit, which process is the source of oxygen in the atmosphere?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t12-q1-a",
+          "text": "Fermentation"
+        },
+        {
+          "id": "biology-g12-u3-t12-q1-b",
+          "text": "Photosynthesis"
+        },
+        {
+          "id": "biology-g12-u3-t12-q1-c",
+          "text": "Glycolysis"
+        },
+        {
+          "id": "biology-g12-u3-t12-q1-d",
+          "text": "Protein digestion"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t12-q1-b",
+      "explanation": "The unit states that oxygen in the air comes from photosynthesis and that plants replenish atmospheric oxygen.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t12-q2",
+      "type": "single_choice",
+      "text": "How do photosynthesis and cellular respiration contribute to atmospheric gas balance?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t12-q2-a",
+          "text": "Both processes only remove oxygen."
+        },
+        {
+          "id": "biology-g12-u3-t12-q2-b",
+          "text": "Photosynthesis uses CO₂ and releases O₂, while respiration uses O₂ and releases CO₂."
+        },
+        {
+          "id": "biology-g12-u3-t12-q2-c",
+          "text": "Both processes use CO₂ and release glucose to the atmosphere."
+        },
+        {
+          "id": "biology-g12-u3-t12-q2-d",
+          "text": "Photosynthesis releases CO₂ while respiration releases O₂."
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t12-q2-b",
+      "explanation": "The unit describes photosynthesis and cellular respiration as linked processes with complementary exchanges of CO₂ and O₂.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t12-q3",
+      "type": "single_choice",
+      "text": "What is required continuously for energy to keep flowing through living systems, according to the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t12-q3-a",
+          "text": "A constant input of solar energy"
+        },
+        {
+          "id": "biology-g12-u3-t12-q3-b",
+          "text": "A constant supply of ATP from soil"
+        },
+        {
+          "id": "biology-g12-u3-t12-q3-c",
+          "text": "Complete removal of atmospheric oxygen"
+        },
+        {
+          "id": "biology-g12-u3-t12-q3-d",
+          "text": "A permanent absence of carbon dioxide"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t12-q3-a",
+      "explanation": "The unit states that a constant input of solar energy is needed for energy to continue flowing and to support life.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

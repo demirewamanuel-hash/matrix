@@ -1,0 +1,150 @@
+{
+  "id": "biology-g12-u3-t13",
+  "unitId": "biology-g12-u3",
+  "title": "Practical Investigations in Photosynthesis",
+  "description": "Collects the textbook procedures for testing leaves for starch and chlorophyll and demonstrating oxygen production during photosynthesis. Based on practical activities on printed pp. 131–133.",
+  "learningObjectives": [
+    "Describe the iodine test for starch in a leaf.",
+    "Outline the procedure used to remove chlorophyll before observing an iodine colour change.",
+    "Describe the pondweed demonstration for oxygen production during photosynthesis."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t13-s1",
+        "level": 2,
+        "content": "Testing a leaf for starch"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t13-s2",
+        "content": "Iodine solution is yellow-brown and starch is white; when they mix, they form a deep blue colour. The test for starch is to add iodine solution to a leaf and see whether it turns blue. A living leaf is not readily permeable to iodine, and chlorophyll can mask a colour change, so the leaf is treated before iodine is added."
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t13-s3",
+        "ordered": true,
+        "items": [
+          "Heat water to boiling in a beaker and turn off the Bunsen flame. Use forceps to dip a leaf in the hot water for about 30 seconds. This kills the cytoplasm, denatures enzymes and makes the leaf more permeable to iodine.",
+          "Make sure the Bunsen flame is extinguished before the next step because ethanol is flammable.",
+          "Place the leaf in a test tube, cover it with ethanol, and place the tube in hot water. The alcohol boils and dissolves most chlorophyll so colour changes can be seen.",
+          "Pour the green alcohol into a spare beaker, remove the leaf and dip it again in hot water to soften it.",
+          "Spread the decolorized leaf on a white tile and add iodine solution. Starch-containing parts turn blue; parts without starch stain brown or yellow with iodine."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t13-s4",
+        "level": 3,
+        "content": "Test for chlorophyll in leaves"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t13-s5",
+        "content": "The textbook practical uses spinach leaves, rubbing alcohol, filter paper, a glass jar, a bowl and hot water. The leaves are cut into small pieces, ground with rubbing alcohol, and the green-coloured liquid is allowed to rise up filter paper. Yellow and orange bands on the filter paper are observed."
+      },
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t13-s6",
+        "level": 3,
+        "content": "Demonstrating oxygen production during photosynthesis"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t13-s7",
+        "content": "The activity uses pond weed in water, sodium hydrogen carbonate, a beaker, funnel and an inverted test tube. The apparatus is placed in bright sunlight. Gas collects in the inverted test tube, and a glowing splint is used to test the gas. The unit notes that oxygen is not very soluble in water, which makes collection over water possible."
+      },
+      {
+        "type": "callout",
+        "id": "biology-g12-u3-t13-s8",
+        "title": "Safety note from the textbook",
+        "content": "Ethanol is flammable. The Bunsen flame must be turned off before the ethanol step of the starch test.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t13-q1",
+      "type": "single_choice",
+      "text": "What colour indicates the presence of starch when iodine solution is added to a treated leaf?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t13-q1-a",
+          "text": "Deep blue"
+        },
+        {
+          "id": "biology-g12-u3-t13-q1-b",
+          "text": "Bright red"
+        },
+        {
+          "id": "biology-g12-u3-t13-q1-c",
+          "text": "Green"
+        },
+        {
+          "id": "biology-g12-u3-t13-q1-d",
+          "text": "Colourless"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t13-q1-a",
+      "explanation": "The practical activity states that iodine and starch form a deep blue colour when they mix.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t13-q2",
+      "type": "single_choice",
+      "text": "Why is a leaf first placed in hot water during the starch test?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t13-q2-a",
+          "text": "To add chlorophyll to the leaf"
+        },
+        {
+          "id": "biology-g12-u3-t13-q2-b",
+          "text": "To kill the cytoplasm and make the leaf more permeable to iodine"
+        },
+        {
+          "id": "biology-g12-u3-t13-q2-c",
+          "text": "To convert starch into glucose"
+        },
+        {
+          "id": "biology-g12-u3-t13-q2-d",
+          "text": "To prevent ethanol from dissolving pigments"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t13-q2-b",
+      "explanation": "The hot-water step kills the cytoplasm, denatures enzymes and makes the leaf more permeable to iodine solution.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t13-q3",
+      "type": "single_choice",
+      "text": "Why is ethanol used in the leaf starch test?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t13-q3-a",
+          "text": "To dissolve most of the chlorophyll"
+        },
+        {
+          "id": "biology-g12-u3-t13-q3-b",
+          "text": "To provide carbon dioxide"
+        },
+        {
+          "id": "biology-g12-u3-t13-q3-c",
+          "text": "To make starch turn yellow"
+        },
+        {
+          "id": "biology-g12-u3-t13-q3-d",
+          "text": "To keep the Bunsen flame burning"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t13-q3-a",
+      "explanation": "Ethanol dissolves most chlorophyll so the iodine colour change can be seen more clearly. The textbook warns that ethanol is flammable.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

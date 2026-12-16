@@ -1,0 +1,175 @@
+{
+  "id": "biology-g12-u2-t1",
+  "unitId": "biology-g12-u2",
+  "title": "Introduction to Microorganisms and Their Classification",
+  "description": "Introduces microbiology, the major groups of microorganisms, and the broad distinction among prokaryotic, eukaryotic and acellular forms.",
+  "learningObjectives": [
+    "Define microbiology and microorganisms using the textbook description",
+    "Identify the major groups studied in microbiology",
+    "Distinguish prokaryotic, eukaryotic and acellular microorganisms",
+    "Interpret the textbook's microbial community and universal phylogenetic figures"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t1-h1",
+        "content": "Microbiology and microorganisms",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "id": "t1-p1",
+        "content": "Microorganisms are organisms too small to be seen clearly by the unaided eye. The textbook explains that micro means very small and that a microscope is used to observe very small objects. Microbiology is the study of microbes."
+      },
+      {
+        "type": "paragraph",
+        "id": "t1-p2",
+        "content": "The groups included in the textbook's description of microbiology are bacteria, viruses, fungi, protozoa, algae and helminths (parasitic worms). Some eukaryotic microorganisms may be visible without magnification."
+      },
+      {
+        "type": "heading",
+        "id": "t1-h2",
+        "content": "Broad cellular organization",
+        "level": 2
+      },
+      {
+        "type": "list",
+        "id": "t1-l1",
+        "ordered": false,
+        "items": [
+          "The textbook's microbial community figure distinguishes: prokaryotes (bacteria)",
+          "eukaryotes (fungi, algae, amoeba, paramecium, flukes, tapeworms and flagellates)",
+          "and acellular forms (viruses)"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "t1-p3",
+        "content": "The universal phylogenetic tree in Figure 2.1 groups organisms into three domains: Bacteria, Archaea and Eukarya. The figure identifies the Last Universal Common Ancestor (LUCA)."
+      },
+      {
+        "type": "callout",
+        "id": "t1-c1",
+        "title": "Figures to retain",
+        "content": "Figures to retain: Figure 2.1, universal phylogenetic tree; Figure 2.2, microbial community structure. These appear on printed textbook pages 43–44.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u2-t1-q1",
+      "type": "single_choice",
+      "text": "What is microbiology?",
+      "options": [
+        {
+          "id": "biology-g12-u2-t1-q1-a",
+          "text": "The study of plants"
+        },
+        {
+          "id": "biology-g12-u2-t1-q1-b",
+          "text": "The study of microbes"
+        },
+        {
+          "id": "biology-g12-u2-t1-q1-c",
+          "text": "The study of rocks"
+        },
+        {
+          "id": "biology-g12-u2-t1-q1-d",
+          "text": "The study of animal behaviour"
+        }
+      ],
+      "correctOptionId": "biology-g12-u2-t1-q1-b",
+      "explanation": "The textbook defines microbiology as the study of microbes.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u2-t1-q2",
+      "type": "single_choice",
+      "text": "Which group is described as acellular in the microbial community figure?",
+      "options": [
+        {
+          "id": "biology-g12-u2-t1-q2-a",
+          "text": "Fungi"
+        },
+        {
+          "id": "biology-g12-u2-t1-q2-b",
+          "text": "Algae"
+        },
+        {
+          "id": "biology-g12-u2-t1-q2-c",
+          "text": "Viruses"
+        },
+        {
+          "id": "biology-g12-u2-t1-q2-d",
+          "text": "Protozoa"
+        }
+      ],
+      "correctOptionId": "biology-g12-u2-t1-q2-c",
+      "explanation": "Figure 2.2 places viruses under the acellular group.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u2-t1-q3",
+      "type": "single_choice",
+      "text": "Which three domains are identified in the universal phylogenetic tree?",
+      "options": [
+        {
+          "id": "biology-g12-u2-t1-q3-a",
+          "text": "Bacteria, Archaea and Eukarya"
+        },
+        {
+          "id": "biology-g12-u2-t1-q3-b",
+          "text": "Fungi, Plantae and Animalia"
+        },
+        {
+          "id": "biology-g12-u2-t1-q3-c",
+          "text": "Bacteria, Viruses and Protozoa"
+        },
+        {
+          "id": "biology-g12-u2-t1-q3-d",
+          "text": "Archaea, Viruses and Fungi"
+        }
+      ],
+      "correctOptionId": "biology-g12-u2-t1-q3-a",
+      "explanation": "The paragraph accompanying Figure 2.1 names Bacteria, Archaea and Eukarya.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u2-t1-q4",
+      "type": "single_choice",
+      "text": "Which statement best describes a microorganism in the textbook overview?",
+      "options": [
+        {
+          "id": "biology-g12-u2-t1-q4-a",
+          "text": "It is always visible to the unaided eye"
+        },
+        {
+          "id": "biology-g12-u2-t1-q4-b",
+          "text": "It is too small to be seen clearly without magnification"
+        },
+        {
+          "id": "biology-g12-u2-t1-q4-c",
+          "text": "It must be a virus"
+        },
+        {
+          "id": "biology-g12-u2-t1-q4-d",
+          "text": "It must be multicellular"
+        }
+      ],
+      "correctOptionId": "biology-g12-u2-t1-q4-b",
+      "explanation": "The overview describes microorganisms as organisms too small to be seen clearly by the unaided eye.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-2-02.png",
+    "alt": "Microbial community structure showing prokaryotic, eukaryotic and acellular examples.",
+    "caption": "Figure 2.2. Microbial community structure. Source: Grade 12 Biology, Unit 2, printed p. 42 (PDF p. 3)."
+  }
+}

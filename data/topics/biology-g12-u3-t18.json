@@ -1,0 +1,141 @@
+{
+  "id": "biology-g12-u3-t18",
+  "unitId": "biology-g12-u3",
+  "title": "Pyruvate Oxidation (Link Reaction)",
+  "description": "Describes the conversion of pyruvate to acetyl coenzyme A before entry into the citric acid cycle. Based on printed pp. 142–143; includes Figure 3.16.",
+  "learningObjectives": [
+    "Explain why pyruvate is converted to acetyl-CoA.",
+    "Describe decarboxylation, oxidation and transfer of the acetyl group to coenzyme A.",
+    "Write the overall reaction shown in the unit."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t18-s1",
+        "level": 2,
+        "content": "Stage II: Pyruvate oxidation (link reaction)"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t18-s2",
+        "content": "To be oxidized, pyruvate, the product of glycolysis, enters the next pathway and undergoes several changes to become acetyl coenzyme A (acetyl-CoA). The conversion takes place in three steps."
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t18-s3",
+        "ordered": true,
+        "items": [
+          "A carboxyl group is removed from pyruvate, releasing carbon dioxide into the surrounding medium. This is decarboxylation.",
+          "The hydroxyethyl group is oxidized to an acetyl group, and electrons are picked up by NAD⁺, forming NADH.",
+          "The two-carbon acetyl group is transferred to coenzyme A, producing acetyl-CoA, which can enter the citric acid cycle."
+        ]
+      },
+      {
+        "type": "formula",
+        "id": "biology-g12-u3-t18-s4",
+        "content": "2 Pyruvate + 2 NAD⁺ + 2 CoA → 2 Acetyl-CoA + 2 NADH + 2 H⁺ + 2 CO₂"
+      },
+      {
+        "type": "definition",
+        "id": "biology-g12-u3-t18-s5",
+        "title": "Decarboxylation",
+        "content": "Removal of carbon from a molecule, as carbon dioxide in the pyruvate oxidation pathway."
+      },
+      {
+        "type": "definition",
+        "id": "biology-g12-u3-t18-s6",
+        "title": "Coenzyme A",
+        "content": "A coenzyme derived from pantothenic acid that is needed for respiration; it accepts the acetyl group to form acetyl-CoA."
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-16-pyruvate-oxidation.png",
+    "alt": "Diagram showing pyruvate moving from the cytosol into the mitochondrion, carbon dioxide release, NAD⁺ reduction and acetyl-CoA formation.",
+    "caption": "Figure 3.16. Pyruvate oxidation (link reaction) (printed p. 143)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t18-q1",
+      "type": "single_choice",
+      "text": "What happens to pyruvate during the first step of pyruvate oxidation?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t18-q1-a",
+          "text": "A carboxyl group is removed and CO₂ is released."
+        },
+        {
+          "id": "biology-g12-u3-t18-q1-b",
+          "text": "It combines with oxygen to form glucose."
+        },
+        {
+          "id": "biology-g12-u3-t18-q1-c",
+          "text": "It is split into two glucose molecules."
+        },
+        {
+          "id": "biology-g12-u3-t18-q1-d",
+          "text": "It gains a phosphate group to form RuBP."
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t18-q1-a",
+      "explanation": "Pyruvate undergoes decarboxylation: a carboxyl group is removed and carbon dioxide is released.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t18-q2",
+      "type": "single_choice",
+      "text": "Which molecule accepts electrons during the oxidation of the hydroxyethyl group in the link reaction?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t18-q2-a",
+          "text": "NAD⁺"
+        },
+        {
+          "id": "biology-g12-u3-t18-q2-b",
+          "text": "O₂"
+        },
+        {
+          "id": "biology-g12-u3-t18-q2-c",
+          "text": "ATP"
+        },
+        {
+          "id": "biology-g12-u3-t18-q2-d",
+          "text": "RuBP"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t18-q2-a",
+      "explanation": "NAD⁺ accepts electrons during oxidation and is reduced to NADH.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t18-q3",
+      "type": "single_choice",
+      "text": "What is formed when the two-carbon acetyl group is transferred to coenzyme A?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t18-q3-a",
+          "text": "Acetyl-CoA"
+        },
+        {
+          "id": "biology-g12-u3-t18-q3-b",
+          "text": "Oxaloacetic acid"
+        },
+        {
+          "id": "biology-g12-u3-t18-q3-c",
+          "text": "Lactate"
+        },
+        {
+          "id": "biology-g12-u3-t18-q3-d",
+          "text": "Glyceraldehyde-3-phosphate"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t18-q3-a",
+      "explanation": "The acetyl group is transferred to coenzyme A, producing acetyl-CoA, which can enter the citric acid cycle.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

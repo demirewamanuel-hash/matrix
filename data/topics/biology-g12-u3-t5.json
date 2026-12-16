@@ -1,0 +1,169 @@
+{
+  "id": "biology-g12-u3-t5",
+  "unitId": "biology-g12-u3",
+  "title": "Photosynthetic Pigments and Absorption Spectra",
+  "description": "Covers chlorophylls, carotenoids and phycobilins and explains how their absorption spectra relate to photosynthesis. Based on section 3.2.1, printed pp. 121–122; includes Figure 3.5.",
+  "learningObjectives": [
+    "Describe the major photosynthetic pigments.",
+    "Interpret the absorption spectrum of chlorophyll a, chlorophyll b and carotenoids.",
+    "Explain why multiple pigments help photosynthetic organisms absorb light."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t5-s1",
+        "level": 2,
+        "content": "Photosynthetic pigments"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t5-s2",
+        "content": "Photosynthetic cells contain special pigments that absorb light energy. Different pigments respond to different wavelengths of visible light. Pigments are chemical compounds that reflect certain wavelengths, which makes them appear colored; their ability to absorb selected wavelengths is important for photosynthesis."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t5-s3",
+        "content": "Because each pigment reacts with only a narrow range of the spectrum, photosynthetic organisms commonly contain several kinds of pigments, each with a different color, to capture more solar energy."
+      },
+      {
+        "type": "definition",
+        "id": "biology-g12-u3-t5-s4",
+        "title": "Chlorophylls",
+        "content": "Greenish pigments that contain a porphyrin ring. The ring can gain or lose electrons easily and provides energized electrons to other molecules. Chlorophyll a is the most important form described in the unit."
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t5-s5",
+        "ordered": false,
+        "items": [
+          "Chlorophyll a is found in plants, algae and cyanobacteria.",
+          "Chlorophyll b occurs in green algae and plants.",
+          "Chlorophyll c is found in photosynthetic members of the Chromista and dinoflagellates.",
+          "Carotenoids are usually red, orange or yellow pigments. They include beta-carotene and act as accessory pigments; they absorb in the blue-green region and pass absorbed energy to chlorophyll.",
+          "Fucoxanthin is identified as a visible accessory pigment in brown algae and diatoms.",
+          "Phycobilins are water-soluble pigments found in the cytoplasm or stroma; the unit identifies them in cyanobacteria and Rhodophyta."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t5-s6",
+        "level": 3,
+        "content": "Absorption spectra"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t5-s7",
+        "content": "An absorption spectrum is a graph showing absorption measured with a spectrophotometer. Figure 3.5 compares absorption between 400 and 700 nm for chlorophyll a, chlorophyll b and carotenoids. Chlorophyll a absorbs violet-blue and reddish orange-red wavelengths. Chlorophyll b absorbs mostly blue and yellow light. Both chlorophyll a and chlorophyll b absorb other wavelengths less intensely. The leaf looks green because green light is reflected rather than absorbed."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t5-s8",
+        "content": "Carotenoids absorb in the blue-green region and transfer the absorbed energy to (bacterio)chlorophylls, extending the range of light that can drive photosynthesis. The textbook concludes that absorbed light, largely blue and red, is useful in photosynthesis."
+      },
+      {
+        "type": "callout",
+        "id": "biology-g12-u3-t5-s9",
+        "title": "Paper chromatography activity",
+        "content": "The practical activity on printed p. 122 introduces paper chromatography of photosynthetic pigments. The activity asks students to consider how pigments absorb different wavelengths.",
+        "variant": "info"
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t5-s10",
+        "ordered": false,
+        "items": [
+          "Review question from printed p. 135: Only high-energy light can penetrate the ocean and reach photosynthetic organisms in coral reefs. What color light would you predict these organisms use? This item is preserved here; the source discussion describes blue-green absorption but does not discuss ocean-water penetration directly."
+        ]
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-05-absorption-spectrum.png",
+    "alt": "Graph of amount of light absorbed against wavelength from 400 to 700 nm, with curves for chlorophyll a, chlorophyll b and carotenoids.",
+    "caption": "Figure 3.5. Absorption spectrum of chlorophyll a, chlorophyll b and carotenoids (printed p. 122)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t5-q1",
+      "type": "single_choice",
+      "text": "Which colors of light are predominantly absorbed by chlorophyll, according to the unit’s discussion of the absorption spectrum?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t5-q1-a",
+          "text": "Red"
+        },
+        {
+          "id": "biology-g12-u3-t5-q1-b",
+          "text": "Green"
+        },
+        {
+          "id": "biology-g12-u3-t5-q1-c",
+          "text": "Yellow"
+        },
+        {
+          "id": "biology-g12-u3-t5-q1-d",
+          "text": "Orange"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t5-q1-a",
+      "explanation": "The text states that chlorophyll a absorbs violet-blue and reddish orange-red wavelengths and that photosynthesis uses absorbed light largely in the blue and red regions. Among the options, red is the supported choice.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t5-q2",
+      "type": "single_choice",
+      "text": "Why does a leaf usually appear green according to the absorption-spectrum discussion?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t5-q2-a",
+          "text": "Green wavelengths are absorbed more strongly than red light."
+        },
+        {
+          "id": "biology-g12-u3-t5-q2-b",
+          "text": "Green light is reflected rather than absorbed strongly."
+        },
+        {
+          "id": "biology-g12-u3-t5-q2-c",
+          "text": "Chlorophyll absorbs only green wavelengths."
+        },
+        {
+          "id": "biology-g12-u3-t5-q2-d",
+          "text": "Carotenoids convert all green light into heat."
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t5-q2-b",
+      "explanation": "The unit explains that the leaf looks green because green light is reflected to our eyes instead of being absorbed by the leaf.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t5-q3",
+      "type": "single_choice",
+      "text": "What role do carotenoids play in photosynthesis?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t5-q3-a",
+          "text": "They replace chlorophyll as the only reaction pigment."
+        },
+        {
+          "id": "biology-g12-u3-t5-q3-b",
+          "text": "They absorb light and transfer the energy to chlorophyll pigments."
+        },
+        {
+          "id": "biology-g12-u3-t5-q3-c",
+          "text": "They split water to release oxygen."
+        },
+        {
+          "id": "biology-g12-u3-t5-q3-d",
+          "text": "They convert glucose into carbon dioxide."
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t5-q3-b",
+      "explanation": "Carotenoids are accessory pigments. They absorb in the blue-green region and pass absorbed energy to chlorophylls.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

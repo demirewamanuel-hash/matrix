@@ -1,0 +1,238 @@
+{
+  "id": "biology-g12-u2-t2",
+  "unitId": "biology-g12-u2",
+  "title": "Eubacteria: Characteristics, Cell Structure and Shapes",
+  "description": "Covers the general features of eubacteria, bacterial cell structures, bacterial morphology, and Gram-positive versus Gram-negative cell walls.",
+  "learningObjectives": [
+    "Describe the general characteristics of eubacteria",
+    "Identify the external and internal structures of a bacterial cell",
+    "Classify bacteria by shape and cell arrangement",
+    "Compare Gram-positive and Gram-negative bacteria"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t2-h1",
+        "content": "General characteristics of eubacteria",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "id": "t2-p1",
+        "content": "Eubacteria literally means “true bacteria.” The textbook describes them as relatively simple, unicellular prokaryotic organisms. They lack a nuclear membrane and membrane-bound organelles such as mitochondria, Golgi bodies and endoplasmic reticulum, and reproduce by asexual division."
+      },
+      {
+        "type": "list",
+        "id": "t2-l1",
+        "ordered": false,
+        "items": [
+          "The textbook lists bacteria as ubiquitous in soil, air and water",
+          "unicellular and prokaryotic",
+          "possessing a thick, rigid peptidoglycan cell wall outside the plasma membrane",
+          "and showing varied modes of nutrition, including autotrophic and heterotrophic modes"
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "t2-h2",
+        "content": "Bacterial cell structure",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "id": "t2-p2",
+        "content": "Figure 2.2 labels the bacterial cell wall (peptidoglycan), cell membrane, cytoplasm, nucleoid, plasmid, ribosomes, slime capsule (glycocalyx), pili and flagella. The textbook also groups bacterial structures into external appendages and envelope components, and internal components."
+      },
+      {
+        "type": "heading",
+        "id": "t2-h3",
+        "content": "Bacterial shapes and arrangements",
+        "level": 2
+      },
+      {
+        "type": "list",
+        "id": "t2-l2",
+        "ordered": false,
+        "items": [
+          "The textbook identifies cocci (spherical), bacilli (rod-shaped), spirochaetes (spiral or corkscrew-shaped) and comma-shaped Vibrio",
+          "Figure 2.4 illustrates arrangements such as diplococci, tetrads, sarcina, streptococci, staphylococci, diplobacilli, streptobacilli and palisades"
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "t2-h4",
+        "content": "Gram-positive and Gram-negative bacteria",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "id": "t2-p3",
+        "content": "Gram-positive bacteria retain crystal violet and appear purple after Gram staining; the textbook attributes this to a thick peptidoglycan layer. Gram-negative bacteria lose crystal violet during decolorization and take the red counterstain; their cell wall has a thinner peptidoglycan layer and an outer membrane."
+      },
+      {
+        "type": "list",
+        "id": "t2-l3",
+        "ordered": false,
+        "items": [
+          "The textbook's comparison table reports: Gram-positive—one major wall layer, teichoic and lipoteichoic acids, thicker wall (20–80 nm), no outer membrane, narrow periplasmic space and no porin proteins",
+          "Gram-negative—two major layers, lipopolysaccharide and lipoprotein, thinner wall (8–11 nm), outer membrane, extensive periplasmic space and porin proteins"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "t2-p4",
+        "content": "The Gram-staining procedure is presented as heat fixation, application of crystal violet, addition of Gram's iodine, rapid decolorization with ethanol/acetone, and counterstaining with safranin."
+      },
+      {
+        "type": "callout",
+        "id": "t2-c1",
+        "title": "Figure references",
+        "content": "Figures 2.2–2.6 on printed pages 45–50 show bacterial structure, cell-envelope organization, bacterial shapes, cell-wall comparison and the Gram-staining sequence.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u2-t2-q1",
+      "type": "single_choice",
+      "text": "Which feature is characteristic of eubacteria in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u2-t2-q1-a",
+          "text": "They have a membrane-bound nucleus"
+        },
+        {
+          "id": "biology-g12-u2-t2-q1-b",
+          "text": "They are unicellular prokaryotes"
+        },
+        {
+          "id": "biology-g12-u2-t2-q1-c",
+          "text": "They contain mitochondria"
+        },
+        {
+          "id": "biology-g12-u2-t2-q1-d",
+          "text": "They are all multicellular"
+        }
+      ],
+      "correctOptionId": "biology-g12-u2-t2-q1-b",
+      "explanation": "The textbook describes eubacteria as unicellular prokaryotic organisms lacking a nuclear membrane and membrane-bound organelles.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u2-t2-q2",
+      "type": "single_choice",
+      "text": "Which bacterial shape is spherical?",
+      "options": [
+        {
+          "id": "biology-g12-u2-t2-q2-a",
+          "text": "Bacillus"
+        },
+        {
+          "id": "biology-g12-u2-t2-q2-b",
+          "text": "Spirochaete"
+        },
+        {
+          "id": "biology-g12-u2-t2-q2-c",
+          "text": "Coccus"
+        },
+        {
+          "id": "biology-g12-u2-t2-q2-d",
+          "text": "Vibrio"
+        }
+      ],
+      "correctOptionId": "biology-g12-u2-t2-q2-c",
+      "explanation": "Cocci are spherical bacteria; bacilli are rod-shaped and spirochaetes are spiral.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u2-t2-q3",
+      "type": "single_choice",
+      "text": "Why do Gram-positive bacteria retain the crystal-violet stain?",
+      "options": [
+        {
+          "id": "biology-g12-u2-t2-q3-a",
+          "text": "They have a thick peptidoglycan layer"
+        },
+        {
+          "id": "biology-g12-u2-t2-q3-b",
+          "text": "They have no cell wall"
+        },
+        {
+          "id": "biology-g12-u2-t2-q3-c",
+          "text": "They have an outer membrane with porins"
+        },
+        {
+          "id": "biology-g12-u2-t2-q3-d",
+          "text": "They contain chlorophyll"
+        }
+      ],
+      "correctOptionId": "biology-g12-u2-t2-q3-a",
+      "explanation": "The textbook attributes crystal-violet retention to the thick peptidoglycan layer of Gram-positive bacteria.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u2-t2-q4",
+      "type": "single_choice",
+      "text": "Which structure is identified as the bacterial genetic region in Figure 2.2?",
+      "options": [
+        {
+          "id": "biology-g12-u2-t2-q4-a",
+          "text": "Golgi body"
+        },
+        {
+          "id": "biology-g12-u2-t2-q4-b",
+          "text": "Nucleoid"
+        },
+        {
+          "id": "biology-g12-u2-t2-q4-c",
+          "text": "Lysosome"
+        },
+        {
+          "id": "biology-g12-u2-t2-q4-d",
+          "text": "Nucleolus"
+        }
+      ],
+      "correctOptionId": "biology-g12-u2-t2-q4-b",
+      "explanation": "The bacterial cell diagram labels the nucleoid as containing the chromosome/genophore.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u2-t2-q5",
+      "type": "single_choice",
+      "text": "Which reagent is applied after crystal violet in the Gram-staining sequence?",
+      "options": [
+        {
+          "id": "biology-g12-u2-t2-q5-a",
+          "text": "Safranin"
+        },
+        {
+          "id": "biology-g12-u2-t2-q5-b",
+          "text": "Ethanol"
+        },
+        {
+          "id": "biology-g12-u2-t2-q5-c",
+          "text": "Gram's iodine"
+        },
+        {
+          "id": "biology-g12-u2-t2-q5-d",
+          "text": "Methylene blue"
+        }
+      ],
+      "correctOptionId": "biology-g12-u2-t2-q5-c",
+      "explanation": "The listed sequence applies Gram's iodine after the primary crystal-violet stain.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-2-02-bacterial-cell.png",
+    "alt": "Labelled diagram of a bacterial cell showing the cell wall, membrane, nucleoid, plasmid, ribosomes, pili and flagella.",
+    "caption": "Figure 2.2. Major features of a prokaryotic bacterial cell. Source: Grade 12 Biology, Unit 2, printed p. 45 (PDF p. 6)."
+  }
+}

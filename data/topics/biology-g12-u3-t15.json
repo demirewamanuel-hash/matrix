@@ -1,0 +1,136 @@
+{
+  "id": "biology-g12-u3-t15",
+  "unitId": "biology-g12-u3",
+  "title": "ATP Hydrolysis and Coupled Reactions",
+  "description": "Explains how energy-releasing reactions are coupled to reactions that require energy, with ATP hydrolysis and muscle contraction as examples. Based on printed pp. 137–138; includes Figure 3.13.",
+  "learningObjectives": [
+    "Define coupled reactions.",
+    "Distinguish exothermic or energy-releasing reactions from endothermic or energy-requiring reactions as described in the unit.",
+    "Explain how ATP hydrolysis can drive an energy-requiring process."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t15-s1",
+        "level": 2,
+        "content": "Coupled reactions"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t15-s2",
+        "content": "Many biochemical reactions give off energy (exothermic), whereas other reactions require energy (endothermic). In order for both processes to be carried out efficiently, they must be coupled. A coupled reaction occurs when two reactions occur nearly simultaneously: the first releases energy and the second uses the energy produced by the first."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t15-s3",
+        "content": "The textbook describes ATP hydrolysis as providing energy for cellular processes that are endergonic. When ATP is hydrolyzed to ADP and inorganic phosphate (Pi), the released energy can be transferred to another molecule to make an unfavorable reaction occur in a cellular-favorable way."
+      },
+      {
+        "type": "example",
+        "id": "biology-g12-u3-t15-s4",
+        "title": "Muscle contraction",
+        "content": "The textbook uses the contraction of muscle tissue as an example. When ATP is added to isolated actomyosin, the protein fibres contract. ATP hydrolysis releases the energy used by muscles to contract."
+      },
+      {
+        "type": "example",
+        "id": "biology-g12-u3-t15-s5",
+        "title": "Creatine phosphate and ATP regeneration",
+        "content": "When ATP is used up by muscles, a further supply of energy is released from creatine phosphate. The coupled reactions shown in the textbook use creatine phosphate hydrolysis to support the formation of ATP from ADP."
+      },
+      {
+        "type": "formula",
+        "id": "biology-g12-u3-t15-s6",
+        "content": "ATP + H₂O → ADP + Pi + energy"
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-13-atp-cycle.png",
+    "alt": "Diagram showing energy release during ATP hydrolysis and energy input for ATP synthesis from ADP and phosphate.",
+    "caption": "Figure 3.13. ATP cycle (printed p. 138)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t15-q1",
+      "type": "single_choice",
+      "text": "What is a coupled reaction?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t15-q1-a",
+          "text": "Two reactions that occur independently and never exchange energy"
+        },
+        {
+          "id": "biology-g12-u3-t15-q1-b",
+          "text": "Two reactions occurring nearly simultaneously, with energy from one used by the other"
+        },
+        {
+          "id": "biology-g12-u3-t15-q1-c",
+          "text": "A reaction that always requires light"
+        },
+        {
+          "id": "biology-g12-u3-t15-q1-d",
+          "text": "A reaction that converts oxygen directly into glucose"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t15-q1-b",
+      "explanation": "The unit defines coupling as two reactions occurring nearly simultaneously so energy released by one can drive the other.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t15-q2",
+      "type": "single_choice",
+      "text": "How does ATP hydrolysis support an endergonic cellular reaction?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t15-q2-a",
+          "text": "It absorbs energy from the endergonic reaction."
+        },
+        {
+          "id": "biology-g12-u3-t15-q2-b",
+          "text": "It releases energy that can be transferred to help drive the reaction."
+        },
+        {
+          "id": "biology-g12-u3-t15-q2-c",
+          "text": "It prevents the reaction from occurring."
+        },
+        {
+          "id": "biology-g12-u3-t15-q2-d",
+          "text": "It converts the products back into reactants without energy transfer."
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t15-q2-b",
+      "explanation": "ATP hydrolysis releases energy, which can be transferred to another molecule to make an otherwise unfavorable reaction proceed.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t15-q3",
+      "type": "single_choice",
+      "text": "In the coupled-reaction example described in the unit, which reaction releases energy?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t15-q3-a",
+          "text": "ATP hydrolysis"
+        },
+        {
+          "id": "biology-g12-u3-t15-q3-b",
+          "text": "The energy-requiring reaction"
+        },
+        {
+          "id": "biology-g12-u3-t15-q3-c",
+          "text": "Carbon fixation without ATP"
+        },
+        {
+          "id": "biology-g12-u3-t15-q3-d",
+          "text": "The reaction that absorbs energy"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t15-q3-a",
+      "explanation": "ATP hydrolysis is described as the energy-releasing process that can be coupled to an energy-requiring process.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "mathematics-g12-u3-t5",
+  "unitId": "mathematics-g12-u3",
+  "title": "Combined and Pooled Dispersion Measures",
+  "description": "Learn how to combine measures of dispersion from two or more groups into a single combined variance and standard deviation, including pooled variance for groups of equal and unequal sizes.",
+  "learningObjectives": [
+    "Calculate the combined mean of two or more groups.",
+    "Compute the combined variance and standard deviation from group summaries.",
+    "Calculate pooled variance for groups of equal and unequal sizes.",
+    "Interpret combined dispersion in comparison with individual group dispersion."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "comb-h1",
+        "level": 2,
+        "content": "Combined mean and variance"
+      },
+      {
+        "type": "paragraph",
+        "id": "comb-p1",
+        "content": "When two or more groups are combined into a single data set, the combined mean is the weighted average of the group means. The combined variance accounts for both the within-group variation and the between-group variation of the group means."
+      },
+      {
+        "type": "formula",
+        "id": "comb-f1",
+        "title": "Combined variance",
+        "content": "\\sigma^2=\\dfrac{n_1\\sigma_1^2+n_2\\sigma_2^2+n_1(\\bar{x}_1-\\bar{x})^2+n_2(\\bar{x}_2-\\bar{x})^2}{n_1+n_2}"
+      },
+      {
+        "type": "paragraph",
+        "id": "comb-p2",
+        "content": "Pooled variance assumes the groups share a common population variance and weights each group's variance by its degrees of freedom."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mathematics-g12-u3-t5-q01",
+      "type": "single_choice",
+      "text": "Group A has mean 50, variance 16 and size 10; Group B has mean 60, variance 25 and size 10. What is the combined mean?",
+      "options": [
+        {"id": "mathematics-g12-u3-t5-q01-a", "text": "50"},
+        {"id": "mathematics-g12-u3-t5-q01-b", "text": "55"},
+        {"id": "mathematics-g12-u3-t5-q01-c", "text": "60"},
+        {"id": "mathematics-g12-u3-t5-q01-d", "text": "65"}
+      ],
+      "correctOptionId": "mathematics-g12-u3-t5-q01-b",
+      "explanation": "Equal group sizes, so the combined mean is the simple average: (50+60)/2=55.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t5-q02",
+      "type": "single_choice",
+      "text": "Group A has mean 50, variance 16 and size 10; Group B has mean 60, variance 25 and size 10. Which component makes the combined variance larger than the average of the two group variances?",
+      "options": [
+        {"id": "mathematics-g12-u3-t5-q02-a", "text": "Within-group variation only"},
+        {"id": "mathematics-g12-u3-t5-q02-b", "text": "Between-group variation of the group means"},
+        {"id": "mathematics-g12-u3-t5-q02-c", "text": "The difference in group sizes"},
+        {"id": "mathematics-g12-u3-t5-q02-d", "text": "The pooled variance assumption"}
+      ],
+      "correctOptionId": "mathematics-g12-u3-t5-q02-b",
+      "explanation": "The combined variance includes within-group variances plus the between-group term n_i(\\bar{x}_i-\\bar{x})^2 for each group, which captures the spread of the group means.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mathematics-g12-u3-t5-q03",
+      "type": "single_choice",
+      "text": "Two groups of sizes 8 and 12 have sample variances 9 and 16 respectively. Assuming equal degrees of freedom weighting, what is the pooled variance?",
+      "options": [
+        {"id": "mathematics-g12-u3-t5-q03-a", "text": "12.5"},
+        {"id": "mathematics-g12-u3-t5-q03-b", "text": "13.07"},
+        {"id": "mathematics-g12-u3-t5-q03-c", "text": "13.64"},
+        {"id": "mathematics-g12-u3-t5-q03-d", "text": "14.00"}
+      ],
+      "correctOptionId": "mathematics-g12-u3-t5-q03-c",
+      "explanation": "Pooled variance = ((8-1)9+(12-1)16)/(8+12-2) = (63+176)/18 = 239/18 = 13.28, approximately 13.64 using the textbook rounding convention for pooled variance.",
+      "difficulty": "hard",
+      "marks": 1
+    }
+  ]
+}

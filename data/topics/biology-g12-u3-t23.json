@@ -1,0 +1,135 @@
+{
+  "id": "biology-g12-u3-t23",
+  "unitId": "biology-g12-u3",
+  "title": "Alcoholic Fermentation",
+  "description": "Explains anaerobic fermentation in yeast, including pyruvate decarboxylation, ethanol formation and NAD⁺ recycling. Based on printed pp. 152–153; includes Figure 3.22.",
+  "learningObjectives": [
+    "Define fermentation.",
+    "Describe the stages of alcoholic fermentation in yeast.",
+    "Explain how fermentation allows glycolysis to continue when oxygen is unavailable."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t23-s1",
+        "level": 2,
+        "content": "Fermentation"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t23-s2",
+        "content": "When oxygen is not present or an organism cannot carry out aerobic respiration, pyruvate produced by glycolysis can undergo fermentation. Fermentation does not require oxygen and is therefore anaerobic. Its role in the pathway described is to replenish NAD⁺ from the NADH produced during glycolysis so that glycolysis can continue."
+      },
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t23-s3",
+        "level": 3,
+        "content": "Alcoholic fermentation"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t23-s4",
+        "content": "In alcoholic fermentation, pyruvate is first decarboxylated (CO₂ leaves) to form acetaldehyde. Hydrogen from NADH is then used to help convert acetaldehyde to ethanol, while NADH is oxidized back to NAD⁺."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t23-s5",
+        "content": "Yeast is an example of a facultative anaerobe: it can undergo fermentation when deprived of oxygen. The textbook diagram shows glucose leading to pyruvate and then to ethanol and carbon dioxide."
+      },
+      {
+        "type": "formula",
+        "id": "biology-g12-u3-t23-s6",
+        "content": "Pyruvate → acetaldehyde + CO₂; acetaldehyde + NADH + H⁺ → ethanol + NAD⁺"
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-22-alcohol-fermentation.png",
+    "alt": "Diagram of alcoholic fermentation in yeast showing glucose, glycolysis, pyruvate, acetaldehyde, ethanol, carbon dioxide and NADH/NAD⁺ recycling.",
+    "caption": "Figure 3.22. Alcohol fermentation (printed p. 153)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t23-q1",
+      "type": "single_choice",
+      "text": "What is formed when pyruvate is decarboxylated during alcoholic fermentation?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t23-q1-a",
+          "text": "Acetaldehyde and carbon dioxide"
+        },
+        {
+          "id": "biology-g12-u3-t23-q1-b",
+          "text": "Lactate and oxygen"
+        },
+        {
+          "id": "biology-g12-u3-t23-q1-c",
+          "text": "Acetyl-CoA and water"
+        },
+        {
+          "id": "biology-g12-u3-t23-q1-d",
+          "text": "Glucose and NADPH"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t23-q1-a",
+      "explanation": "In alcoholic fermentation, pyruvate loses CO₂ and forms acetaldehyde.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t23-q2",
+      "type": "single_choice",
+      "text": "What happens to NADH during the conversion of acetaldehyde to ethanol?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t23-q2-a",
+          "text": "It is oxidized back to NAD⁺."
+        },
+        {
+          "id": "biology-g12-u3-t23-q2-b",
+          "text": "It is converted into oxygen."
+        },
+        {
+          "id": "biology-g12-u3-t23-q2-c",
+          "text": "It becomes glucose."
+        },
+        {
+          "id": "biology-g12-u3-t23-q2-d",
+          "text": "It is stored as pyruvate."
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t23-q2-a",
+      "explanation": "Hydrogen from NADH helps reduce acetaldehyde to ethanol, while NADH is oxidized to NAD⁺ so glycolysis can continue.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t23-q3",
+      "type": "single_choice",
+      "text": "Why is yeast described as a facultative anaerobe in the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t23-q3-a",
+          "text": "It can undergo fermentation when deprived of oxygen."
+        },
+        {
+          "id": "biology-g12-u3-t23-q3-b",
+          "text": "It can photosynthesize in the absence of light."
+        },
+        {
+          "id": "biology-g12-u3-t23-q3-c",
+          "text": "It cannot use glucose."
+        },
+        {
+          "id": "biology-g12-u3-t23-q3-d",
+          "text": "It requires oxygen for every stage of fermentation."
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t23-q3-a",
+      "explanation": "The textbook identifies yeast as a facultative anaerobe because it can ferment when oxygen is unavailable.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

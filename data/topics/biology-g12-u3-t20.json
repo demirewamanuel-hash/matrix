@@ -1,0 +1,146 @@
+{
+  "id": "biology-g12-u3-t20",
+  "unitId": "biology-g12-u3",
+  "title": "Electron Transport Chain and Oxidative Phosphorylation",
+  "description": "Explains electron transfer in the inner mitochondrial membrane, proton-gradient formation and ATP synthesis by chemiosmosis. Based on printed pp. 144–147; includes Figure 3.18.",
+  "learningObjectives": [
+    "Describe the role of NADH and FADH₂ in the electron transport chain.",
+    "Explain how electron transfer produces a proton gradient.",
+    "Explain how ATP synthase uses the proton gradient and identify oxygen’s role."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t20-s1",
+        "level": 2,
+        "content": "Stage IV: Oxidative phosphorylation"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t20-s2",
+        "content": "Oxidative phosphorylation is the process in which ATP is formed as electrons from NADH and FADH₂ are transferred to O₂ by a series of electron carriers. The process takes place in the mitochondrion and is identified as the major source of ATP in aerobic organisms."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t20-s3",
+        "content": "NADH and FADH₂ formed during glycolysis, the link reaction and the citric acid cycle give up electrons to reduce molecular oxygen to water. Electron transfer occurs through a series of protein carriers; the final electron acceptor is O₂."
+      },
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t20-s4",
+        "level": 3,
+        "content": "Mechanism of oxidative phosphorylation"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t20-s5",
+        "content": "The transfer of electrons through the electron transport chain causes protons to be pumped from the mitochondrial matrix into the intermembrane space at sites associated with ATP production. This creates an electrochemical potential difference across the inner mitochondrial membrane."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t20-s6",
+        "content": "The electrochemical potential difference is due to the accumulation of positively charged hydrogen ions outside the membrane and the difference in pH across the membrane. The gradient drives protons through ATP synthase, which forms ATP from ADP and inorganic phosphate."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t20-s7",
+        "content": "The textbook identifies three major sites in the electron transport chain where energy is used for ATP synthesis: between FMN and coenzyme Q at complex I; between cytochrome b and cytochrome c₁ at complex III; and between cytochrome a and cytochrome a₃ at complex IV."
+      },
+      {
+        "type": "definition",
+        "id": "biology-g12-u3-t20-s8",
+        "title": "Terminal electron acceptor",
+        "content": "The final molecule at the end of the electron transport chain that accepts an electron. The unit identifies oxygen as the terminal electron acceptor."
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-18-electron-transport.png",
+    "alt": "Diagram of the electron transport chain in the inner mitochondrial membrane, showing electron carriers, proton movement, oxygen reduction and ATP synthase.",
+    "caption": "Figure 3.18. Electron transport and oxidative phosphorylation (printed p. 146)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t20-q1",
+      "type": "single_choice",
+      "text": "What is the role of oxygen in cellular respiration?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t20-q1-a",
+          "text": "It is directly involved in the oxidation of glucose during glycolysis."
+        },
+        {
+          "id": "biology-g12-u3-t20-q1-b",
+          "text": "It accepts electrons during oxidation of pyruvate to acetyl-CoA."
+        },
+        {
+          "id": "biology-g12-u3-t20-q1-c",
+          "text": "It is directly involved in the oxidation process of the citric acid cycle."
+        },
+        {
+          "id": "biology-g12-u3-t20-q1-d",
+          "text": "It accepts electrons at the end of the electron transport chain."
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t20-q1-d",
+      "explanation": "The unit identifies O₂ as the final electron acceptor in the electron transport chain; electrons and protons are ultimately transferred to oxygen to form water.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t20-q2",
+      "type": "single_choice",
+      "text": "In which direction are protons pumped during electron transport in mitochondria?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t20-q2-a",
+          "text": "From the intermembrane space into the matrix"
+        },
+        {
+          "id": "biology-g12-u3-t20-q2-b",
+          "text": "From the matrix into the intermembrane space"
+        },
+        {
+          "id": "biology-g12-u3-t20-q2-c",
+          "text": "From the cytoplasm into the nucleus"
+        },
+        {
+          "id": "biology-g12-u3-t20-q2-d",
+          "text": "From the thylakoid lumen into the stroma"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t20-q2-b",
+      "explanation": "The electron transport chain pumps protons from the mitochondrial matrix into the intermembrane space.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t20-q3",
+      "type": "single_choice",
+      "text": "What directly uses the proton electrochemical gradient to form ATP?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t20-q3-a",
+          "text": "Rubisco"
+        },
+        {
+          "id": "biology-g12-u3-t20-q3-b",
+          "text": "ATP synthase"
+        },
+        {
+          "id": "biology-g12-u3-t20-q3-c",
+          "text": "RuBP"
+        },
+        {
+          "id": "biology-g12-u3-t20-q3-d",
+          "text": "Pyruvate dehydrogenase"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t20-q3-b",
+      "explanation": "The proton gradient drives H⁺ through ATP synthase, which forms ATP from ADP and inorganic phosphate.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

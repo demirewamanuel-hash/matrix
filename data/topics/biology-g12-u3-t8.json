@@ -1,0 +1,161 @@
+{
+  "id": "biology-g12-u3-t8",
+  "unitId": "biology-g12-u3",
+  "title": "The Calvin Cycle and C3 Plants",
+  "description": "Explains the light-independent reactions, the three stages of the Calvin cycle and the C3 pathway. Based on section 3.2.5, printed pp. 126–127; includes Figure 3.7.",
+  "learningObjectives": [
+    "Describe the location and purpose of the Calvin cycle.",
+    "Explain carbon fixation, reduction and regeneration.",
+    "Describe why the pathway is called C3 and identify examples of C3 plants."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t8-s1",
+        "level": 2,
+        "content": "Light-independent reactions (Calvin cycle)"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t8-s2",
+        "content": "The light-independent reactions, also called dark reactions in the textbook, are the second step in photosynthesis. They occur in the stroma of the chloroplast. The reactions are enzymatic and can occur independently of light, using ATP and NADPH from the light reactions to synthesize sugars from CO₂."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t8-s3",
+        "content": "The energy-poor CO₂ is fixed to energy-rich carbohydrates using ATP and the assimilatory power of NADPH from the light reaction. This process is called carbon fixation or carbon assimilation."
+      },
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t8-s4",
+        "level": 3,
+        "content": "Three stages of the Calvin cycle"
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t8-s5",
+        "ordered": true,
+        "items": [
+          "Carbon fixation: CO₂ combines with the five-carbon acceptor ribulose-1,5-bisphosphate (RuBP). The unstable product breaks down into two molecules of the three-carbon compound 3-phosphoglyceric acid (3-PGA). The reaction is catalyzed by RuBP carboxylase (Rubisco).",
+          "Reduction: ATP and NADPH are used to convert 3-PGA into glyceraldehyde-3-phosphate (G3P). NADPH donates electrons to the three-carbon intermediate to form G3P.",
+          "Regeneration: Some G3P molecules are used to form glucose or other carbohydrate; the remaining molecules are recycled, using ATP, to regenerate the RuBP acceptor."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t8-s6",
+        "content": "The textbook states that 12 NADPH and 18 ATP are required to fix 6 CO₂ molecules into one hexose sugar molecule (fructose-6-phosphate)."
+      },
+      {
+        "type": "definition",
+        "id": "biology-g12-u3-t8-s7",
+        "title": "C3 plants",
+        "content": "Plants that fix CO₂ into a three-carbon sugar called phosphoglycerate (PGA) as the first product of carbon fixation. Examples named in the unit are wheat, rye, oats and orchard grass."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t8-s8",
+        "content": "The textbook states that approximately 95% of plants on Earth are C3 plants. CO₂ enters through stomata, and Rubisco fixes carbon into sugar through the Calvin cycle."
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t8-s9",
+        "ordered": false,
+        "items": [
+          "Textbook review question (printed p. 160): Where do the enzymatic reactions of the Calvin cycle take place?",
+          "Textbook review question (printed p. 160): What is the primary function of the Calvin cycle?",
+          "Textbook review question (printed p. 160): What are the products of the light reactions subsequently used by the Calvin cycle?"
+        ]
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-07-calvin-cycle.png",
+    "alt": "Circular diagram of the Calvin cycle labeling CO₂ fixation, RuBP, 3-phosphoglycerate, G3P, reduction and regeneration, with ATP and NADPH use.",
+    "caption": "Figure 3.7. Calvin cycle (C3 cycle) (printed p. 127)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t8-q1",
+      "type": "single_choice",
+      "text": "Which of the following processes takes place during the dark reaction of photosynthesis?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t8-q1-a",
+          "text": "Photolysis of water"
+        },
+        {
+          "id": "biology-g12-u3-t8-q1-b",
+          "text": "Fixation of CO₂"
+        },
+        {
+          "id": "biology-g12-u3-t8-q1-c",
+          "text": "Production of ATP"
+        },
+        {
+          "id": "biology-g12-u3-t8-q1-d",
+          "text": "Production of NADPH"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t8-q1-b",
+      "explanation": "The unit defines the light-independent reactions as carbon fixation: CO₂ is fixed into carbohydrates in the Calvin cycle. Water splitting, ATP formation and NADPH formation are associated with the light-dependent reactions.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t8-q2",
+      "type": "single_choice",
+      "text": "Where do the enzymatic reactions of the Calvin cycle take place?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t8-q2-a",
+          "text": "Stroma of the chloroplast"
+        },
+        {
+          "id": "biology-g12-u3-t8-q2-b",
+          "text": "Thylakoid membranes"
+        },
+        {
+          "id": "biology-g12-u3-t8-q2-c",
+          "text": "Cytoplasm of the plant cell"
+        },
+        {
+          "id": "biology-g12-u3-t8-q2-d",
+          "text": "Outer membrane of the chloroplast"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t8-q2-a",
+      "explanation": "The textbook states that the Calvin cycle takes place in the stroma of the chloroplast.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t8-q3",
+      "type": "single_choice",
+      "text": "What is the primary function of the Calvin cycle?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t8-q3-a",
+          "text": "To split water and release oxygen"
+        },
+        {
+          "id": "biology-g12-u3-t8-q3-b",
+          "text": "To fix carbon dioxide and use ATP and NADPH to form carbohydrate"
+        },
+        {
+          "id": "biology-g12-u3-t8-q3-c",
+          "text": "To produce pyruvate from glucose"
+        },
+        {
+          "id": "biology-g12-u3-t8-q3-d",
+          "text": "To transfer electrons to oxygen"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t8-q3-b",
+      "explanation": "The Calvin cycle fixes CO₂ and uses ATP and NADPH from the light reactions to synthesize carbohydrate.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

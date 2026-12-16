@@ -1,0 +1,178 @@
+{
+  "id": "biology-g12-u3-t1",
+  "unitId": "biology-g12-u3",
+  "title": "Metabolism: Anabolism and Catabolism",
+  "description": "Introduces cellular metabolism and the two broad classes of metabolic reactions. Based on the unit overview and section 3.1, printed pp. 114–116; includes Figure 3.1.",
+  "learningObjectives": [
+    "Define cellular metabolism.",
+    "Explain anabolic and catabolic pathways.",
+    "Compare the energy requirements and products of anabolism and catabolism."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t1-s1",
+        "level": 2,
+        "content": "Cellular metabolism"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t1-s2",
+        "content": "Metabolism is the sum of the chemical reactions that take place within each cell of an organism. These reactions enable cells to produce energy for vital processes and to synthesize new organic materials. The unit overview describes metabolism as a series of enzyme-mediated chemical reactions involved in transforming energy from one form to another in cells."
+      },
+      {
+        "type": "definition",
+        "id": "biology-g12-u3-t1-s3",
+        "title": "Anabolism",
+        "content": "The set of reactions involved in the synthesis of complex molecules, starting from small molecules inside the cells of an organism. Anabolic reactions build macromolecules such as proteins, nucleic acids, and polysaccharides."
+      },
+      {
+        "type": "definition",
+        "id": "biology-g12-u3-t1-s4",
+        "title": "Catabolism",
+        "content": "The set of reactions involved in the breakdown of complex molecules, such as proteins, carbohydrates, glucose, and fatty acids, into simpler substances or monomers."
+      },
+      {
+        "type": "table",
+        "id": "biology-g12-u3-t1-s5",
+        "headers": [
+          "Feature",
+          "Anabolism",
+          "Catabolism"
+        ],
+        "rows": [
+          [
+            "Role in metabolism",
+            "Constructive phase",
+            "Destructive phase"
+          ],
+          [
+            "Change in molecules",
+            "Joins simpler substances to form complex macromolecules",
+            "Breaks complex macromolecules into simpler substances or monomers"
+          ],
+          [
+            "Energy",
+            "Requires energy to construct substances",
+            "Releases energy during the breakdown of molecules"
+          ],
+          [
+            "Reaction type",
+            "Endergonic (energy-absorbing)",
+            "Exergonic (energy-releasing)"
+          ],
+          [
+            "Textbook example",
+            "Photosynthesis",
+            "Cellular respiration"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t1-s6",
+        "content": "The main difference is that anabolism is a constructive process, whereas catabolism is a destructive process. The two pathways are related: energy released during catabolic reactions can support cellular activities and the synthesis of complex materials."
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t1-s7",
+        "ordered": false,
+        "items": [
+          "Textbook review prompt (printed p. 160): Distinguish between anabolic and metabolic pathways. The wording is preserved as printed; the unit section explains anabolism and catabolism.",
+          "Review question requiring further verification (printed p. 135): Most cells cannot harness heat to perform work because… The unit pages supplied do not explain the thermodynamic principle needed to key this item.",
+          "Review question requiring further verification (printed p. 136): If an enzyme solution is saturated with substrate, what is the most effective way to obtain a faster yield of products?",
+          "Review question requiring further verification (printed p. 136): Some bacteria are metabolically active in hot springs because… The unit pages supplied do not teach the enzyme-temperature relationship needed to assign a source-based answer."
+        ]
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-01-metabolic-pathways.png",
+    "alt": "Diagram showing photosynthesis and aerobic cellular respiration as linked metabolic pathways, with water, oxygen, carbon dioxide, glucose, ATP and ADP.",
+    "caption": "Figure 3.1. Metabolic pathways (printed p. 116)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t1-q1",
+      "type": "single_choice",
+      "text": "Choose the pair of terms that correctly completes the sentence: Catabolism is to anabolism as ____ is to ____.",
+      "options": [
+        {
+          "id": "biology-g12-u3-t1-q1-a",
+          "text": "Exergonic; spontaneous"
+        },
+        {
+          "id": "biology-g12-u3-t1-q1-b",
+          "text": "Exergonic; endergonic"
+        },
+        {
+          "id": "biology-g12-u3-t1-q1-c",
+          "text": "Free energy; entropy"
+        },
+        {
+          "id": "biology-g12-u3-t1-q1-d",
+          "text": "Work; energy"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t1-q1-b",
+      "explanation": "The textbook describes catabolism as energy-releasing (exergonic) and anabolism as energy-absorbing (endergonic).",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t1-q2",
+      "type": "single_choice",
+      "text": "Which of the following metabolic processes can occur without a net influx of energy from some other process?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t1-q2-a",
+          "text": "ADP + Pi → ATP + H₂O"
+        },
+        {
+          "id": "biology-g12-u3-t1-q2-b",
+          "text": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O"
+        },
+        {
+          "id": "biology-g12-u3-t1-q2-c",
+          "text": "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂"
+        },
+        {
+          "id": "biology-g12-u3-t1-q2-d",
+          "text": "Amino acids → protein"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t1-q2-b",
+      "explanation": "Cellular respiration is a catabolic process. The unit states that catabolic reactions release energy, whereas synthesis such as photosynthesis and protein formation requires energy.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t1-q3",
+      "type": "single_choice",
+      "text": "Which statement best describes anabolism?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t1-q3-a",
+          "text": "It breaks complex molecules into simpler substances."
+        },
+        {
+          "id": "biology-g12-u3-t1-q3-b",
+          "text": "It joins smaller molecules to build complex molecules."
+        },
+        {
+          "id": "biology-g12-u3-t1-q3-c",
+          "text": "It releases energy by breaking down glucose."
+        },
+        {
+          "id": "biology-g12-u3-t1-q3-d",
+          "text": "It is the destructive phase of metabolism."
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t1-q3-b",
+      "explanation": "Anabolism is the constructive part of metabolism: it uses smaller molecules to synthesize complex molecules and requires energy.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

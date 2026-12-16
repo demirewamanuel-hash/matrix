@@ -1,0 +1,161 @@
+{
+  "id": "biology-g12-u3-t6",
+  "unitId": "biology-g12-u3",
+  "title": "Light-Dependent Reactions and Photosynthetic Electron Flow",
+  "description": "Explains how the light reactions convert solar energy into ATP and NADPH and release oxygen from water. Based on section 3.2.2, printed pp. 122–125; includes the textbook diagram of photosystems I and II.",
+  "learningObjectives": [
+    "Describe the main events of the light-dependent reactions.",
+    "Explain photolysis of water and the formation of ATP and NADPH.",
+    "Identify the products of the light reactions."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t6-s1",
+        "level": 2,
+        "content": "Light-dependent reactions"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t6-s2",
+        "content": "Photosynthesis occurs in two stages inside a chloroplast: the light-dependent reactions and the light-independent (Calvin cycle) reactions. The light reactions convert solar energy into chemical energy. They take place in the thylakoid membranes."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t6-s3",
+        "content": "Water is split, providing electrons and protons (hydrogen ions, H⁺) and releasing oxygen (O₂) as a by-product. Light absorbed by chlorophyll drives the transfer of electrons and hydrogen ions from water to the acceptor NADP⁺ (nicotinamide adenine dinucleotide phosphate), where they are temporarily stored."
+      },
+      {
+        "type": "definition",
+        "id": "biology-g12-u3-t6-s4",
+        "title": "Photolysis",
+        "content": "The light-dependent splitting of water. The unit gives the reaction as 2 H₂O → O₂ + 4 H⁺ + 4 e⁻. The electrons replace those lost from chlorophyll."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t6-s5",
+        "content": "The light reactions use solar energy to reduce NADP⁺ to NADPH by adding a pair of electrons along with an H⁺. They also generate ATP by photophosphorylation, using chemiosmosis to power the addition of a phosphate group to ADP. The light reactions do not produce sugar."
+      },
+      {
+        "type": "table",
+        "id": "biology-g12-u3-t6-s6",
+        "headers": [
+          "Product",
+          "How the unit describes its formation or role"
+        ],
+        "rows": [
+          [
+            "O₂",
+            "Released as a by-product when water is split."
+          ],
+          [
+            "NADPH",
+            "Formed when NADP⁺ accepts high-energy electrons and hydrogen. It provides reducing power."
+          ],
+          [
+            "ATP",
+            "Produced by photophosphorylation; it supplies energy for cellular reactions and the Calvin cycle."
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t6-s7",
+        "ordered": false,
+        "items": [
+          "Textbook review question (printed p. 160): What are the products of the light reactions subsequently used by the Calvin cycle?",
+          "Textbook review question (printed p. 135): Which molecules are used to connect the light reactions and the carbon reactions?"
+        ]
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-06a-noncyclic-light-reaction.png",
+    "alt": "Textbook electron-flow diagram showing photosystem II and photosystem I, light absorption, electron carriers, water splitting and NADP reduction.",
+    "caption": "Light-dependent reaction showing the non-cyclic electron pathway through photosystems II and I (Figure 3.6a context, printed p. 123)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t6-q1",
+      "type": "single_choice",
+      "text": "Which molecules connect the light reactions and the carbon reactions?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t6-q1-a",
+          "text": "ATP and ADP"
+        },
+        {
+          "id": "biology-g12-u3-t6-q1-b",
+          "text": "NADPH and NADP"
+        },
+        {
+          "id": "biology-g12-u3-t6-q1-c",
+          "text": "Glucose"
+        },
+        {
+          "id": "biology-g12-u3-t6-q1-d",
+          "text": "Both A and B are correct"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t6-q1-d",
+      "explanation": "The light reactions provide ATP and NADPH to the Calvin cycle. ADP and NADP⁺ are returned as the carrier molecules are used and recycled between the stages.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t6-q2",
+      "type": "single_choice",
+      "text": "What is photolysis?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t6-q2-a",
+          "text": "The formation of glucose from carbon dioxide"
+        },
+        {
+          "id": "biology-g12-u3-t6-q2-b",
+          "text": "The light-dependent splitting of water"
+        },
+        {
+          "id": "biology-g12-u3-t6-q2-c",
+          "text": "The breakdown of glucose in the cytosol"
+        },
+        {
+          "id": "biology-g12-u3-t6-q2-d",
+          "text": "The regeneration of RuBP in the Calvin cycle"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t6-q2-b",
+      "explanation": "Photolysis is the light-dependent splitting of water, producing electrons, hydrogen ions and oxygen.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t6-q3",
+      "type": "single_choice",
+      "text": "Which set lists the three products of the light reactions described in the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t6-q3-a",
+          "text": "Glucose, carbon dioxide and water"
+        },
+        {
+          "id": "biology-g12-u3-t6-q3-b",
+          "text": "Oxygen, NADPH and ATP"
+        },
+        {
+          "id": "biology-g12-u3-t6-q3-c",
+          "text": "Pyruvate, NADH and ATP"
+        },
+        {
+          "id": "biology-g12-u3-t6-q3-d",
+          "text": "RuBP, 3-PGA and G3P"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t6-q3-b",
+      "explanation": "The unit summarizes the light-reaction products as O₂, NADPH and ATP. The ATP and NADPH are used in the Calvin cycle.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

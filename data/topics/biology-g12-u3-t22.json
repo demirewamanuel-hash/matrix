@@ -1,0 +1,130 @@
+{
+  "id": "biology-g12-u3-t22",
+  "unitId": "biology-g12-u3",
+  "title": "Energy from Carbohydrates, Proteins and Fats",
+  "description": "Describes how carbohydrates, proteins and fats can enter cellular respiration at different points and contribute to ATP production. Based on printed pp. 148–150; includes Figure 3.20.",
+  "learningObjectives": [
+    "Explain how carbohydrates from food can supply glucose for respiration.",
+    "Describe how glycerol, fatty acids and amino acids enter metabolic pathways.",
+    "Explain why the unit describes fats as energy-rich fuels."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t22-s1",
+        "level": 2,
+        "content": "Energy from non-carbohydrate sources"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t22-s2",
+        "content": "The unit states that most energy in food is obtained in the form of fats, proteins, sucrose and other disaccharides, and starch, a polysaccharide. These organic molecules can be used by cellular respiration to make ATP."
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t22-s3",
+        "ordered": false,
+        "items": [
+          "Carbohydrates: starch is hydrolyzed to glucose, and glycogen in liver and muscle cells can be broken down to glucose for respiration.",
+          "Proteins: proteins are digested to amino acids. Amino acids in excess can be converted by enzymes to intermediates of glycolysis and the citric acid cycle. Before amino acids enter these pathways, amino groups are removed by deamination; nitrogen is excreted as ammonia, urea or other waste products.",
+          "Fats: fats are digested to glycerol and fatty acids. Glycerol is converted to glyceraldehyde phosphate, an intermediate of glycolysis. Fatty acids are broken into two-carbon fragments by beta oxidation and converted into acetyl-CoA.",
+          "NADH and FADH₂ generated during beta oxidation can enter the electron transport chain and contribute to ATP production."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t22-s4",
+        "content": "The textbook describes fats as excellent fuels because they contain many high-energy electrons in the bonds between carbon and hydrogen. A gram of fat produces more than twice as much ATP as a gram of carbohydrate, although the high energy density also means that stored fat represents a large energy reserve."
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-20-food-molecule-catabolism.png",
+    "alt": "Flow diagram showing proteins, carbohydrates and fats entering glycolysis, acetyl-CoA formation, the citric acid cycle and oxidative phosphorylation.",
+    "caption": "Figure 3.20. The catabolism of various molecules from food (printed p. 150)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t22-q1",
+      "type": "single_choice",
+      "text": "Into which glycolysis intermediate can glycerol be converted, according to the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t22-q1-a",
+          "text": "Glyceraldehyde phosphate"
+        },
+        {
+          "id": "biology-g12-u3-t22-q1-b",
+          "text": "Oxaloacetate"
+        },
+        {
+          "id": "biology-g12-u3-t22-q1-c",
+          "text": "Lactate"
+        },
+        {
+          "id": "biology-g12-u3-t22-q1-d",
+          "text": "RuBP"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t22-q1-a",
+      "explanation": "The unit states that glycerol is converted to glyceraldehyde phosphate, an intermediate of glycolysis.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t22-q2",
+      "type": "single_choice",
+      "text": "What is produced from fatty acids by beta oxidation before they enter the citric acid cycle?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t22-q2-a",
+          "text": "Acetyl-CoA"
+        },
+        {
+          "id": "biology-g12-u3-t22-q2-b",
+          "text": "Glucose directly"
+        },
+        {
+          "id": "biology-g12-u3-t22-q2-c",
+          "text": "Lactate"
+        },
+        {
+          "id": "biology-g12-u3-t22-q2-d",
+          "text": "3-phosphoglycerate"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t22-q2-a",
+      "explanation": "Fatty acids are broken into two-carbon fragments by beta oxidation and converted into acetyl-CoA.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t22-q3",
+      "type": "single_choice",
+      "text": "What must happen to excess amino acids before their carbon skeletons enter respiration pathways?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t22-q3-a",
+          "text": "Their amino groups are removed by deamination."
+        },
+        {
+          "id": "biology-g12-u3-t22-q3-b",
+          "text": "They are converted directly into oxygen."
+        },
+        {
+          "id": "biology-g12-u3-t22-q3-c",
+          "text": "They are turned into chlorophyll."
+        },
+        {
+          "id": "biology-g12-u3-t22-q3-d",
+          "text": "They are stored as ATP without modification."
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t22-q3-a",
+      "explanation": "The unit explains that amino groups are removed by deamination before amino-acid carbon skeletons enter glycolysis or the citric acid cycle.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

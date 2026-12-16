@@ -1,0 +1,164 @@
+{
+  "id": "biology-g12-u3-t9",
+  "unitId": "biology-g12-u3",
+  "title": "C4 Photosynthetic Pathway",
+  "description": "Describes the four-carbon pathway, the role of PEP carboxylase, transport between mesophyll and bundle-sheath cells, and the return of a three-carbon compound. Based on printed pp. 127–128; includes Figure 3.8.",
+  "learningObjectives": [
+    "Describe the first carbon-fixation product in C4 plants.",
+    "Explain the roles of mesophyll and bundle-sheath cells in the C4 pathway.",
+    "Compare the initial carbon fixation in C3 and C4 plants."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t9-s1",
+        "level": 2,
+        "content": "C4 plants"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t9-s2",
+        "content": "In some plants, including maize, sorghum and sugarcane, the first product of carbon dioxide fixation is not the three-carbon compound phosphoglycerate but the four-carbon compound oxaloacetic acid (OAA). Plants using this pathway are called C4 plants."
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t9-s3",
+        "ordered": true,
+        "items": [
+          "CO₂ is fixed by carboxylation of phosphoenolpyruvate (PEP) in mesophyll cells to form a C4 acid.",
+          "The C4 acids are transported to the bundle-sheath cells.",
+          "The C4 acids are decarboxylated in bundle-sheath cells, releasing CO₂, which is then reduced to carbohydrate through the Calvin cycle.",
+          "The resulting C3 acid (pyruvate or alanine) is transported back to the mesophyll cell, where the CO₂ acceptor PEP is regenerated."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t9-s4",
+        "content": "The unit explains that oxaloacetic acid is reduced to malic acid or converted to aspartic acid. These compounds are transported to the bundle-sheath cell, where decarboxylation releases CO₂ for the Calvin cycle."
+      },
+      {
+        "type": "table",
+        "id": "biology-g12-u3-t9-s5",
+        "headers": [
+          "Feature",
+          "C3 pathway",
+          "C4 pathway"
+        ],
+        "rows": [
+          [
+            "First stable carbon-fixation product",
+            "Three-carbon 3-PGA",
+            "Four-carbon oxaloacetic acid (OAA)"
+          ],
+          [
+            "Initial CO₂ acceptor enzyme described",
+            "Rubisco fixes CO₂ to RuBP",
+            "PEP carboxylase fixes CO₂ to PEP"
+          ],
+          [
+            "Cell locations described",
+            "Carbon fixation through the Calvin cycle",
+            "Initial C4 fixation in mesophyll; CO₂ release and Calvin cycle in bundle-sheath cells"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t9-s6",
+        "ordered": false,
+        "items": [
+          "Textbook review question (printed p. 160): Compare the mechanism of carbon fixation in C3 and C4 plants."
+        ]
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-08-c4-pathway.png",
+    "alt": "Diagram of the C4 photosynthetic pathway across mesophyll and bundle-sheath cells, including PEP, oxaloacetate, malate, pyruvate and the Calvin cycle.",
+    "caption": "Figure 3.8. The C4 photosynthetic pathway (printed p. 128)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t9-q1",
+      "type": "single_choice",
+      "text": "According to the unit, which feature helps C4 plants reduce photorespiration?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t9-q1-a",
+          "text": "They exclude oxygen from all their tissues."
+        },
+        {
+          "id": "biology-g12-u3-t9-q1-b",
+          "text": "PEP carboxylase initially fixes CO₂."
+        },
+        {
+          "id": "biology-g12-u3-t9-q1-c",
+          "text": "They are adapted only to cold and wet climates."
+        },
+        {
+          "id": "biology-g12-u3-t9-q1-d",
+          "text": "They conserve water more efficiently."
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t9-q1-b",
+      "explanation": "The unit describes PEP carboxylase fixing CO₂ in mesophyll cells into C4 acids; CO₂ is later released in bundle-sheath cells for the Calvin cycle. This pathway is associated in the unit with reduced photorespiration in C4 plants.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t9-q2",
+      "type": "single_choice",
+      "text": "What is the first stable carbon-fixation product identified for C₄ plants?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t9-q2-a",
+          "text": "3-phosphoglyceric acid"
+        },
+        {
+          "id": "biology-g12-u3-t9-q2-b",
+          "text": "Ribulose-1,5-bisphosphate"
+        },
+        {
+          "id": "biology-g12-u3-t9-q2-c",
+          "text": "Oxaloacetic acid"
+        },
+        {
+          "id": "biology-g12-u3-t9-q2-d",
+          "text": "Glyceraldehyde-3-phosphate"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t9-q2-c",
+      "explanation": "The unit states that the first product in C₄ plants is the four-carbon compound oxaloacetic acid (OAA).",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t9-q3",
+      "type": "single_choice",
+      "text": "In which cells does the initial fixation of CO₂ by PEP occur in the C₄ pathway?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t9-q3-a",
+          "text": "Bundle-sheath cells"
+        },
+        {
+          "id": "biology-g12-u3-t9-q3-b",
+          "text": "Mesophyll cells"
+        },
+        {
+          "id": "biology-g12-u3-t9-q3-c",
+          "text": "Guard cells"
+        },
+        {
+          "id": "biology-g12-u3-t9-q3-d",
+          "text": "Epidermal cells"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t9-q3-b",
+      "explanation": "The C₄ pathway begins with PEP carboxylation in mesophyll cells, forming a four-carbon acid.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

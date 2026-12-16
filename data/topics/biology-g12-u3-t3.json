@@ -1,0 +1,137 @@
+{
+  "id": "biology-g12-u3-t3",
+  "unitId": "biology-g12-u3",
+  "title": "The Internal Structure of a Leaf",
+  "description": "Explains the tissues and cell layers inside a leaf that support photosynthesis. Based on printed pp. 118–119; includes Figure 3.3.",
+  "learningObjectives": [
+    "Identify the main tissues in a leaf cross-section.",
+    "Describe the roles of the epidermis, mesophyll, stomata and vascular tissues."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t3-s1",
+        "level": 2,
+        "content": "Leaf tissues"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t3-s2",
+        "content": "The mesophyll is made up of specialized parenchyma cells found between the upper and lower epidermis. These cells are specialized for photosynthesis and therefore contain chloroplasts. The two types described are palisade mesophyll and spongy mesophyll."
+      },
+      {
+        "type": "definition",
+        "id": "biology-g12-u3-t3-s3",
+        "title": "Palisade mesophyll",
+        "content": "Mesophyll cells near the upper surface of the leaf. They receive more sunlight and therefore contain more chloroplasts than spongy mesophyll cells."
+      },
+      {
+        "type": "definition",
+        "id": "biology-g12-u3-t3-s4",
+        "title": "Spongy mesophyll",
+        "content": "Mesophyll tissue with a spongy appearance because it has many large air spaces between the cells."
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t3-s5",
+        "ordered": false,
+        "items": [
+          "Upper and lower epidermis form the outer protective layers of the leaf.",
+          "The cuticle covers the epidermis and helps reduce water loss.",
+          "Stomata and guard cells are associated with the exchange of gases.",
+          "The vascular bundle contains xylem and phloem; the source diagram also labels bundle sheath cells, veins and sclerenchyma fibres.",
+          "Air spaces occur among the spongy mesophyll cells."
+        ]
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-03-internal-leaf-structure.png",
+    "alt": "Textbook composite diagram of a leaf cutaway and leaf cross-section, labeling epidermis, palisade and spongy mesophyll, stomata, guard cells, air spaces, vein and vascular tissues.",
+    "caption": "Figure 3.3. Internal structure of leaf (printed p. 119)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t3-q1",
+      "type": "single_choice",
+      "text": "Where is the mesophyll tissue located in a leaf?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t3-q1-a",
+          "text": "Between the upper and lower epidermis"
+        },
+        {
+          "id": "biology-g12-u3-t3-q1-b",
+          "text": "Outside the cuticle"
+        },
+        {
+          "id": "biology-g12-u3-t3-q1-c",
+          "text": "Only inside the vascular bundle"
+        },
+        {
+          "id": "biology-g12-u3-t3-q1-d",
+          "text": "Between the petiole and leaf base"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t3-q1-a",
+      "explanation": "The unit describes mesophyll as specialized parenchyma tissue between the upper and lower epidermis.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t3-q2",
+      "type": "single_choice",
+      "text": "Why do palisade mesophyll cells contain more chloroplasts than spongy mesophyll cells?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t3-q2-a",
+          "text": "They are closer to the lower epidermis."
+        },
+        {
+          "id": "biology-g12-u3-t3-q2-b",
+          "text": "They contain the leaf's xylem vessels."
+        },
+        {
+          "id": "biology-g12-u3-t3-q2-c",
+          "text": "They are near the upper surface and receive more sunlight."
+        },
+        {
+          "id": "biology-g12-u3-t3-q2-d",
+          "text": "They have the largest air spaces."
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t3-q2-c",
+      "explanation": "Palisade mesophyll cells are near the upper surface of the leaf, where they receive more sunlight.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t3-q3",
+      "type": "single_choice",
+      "text": "Which feature gives spongy mesophyll its name?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t3-q3-a",
+          "text": "A thick waxy cuticle"
+        },
+        {
+          "id": "biology-g12-u3-t3-q3-b",
+          "text": "Many large air spaces between cells"
+        },
+        {
+          "id": "biology-g12-u3-t3-q3-c",
+          "text": "Stacks of thylakoids"
+        },
+        {
+          "id": "biology-g12-u3-t3-q3-d",
+          "text": "A continuous layer of guard cells"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t3-q3-b",
+      "explanation": "The spongy appearance results from the many large air spaces between spongy mesophyll cells.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

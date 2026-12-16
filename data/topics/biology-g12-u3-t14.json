@@ -1,0 +1,138 @@
+{
+  "id": "biology-g12-u3-t14",
+  "unitId": "biology-g12-u3",
+  "title": "ATP: Structure and Cellular Energy Currency",
+  "description": "Introduces adenosine triphosphate (ATP), its components and its role in transferring usable energy in cells. Based on printed pp. 137–138; includes Figure 3.12.",
+  "learningObjectives": [
+    "Describe the structure of ATP.",
+    "Explain how ATP stores and releases energy.",
+    "Describe why ATP is called the energy currency of the cell."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t14-s1",
+        "level": 2,
+        "content": "Adenosine triphosphate"
+      },
+      {
+        "type": "definition",
+        "id": "biology-g12-u3-t14-s2",
+        "title": "ATP",
+        "content": "Adenosine triphosphate, a nucleotide consisting of an adenine base attached to a ribose sugar and three phosphate groups."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t14-s3",
+        "content": "Cellular processes require energy. The energy released during cellular respiration is temporarily captured by forming ATP. ATP is often referred to as the energy currency of the cell because it can store energy and supply it for reactions when needed."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t14-s4",
+        "content": "When a phosphate group is removed by hydrolysis, a phosphoanhydride bond is broken, energy is released, and ATP is converted to adenosine diphosphate (ADP). A further removal of a phosphate group produces adenosine monophosphate (AMP). ADP and AMP can be recycled by forming new phosphoanhydride bonds."
+      },
+      {
+        "type": "formula",
+        "id": "biology-g12-u3-t14-s5",
+        "content": "ATP + H₂O → ADP + Pi + energy"
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t14-s6",
+        "ordered": false,
+        "items": [
+          "The textbook compares ATP use to depositing and withdrawing cash: energy can be stored and later used for cellular work."
+        ]
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-12-atp-structure.png",
+    "alt": "Structural diagram of ATP labeling adenine, ribose sugar and three phosphate groups.",
+    "caption": "Figure 3.12. Adenosine triphosphate (printed p. 137)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t14-q1",
+      "type": "single_choice",
+      "text": "Which components make up an ATP molecule as described in the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t14-q1-a",
+          "text": "Adenine, ribose and three phosphate groups"
+        },
+        {
+          "id": "biology-g12-u3-t14-q1-b",
+          "text": "Glucose, ribose and two phosphate groups"
+        },
+        {
+          "id": "biology-g12-u3-t14-q1-c",
+          "text": "Adenine, deoxyribose and one phosphate group"
+        },
+        {
+          "id": "biology-g12-u3-t14-q1-d",
+          "text": "Glycerol and three fatty acids"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t14-q1-a",
+      "explanation": "ATP is a nucleotide consisting of adenine attached to ribose and three phosphate groups.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t14-q2",
+      "type": "single_choice",
+      "text": "What are the products when ATP is hydrolyzed by removal of one phosphate group?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t14-q2-a",
+          "text": "AMP and oxygen"
+        },
+        {
+          "id": "biology-g12-u3-t14-q2-b",
+          "text": "ADP, inorganic phosphate and energy"
+        },
+        {
+          "id": "biology-g12-u3-t14-q2-c",
+          "text": "Glucose and water"
+        },
+        {
+          "id": "biology-g12-u3-t14-q2-d",
+          "text": "NADH and carbon dioxide"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t14-q2-b",
+      "explanation": "The unit gives ATP + H₂O → ADP + Pi + energy for ATP hydrolysis.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t14-q3",
+      "type": "single_choice",
+      "text": "Why is ATP called the energy currency of the cell?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t14-q3-a",
+          "text": "It stores and supplies energy for cellular reactions."
+        },
+        {
+          "id": "biology-g12-u3-t14-q3-b",
+          "text": "It forms the cell membrane."
+        },
+        {
+          "id": "biology-g12-u3-t14-q3-c",
+          "text": "It is the genetic material of the cell."
+        },
+        {
+          "id": "biology-g12-u3-t14-q3-d",
+          "text": "It stores all energy permanently without being recycled."
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t14-q3-a",
+      "explanation": "ATP temporarily captures energy released during respiration and supplies it when cellular processes need energy.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

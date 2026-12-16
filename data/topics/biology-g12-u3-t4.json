@@ -1,0 +1,170 @@
+{
+  "id": "biology-g12-u3-t4",
+  "unitId": "biology-g12-u3",
+  "title": "Chloroplast Structure and the Site of Photosynthesis",
+  "description": "Describes chloroplast membranes, stroma, thylakoids, grana and the locations of the two stages of photosynthesis. Based on section 3.2, printed p. 120; includes Figure 3.4.",
+  "learningObjectives": [
+    "Describe the internal structure of a chloroplast.",
+    "Identify the location of the light-dependent and light-independent stages of photosynthesis."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t4-s1",
+        "level": 2,
+        "content": "The chloroplast"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t4-s2",
+        "content": "In plants, the highest density of chloroplasts is found in the mesophyll cells of leaves. A double membrane surrounds the chloroplast. The outer membrane faces the cytoplasm of the plant cell, and the intermembrane space lies between the outer and inner membranes."
+      },
+      {
+        "type": "definition",
+        "id": "biology-g12-u3-t4-s3",
+        "title": "Stroma",
+        "content": "The fluid-filled matrix inside the inner chloroplast membrane. The light-independent stage of photosynthesis takes place in the stroma."
+      },
+      {
+        "type": "definition",
+        "id": "biology-g12-u3-t4-s4",
+        "title": "Thylakoid",
+        "content": "A disk-shaped membrane compartment within the chloroplast. The interior of a thylakoid is called the thylakoid lumen. Chlorophyll is located within the thylakoid membranes."
+      },
+      {
+        "type": "definition",
+        "id": "biology-g12-u3-t4-s5",
+        "title": "Grana",
+        "content": "Stacks of thylakoids. The textbook describes a granum as a stack of disc-like thylakoids; the light-dependent stage of photosynthesis takes place in the thylakoids."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t4-s6",
+        "content": "Some thylakoids have tubular extensions that connect to thylakoids in adjacent grana. These are called intergranal lamellae."
+      },
+      {
+        "type": "table",
+        "id": "biology-g12-u3-t4-s7",
+        "headers": [
+          "Chloroplast structure",
+          "Description or role stated in the unit"
+        ],
+        "rows": [
+          [
+            "Outer and inner membranes",
+            "Surround the chloroplast and delimit the stroma."
+          ],
+          [
+            "Intermembrane space",
+            "Narrow space between the two membranes."
+          ],
+          [
+            "Stroma",
+            "Fluid-filled matrix; site of the light-independent stage."
+          ],
+          [
+            "Thylakoid membrane",
+            "Contains photosynthetic pigment; site of light-dependent reactions."
+          ],
+          [
+            "Thylakoid lumen",
+            "Interior of a thylakoid."
+          ],
+          [
+            "Grana and intergranal lamellae",
+            "Thylakoid stacks and connecting membrane extensions."
+          ]
+        ]
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-04-chloroplast-structure.png",
+    "alt": "Diagram locating chloroplasts in a leaf and mesophyll cell, with chloroplast labels including stroma, thylakoid, granum, thylakoid space, inner and outer membranes.",
+    "caption": "Figure 3.4. The structure of a chloroplast and its location within a plant cell and leaf (printed p. 120)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t4-q1",
+      "type": "single_choice",
+      "text": "Where does the light-independent stage of photosynthesis take place?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t4-q1-a",
+          "text": "In the thylakoid lumen"
+        },
+        {
+          "id": "biology-g12-u3-t4-q1-b",
+          "text": "In the stroma"
+        },
+        {
+          "id": "biology-g12-u3-t4-q1-c",
+          "text": "In the intermembrane space"
+        },
+        {
+          "id": "biology-g12-u3-t4-q1-d",
+          "text": "In the cytoplasm outside the chloroplast"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t4-q1-b",
+      "explanation": "The stroma is the fluid-filled matrix inside the inner chloroplast membrane and is the site of the light-independent stage.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t4-q2",
+      "type": "single_choice",
+      "text": "Where are chlorophyll pigments located in the chloroplast?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t4-q2-a",
+          "text": "In the thylakoid membranes"
+        },
+        {
+          "id": "biology-g12-u3-t4-q2-b",
+          "text": "In the outer membrane only"
+        },
+        {
+          "id": "biology-g12-u3-t4-q2-c",
+          "text": "In the intermembrane space"
+        },
+        {
+          "id": "biology-g12-u3-t4-q2-d",
+          "text": "In the chloroplast envelope"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t4-q2-a",
+      "explanation": "The unit states that chlorophyll is located within the thylakoid membranes, where light-dependent reactions occur.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t4-q3",
+      "type": "single_choice",
+      "text": "What is a granum?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t4-q3-a",
+          "text": "The fluid-filled interior of a chloroplast"
+        },
+        {
+          "id": "biology-g12-u3-t4-q3-b",
+          "text": "A stack of disc-like thylakoids"
+        },
+        {
+          "id": "biology-g12-u3-t4-q3-c",
+          "text": "The space between the two chloroplast membranes"
+        },
+        {
+          "id": "biology-g12-u3-t4-q3-d",
+          "text": "A pore in the leaf epidermis"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t4-q3-b",
+      "explanation": "Grana are stacks of thylakoids; a single stack is described as a granum.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": "biology-g12-u3-t7",
+  "unitId": "biology-g12-u3",
+  "title": "Cyclic and Non-Cyclic Photophosphorylation",
+  "description": "Compares the pathways of electron flow, electron donors and acceptors, products and photosystems involved in cyclic and non-cyclic photophosphorylation. Based on printed pp. 123–125; includes the cyclic panel of Figure 3.6.",
+  "learningObjectives": [
+    "Describe cyclic photophosphorylation.",
+    "Compare cyclic and non-cyclic photophosphorylation."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t7-s1",
+        "level": 2,
+        "content": "Non-cyclic photophosphorylation"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t7-s2",
+        "content": "In non-cyclic photophosphorylation, electrons originate from water. They pass through photosystems II and I and ultimately reduce NADP⁺. The products listed in the textbook are ATP, reduced NADP (NADPH) and oxygen as a by-product."
+      },
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t7-s3",
+        "level": 2,
+        "content": "Cyclic photophosphorylation"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t7-s4",
+        "content": "In cyclic photophosphorylation, the electron pathway is cyclic and involves photosystem I (P700) only. The electrons return to the photosystem I reaction center through electron carriers. The useful product listed in the unit is ATP only."
+      },
+      {
+        "type": "table",
+        "id": "biology-g12-u3-t7-s5",
+        "headers": [
+          "Feature",
+          "Non-cyclic",
+          "Cyclic"
+        ],
+        "rows": [
+          [
+            "Pathway of electrons",
+            "Non-cyclic",
+            "Cyclic"
+          ],
+          [
+            "First electron donor (source of electrons)",
+            "Water",
+            "Photosystem I (P700)"
+          ],
+          [
+            "Last electron acceptor (destination of electrons)",
+            "NADP⁺",
+            "Photosystem I (P700)"
+          ],
+          [
+            "Products",
+            "ATP, reduced NADP; oxygen is a by-product",
+            "ATP only"
+          ],
+          [
+            "Photosystems involved",
+            "Photosystems I and II",
+            "Photosystem I only"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t7-s6",
+        "ordered": false,
+        "items": [
+          "Textbook review question (printed p. 160): Compare cyclic and non-cyclic photophosphorylation."
+        ]
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-06b-cyclic-photophosphorylation.png",
+    "alt": "Diagram of cyclic photophosphorylation showing light exciting the P700 reaction center and electrons passing through carriers before returning to photosystem I, with ATP formation.",
+    "caption": "Figure 3.6(b). Light-dependent reaction of photosynthesis: cyclic photophosphorylation (printed p. 124)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t7-q1",
+      "type": "single_choice",
+      "text": "Which photosystem is involved in cyclic photophosphorylation as described in the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t7-q1-a",
+          "text": "Photosystem II only"
+        },
+        {
+          "id": "biology-g12-u3-t7-q1-b",
+          "text": "Photosystems I and II"
+        },
+        {
+          "id": "biology-g12-u3-t7-q1-c",
+          "text": "Photosystem I only"
+        },
+        {
+          "id": "biology-g12-u3-t7-q1-d",
+          "text": "Neither photosystem"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t7-q1-c",
+      "explanation": "Cyclic photophosphorylation involves photosystem I (P700) only; electrons return to its reaction centre.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t7-q2",
+      "type": "single_choice",
+      "text": "What is the original electron source in non-cyclic photophosphorylation?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t7-q2-a",
+          "text": "Glucose"
+        },
+        {
+          "id": "biology-g12-u3-t7-q2-b",
+          "text": "Water"
+        },
+        {
+          "id": "biology-g12-u3-t7-q2-c",
+          "text": "Carbon dioxide"
+        },
+        {
+          "id": "biology-g12-u3-t7-q2-d",
+          "text": "NADPH"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t7-q2-b",
+      "explanation": "In non-cyclic photophosphorylation, water supplies electrons. Its splitting also releases oxygen as a by-product.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t7-q3",
+      "type": "single_choice",
+      "text": "Which useful product is listed for cyclic photophosphorylation?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t7-q3-a",
+          "text": "ATP only"
+        },
+        {
+          "id": "biology-g12-u3-t7-q3-b",
+          "text": "ATP, NADPH and oxygen"
+        },
+        {
+          "id": "biology-g12-u3-t7-q3-c",
+          "text": "NADPH and glucose"
+        },
+        {
+          "id": "biology-g12-u3-t7-q3-d",
+          "text": "Oxygen only"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t7-q3-a",
+      "explanation": "The comparison table in the unit lists ATP as the useful product of cyclic photophosphorylation.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "biology-g12-u3-t2",
+  "unitId": "biology-g12-u3",
+  "title": "Photosynthesis and the External Structure of a Leaf",
+  "description": "Introduces photosynthesis, its overall chemical equation and the external parts of a leaf. Based on section 3.2, printed pp. 117–119; includes Figure 3.2.",
+  "learningObjectives": [
+    "Define photosynthesis.",
+    "Write the chemical equation for photosynthesis.",
+    "Identify the main external parts of a leaf and relate leaf structure to its role in photosynthesis."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t2-s1",
+        "level": 2,
+        "content": "Photosynthesis"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t2-s2",
+        "content": "Photosynthesis is a series of chemical reactions that use light energy to assemble carbon dioxide (CO₂) into glucose (C₆H₁₂O₆) and other carbohydrates. The plant uses water in the process and releases oxygen gas (O₂) as a by-product."
+      },
+      {
+        "type": "formula",
+        "id": "biology-g12-u3-t2-s3",
+        "content": "6 CO₂ + 12 H₂O  —(light energy, chlorophyll)→  C₆H₁₂O₆ + 6 O₂ + 6 H₂O"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t2-s4",
+        "content": "Photosynthesis provides food for the plant and supports the production of energy and raw materials. The oxygen released is used by most heterotrophs. The textbook also identifies photosynthesis as a major source of atmospheric oxygen and an important process in the carbon cycle."
+      },
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t2-s5",
+        "level": 3,
+        "content": "External structure of a leaf"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t2-s6",
+        "content": "The leaf has three main parts: the leaf base, leaf lamina and petiole. The outer layer is the epidermis. It secretes a waxy cuticle that helps the plant retain water. The epidermis is a continuous, one-cell-thick layer that provides protection. In leaves, pores called stomata allow carbon dioxide to enter for photosynthesis."
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t2-s7",
+        "ordered": false,
+        "items": [
+          "The text identifies the leaf base, leaf lamina and petiole as the three main external parts.",
+          "The textbook diagram labels the tip, midrib, margin, vein, lamina and petiole.",
+          "The cuticle is a waxy, waterproof covering that helps protect the leaf from drying out and infection."
+        ]
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t2-s8",
+        "ordered": false,
+        "items": [
+          "Textbook review question (printed p. 160): Compare the process of photosynthesis and cellular respiration.",
+          "Textbook review question (printed p. 160): Justify how photosynthesis and cellular respiration help maintain the balance of CO₂ and O₂ in the atmosphere."
+        ]
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-02-external-leaf-structure.png",
+    "alt": "External leaf diagram labeled with tip, midrib, margin, vein, lamina and petiole.",
+    "caption": "Figure 3.2. External structure of a leaf (printed p. 119)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t2-q1",
+      "type": "single_choice",
+      "text": "Where does the energy come from to drive photosynthesis?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t2-q1-a",
+          "text": "Chloroplast"
+        },
+        {
+          "id": "biology-g12-u3-t2-q1-b",
+          "text": "ATP"
+        },
+        {
+          "id": "biology-g12-u3-t2-q1-c",
+          "text": "Sun"
+        },
+        {
+          "id": "biology-g12-u3-t2-q1-d",
+          "text": "Glucose"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t2-q1-c",
+      "explanation": "The photosynthesis description states that light energy is used to assemble carbon dioxide into carbohydrates; the sun is the source of that light energy.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t2-q2",
+      "type": "single_choice",
+      "text": "Which substance is released as a by-product of photosynthesis in the equation given in the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t2-q2-a",
+          "text": "Carbon dioxide"
+        },
+        {
+          "id": "biology-g12-u3-t2-q2-b",
+          "text": "Glucose"
+        },
+        {
+          "id": "biology-g12-u3-t2-q2-c",
+          "text": "Oxygen"
+        },
+        {
+          "id": "biology-g12-u3-t2-q2-d",
+          "text": "Chlorophyll"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t2-q2-c",
+      "explanation": "The photosynthesis equation shows oxygen (O₂) among the products; it is released when water is used in the process.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t2-q3",
+      "type": "single_choice",
+      "text": "Which three structures are identified as the main external parts of a leaf?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t2-q3-a",
+          "text": "Tip, margin and midrib"
+        },
+        {
+          "id": "biology-g12-u3-t2-q3-b",
+          "text": "Leaf base, lamina and petiole"
+        },
+        {
+          "id": "biology-g12-u3-t2-q3-c",
+          "text": "Epidermis, mesophyll and vein"
+        },
+        {
+          "id": "biology-g12-u3-t2-q3-d",
+          "text": "Xylem, phloem and guard cells"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t2-q3-b",
+      "explanation": "The textbook identifies the leaf base, leaf lamina and petiole as the three main external parts.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

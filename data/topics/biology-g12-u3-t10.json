@@ -1,0 +1,155 @@
+{
+  "id": "biology-g12-u3-t10",
+  "unitId": "biology-g12-u3",
+  "title": "CAM Photosynthetic Pathway",
+  "description": "Explains Crassulacean acid metabolism and the temporal separation of carbon fixation and the Calvin cycle in CAM plants. Based on printed pp. 128–129; includes Figure 3.9.",
+  "learningObjectives": [
+    "Define CAM and explain why it improves water-use efficiency.",
+    "Describe CO₂ uptake at night and carbon use during the day.",
+    "Distinguish temporal separation in CAM from the spatial separation described for C4 plants."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t10-s1",
+        "level": 2,
+        "content": "CAM (crassulacean acid metabolism) plants"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t10-s2",
+        "content": "The CAM mechanism enables plants to improve water-use efficiency. The unit states that the CAM mechanism is similar in many respects to the C4 cycle, but the separation of C4-acid formation and decarboxylation is temporal rather than spatial."
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t10-s3",
+        "ordered": true,
+        "items": [
+          "At night, stomata open and CO₂ is captured by PEP carboxylase in the cytosol. The resulting oxaloacetate is reduced to malate, which is stored in the vacuole as malic acid.",
+          "During the day, stomata close, reducing water loss. Stored malate is transported to the chloroplast and decarboxylated; the released CO₂ is fixed by the Calvin cycle.",
+          "The NADPH is used for converting the decarboxylated triose-phosphate product to starch, as described in the unit."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t10-s4",
+        "content": "CAM plants include succulent, water-storing plants such as cacti. They open stomata during cool desert nights and close them during hot, dry days. The unit describes the accumulation of malic acid overnight as nocturnal acidification of the leaf."
+      },
+      {
+        "type": "table",
+        "id": "biology-g12-u3-t10-s5",
+        "headers": [
+          "Feature",
+          "C4 plants",
+          "CAM plants"
+        ],
+        "rows": [
+          [
+            "Separation of initial CO₂ fixation and Calvin cycle",
+            "Spatial separation: mesophyll and bundle-sheath cells",
+            "Temporal separation: night and day"
+          ],
+          [
+            "When stomata open",
+            "During the period of CO₂ uptake described for C4 plants",
+            "At night"
+          ],
+          [
+            "Water-use strategy",
+            "C4 pathway reduces photorespiration",
+            "Night-time CO₂ uptake and daytime stomatal closure reduce water loss"
+          ]
+        ]
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-09-cam-cycle.png",
+    "alt": "Two-part diagram comparing CAM leaf processes at night with stomata open and during the day with stomata closed, showing malate storage and daytime CO₂ release.",
+    "caption": "Figure 3.9. CAM cycle (printed p. 129)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t10-q1",
+      "type": "single_choice",
+      "text": "A plant that opens its stomata at night is a ____ plant.",
+      "options": [
+        {
+          "id": "biology-g12-u3-t10-q1-a",
+          "text": "C2 plant"
+        },
+        {
+          "id": "biology-g12-u3-t10-q1-b",
+          "text": "C3 plant"
+        },
+        {
+          "id": "biology-g12-u3-t10-q1-c",
+          "text": "C4 plant"
+        },
+        {
+          "id": "biology-g12-u3-t10-q1-d",
+          "text": "CAM plant"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t10-q1-d",
+      "explanation": "The unit states that CAM plants open their stomata at night to take up CO₂ and close them during the day to minimize water loss.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t10-q2",
+      "type": "single_choice",
+      "text": "When do CAM plants take up atmospheric carbon dioxide through open stomata?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t10-q2-a",
+          "text": "Only at midday"
+        },
+        {
+          "id": "biology-g12-u3-t10-q2-b",
+          "text": "During the night"
+        },
+        {
+          "id": "biology-g12-u3-t10-q2-c",
+          "text": "Only during the hottest part of the day"
+        },
+        {
+          "id": "biology-g12-u3-t10-q2-d",
+          "text": "Only at sunrise"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t10-q2-b",
+      "explanation": "CAM plants open their stomata at night, when conditions are cooler, and close them during the hot, dry day.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t10-q3",
+      "type": "single_choice",
+      "text": "Where is malate stored after it is formed at night in CAM plants?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t10-q3-a",
+          "text": "In the vacuole as malic acid"
+        },
+        {
+          "id": "biology-g12-u3-t10-q3-b",
+          "text": "In the thylakoid lumen as glucose"
+        },
+        {
+          "id": "biology-g12-u3-t10-q3-c",
+          "text": "In the cell wall as starch"
+        },
+        {
+          "id": "biology-g12-u3-t10-q3-d",
+          "text": "In the intermembrane space as ATP"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t10-q3-a",
+      "explanation": "The unit explains that malate accumulates and is stored in the vacuole as malic acid during the night.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

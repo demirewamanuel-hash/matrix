@@ -1,0 +1,148 @@
+{
+  "id": "biology-g12-u3-t17",
+  "unitId": "biology-g12-u3",
+  "title": "Glycolysis",
+  "description": "Explains the cytosolic breakdown of glucose into pyruvate, the three phases of the pathway and its net energy yield. Based on printed pp. 140–142; includes Figure 3.15.",
+  "learningObjectives": [
+    "Describe where glycolysis occurs.",
+    "Explain the energy-investment, cleavage and energy-liberation phases.",
+    "State the net products of glycolysis."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t17-s1",
+        "level": 2,
+        "content": "Stage I: Glycolysis"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t17-s2",
+        "content": "Glycolysis occurs in the cytosol of the cell and does not require oxygen. It is a common pathway in both aerobic and anaerobic respiration. Glycolysis begins by breaking glucose, a six-carbon molecule, into two molecules of the three-carbon compound pyruvate through a sequence of enzyme-controlled reactions."
+      },
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t17-s3",
+        "level": 3,
+        "content": "Three phases of glycolysis"
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t17-s4",
+        "ordered": true,
+        "items": [
+          "Energy-investment phase (steps 1–3): two ATP molecules are hydrolyzed and their phosphate groups are attached to glucose, converting it to fructose-1,6-bisphosphate. The energy investment raises the free energy of glucose.",
+          "Cleavage phase (steps 4–5): the six-carbon molecule is split into two molecules of glyceraldehyde-3-phosphate (G3P).",
+          "Energy-liberation phase (steps 6–10): the pathway produces four ATP, two NADH and two pyruvate molecules. Because two ATP were used earlier, the net gain is two ATP."
+        ]
+      },
+      {
+        "type": "formula",
+        "id": "biology-g12-u3-t17-s5",
+        "content": "Glucose + 2 ADP + 2 NAD⁺ + 2 Pi → 2 Pyruvate + 2 ATP + 2 NADH + 2 H⁺ + 2 H₂O"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t17-s6",
+        "content": "The textbook describes the net reaction of glycolysis as producing two ATP and two NADH, with two pyruvate molecules formed from each molecule of glucose."
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t17-s7",
+        "ordered": false,
+        "items": [
+          "Textbook unit-review question (printed p. 159): Which metabolic pathway is common to both cellular respiration and fermentation?"
+        ]
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-15-glycolysis-pathway.png",
+    "alt": "Detailed pathway diagram of glycolysis, showing phosphorylation steps, splitting into two three-carbon pathways, ATP use and production, NADH formation and pyruvate products.",
+    "caption": "Figure 3.15. Glycolysis pathway (printed p. 141)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t17-q1",
+      "type": "single_choice",
+      "text": "Which metabolic pathway is common to both cellular respiration and fermentation?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t17-q1-a",
+          "text": "The citric acid cycle"
+        },
+        {
+          "id": "biology-g12-u3-t17-q1-b",
+          "text": "Oxidative phosphorylation"
+        },
+        {
+          "id": "biology-g12-u3-t17-q1-c",
+          "text": "Glycolysis"
+        },
+        {
+          "id": "biology-g12-u3-t17-q1-d",
+          "text": "The oxidation of pyruvate to acetyl-CoA"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t17-q1-c",
+      "explanation": "The unit states that glycolysis is a common pathway of both aerobic and anaerobic respiration; fermentation also uses glycolysis and then regenerates NAD⁺.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t17-q2",
+      "type": "single_choice",
+      "text": "Where does glycolysis occur?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t17-q2-a",
+          "text": "In the cytosol"
+        },
+        {
+          "id": "biology-g12-u3-t17-q2-b",
+          "text": "In the mitochondrial matrix only"
+        },
+        {
+          "id": "biology-g12-u3-t17-q2-c",
+          "text": "In the inner mitochondrial membrane"
+        },
+        {
+          "id": "biology-g12-u3-t17-q2-d",
+          "text": "In the chloroplast stroma"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t17-q2-a",
+      "explanation": "The unit states that glycolysis takes place in the cytosol and does not require oxygen.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t17-q3",
+      "type": "single_choice",
+      "text": "What is the net ATP gain from glycolysis for one molecule of glucose?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t17-q3-a",
+          "text": "One ATP"
+        },
+        {
+          "id": "biology-g12-u3-t17-q3-b",
+          "text": "Two ATP"
+        },
+        {
+          "id": "biology-g12-u3-t17-q3-c",
+          "text": "Four ATP"
+        },
+        {
+          "id": "biology-g12-u3-t17-q3-d",
+          "text": "Six ATP"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t17-q3-b",
+      "explanation": "Four ATP are produced and two are used during the energy-investment phase, giving a net gain of two ATP.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

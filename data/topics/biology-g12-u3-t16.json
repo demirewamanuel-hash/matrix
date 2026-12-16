@@ -1,0 +1,158 @@
+{
+  "id": "biology-g12-u3-t16",
+  "unitId": "biology-g12-u3",
+  "title": "Cellular Respiration: Overview, Stages and Locations",
+  "description": "Introduces cellular respiration, the aerobic respiration equation, the main stages and their locations in prokaryotic and eukaryotic cells. Based on section 3.4, printed pp. 136–140; includes Figure 3.14.",
+  "learningObjectives": [
+    "Define cellular respiration.",
+    "Write the summary equation for aerobic respiration.",
+    "Identify the main stages of aerobic respiration and where they occur."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t16-s1",
+        "level": 2,
+        "content": "Cellular respiration"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t16-s2",
+        "content": "Cellular respiration is the process by which cells produce energy from glucose in the form of ATP for various cellular activities. It can take place in the presence or absence of oxygen. Aerobic respiration takes place in mitochondria and is described in the unit as yielding about 36–38 ATP per molecule of glucose consumed."
+      },
+      {
+        "type": "formula",
+        "id": "biology-g12-u3-t16-s3",
+        "content": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + energy"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t16-s4",
+        "content": "In prokaryotic cells, cellular respiration is carried out in the cytoplasm. In eukaryotic cells, it begins in the cytosol and continues in the mitochondria. The stages described are glycolysis, the transition reaction (pyruvate oxidation), the Krebs cycle (citric acid cycle) and oxidative phosphorylation through the electron transport chain."
+      },
+      {
+        "type": "table",
+        "id": "biology-g12-u3-t16-s5",
+        "headers": [
+          "Stage",
+          "Location identified in the unit"
+        ],
+        "rows": [
+          [
+            "Glycolysis",
+            "Cytosol"
+          ],
+          [
+            "Pyruvate oxidation (transition reaction)",
+            "Mitochondrion"
+          ],
+          [
+            "Krebs (citric acid) cycle",
+            "Mitochondria"
+          ],
+          [
+            "Electron transport and oxidative phosphorylation",
+            "Inner mitochondrial membrane"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t16-s6",
+        "ordered": false,
+        "items": [
+          "Textbook review question (printed p. 160): Describe the process of cellular respiration."
+        ]
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-14-stages-cellular-respiration.png",
+    "alt": "Overview diagram linking glycolysis, acetyl-CoA formation, the citric acid cycle and electron transport, with substrate-level and oxidative phosphorylation and ATP yields.",
+    "caption": "Figure 3.14. Stages of cellular respiration (printed p. 140)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t16-q1",
+      "type": "single_choice",
+      "text": "The equation Glucose + Oxygen → Carbon dioxide + Water + Energy summarizes a biological process. Which listed cell location is associated with the aerobic stages of this process in the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t16-q1-a",
+          "text": "Cytoplasm"
+        },
+        {
+          "id": "biology-g12-u3-t16-q1-b",
+          "text": "Mitochondrial matrix"
+        },
+        {
+          "id": "biology-g12-u3-t16-q1-c",
+          "text": "Thylakoid of chloroplast"
+        },
+        {
+          "id": "biology-g12-u3-t16-q1-d",
+          "text": "Stroma of chloroplast"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t16-q1-b",
+      "explanation": "The unit says respiration begins in the cytosol but the Krebs cycle and electron transport occur in mitochondria. The mitochondrial matrix is the best listed answer for the aerobic mitochondrial stages; the full process is not confined to one compartment.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t16-q2",
+      "type": "single_choice",
+      "text": "Which sequence lists the main stages of aerobic respiration in the order given in the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t16-q2-a",
+          "text": "Krebs cycle → glycolysis → fermentation → photosynthesis"
+        },
+        {
+          "id": "biology-g12-u3-t16-q2-b",
+          "text": "Glycolysis → pyruvate oxidation → Krebs cycle → oxidative phosphorylation"
+        },
+        {
+          "id": "biology-g12-u3-t16-q2-c",
+          "text": "Photolysis → Calvin cycle → glycolysis → fermentation"
+        },
+        {
+          "id": "biology-g12-u3-t16-q2-d",
+          "text": "Oxidative phosphorylation → glycolysis → Calvin cycle → Krebs cycle"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t16-q2-b",
+      "explanation": "The unit lists glycolysis, the transition reaction (pyruvate oxidation), the Krebs cycle and oxidative phosphorylation.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t16-q3",
+      "type": "single_choice",
+      "text": "Where does cellular respiration take place in prokaryotic cells, according to the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t16-q3-a",
+          "text": "Only in mitochondria"
+        },
+        {
+          "id": "biology-g12-u3-t16-q3-b",
+          "text": "In the cytoplasm"
+        },
+        {
+          "id": "biology-g12-u3-t16-q3-c",
+          "text": "In chloroplast thylakoids"
+        },
+        {
+          "id": "biology-g12-u3-t16-q3-d",
+          "text": "In the nucleus"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t16-q3-b",
+      "explanation": "The textbook states that cellular respiration is carried out in the cytoplasm of prokaryotic cells.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

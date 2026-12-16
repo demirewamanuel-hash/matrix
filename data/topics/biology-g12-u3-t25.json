@@ -1,0 +1,167 @@
+{
+  "id": "biology-g12-u3-t25",
+  "unitId": "biology-g12-u3",
+  "title": "Investigating the Rate of Fermentation in Yeast",
+  "description": "Preserves the textbook investigation of how substrate type and temperature affect the rate of yeast fermentation. Based on practical Activity 3.10 and the results tables on printed pp. 155–157.",
+  "learningObjectives": [
+    "Identify the variables in a yeast fermentation investigation.",
+    "Describe how gas production can be measured to estimate fermentation rate.",
+    "Summarize the textbook procedures for testing substrate and temperature effects."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t25-s1",
+        "level": 2,
+        "content": "Investigation of the rate of fermentation in yeast"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t25-s2",
+        "content": "The textbook proposes investigations of the effect of temperature and different substrates (different sugars) on the rate of fermentation. A test tube containing yeast and glucose can be held in a water bath at a desired temperature, and the number of bubbles can be counted per minute. The text notes that bubbling is not the most accurate measure of rate and suggests replacing the water-filled test tube with a gas syringe."
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t25-s3",
+        "ordered": false,
+        "items": [
+          "Independent variables: type of substrate (sugar) or temperature, depending on the part of the investigation.",
+          "Dependent variable: rate of fermentation, estimated from the volume of CO₂ produced per minute.",
+          "The plan should identify other variables to control and explain why and how they are controlled.",
+          "More sophisticated fermenters can monitor concentrations of oxygen, carbon dioxide and ethanol, and sensors can monitor sugar concentration."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t25-s4",
+        "level": 3,
+        "content": "Part A: Effect of substrate on fermentation"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t25-s5",
+        "content": "The result table lists glucose, fructose, sucrose and lactose as the four substrates. The procedure uses clean fermentation tubes, yeast suspension, sugar solutions and a graduated cylinder to measure gas volume. The fermentation rate is calculated from the volume of CO₂ divided by time."
+      },
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t25-s6",
+        "level": 3,
+        "content": "Part B: Effect of temperature on fermentation"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t25-s7",
+        "content": "The textbook compares fermentation at 0 °C, room temperature (recorded in the table), 37 °C and 70 °C. The tubes are held in the water baths, the volume of CO₂ is recorded, and fermentation rate is calculated from gas volume and duration."
+      },
+      {
+        "type": "table",
+        "id": "biology-g12-u3-t25-s8",
+        "headers": [
+          "Part of investigation",
+          "Substrates or temperatures shown in the source"
+        ],
+        "rows": [
+          [
+            "Part A: substrate",
+            "Glucose, fructose, sucrose, lactose"
+          ],
+          [
+            "Part B: temperature",
+            "0 °C, room temperature (recorded by the student), 37 °C, 70 °C"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "id": "biology-g12-u3-t25-s9",
+        "title": "Do not invent missing results",
+        "content": "The result tables on printed pp. 156–157 are blank student-recording tables. No measured CO₂ volumes or fermentation rates are supplied in the scan.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t25-q1",
+      "type": "single_choice",
+      "text": "In the yeast fermentation investigation, what is the dependent variable?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t25-q1-a",
+          "text": "The rate of fermentation"
+        },
+        {
+          "id": "biology-g12-u3-t25-q1-b",
+          "text": "The type of sugar selected"
+        },
+        {
+          "id": "biology-g12-u3-t25-q1-c",
+          "text": "The water-bath temperature"
+        },
+        {
+          "id": "biology-g12-u3-t25-q1-d",
+          "text": "The size of the laboratory"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t25-q1-a",
+      "explanation": "The dependent variable is the rate of fermentation, estimated from the volume of CO₂ produced per minute.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t25-q2",
+      "type": "single_choice",
+      "text": "Which instrument does the unit suggest as a more accurate way to measure the volume of gas produced?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t25-q2-a",
+          "text": "Gas syringe"
+        },
+        {
+          "id": "biology-g12-u3-t25-q2-b",
+          "text": "Thermometer"
+        },
+        {
+          "id": "biology-g12-u3-t25-q2-c",
+          "text": "Stopwatch alone"
+        },
+        {
+          "id": "biology-g12-u3-t25-q2-d",
+          "text": "Graduated ruler"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t25-q2-a",
+      "explanation": "The textbook notes that counting bubbles is not the most accurate measure and suggests using a gas syringe instead.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t25-q3",
+      "type": "single_choice",
+      "text": "Which set lists the four substrates compared in Part A of the fermentation investigation?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t25-q3-a",
+          "text": "Glucose, fructose, sucrose and lactose"
+        },
+        {
+          "id": "biology-g12-u3-t25-q3-b",
+          "text": "Glucose, starch, cellulose and glycogen"
+        },
+        {
+          "id": "biology-g12-u3-t25-q3-c",
+          "text": "Ethanol, lactate, pyruvate and acetate"
+        },
+        {
+          "id": "biology-g12-u3-t25-q3-d",
+          "text": "Maltose, starch, protein and fat"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t25-q3-a",
+      "explanation": "The results table lists glucose, fructose, sucrose and lactose as the four substrates.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

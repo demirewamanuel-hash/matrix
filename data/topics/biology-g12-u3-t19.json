@@ -1,0 +1,127 @@
+{
+  "id": "biology-g12-u3-t19",
+  "unitId": "biology-g12-u3",
+  "title": "Krebs Cycle (Citric Acid Cycle)",
+  "description": "Explains acetyl-CoA entry into the citric acid cycle, regeneration of oxaloacetate and the capture of energy in reduced electron carriers. Based on printed pp. 143–144; includes Figure 3.17.",
+  "learningObjectives": [
+    "Describe how acetyl-CoA enters the citric acid cycle.",
+    "Explain the regeneration of oxaloacetate.",
+    "Identify the energy carriers and products formed during the cycle."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t19-s1",
+        "level": 2,
+        "content": "Stage III: Krebs cycle"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t19-s2",
+        "content": "The Krebs cycle, also called the citric acid cycle, begins when acetyl-CoA combines with the four-carbon molecule oxaloacetate (OAA). This produces citric acid, which has six carbon atoms. The cycle proceeds through a series of reactions that release energy and regenerate OAA, the molecule needed for another turn."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t19-s3",
+        "content": "Carbon dioxide is released as a product of these reactions. Energy is captured in ATP (or GTP), NADH and FADH₂. Two turns of the cycle are needed for each glucose molecule because glycolysis produces two pyruvate molecules."
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t19-s4",
+        "ordered": false,
+        "items": [
+          "Textbook activity 3.7 asks students to discuss which molecules capture energy from the redox reactions in the citric acid cycle and what processes produce the CO₂ that is exhaled."
+        ]
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-17-citric-acid-cycle.png",
+    "alt": "Circular diagram of the citric acid cycle labeling acetyl-CoA, oxaloacetate, citrate, carbon dioxide release, NADH, FADH₂ and ATP or GTP formation.",
+    "caption": "Figure 3.17. Citric acid cycle (Krebs cycle) (printed p. 144)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t19-q1",
+      "type": "single_choice",
+      "text": "Which molecule combines with acetyl-CoA at the start of the citric acid cycle?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t19-q1-a",
+          "text": "Oxaloacetate"
+        },
+        {
+          "id": "biology-g12-u3-t19-q1-b",
+          "text": "Pyruvate"
+        },
+        {
+          "id": "biology-g12-u3-t19-q1-c",
+          "text": "Glucose"
+        },
+        {
+          "id": "biology-g12-u3-t19-q1-d",
+          "text": "Lactate"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t19-q1-a",
+      "explanation": "The cycle begins when acetyl-CoA combines with the four-carbon molecule oxaloacetate.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t19-q2",
+      "type": "single_choice",
+      "text": "Which set of energy-capturing products is formed during the citric acid cycle as described in the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t19-q2-a",
+          "text": "ATP (or GTP), NADH and FADH₂"
+        },
+        {
+          "id": "biology-g12-u3-t19-q2-b",
+          "text": "Glucose, oxygen and water"
+        },
+        {
+          "id": "biology-g12-u3-t19-q2-c",
+          "text": "NADPH and RuBP only"
+        },
+        {
+          "id": "biology-g12-u3-t19-q2-d",
+          "text": "Lactate and ethanol"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t19-q2-a",
+      "explanation": "The cycle captures energy in ATP or GTP, NADH and FADH₂, while also releasing carbon dioxide.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t19-q3",
+      "type": "single_choice",
+      "text": "How many turns of the citric acid cycle are needed for each glucose molecule?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t19-q3-a",
+          "text": "One"
+        },
+        {
+          "id": "biology-g12-u3-t19-q3-b",
+          "text": "Two"
+        },
+        {
+          "id": "biology-g12-u3-t19-q3-c",
+          "text": "Three"
+        },
+        {
+          "id": "biology-g12-u3-t19-q3-d",
+          "text": "Six"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t19-q3-b",
+      "explanation": "Glycolysis produces two pyruvate molecules per glucose, so two acetyl-CoA molecules enter and the cycle turns twice.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "biology-g12-u3-t24",
+  "unitId": "biology-g12-u3",
+  "title": "Lactic Acid Fermentation",
+  "description": "Describes the conversion of pyruvate to lactate, NAD⁺ regeneration and examples in muscle cells and bacteria. Based on printed pp. 153–154; includes Figure 3.23.",
+  "learningObjectives": [
+    "Describe lactic acid fermentation.",
+    "Explain the role of NADH and NAD⁺ in lactate production.",
+    "Identify examples of organisms or tissues where lactic acid fermentation occurs."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t24-s1",
+        "level": 2,
+        "content": "Lactic acid fermentation"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t24-s2",
+        "content": "Lactic acid fermentation is the process by which pyruvate molecules are converted to lactic acid in the muscle cells of animals and in some bacteria. During the process, pyruvate from glycolysis is used to oxidize NADH and convert it back to NAD⁺. Lactic acid or lactate is produced as a by-product."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t24-s3",
+        "content": "Most animals and some bacteria can carry out lactic acid fermentation. In humans, it occurs when muscles undergo extreme contraction during vigorous exercise and oxygen is limited; the reduction of pyruvate to lactate regenerates NAD⁺ so glycolysis can continue."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t24-s4",
+        "content": "The textbook states that anaerobic respiration does not produce extra ATP to power the entire organism, but it can supplement ATP levels in tissues where oxygen levels may drop quickly. Products of bacterial lactic acid fermentation are used to produce foods such as yogurt, sour cream and buttermilk."
+      },
+      {
+        "type": "formula",
+        "id": "biology-g12-u3-t24-s5",
+        "content": "Pyruvate + NADH + H⁺ → lactate + NAD⁺"
+      },
+      {
+        "type": "list",
+        "id": "biology-g12-u3-t24-s6",
+        "ordered": false,
+        "items": [
+          "Textbook review question (printed p. 160): During a race, how can your muscle cells produce ATP if oxygen deficiency occurs?"
+        ]
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-23-lactic-acid-fermentation.png",
+    "alt": "Diagram showing pyruvate accepting electrons from NADH to form lactate, with NAD⁺ regenerated and ATP formation shown in glycolysis.",
+    "caption": "Figure 3.23. Lactic acid fermentation (printed p. 154)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t24-q1",
+      "type": "single_choice",
+      "text": "What is the main product when pyruvate undergoes lactic acid fermentation?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t24-q1-a",
+          "text": "Lactate"
+        },
+        {
+          "id": "biology-g12-u3-t24-q1-b",
+          "text": "Ethanol"
+        },
+        {
+          "id": "biology-g12-u3-t24-q1-c",
+          "text": "Acetyl-CoA"
+        },
+        {
+          "id": "biology-g12-u3-t24-q1-d",
+          "text": "Oxygen"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t24-q1-a",
+      "explanation": "Lactic acid fermentation converts pyruvate into lactic acid or lactate.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t24-q2",
+      "type": "single_choice",
+      "text": "What is the role of converting pyruvate to lactate in muscle cells when oxygen is limited?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t24-q2-a",
+          "text": "It regenerates NAD⁺ so glycolysis can continue."
+        },
+        {
+          "id": "biology-g12-u3-t24-q2-b",
+          "text": "It supplies oxygen to mitochondria."
+        },
+        {
+          "id": "biology-g12-u3-t24-q2-c",
+          "text": "It produces glucose for photosynthesis."
+        },
+        {
+          "id": "biology-g12-u3-t24-q2-d",
+          "text": "It stops all ATP formation."
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t24-q2-a",
+      "explanation": "During lactic acid fermentation, NADH is oxidized to NAD⁺, allowing glycolysis to continue under oxygen-limited conditions.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t24-q3",
+      "type": "single_choice",
+      "text": "Which food products are identified in the unit as products of bacterial lactic acid fermentation?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t24-q3-a",
+          "text": "Yogurt, sour cream and buttermilk"
+        },
+        {
+          "id": "biology-g12-u3-t24-q3-b",
+          "text": "Bread, wine and vinegar"
+        },
+        {
+          "id": "biology-g12-u3-t24-q3-c",
+          "text": "Cheese, honey and syrup"
+        },
+        {
+          "id": "biology-g12-u3-t24-q3-d",
+          "text": "Oil, butter and margarine"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t24-q3-a",
+      "explanation": "The textbook names yogurt, sour cream and buttermilk as foods produced using bacterial lactic acid fermentation.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

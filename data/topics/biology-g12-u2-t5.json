@@ -1,0 +1,225 @@
+{
+  "id": "biology-g12-u2-t5",
+  "unitId": "biology-g12-u2",
+  "title": "Protozoa: Characteristics, Nutrition, Reproduction and Diseases",
+  "description": "Covers protozoan cell characteristics, locomotion, nutrition, reproductive modes and the human diseases summarized in the textbook.",
+  "learningObjectives": [
+    "Describe general characteristics of protozoa",
+    "Compare ciliate, amoebae, flagellate and sporozoan groups",
+    "Explain protozoan nutrition and reproduction",
+    "Identify selected protozoan diseases, causative agents and vectors"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "t5-h1",
+        "content": "General characteristics of protozoa",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "id": "t5-p1",
+        "content": "The textbook describes protozoa as unicellular eukaryotic microorganisms that lack a cell wall. They may be free-living or parasitic, are generally aerobic, and have a true nucleus. Most are microscopic, although some are large enough to be seen with the unaided eye."
+      },
+      {
+        "type": "list",
+        "id": "t5-l1",
+        "ordered": false,
+        "items": [
+          "Modes of locomotion listed are pseudopodia, flagella, cilia and direct cell movements",
+          "some protozoa are sessile",
+          "Nutrition may be autotrophic, heterotrophic or saprozoic",
+          "They may be aquatic or terrestrial and free-living or symbiotic"
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "t5-h2",
+        "content": "Classification and reproduction",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "id": "t5-p2",
+        "content": "Table 2.5 classifies protozoa as ciliates (cilia; transverse fission; conjugation), amoebae (pseudopodia; binary fission), flagellates (flagella; binary fission) and sporozoa (generally nonmotile; multiple fission)."
+      },
+      {
+        "type": "paragraph",
+        "id": "t5-p3",
+        "content": "The textbook describes asexual reproduction by fission, budding and multiple fission (schizogony). In multiple fission, the nucleus divides repeatedly before the rest of the cell divides. Sexual reproduction may occur through conjugation or syngamy. In Paramecium conjugation, compatible cells exchange haploid micronuclei but do not reproduce during the exchange."
+      },
+      {
+        "type": "heading",
+        "id": "t5-h3",
+        "content": "Protozoan nutrition",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "id": "t5-p4",
+        "content": "The textbook describes three ways of obtaining food: absorption across the plasma membrane; ingestion, in which cilia move food toward a mouth-like cytosome; and engulfing food with pseudopods by phagocytosis. Digestion occurs in a vacuole and waste is removed by exocytosis."
+      },
+      {
+        "type": "heading",
+        "id": "t5-h4",
+        "content": "Diseases caused by protozoa",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "id": "t5-p5",
+        "content": "Table 2.6 lists amoebiasis (Entamoeba histolytica; ingestion of fecally contaminated food or water), giardiasis (Giardia lamblia; ingestion of contaminated water and person-to-person spread), trichomoniasis (Trichomonas vaginalis; sexual contact), African trypanosomiasis (Trypanosoma brucei; tsetse fly), leishmaniasis (Leishmania donovani; sand fly), malaria (Plasmodium spp.; Anopheles mosquito) and toxoplasmosis (Toxoplasma gondii; domestic cats/food)."
+      },
+      {
+        "type": "callout",
+        "id": "t5-c1",
+        "title": "Figure and table references",
+        "content": "Figures 2.19–2.22 and Tables 2.5–2.6 appear on printed pages 72–76 (PDF pages 33–37).",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u2-t5-q1",
+      "type": "single_choice",
+      "text": "Which structure is used by amoebae for locomotion?",
+      "options": [
+        {
+          "id": "biology-g12-u2-t5-q1-a",
+          "text": "Cilia"
+        },
+        {
+          "id": "biology-g12-u2-t5-q1-b",
+          "text": "Pseudopodia"
+        },
+        {
+          "id": "biology-g12-u2-t5-q1-c",
+          "text": "Flagella"
+        },
+        {
+          "id": "biology-g12-u2-t5-q1-d",
+          "text": "Cell wall"
+        }
+      ],
+      "correctOptionId": "biology-g12-u2-t5-q1-b",
+      "explanation": "The textbook's protozoan classification table identifies pseudopodia as the means of movement for amoebae.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u2-t5-q2",
+      "type": "single_choice",
+      "text": "Which protozoan reproductive process involves exchange of micronuclei between two compatible cells?",
+      "options": [
+        {
+          "id": "biology-g12-u2-t5-q2-a",
+          "text": "Budding"
+        },
+        {
+          "id": "biology-g12-u2-t5-q2-b",
+          "text": "Binary fission"
+        },
+        {
+          "id": "biology-g12-u2-t5-q2-c",
+          "text": "Conjugation"
+        },
+        {
+          "id": "biology-g12-u2-t5-q2-d",
+          "text": "Schizogony"
+        }
+      ],
+      "correctOptionId": "biology-g12-u2-t5-q2-c",
+      "explanation": "The text explains that Paramecium conjugation involves exchange of haploid micronuclei.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u2-t5-q3",
+      "type": "single_choice",
+      "text": "Which vector transmits malaria according to Table 2.6?",
+      "options": [
+        {
+          "id": "biology-g12-u2-t5-q3-a",
+          "text": "Tsetse fly"
+        },
+        {
+          "id": "biology-g12-u2-t5-q3-b",
+          "text": "Sand fly"
+        },
+        {
+          "id": "biology-g12-u2-t5-q3-c",
+          "text": "Anopheles mosquito"
+        },
+        {
+          "id": "biology-g12-u2-t5-q3-d",
+          "text": "Housefly"
+        }
+      ],
+      "correctOptionId": "biology-g12-u2-t5-q3-c",
+      "explanation": "The table lists Anopheles mosquito as the vector for Plasmodium spp.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u2-t5-q4",
+      "type": "single_choice",
+      "text": "Which process describes an amoeba engulfing food with pseudopods?",
+      "options": [
+        {
+          "id": "biology-g12-u2-t5-q4-a",
+          "text": "Exocytosis"
+        },
+        {
+          "id": "biology-g12-u2-t5-q4-b",
+          "text": "Phagocytosis"
+        },
+        {
+          "id": "biology-g12-u2-t5-q4-c",
+          "text": "Conjugation"
+        },
+        {
+          "id": "biology-g12-u2-t5-q4-d",
+          "text": "Transpiration"
+        }
+      ],
+      "correctOptionId": "biology-g12-u2-t5-q4-b",
+      "explanation": "The textbook calls the engulfing of food by pseudopods phagocytosis.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u2-t5-q5",
+      "type": "single_choice",
+      "text": "Which disease is associated with Trypanosoma brucei and the tsetse fly?",
+      "options": [
+        {
+          "id": "biology-g12-u2-t5-q5-a",
+          "text": "Giardiasis"
+        },
+        {
+          "id": "biology-g12-u2-t5-q5-b",
+          "text": "African trypanosomiasis"
+        },
+        {
+          "id": "biology-g12-u2-t5-q5-c",
+          "text": "Amoebiasis"
+        },
+        {
+          "id": "biology-g12-u2-t5-q5-d",
+          "text": "Malaria"
+        }
+      ],
+      "correctOptionId": "biology-g12-u2-t5-q5-b",
+      "explanation": "Table 2.6 associates African trypanosomiasis with Trypanosoma brucei and the tsetse fly (Glossina).",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/figure-2-19.png",
+    "alt": "Illustrations of common protozoa, including amoeba, Entamoeba, Euglena, Trypanosoma, Giardia and Paramecium.",
+    "caption": "Figure 2.19. Common protozoa. Source: Grade 12 Biology, Unit 2, printed p. 72 (PDF p. 33)."
+  }
+}

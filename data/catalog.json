@@ -92,7 +92,7 @@
       "subjectId": "biology",
       "gradeNumber": 12,
       "title": "Grade 12",
-      "unitIds": ["biology-g12-u1"]
+      "unitIds": ["biology-g12-u1", "biology-g12-u2", "biology-g12-u3"]
     },
     {
       "id": "chemistry-g9",
@@ -283,6 +283,22 @@
       "description": "Alleles and inheritance patterns.",
       "topicIds": ["biology-g12-u1-t1", "biology-g12-u1-t2", "biology-g12-u1-t3", "biology-g12-u1-t4", "biology-g12-u1-t5", "biology-g12-u1-t6", "biology-g12-u1-t7", "biology-g12-u1-t8", "biology-g12-u1-t9", "biology-g12-u1-t10", "biology-g12-u1-t11", "biology-g12-u1-t12", "biology-g12-u1-t13", "biology-g12-u1-t14", "biology-g12-u1-t15", "biology-g12-u1-t16", "biology-g12-u1-t17", "biology-g12-u1-t18", "biology-g12-u1-t19", "biology-g12-u1-t20", "biology-g12-u1-t21", "biology-g12-u1-t22", "biology-g12-u1-t23", "biology-g12-u1-t24", "biology-g12-u1-t25", "biology-g12-u1-t26"],
       "order": 1
+    },
+    {
+      "id": "biology-g12-u2",
+      "gradeId": "biology-g12",
+      "title": "Microorganisms and Their Control",
+      "description": "Microbiology, the major groups of microorganisms, and methods of controlling microorganisms including sterilization, disinfection, antisepsis, and heat-based methods.",
+      "topicIds": ["biology-g12-u2-t1", "biology-g12-u2-t2", "biology-g12-u2-t3", "biology-g12-u2-t4", "biology-g12-u2-t5", "biology-g12-u2-t6", "biology-g12-u2-t7", "biology-g12-u2-t8", "biology-g12-u2-t9"],
+      "order": 2
+    },
+    {
+      "id": "biology-g12-u3",
+      "gradeId": "biology-g12",
+      "title": "Metabolism and Energy Flow",
+      "description": "Cellular metabolism, anabolic and catabolic pathways, enzyme action, ATP, photosynthesis, cellular respiration, and energy flow in ecosystems.",
+      "topicIds": ["biology-g12-u3-t1", "biology-g12-u3-t2", "biology-g12-u3-t3", "biology-g12-u3-t4", "biology-g12-u3-t5", "biology-g12-u3-t6", "biology-g12-u3-t7", "biology-g12-u3-t8", "biology-g12-u3-t9", "biology-g12-u3-t10", "biology-g12-u3-t11", "biology-g12-u3-t12", "biology-g12-u3-t13", "biology-g12-u3-t14", "biology-g12-u3-t15", "biology-g12-u3-t16", "biology-g12-u3-t17", "biology-g12-u3-t18", "biology-g12-u3-t19", "biology-g12-u3-t20", "biology-g12-u3-t21", "biology-g12-u3-t22", "biology-g12-u3-t23", "biology-g12-u3-t24", "biology-g12-u3-t25"],
+      "order": 3
     },
     {
       "id": "chemistry-g9-u1",

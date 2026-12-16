@@ -1,0 +1,135 @@
+{
+  "id": "biology-g12-u3-t11",
+  "unitId": "biology-g12-u3",
+  "title": "Photorespiration",
+  "description": "Describes the oxidation pathway that begins when Rubisco combines with oxygen rather than carbon dioxide, and compares its occurrence in C3, C4 and CAM plants. Based on printed pp. 129–131; includes Figure 3.10.",
+  "learningObjectives": [
+    "Define photorespiration.",
+    "Describe the organelles involved in the photorespiratory pathway.",
+    "Explain how photorespiration affects photosynthetic efficiency in C3, C4 and CAM plants."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "biology-g12-u3-t11-s1",
+        "level": 2,
+        "content": "Photorespiration"
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t11-s2",
+        "content": "Photorespiration is a process involving oxidation of organic compounds in plants in the presence of light. The photorespiratory substrate is glycolate. Instead of combining with CO₂, Rubisco combines with O₂; this oxidation of oxygen to the RuBP molecule is described as a photorespiratory pathway."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t11-s3",
+        "content": "The textbook states that photorespiration releases carbon from organic compounds in the form of CO₂ but does not produce ATP. It may appear wasteful, although the text notes that some functions of the process are still unknown."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t11-s4",
+        "content": "The photorespiratory carbon-oxidation pathway involves the chloroplast, peroxisome and mitochondrion, as shown in Figure 3.10."
+      },
+      {
+        "type": "definition",
+        "id": "biology-g12-u3-t11-s5",
+        "title": "CO₂ compensation point",
+        "content": "The CO₂ concentration at which the rate of CO₂ uptake is equal to the rate of photosynthetic respiratory CO₂ release."
+      },
+      {
+        "type": "paragraph",
+        "id": "biology-g12-u3-t11-s6",
+        "content": "The unit states that photorespiration is common in C3 plants, highly reduced in C4 plants, and absent in CAM plants."
+      }
+    ]
+  },
+  "figure": {
+    "src": "/figures/fig-03-10-photorespiratory-cycle.png",
+    "alt": "Diagram of the photorespiratory cycle across chloroplast, peroxisome and mitochondrion, showing movement of glycolate and related intermediates.",
+    "caption": "Figure 3.10. The photorespiratory cycle (printed p. 130)."
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u3-t11-q1",
+      "type": "single_choice",
+      "text": "How does photorespiration reduce the efficiency of photosynthesis, according to the unit review?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t11-q1-a",
+          "text": "By preventing the formation of carbon dioxide molecules."
+        },
+        {
+          "id": "biology-g12-u3-t11-q1-b",
+          "text": "By preventing the formation of 3-phosphoglycerate molecules."
+        },
+        {
+          "id": "biology-g12-u3-t11-q1-c",
+          "text": "By enhancing the formation of oxygen molecules."
+        },
+        {
+          "id": "biology-g12-u3-t11-q1-d",
+          "text": "By enhancing the formation of RuBP carboxylase molecules."
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t11-q1-b",
+      "explanation": "The textbook explains that Rubisco can combine with oxygen instead of carbon dioxide. This diverts RuBP away from the carbon-fixation route that produces 3-phosphoglycerate, while photorespiration releases CO₂ and does not produce ATP.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t11-q2",
+      "type": "single_choice",
+      "text": "Which statement about photorespiration is supported by the unit?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t11-q2-a",
+          "text": "It produces a large amount of ATP."
+        },
+        {
+          "id": "biology-g12-u3-t11-q2-b",
+          "text": "It releases carbon dioxide but does not produce ATP."
+        },
+        {
+          "id": "biology-g12-u3-t11-q2-c",
+          "text": "It occurs only in C₄ plants."
+        },
+        {
+          "id": "biology-g12-u3-t11-q2-d",
+          "text": "It takes place only in the cytoplasm."
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t11-q2-b",
+      "explanation": "The textbook states that photorespiration releases carbon from organic compounds as CO₂ but does not produce ATP.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u3-t11-q3",
+      "type": "single_choice",
+      "text": "Which organelles are shown as participating in the photorespiratory pathway?",
+      "options": [
+        {
+          "id": "biology-g12-u3-t11-q3-a",
+          "text": "Nucleus, ribosome and vacuole"
+        },
+        {
+          "id": "biology-g12-u3-t11-q3-b",
+          "text": "Chloroplast, peroxisome and mitochondrion"
+        },
+        {
+          "id": "biology-g12-u3-t11-q3-c",
+          "text": "Golgi body, lysosome and nucleus"
+        },
+        {
+          "id": "biology-g12-u3-t11-q3-d",
+          "text": "Cell wall, chloroplast and ribosome"
+        }
+      ],
+      "correctOptionId": "biology-g12-u3-t11-q3-b",
+      "explanation": "Figure 3.10 and the accompanying text show the pathway involving chloroplasts, peroxisomes and mitochondria.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}
