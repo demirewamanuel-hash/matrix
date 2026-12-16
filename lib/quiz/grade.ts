@@ -103,6 +103,8 @@ export function gradeAttempt({
       questionId: question.id,
       position: originalPositionById.get(question.id) ?? 0,
       text: question.text,
+      figure: question.figure,
+      solutionFigure: question.solutionFigure,
       options: entry.optionIds.map((optionId, index) => ({
         id: optionId,
         label: optionLabel(index),
