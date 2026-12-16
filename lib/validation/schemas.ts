@@ -99,6 +99,8 @@ export const notesSchema = z.object({
   sections: z.array(noteBlockSchema).min(1),
 });
 
+export type Figure = z.infer<typeof figureSchema>;
+
 export const figureSchema = z.object({
   src: z.string().regex(/^\/[^\s]+$/, "Figure paths are local and start with /"),
   alt: nonEmptyText,
@@ -149,6 +151,7 @@ export const topicSchema = z.object({
   description: nonEmptyText,
   learningObjectives: z.array(nonEmptyText).min(1),
   notes: notesSchema,
+  figure: figureSchema.optional(),
   questions: z.array(questionSchema).min(3),
 });
 

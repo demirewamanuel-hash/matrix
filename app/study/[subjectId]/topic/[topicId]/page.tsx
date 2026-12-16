@@ -133,7 +133,7 @@ export default async function TopicPage({ params }: TopicPageProps) {
                       ))}
                     </ul>
                   </section>
-                  <NoteRenderer sections={topic.notes.sections} />
+                  <NoteRenderer sections={topic.notes.sections} figure={topic.figure} />
                 </div>
               ),
             },
