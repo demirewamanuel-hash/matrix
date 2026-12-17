@@ -1,0 +1,239 @@
+{
+  "id": "biology-g12-u5-t2",
+  "unitId": "biology-g12-u5",
+  "title": "Neurons, Their Functions and Nerve Types",
+  "description": "Explains the structure of neurons, supporting glial cells, functional neuron types, nerves and nerve tracts.",
+  "learningObjectives": [
+    "Describe the structure and function of a neuron",
+    "Distinguish neurons from supporting glial cells",
+    "Compare sensory, motor and interneurons",
+    "Distinguish sensory, motor and mixed nerves"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t2-h1",
+        "level": 2,
+        "content": "Neurons and supporting cells"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t2-p1",
+        "content": "The nervous system is composed of neurons and supporting cells (glial cells). Neurons are the basic structural and functional units of the nervous system. They respond to physical and chemical stimuli, conduct electrochemical impulses and release chemical regulators. These activities enable sensory perception, learning, memory and control of muscles and glands. Supporting cells aid neurons and are about five times more abundant; neuroglia provide support and nourishment."
+      },
+      {
+        "type": "heading",
+        "id": "u5t2-h2",
+        "level": 3,
+        "content": "Main parts of a neuron"
+      },
+      {
+        "type": "list",
+        "id": "u5t2-l1",
+        "ordered": false,
+        "items": [
+          "Cell body (soma): contains the nucleus and other organelles. The nucleus carries genetic information, maintains the neuron’s structure and supports its activities. Most cell bodies in the CNS form gray matter; cell bodies in the PNS are called ganglia.",
+          "Axon: each neuron has one axon that conducts information away from the cell body. It branches into axon terminals and delivers impulses to another neuron, gland or muscle. Individual axons are nerve fibres; bundles of fibres form nerves.",
+          "Dendrites: short extensions that receive signals from sensory receptors or other neurons. Incoming signals can lead to nerve signals conducted by the axon. A neuron may have dendritic trees."
+        ]
+      },
+      {
+        "type": "definition",
+        "id": "u5t2-d1",
+        "title": "Myelin sheath",
+        "content": "A fatty substance that protects and electrically insulates the neuron, speeding impulse transmission. In the PNS, Schwann cells wrap around the neuron to form the myelin sheath. Gaps without myelin are nodes of Ranvier. Unmyelinated fibres transmit impulses significantly more slowly."
+      },
+      {
+        "type": "figure",
+        "id": "u5t2-f1",
+        "figure": {
+          "src": "/figures/figure-5-2.png",
+          "alt": "Parts of a neuron: dendrites, cell body, axon, myelin sheath and node of Ranvier",
+          "caption": "Figure 5.2 — Parts of a neuron: dendrites, cell body, axon, myelin sheath and node of Ranvier. Source: Grade 12 Biology, printed page 241."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t2-h3",
+        "level": 2,
+        "content": "Types of neurons"
+      },
+      {
+        "type": "list",
+        "id": "u5t2-l2",
+        "ordered": false,
+        "items": [
+          "Sensory (affector/afferent) neurons carry messages from sensory receptors to the CNS. They typically have a long dendrite and short axon and respond to stimuli such as sound, touch, heat and light.",
+          "Motor (effector/efferent) neurons transmit messages from the CNS to effectors (muscles or glands). They have a long axon and short dendrites and take part in voluntary and involuntary movements.",
+          "Interneurons (association neurons) are found entirely within the CNS. They pass signals from sensory to motor neurons and integrate these functions."
+        ]
+      },
+      {
+        "type": "figure",
+        "id": "u5t2-f2",
+        "figure": {
+          "src": "/figures/figure-5-3.png",
+          "alt": "Types of neurons and the sensory-to-motor pathway",
+          "caption": "Figure 5.3 — Types of neurons and the sensory-to-motor pathway. Source: Grade 12 Biology, printed page 243."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t2-h4",
+        "level": 2,
+        "content": "Nerves and nerve tracts"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t2-p2",
+        "content": "A nerve is a group of neurons (bundles of neurons) with blood vessels and connective tissue. Sensory nerves contain only sensory neurons; the optic nerve and olfactory nerve are examples. Motor nerves contain only motor neurons. Mixed nerves contain both sensory and motor neurons; most peripheral nerves, such as the sciatic nerves in the legs, are mixed. A nerve tract is a group of neurons within the CNS concerned with sensory or motor activity. These tracts are often called white matter because myelin sheaths give them a white colour."
+      },
+      {
+        "type": "list",
+        "id": "u5t2-l3",
+        "ordered": false,
+        "items": [
+          "Information flow: stimulus → reception by sensory receptor → transmission by afferent neuron → integration by interneurons in CNS → transmission by efferent neuron → action by effectors."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t2-q1",
+      "type": "single_choice",
+      "text": "What is the basic structural and functional unit of the nervous system?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t2-q1-a",
+          "text": "Nephron"
+        },
+        {
+          "id": "biology-g12-u5-t2-q1-b",
+          "text": "Neuron"
+        },
+        {
+          "id": "biology-g12-u5-t2-q1-c",
+          "text": "Alveolus"
+        },
+        {
+          "id": "biology-g12-u5-t2-q1-d",
+          "text": "Hormone"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t2-q1-b",
+      "explanation": "A neuron is a specialized nerve cell that receives and transmits nerve impulses.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t2-q2",
+      "type": "single_choice",
+      "text": "Which part of a neuron usually receives signals from other neurons?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t2-q2-a",
+          "text": "Dendrites"
+        },
+        {
+          "id": "biology-g12-u5-t2-q2-b",
+          "text": "Axon terminal"
+        },
+        {
+          "id": "biology-g12-u5-t2-q2-c",
+          "text": "Myelin sheath"
+        },
+        {
+          "id": "biology-g12-u5-t2-q2-d",
+          "text": "Node of Ranvier"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t2-q2-a",
+      "explanation": "Dendrites receive incoming signals and conduct them toward the cell body.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t2-q3",
+      "type": "single_choice",
+      "text": "What is the main function of the axon?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t2-q3-a",
+          "text": "To produce hormones"
+        },
+        {
+          "id": "biology-g12-u5-t2-q3-b",
+          "text": "To carry impulses away from the cell body"
+        },
+        {
+          "id": "biology-g12-u5-t2-q3-c",
+          "text": "To digest neurotransmitters"
+        },
+        {
+          "id": "biology-g12-u5-t2-q3-d",
+          "text": "To form the skull"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t2-q3-b",
+      "explanation": "The axon conducts nerve impulses away from the cell body toward another cell.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t2-q4",
+      "type": "single_choice",
+      "text": "What is the main role of the myelin sheath on many axons?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t2-q4-a",
+          "text": "To slow all impulses"
+        },
+        {
+          "id": "biology-g12-u5-t2-q4-b",
+          "text": "To protect the nucleus"
+        },
+        {
+          "id": "biology-g12-u5-t2-q4-c",
+          "text": "To insulate the axon and increase impulse conduction speed"
+        },
+        {
+          "id": "biology-g12-u5-t2-q4-d",
+          "text": "To produce cerebrospinal fluid"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t2-q4-c",
+      "explanation": "Myelin acts as an insulating layer and allows faster conduction along myelinated axons.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t2-q5",
+      "type": "single_choice",
+      "text": "Which type of neuron carries impulses from receptors toward the central nervous system?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t2-q5-a",
+          "text": "Motor neuron"
+        },
+        {
+          "id": "biology-g12-u5-t2-q5-b",
+          "text": "Sensory neuron"
+        },
+        {
+          "id": "biology-g12-u5-t2-q5-c",
+          "text": "Relay neuron"
+        },
+        {
+          "id": "biology-g12-u5-t2-q5-d",
+          "text": "Secretory cell"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t2-q5-b",
+      "explanation": "Sensory neurons transmit information from receptors to the CNS.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

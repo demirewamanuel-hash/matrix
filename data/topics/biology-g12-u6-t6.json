@@ -1,0 +1,195 @@
+{
+  "id": "biology-g12-u6-t6",
+  "unitId": "biology-g12-u6",
+  "title": "Effects of Climate Change on Forest Productivity",
+  "description": "Describes how climate change can alter forest disturbances, tree-species distribution, forest productivity, and wildfire risk. Based on section 6.2.3, printed pp. 342–343.",
+  "learningObjectives": [
+    "Identify forest disturbances that may be affected by climate change",
+    "Explain how disturbances affect forest productivity and tree distribution",
+    "Describe the relationship between warm temperatures, drought, and wildfire in the textbook"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "cc-t6-h1",
+        "level": 2,
+        "content": "Climate change and forest productivity"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t6-p1",
+        "content": "Climate change could alter the frequency and intensity of forest disturbances such as pest outbreaks, invasive species, wildfires, and storms. These disturbances can reduce forest productivity and change the distribution of tree species."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t6-p2",
+        "content": "In some cases, forests can recover from a disturbance. In other cases, existing species may shift their range or die out. New vegetation species that colonize the area can create a new type of forest."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t6-p3",
+        "content": "The textbook states that insect outbreaks often defoliate, weaken, and kill trees. Warm temperatures and drought conditions during early summer triggered wildfire in the example described, and such fires can consume millions of acres of forest."
+      },
+      {
+        "type": "callout",
+        "id": "cc-t6-c1",
+        "title": "Textbook example",
+        "content": "Figure 6.8 shows Galema forest on fire in Chilalo, Oromia State, Ethiopia.",
+        "variant": "info"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t6-fig1",
+        "content": "Figure 6.8. Galema forest fire, Chilalo, Oromia.",
+        "figure": {
+          "src": "/figures/fig-6-8-galema-forest-fire.png",
+          "alt": "Photograph of the Galema forest fire in Chilalo, Oromia.",
+          "caption": "Figure 6.8. Galema forest fire, Chilalo, Oromia."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u6-t6-q1",
+      "type": "single_choice",
+      "text": "Which set contains forest disturbances identified in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t6-q1-a",
+          "text": "Pest outbreaks, invasive species, wildfires, and storms"
+        },
+        {
+          "id": "biology-g12-u6-t6-q1-b",
+          "text": "Earthquakes, tsunamis, and tides only"
+        },
+        {
+          "id": "biology-g12-u6-t6-q1-c",
+          "text": "Photosynthesis, respiration, and decomposition"
+        },
+        {
+          "id": "biology-g12-u6-t6-q1-d",
+          "text": "Crop rotation and irrigation"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t6-q1-a",
+      "explanation": "The textbook lists pest outbreaks, invasive species, wildfires, and storms as forest disturbances that climate change could alter.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t6-q2",
+      "type": "single_choice",
+      "text": "What can happen when existing forest species shift their range or die out after a disturbance?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t6-q2-a",
+          "text": "No vegetation can grow again"
+        },
+        {
+          "id": "biology-g12-u6-t6-q2-b",
+          "text": "New vegetation species may colonize the area and create a new type of forest"
+        },
+        {
+          "id": "biology-g12-u6-t6-q2-c",
+          "text": "The forest always returns to exactly the same composition"
+        },
+        {
+          "id": "biology-g12-u6-t6-q2-d",
+          "text": "All insect populations disappear"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t6-q2-b",
+      "explanation": "The textbook explains that new vegetation species may colonize disturbed areas and create a new type of forest.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t6-q3",
+      "type": "single_choice",
+      "text": "Which forest disturbance is specifically associated with warm temperatures and drought conditions in the early summer?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t6-q3-a",
+          "text": "Wildfire"
+        },
+        {
+          "id": "biology-g12-u6-t6-q3-b",
+          "text": "Ocean acidification"
+        },
+        {
+          "id": "biology-g12-u6-t6-q3-c",
+          "text": "Tsunami"
+        },
+        {
+          "id": "biology-g12-u6-t6-q3-d",
+          "text": "Soil salinization"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t6-q3-a",
+      "explanation": "The textbook says warm temperatures and drought conditions during early summer triggered wildfire.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t6-q4",
+      "type": "single_choice",
+      "text": "What may happen to a forest after a disturbance, according to the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t6-q4-a",
+          "text": "It may recover, or existing species may shift range or die out"
+        },
+        {
+          "id": "biology-g12-u6-t6-q4-b",
+          "text": "It must permanently lose all vegetation"
+        },
+        {
+          "id": "biology-g12-u6-t6-q4-c",
+          "text": "It always return to exactly the same tree species"
+        },
+        {
+          "id": "biology-g12-u6-t6-q4-d",
+          "text": "It becomes a grassland in every case"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t6-q4-a",
+      "explanation": "The textbook explains that some forests recover, while in other cases existing species shift their range or die out and new vegetation colonizes the area.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t6-q5",
+      "type": "single_choice",
+      "text": "What effect can insect outbreaks have on trees?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t6-q5-a",
+          "text": "They can defoliate, weaken, and kill trees"
+        },
+        {
+          "id": "biology-g12-u6-t6-q5-b",
+          "text": "They always increase tree growth"
+        },
+        {
+          "id": "biology-g12-u6-t6-q5-c",
+          "text": "They prevent all forest disturbances"
+        },
+        {
+          "id": "biology-g12-u6-t6-q5-d",
+          "text": "They convert trees into agricultural crops"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t6-q5-a",
+      "explanation": "The textbook states that insect outbreaks often defoliate, weaken, and kill trees.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/fig-6-8-galema-forest-fire.png",
+    "alt": "Photograph of a wildfire burning in Galema forest, Chilalo, Oromia State, Ethiopia.",
+    "caption": "Figure 6.8. Galema forest on fire, Chilalo, Oromia State, Ethiopia (printed p. 343)."
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "id": "biology-g12-u5-t7",
+  "unitId": "biology-g12-u5",
+  "title": "Reflex Action and Reflex Arc",
+  "description": "Explains automatic responses, the five components of a reflex arc, the knee-jerk reflex and the reaction-time investigation.",
+  "learningObjectives": [
+    "Define reflex action and reflex arc",
+    "List the five components of a reflex arc",
+    "Explain the knee-jerk reflex",
+    "Describe the ruler-drop reaction-time investigation"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t7-h1",
+        "level": 2,
+        "content": "Reflex action"
+      },
+      {
+        "type": "definition",
+        "id": "u5t7-d1",
+        "title": "Reflex action",
+        "content": "A sudden, automatic and uncontrolled response of part or all of the body to an external stimulus. Reflexes help avoid danger or damage and can occur without conscious thought."
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t7-p1",
+        "content": "The pathway of neurons involved in a reflex action is called a reflex arc. Reflex actions allow a stimulus to be rapidly coordinated with the response of an effector (muscle or gland), without the need for thought or a decision. Messages do not reach a conscious area of the brain before instructions are sent out to take action. Many reflexes involve the spinal cord, while others involve the brain."
+      },
+      {
+        "type": "heading",
+        "id": "u5t7-h2",
+        "level": 2,
+        "content": "Five essential parts of a reflex arc"
+      },
+      {
+        "type": "list",
+        "id": "u5t7-l1",
+        "ordered": false,
+        "items": [
+          "Receptor: detects a change (stimulus) and generates impulses.",
+          "Sensory neuron: transmits impulses from receptors to the CNS.",
+          "Central nervous system: contains one or more synapses; interneurons may form part of the pathway.",
+          "Motor neuron: transmits impulses from the CNS to the effector.",
+          "Effector: performs its characteristic action."
+        ]
+      },
+      {
+        "type": "figure",
+        "id": "u5t7-f1",
+        "figure": {
+          "src": "/figures/figure-5-15.png",
+          "alt": "Pathway for a nerve impulse in reflex action",
+          "caption": "Figure 5.15 — Pathway for a nerve impulse in reflex action. Source: Grade 12 Biology, printed page 263."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t7-h3",
+        "level": 2,
+        "content": "Patellar (knee-jerk) reflex"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t7-p2",
+        "content": "A tap on the patellar tendon just below the kneecap causes extension of the lower leg. It is a stretch reflex: a stretched muscle automatically contracts. The sensory impulse enters the spinal cord through the dorsal root. A relay neuron passes the signal across a synapse, and the motor impulse leaves through the ventral root to the muscle, causing contraction. The knee-jerk reflex helps a person stand erect."
+      },
+      {
+        "type": "figure",
+        "id": "u5t7-f2",
+        "figure": {
+          "src": "/figures/figure-5-16.png",
+          "alt": "Reflex action pathway",
+          "caption": "Figure 5.16 — Reflex action pathway. Source: Grade 12 Biology, printed page 264."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t7-h4",
+        "level": 2,
+        "content": "Reaction-time investigation"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t7-p3",
+        "content": "The textbook describes measuring reaction time by dropping a metre ruler and recording the distance it falls before a partner catches it. Repeat the test three times, calculate the average distance, collect class results and graph the distribution of reaction times. The activity asks how the investigation could be developed or refined."
+      },
+      {
+        "type": "callout",
+        "id": "u5t7-c1",
+        "title": "Key distinction",
+        "content": "A reflex action is automatic and does not require conscious thought before the response. Voluntary actions involve conscious control.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t7-q1",
+      "type": "single_choice",
+      "text": "A reflex action is generally:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t7-q1-a",
+          "text": "A slow response requiring conscious planning"
+        },
+        {
+          "id": "biology-g12-u5-t7-q1-b",
+          "text": "A rapid, automatic response to a stimulus"
+        },
+        {
+          "id": "biology-g12-u5-t7-q1-c",
+          "text": "A hormone released by a gland"
+        },
+        {
+          "id": "biology-g12-u5-t7-q1-d",
+          "text": "A voluntary movement learned through practice"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t7-q1-b",
+      "explanation": "A reflex is a rapid, automatic response that helps protect the body or maintain function.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t7-q2",
+      "type": "single_choice",
+      "text": "Which structure detects the stimulus at the beginning of a reflex arc?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t7-q2-a",
+          "text": "Effector"
+        },
+        {
+          "id": "biology-g12-u5-t7-q2-b",
+          "text": "Receptor"
+        },
+        {
+          "id": "biology-g12-u5-t7-q2-c",
+          "text": "Motor neuron"
+        },
+        {
+          "id": "biology-g12-u5-t7-q2-d",
+          "text": "Muscle"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t7-q2-b",
+      "explanation": "A receptor detects the stimulus and initiates a sensory impulse.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t7-q3",
+      "type": "single_choice",
+      "text": "Which sequence best represents a simple reflex arc?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t7-q3-a",
+          "text": "Receptor → sensory neuron → CNS relay → motor neuron → effector"
+        },
+        {
+          "id": "biology-g12-u5-t7-q3-b",
+          "text": "Effector → motor neuron → receptor → CNS"
+        },
+        {
+          "id": "biology-g12-u5-t7-q3-c",
+          "text": "CNS → receptor → effector → sensory neuron"
+        },
+        {
+          "id": "biology-g12-u5-t7-q3-d",
+          "text": "Motor neuron → receptor → sensory neuron → muscle"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t7-q3-a",
+      "explanation": "A reflex arc carries information from receptor to CNS and then to an effector through a motor pathway.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t7-q4",
+      "type": "single_choice",
+      "text": "Why can a withdrawal reflex occur before a person consciously recognizes pain?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t7-q4-a",
+          "text": "The response can be coordinated through spinal pathways"
+        },
+        {
+          "id": "biology-g12-u5-t7-q4-b",
+          "text": "The skin directly contracts the muscle"
+        },
+        {
+          "id": "biology-g12-u5-t7-q4-c",
+          "text": "The endocrine system acts instantaneously"
+        },
+        {
+          "id": "biology-g12-u5-t7-q4-d",
+          "text": "The brain is not part of the nervous system"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t7-q4-a",
+      "explanation": "Spinal cord circuits can initiate a rapid protective response while information also travels to the brain.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t7-q5",
+      "type": "single_choice",
+      "text": "Which of the following is an example of a reflex response?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t7-q5-a",
+          "text": "Solving a mathematics problem"
+        },
+        {
+          "id": "biology-g12-u5-t7-q5-b",
+          "text": "Pulling a hand away from a hot surface"
+        },
+        {
+          "id": "biology-g12-u5-t7-q5-c",
+          "text": "Choosing what to eat"
+        },
+        {
+          "id": "biology-g12-u5-t7-q5-d",
+          "text": "Learning a new language"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t7-q5-b",
+      "explanation": "Withdrawal from a painful or harmful stimulus is a protective reflex response.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

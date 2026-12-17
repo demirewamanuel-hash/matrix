@@ -1,0 +1,233 @@
+{
+  "id": "biology-g12-u5-t10",
+  "unitId": "biology-g12-u5",
+  "title": "Taste and Smell: Tongue and Nose",
+  "description": "Explains the structures involved in taste and olfaction, the five basic taste sensations and the pathway for detecting smells.",
+  "learningObjectives": [
+    "Describe the structure and function of the tongue",
+    "Name the five taste sensations",
+    "Explain how olfactory receptors detect smells",
+    "Compare taste and smell receptors"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t10-h1",
+        "level": 2,
+        "content": "The tongue and taste"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t10-p1",
+        "content": "The tongue is a muscular organ covered with moist, pink mucosa. Small bumps called papillae give it a rough texture, and thousands of taste buds cover their surfaces. Taste buds contain nerve-like cells connected to nerves running into the brain. The tongue is important in chewing, swallowing and speech. The frenum anchors the front of the tongue, and the back is anchored to the hyoid bone."
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t10-p2",
+        "content": "The textbook identifies five basic taste sensations: sweet, sour, bitter, salty and umami. Umami is described as a savoury flavour found in foods such as meat, cheese, broth and mushrooms. The text explains that the older idea of separate taste zones on the tongue has been shown to be inaccurate: all five types of taste organs are spread across the tongue, although some may be more concentrated in certain places."
+      },
+      {
+        "type": "figure",
+        "id": "u5t10-f1",
+        "figure": {
+          "src": "/figures/figure-5-21.png",
+          "alt": "Human tongue",
+          "caption": "Figure 5.21 — Human tongue. Source: Grade 12 Biology, printed page 278."
+        }
+      },
+      {
+        "type": "figure",
+        "id": "u5t10-f2",
+        "figure": {
+          "src": "/figures/figure-5-22.png",
+          "alt": "Main taste areas of the tongue",
+          "caption": "Figure 5.22 — Main taste areas of the tongue. Source: Grade 12 Biology, printed page 279."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t10-h2",
+        "level": 2,
+        "content": "The nose and olfaction"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t10-p3",
+        "content": "The human nose is the sense organ of smell; another word for smell is olfaction. Olfactory receptors help identify food, mates and predators and provide warnings of danger, such as spoiled food, fire or chemical hazards. The nose also warms and humidifies inhaled air. Hairs inside the nose prevent large particles from entering the lungs. Nasal passages warm and filter air, and the nasal conchae (turbinate bones) help direct airflow across a large surface of cilia and climate-controlling tissue."
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t10-p4",
+        "content": "Specialized receptor cells in the olfactory epithelium detect smells. Air passes through the nasal cavity and a layer of mucus to the olfactory bulb in the forebrain. Smell molecules are detected by receptor cells, which send signals to the brain through the olfactory nerve. The brain interprets the signals."
+      },
+      {
+        "type": "figure",
+        "id": "u5t10-f3",
+        "figure": {
+          "src": "/figures/figure-5-23.png",
+          "alt": "Internal structure of the nose",
+          "caption": "Figure 5.23 — Internal structure of the nose. Source: Grade 12 Biology, printed page 281."
+        }
+      },
+      {
+        "type": "table",
+        "id": "u5t10-table1",
+        "headers": [
+          "Feature",
+          "Taste receptors",
+          "Smell receptors"
+        ],
+        "rows": [
+          [
+            "Where chemicals are detected",
+            "Chemicals present in the mouth",
+            "Vapours arriving from more distant sources"
+          ],
+          [
+            "Sensitivity",
+            "Less sensitive than smell receptors",
+            "Much more sensitive than taste receptors"
+          ]
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t10-q1",
+      "type": "single_choice",
+      "text": "Which is the most recently discovered basic taste sensation identified in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t10-q1-a",
+          "text": "Sweet"
+        },
+        {
+          "id": "biology-g12-u5-t10-q1-b",
+          "text": "Bitter"
+        },
+        {
+          "id": "biology-g12-u5-t10-q1-c",
+          "text": "Umami"
+        },
+        {
+          "id": "biology-g12-u5-t10-q1-d",
+          "text": "Sour"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t10-q1-c",
+      "explanation": "The textbook identifies umami as the fifth taste sensation, in addition to sweet, sour, bitter and salty.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t10-q2",
+      "type": "single_choice",
+      "text": "Which structure contains most of the taste receptors?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t10-q2-a",
+          "text": "Tongue"
+        },
+        {
+          "id": "biology-g12-u5-t10-q2-b",
+          "text": "Eardrum"
+        },
+        {
+          "id": "biology-g12-u5-t10-q2-c",
+          "text": "Cornea"
+        },
+        {
+          "id": "biology-g12-u5-t10-q2-d",
+          "text": "Trachea"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t10-q2-a",
+      "explanation": "Taste receptors are associated with taste buds, many of which are located on the tongue.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t10-q3",
+      "type": "single_choice",
+      "text": "Which of the following is one of the basic taste qualities?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t10-q3-a",
+          "text": "Bitter"
+        },
+        {
+          "id": "biology-g12-u5-t10-q3-b",
+          "text": "Magnetic"
+        },
+        {
+          "id": "biology-g12-u5-t10-q3-c",
+          "text": "Luminous"
+        },
+        {
+          "id": "biology-g12-u5-t10-q3-d",
+          "text": "Elastic"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t10-q3-a",
+      "explanation": "The commonly identified basic taste qualities include sweet, sour, salty, bitter and umami.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t10-q4",
+      "type": "single_choice",
+      "text": "The receptors responsible for detecting airborne chemical substances during smelling are located in the:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t10-q4-a",
+          "text": "Olfactory region of the nasal cavity"
+        },
+        {
+          "id": "biology-g12-u5-t10-q4-b",
+          "text": "Middle ear"
+        },
+        {
+          "id": "biology-g12-u5-t10-q4-c",
+          "text": "Retina"
+        },
+        {
+          "id": "biology-g12-u5-t10-q4-d",
+          "text": "Skin dermis"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t10-q4-a",
+      "explanation": "Olfactory receptors in the nasal cavity detect odorant molecules.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t10-q5",
+      "type": "single_choice",
+      "text": "Taste and smell are both examples of which type of sense?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t10-q5-a",
+          "text": "Chemical senses"
+        },
+        {
+          "id": "biology-g12-u5-t10-q5-b",
+          "text": "Mechanical senses only"
+        },
+        {
+          "id": "biology-g12-u5-t10-q5-c",
+          "text": "Thermal senses only"
+        },
+        {
+          "id": "biology-g12-u5-t10-q5-d",
+          "text": "Balance senses"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t10-q5-a",
+      "explanation": "Taste and smell detect chemical substances and are therefore classified as chemical senses.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

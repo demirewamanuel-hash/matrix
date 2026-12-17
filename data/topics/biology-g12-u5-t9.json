@@ -1,0 +1,222 @@
+{
+  "id": "biology-g12-u5-t9",
+  "unitId": "biology-g12-u5",
+  "title": "Skin: Structure and Functions",
+  "description": "Describes the protective and sensory roles of skin, its three main layers and selected cells and structures.",
+  "learningObjectives": [
+    "Describe the functions of the skin",
+    "Identify epidermis, dermis and hypodermis",
+    "Describe the roles of keratinocytes, melanocytes and Langerhans cells"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t9-h1",
+        "level": 2,
+        "content": "Functions of the skin"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t9-p1",
+        "content": "The skin is one of the largest organs of the human body. It provides sensations of touch, temperature and pain. It contains sensory organs for touch, temperature, pressure and pain; forms a waterproof barrier that limits water loss; protects against pathogens and UV light; removes some nitrogenous wastes in sweat; and is important in body-temperature control."
+      },
+      {
+        "type": "heading",
+        "id": "u5t9-h2",
+        "level": 2,
+        "content": "Three main layers of the skin"
+      },
+      {
+        "type": "list",
+        "id": "u5t9-l1",
+        "ordered": false,
+        "items": [
+          "Epidermis: the outermost layer; provides a waterproof barrier and creates skin tone. It is made up of dead cells at the surface and includes keratinocytes, melanocytes and Langerhans cells.",
+          "Dermis: the middle layer containing blood vessels, sweat glands, sensory receptors, hair follicles and sebaceous glands. It is involved in temperature control and touch. Collagen and elastin provide support and elasticity.",
+          "Hypodermis (subcutaneous tissue): the deeper layer containing fatty tissue that stores energy and insulates the body against heat loss."
+        ]
+      },
+      {
+        "type": "definition",
+        "id": "u5t9-d1",
+        "title": "Keratinocytes",
+        "content": "Cells that produce keratin, the main protein component of the epidermis and the surface layer of skin, hair and nails."
+      },
+      {
+        "type": "definition",
+        "id": "u5t9-d2",
+        "title": "Melanocytes",
+        "content": "Cells that produce the skin pigment melanin."
+      },
+      {
+        "type": "definition",
+        "id": "u5t9-d3",
+        "title": "Langerhans cells",
+        "content": "Cells described in the textbook as helping prevent things from getting into the skin."
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t9-p2",
+        "content": "The textbook distinguishes thick and thin skin. Thin skin covers most of the body and is thinnest on the eyelids. Thick skin is present on the soles of the feet and palms of the hands. Thick skin has no hair follicles or sebaceous glands, whereas thin skin does."
+      },
+      {
+        "type": "figure",
+        "id": "u5t9-f1",
+        "figure": {
+          "src": "/figures/figure-5-20.png",
+          "alt": "Part of the human skin with labelled layers and structures",
+          "caption": "Figure 5.20 — Part of the human skin with labelled layers and structures. Source: Grade 12 Biology, printed page 276."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t9-h3",
+        "level": 2,
+        "content": "Investigating touch and temperature"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t9-p3",
+        "content": "The textbook activity uses a grid of 25 squares, each 2 mm × 2 mm, drawn on the back of a partner’s hand. With the subject’s eyes closed, each square is touched gently using a bristle or blunt seeker and positive responses are recorded. The test is repeated on other body areas, such as the palm, arm, leg and foot, to compare sensitivity."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t9-q1",
+      "type": "single_choice",
+      "text": "What are the three main layers of human skin commonly described in basic anatomy?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t9-q1-a",
+          "text": "Epidermis, dermis and hypodermis"
+        },
+        {
+          "id": "biology-g12-u5-t9-q1-b",
+          "text": "Cortex, medulla and pelvis"
+        },
+        {
+          "id": "biology-g12-u5-t9-q1-c",
+          "text": "Mucosa, pleura and pericardium"
+        },
+        {
+          "id": "biology-g12-u5-t9-q1-d",
+          "text": "Retina, choroid and sclera"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t9-q1-a",
+      "explanation": "The skin is described in terms of the epidermis, dermis and underlying subcutaneous layer.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t9-q2",
+      "type": "single_choice",
+      "text": "Which skin layer forms the outer protective covering?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t9-q2-a",
+          "text": "Dermis"
+        },
+        {
+          "id": "biology-g12-u5-t9-q2-b",
+          "text": "Epidermis"
+        },
+        {
+          "id": "biology-g12-u5-t9-q2-c",
+          "text": "Hypodermis"
+        },
+        {
+          "id": "biology-g12-u5-t9-q2-d",
+          "text": "Muscle layer"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t9-q2-b",
+      "explanation": "The epidermis is the outermost layer and forms a protective barrier.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t9-q3",
+      "type": "single_choice",
+      "text": "Which structures in the skin help regulate body temperature by producing sweat?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t9-q3-a",
+          "text": "Sweat glands"
+        },
+        {
+          "id": "biology-g12-u5-t9-q3-b",
+          "text": "Taste buds"
+        },
+        {
+          "id": "biology-g12-u5-t9-q3-c",
+          "text": "Alveoli"
+        },
+        {
+          "id": "biology-g12-u5-t9-q3-d",
+          "text": "Nephrons"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t9-q3-a",
+      "explanation": "Sweat glands produce sweat; its evaporation helps cool the body.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t9-q4",
+      "type": "single_choice",
+      "text": "Which receptors in the skin help detect external stimuli such as touch, pressure, pain and temperature?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t9-q4-a",
+          "text": "Sensory receptors"
+        },
+        {
+          "id": "biology-g12-u5-t9-q4-b",
+          "text": "Red blood cells"
+        },
+        {
+          "id": "biology-g12-u5-t9-q4-c",
+          "text": "Nephrons"
+        },
+        {
+          "id": "biology-g12-u5-t9-q4-d",
+          "text": "Osteocytes"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t9-q4-a",
+      "explanation": "Specialized sensory receptors in the skin detect different forms of stimulation.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t9-q5",
+      "type": "single_choice",
+      "text": "How does the skin contribute to thermoregulation?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t9-q5-a",
+          "text": "By changing sweat production and blood flow near the surface"
+        },
+        {
+          "id": "biology-g12-u5-t9-q5-b",
+          "text": "By producing bile"
+        },
+        {
+          "id": "biology-g12-u5-t9-q5-c",
+          "text": "By filtering urine"
+        },
+        {
+          "id": "biology-g12-u5-t9-q5-d",
+          "text": "By controlling the heartbeat directly"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t9-q5-a",
+      "explanation": "Sweating and changes in skin blood-vessel diameter help regulate heat loss.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

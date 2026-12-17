@@ -5,6 +5,7 @@ import {
   ExampleBlock,
   FormulaBlock,
   HeadingBlock,
+  FigureNoteBlock,
   ImageNoteBlock,
   ListBlock,
   ParagraphBlock,
@@ -31,6 +32,8 @@ function renderBlock(block: NoteBlock) {
       return <TableBlock block={block} />;
     case "image":
       return <ImageNoteBlock block={block} />;
+    case "figure":
+      return <FigureNoteBlock block={block} />;
     case "callout":
       return <CalloutBlock block={block} />;
   }

@@ -1,0 +1,216 @@
+{
+  "id": "biology-g12-u5-t14",
+  "unitId": "biology-g12-u5",
+  "title": "Thyroid and Parathyroid Glands",
+  "description": "Describes thyroid hormones and metabolism, iodine deficiency and goiter, and parathyroid hormone in calcium regulation.",
+  "learningObjectives": [
+    "Describe the location and function of the thyroid gland",
+    "Explain the roles of T3, T4 and calcitonin",
+    "Describe iodine deficiency and goiter",
+    "Explain the role of PTH in blood calcium regulation"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t14-h1",
+        "level": 2,
+        "content": "Thyroid gland"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t14-p1",
+        "content": "The thyroid is a small, butterfly-shaped gland below the larynx and attached to the trachea. It has two lateral lobes. Thyroid follicles use iodine and synthesize thyroglobulin for storage in colloids. When stimulated by thyroid-stimulating hormone (TSH), thyroglobulin is converted into triiodothyronine (T3) and thyroxine (T4), which promote normal metabolism. The thyroid also secretes calcitonin, which lowers blood calcium and phosphate levels."
+      },
+      {
+        "type": "figure",
+        "id": "u5t14-f1",
+        "figure": {
+          "src": "/figures/figure-5-39.png",
+          "alt": "Thyroid gland",
+          "caption": "Figure 5.39 — Thyroid gland. Source: Grade 12 Biology, printed page 302."
+        }
+      },
+      {
+        "type": "figure",
+        "id": "u5t14-f2",
+        "figure": {
+          "src": "/figures/figure-5-40.png",
+          "alt": "Woman with goiter",
+          "caption": "Figure 5.40 — Woman with goiter. Source: Grade 12 Biology, printed page 302."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t14-p2",
+        "content": "Hyposecretion of thyroid hormones causes hypothyroidism, including goiter, cretinism and myxedema as described in the textbook. Extreme hypothyroidism during infancy and childhood can cause low metabolic rate and impaired mental and physical development. High TSH stimulates thyroid cells to enlarge in an attempt to manufacture more thyroxine. Without iodine, the gland may enlarge into a goiter. The textbook notes that adding iodine to table salt prevents goiter in many countries."
+      },
+      {
+        "type": "heading",
+        "id": "u5t14-h2",
+        "level": 2,
+        "content": "Parathyroid glands"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t14-p3",
+        "content": "Four oval-shaped parathyroid glands are embedded in the posterior surface of the thyroid. They release parathyroid hormone (PTH), which controls calcium levels in the bloodstream. Bones, kidneys and the small intestine respond to PTH by increasing blood calcium. Calcium is important for muscle and nerve function. The textbook associates hyposecretion with tetany and hypersecretion with osteitis fibrosa cystica."
+      },
+      {
+        "type": "figure",
+        "id": "u5t14-f3",
+        "figure": {
+          "src": "/figures/figure-5-41.png",
+          "alt": "Parathyroid gland",
+          "caption": "Figure 5.41 — Parathyroid gland. Source: Grade 12 Biology, printed page 303."
+        }
+      },
+      {
+        "type": "figure",
+        "id": "u5t14-f4",
+        "figure": {
+          "src": "/figures/figure-5-42.png",
+          "alt": "Function of PTH in regulation of blood calcium",
+          "caption": "Figure 5.42 — Function of PTH in regulation of blood calcium. Source: Grade 12 Biology, printed page 304."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t14-q1",
+      "type": "single_choice",
+      "text": "Which endocrine gland secretes a hormone that directly affects the metabolic rate of the body?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t14-q1-a",
+          "text": "Pituitary gland"
+        },
+        {
+          "id": "biology-g12-u5-t14-q1-b",
+          "text": "Ovary"
+        },
+        {
+          "id": "biology-g12-u5-t14-q1-c",
+          "text": "Thyroid"
+        },
+        {
+          "id": "biology-g12-u5-t14-q1-d",
+          "text": "Pancreas"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t14-q1-c",
+      "explanation": "The textbook states that T3 and T4 from the thyroid promote normal metabolism.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t14-q2",
+      "type": "single_choice",
+      "text": "Which gland produces the hormones thyroxine (T4) and triiodothyronine (T3)?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t14-q2-a",
+          "text": "Thyroid gland"
+        },
+        {
+          "id": "biology-g12-u5-t14-q2-b",
+          "text": "Adrenal gland"
+        },
+        {
+          "id": "biology-g12-u5-t14-q2-c",
+          "text": "Pancreas"
+        },
+        {
+          "id": "biology-g12-u5-t14-q2-d",
+          "text": "Pineal gland"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t14-q2-a",
+      "explanation": "The thyroid gland produces T4 and T3, which help regulate metabolic activity.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t14-q3",
+      "type": "single_choice",
+      "text": "Iodine is needed by the thyroid gland to synthesize:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t14-q3-a",
+          "text": "Thyroid hormones"
+        },
+        {
+          "id": "biology-g12-u5-t14-q3-b",
+          "text": "Insulin"
+        },
+        {
+          "id": "biology-g12-u5-t14-q3-c",
+          "text": "Adrenaline"
+        },
+        {
+          "id": "biology-g12-u5-t14-q3-d",
+          "text": "Melatonin"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t14-q3-a",
+      "explanation": "Iodine is an essential component of thyroid hormone molecules.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t14-q4",
+      "type": "single_choice",
+      "text": "A deficiency of iodine may lead to enlargement of the thyroid gland called:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t14-q4-a",
+          "text": "Goitre"
+        },
+        {
+          "id": "biology-g12-u5-t14-q4-b",
+          "text": "Cataract"
+        },
+        {
+          "id": "biology-g12-u5-t14-q4-c",
+          "text": "Glaucoma"
+        },
+        {
+          "id": "biology-g12-u5-t14-q4-d",
+          "text": "Rickets"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t14-q4-a",
+      "explanation": "Insufficient iodine can impair thyroid hormone synthesis and contribute to goitre.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t14-q5",
+      "type": "single_choice",
+      "text": "Which hormone helps regulate the level of calcium in the blood and is produced by the parathyroid glands?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t14-q5-a",
+          "text": "Parathyroid hormone"
+        },
+        {
+          "id": "biology-g12-u5-t14-q5-b",
+          "text": "Insulin"
+        },
+        {
+          "id": "biology-g12-u5-t14-q5-c",
+          "text": "Melatonin"
+        },
+        {
+          "id": "biology-g12-u5-t14-q5-d",
+          "text": "Adrenaline"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t14-q5-a",
+      "explanation": "Parathyroid hormone helps regulate blood calcium concentration.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

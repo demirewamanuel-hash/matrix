@@ -1,0 +1,230 @@
+{
+  "id": "biology-g12-u5-t18",
+  "unitId": "biology-g12-u5",
+  "title": "Kidneys, Urine Formation and Osmoregulation",
+  "description": "Describes kidney structure, nephron processes, ADH feedback and the regulation of water and ion balance.",
+  "learningObjectives": [
+    "Describe kidney structure and nephron parts",
+    "Explain ultrafiltration and selective reabsorption",
+    "Explain ADH regulation through negative feedback",
+    "Define osmoregulation"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t18-h1",
+        "level": 2,
+        "content": "Kidney structure and function"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t18-p1",
+        "content": "The kidneys are a pair of bean-shaped organs above the waist. They produce urine, help filter blood and produce hormones. Each kidney has an outer cortex, a medulla in the middle and a renal pelvis, which is the expanded end of the ureter. The nephrons are the functional units of the kidney. Blood enters through the renal artery; filtration forces fluid containing water, salts, urea, glucose and other substances into kidney tubules. Needed substances are reabsorbed, while urea, excess ions and unwanted water leave as urine."
+      },
+      {
+        "type": "figure",
+        "id": "u5t18-f1",
+        "figure": {
+          "src": "/figures/figure-5-51.png",
+          "alt": "Anatomy of human kidneys",
+          "caption": "Figure 5.51 — Anatomy of human kidneys. Source: Grade 12 Biology, printed page 318."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t18-h2",
+        "level": 2,
+        "content": "Parts of the nephron and urine formation"
+      },
+      {
+        "type": "list",
+        "id": "u5t18-l1",
+        "ordered": false,
+        "items": [
+          "Bowman’s capsule: site of ultrafiltration. Pressure forces water, salts, glucose, urea and other small substances from blood into the tubule; blood cells and large proteins remain in the blood.",
+          "Glomerulus: knot of blood vessels in Bowman’s capsule where pressure builds up for ultrafiltration.",
+          "First coiled tubule: much reabsorption occurs here. All glucose and about 67% of sodium ions and 80% of water are reabsorbed, according to the textbook. Microvilli increase the surface area.",
+          "Loop of Henle: helps concentrate urine and conserve water.",
+          "Second coiled tubule: carries out water balancing under the influence of ADH; ammonium ions and some drugs can be secreted from blood into this tubule.",
+          "Collecting duct: collects liquid that is essentially urine. It contains about 1% of the original water and no glucose; more water can be reabsorbed under the influence of ADH."
+        ]
+      },
+      {
+        "type": "figure",
+        "id": "u5t18-f2",
+        "figure": {
+          "src": "/figures/figure-5-52.png",
+          "alt": "Kidney filtration and removal of waste materials",
+          "caption": "Figure 5.52 — Kidney filtration and removal of waste materials. Source: Grade 12 Biology, printed page 319."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t18-h3",
+        "level": 2,
+        "content": "ADH and negative feedback"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t18-p2",
+        "content": "If the water content of blood is too low, salt concentration rises. Osmoreceptors in the brain detect this and stimulate the pituitary gland to release ADH. ADH makes the second coiled tubules more permeable so more water is reabsorbed into the blood and a smaller volume of more concentrated urine is produced. If blood water content is too high, less ADH is released; the kidneys reabsorb less water and produce a larger volume of dilute urine. This is negative feedback."
+      },
+      {
+        "type": "callout",
+        "id": "u5t18-c1",
+        "title": "Quantity stated in the textbook",
+        "content": "The textbook states that about 180 litres of glomerular filtrate may be produced per day, but only about 1.5 litres of urine; more than 99% of the filtered liquid is returned to the blood.",
+        "variant": "info"
+      },
+      {
+        "type": "heading",
+        "id": "u5t18-h4",
+        "level": 2,
+        "content": "Osmoregulation"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t18-p3",
+        "content": "Osmoregulation is the control of water and salt balance in the body. Water is gained by drinking and eating and lost through the lungs, sweat and urine. The kidneys remove excess water and ions. If the body is short of water, little urine is produced and water is conserved; if there is excess water, more urine is produced. The balance is important because changes in body-fluid concentration cause water to move into or out of cells by osmosis."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t18-q1",
+      "type": "single_choice",
+      "text": "Which of the following is not an example of homeostasis?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t18-q1-a",
+          "text": "Control of blood sugar levels"
+        },
+        {
+          "id": "biology-g12-u5-t18-q1-b",
+          "text": "Control of body temperature"
+        },
+        {
+          "id": "biology-g12-u5-t18-q1-c",
+          "text": "Control of water content of blood"
+        },
+        {
+          "id": "biology-g12-u5-t18-q1-d",
+          "text": "Control of the length of the limbs"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t18-q1-d",
+      "explanation": "The textbook discusses blood glucose, body temperature and water balance as regulated internal conditions; limb length is not described as a homeostatic variable.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t18-q2",
+      "type": "single_choice",
+      "text": "Which of the following is not part of the nephron (kidney tubule)?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t18-q2-a",
+          "text": "Bowman’s capsule"
+        },
+        {
+          "id": "biology-g12-u5-t18-q2-b",
+          "text": "Urinary bladder"
+        },
+        {
+          "id": "biology-g12-u5-t18-q2-c",
+          "text": "Loop of Henle"
+        },
+        {
+          "id": "biology-g12-u5-t18-q2-d",
+          "text": "First coiled tubule"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t18-q2-b",
+      "explanation": "The nephron includes Bowman’s capsule, the coiled tubules and loop of Henle. Urine is collected in the bladder, which is not part of the nephron.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t18-q3",
+      "type": "single_choice",
+      "text": "Which statement about ADH is supported by the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t18-q3-a",
+          "text": "ADH affects the second coiled tubules, making them more permeable so more water is reabsorbed"
+        },
+        {
+          "id": "biology-g12-u5-t18-q3-b",
+          "text": "ADH affects the first coiled tubules and prevents water reabsorption"
+        },
+        {
+          "id": "biology-g12-u5-t18-q3-c",
+          "text": "ADH is produced by the kidney and acts on all tubules"
+        },
+        {
+          "id": "biology-g12-u5-t18-q3-d",
+          "text": "ADH makes the second coiled tubules less permeable"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t18-q3-a",
+      "explanation": "The textbook states that ADH affects the second coiled tubules, increasing their permeability and water reabsorption.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t18-q4",
+      "type": "single_choice",
+      "text": "What is the main functional unit of the kidney?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t18-q4-a",
+          "text": "Nephron"
+        },
+        {
+          "id": "biology-g12-u5-t18-q4-b",
+          "text": "Neuron"
+        },
+        {
+          "id": "biology-g12-u5-t18-q4-c",
+          "text": "Alveolus"
+        },
+        {
+          "id": "biology-g12-u5-t18-q4-d",
+          "text": "Villus"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t18-q4-a",
+      "explanation": "The nephron is the microscopic functional unit responsible for urine formation.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t18-q5",
+      "type": "single_choice",
+      "text": "Where does blood filtration begin in a nephron?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t18-q5-a",
+          "text": "Glomerulus within the renal corpuscle"
+        },
+        {
+          "id": "biology-g12-u5-t18-q5-b",
+          "text": "Collecting duct"
+        },
+        {
+          "id": "biology-g12-u5-t18-q5-c",
+          "text": "Ureter"
+        },
+        {
+          "id": "biology-g12-u5-t18-q5-d",
+          "text": "Urinary bladder"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t18-q5-a",
+      "explanation": "Blood is filtered from glomerular capillaries into the capsule surrounding the glomerulus.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "id": "biology-g12-u5-t13",
+  "unitId": "biology-g12-u5",
+  "title": "Endocrine System, Hypothalamus and Pituitary Gland",
+  "description": "Introduces endocrine glands and hormones, compares endocrine and exocrine glands, and describes hypothalamic and pituitary control.",
+  "learningObjectives": [
+    "Define endocrine gland and hormone",
+    "Compare endocrine and exocrine glands",
+    "Explain the hypothalamus–pituitary connection",
+    "Identify major anterior and posterior pituitary hormones"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t13-h1",
+        "level": 2,
+        "content": "Endocrine glands and hormones"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t13-p1",
+        "content": "The endocrine system is a collection of cells, tissues and specialized glands that produce and secrete hormones, chemical messengers that regulate physiological processes. An endocrine gland consists of cells that secrete hormones into the bloodstream. A hormone is a regulatory chemical carried by blood to target cells; only target cells with appropriate receptors respond. Hormonal effects are often slower and longer-lasting than nervous control."
+      },
+      {
+        "type": "table",
+        "id": "u5t13-table1",
+        "headers": [
+          "Feature",
+          "Endocrine glands",
+          "Exocrine glands"
+        ],
+        "rows": [
+          [
+            "Ducts",
+            "No ducts; often called ductless glands",
+            "Release secretions through ducts or tubes"
+          ],
+          [
+            "Secretion route",
+            "Directly into blood",
+            "Through ducts to a surface or cavity"
+          ],
+          [
+            "Examples in the textbook",
+            "Hormone-secreting glands",
+            "Sweat, salivary, pancreatic, sebaceous and mammary glands"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "u5t13-h2",
+        "level": 2,
+        "content": "Hypothalamus and pituitary gland"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t13-p2",
+        "content": "The hypothalamus connects the nervous system to the endocrine system. It receives and processes signals from other brain regions and pathways, then translates them into hormones. These hormones reach the pituitary gland through the infundibulum. Some are stored for later release; others stimulate or inhibit the secretion of pituitary hormones."
+      },
+      {
+        "type": "figure",
+        "id": "u5t13-f1",
+        "figure": {
+          "src": "/figures/figure-5-36.png",
+          "alt": "Hypothalamus and pituitary gland",
+          "caption": "Figure 5.36 — Hypothalamus and pituitary gland. Source: Grade 12 Biology, printed page 298."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t13-p3",
+        "content": "The pituitary gland is about the size of a pea and is sometimes called the master gland because its hormones control secretion of many other hormones. It has an anterior lobe (adenohypophysis) and posterior lobe (neurohypophysis). The anterior lobe is about three times larger than the posterior lobe."
+      },
+      {
+        "type": "heading",
+        "id": "u5t13-h3",
+        "level": 2,
+        "content": "Anterior pituitary hormones"
+      },
+      {
+        "type": "list",
+        "id": "u5t13-l1",
+        "ordered": false,
+        "items": [
+          "Growth hormone (GH): promotes growth of the body by affecting protein formation, cell multiplication and cell differentiation. Too little during childhood can cause pituitary dwarfism; excessive secretion can cause gigantism, and excess in adults can cause acromegaly.",
+          "Adrenocorticotropin (ACTH/corticotropin): controls secretion of some adrenocortical hormones that affect metabolism of glucose, proteins and fats.",
+          "Thyroid-stimulating hormone (TSH/thyrotropin): controls secretion of thyroxine and triiodothyronine by the thyroid gland.",
+          "Prolactin: stimulates milk production after childbirth.",
+          "Follicle-stimulating hormone (FSH) and luteinizing hormone (LH): control growth of ovaries and testes and their hormonal and reproductive activities."
+        ]
+      },
+      {
+        "type": "figure",
+        "id": "u5t13-f2",
+        "figure": {
+          "src": "/figures/figure-5-37.png",
+          "alt": "Hormones secreted by the anterior pituitary gland",
+          "caption": "Figure 5.37 — Hormones secreted by the anterior pituitary gland. Source: Grade 12 Biology, printed page 300."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t13-h4",
+        "level": 2,
+        "content": "Posterior pituitary hormones"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t13-p4",
+        "content": "The posterior pituitary stores and releases hormones produced by the hypothalamus. Antidiuretic hormone (ADH, or vasopressin) controls the rate of water excretion into urine. Oxytocin helps express milk from breast glands to the nipples during suckling and helps in delivery of the baby at the end of gestation."
+      },
+      {
+        "type": "table",
+        "id": "u5t13-table2",
+        "headers": [
+          "Hormone",
+          "Function described in the textbook"
+        ],
+        "rows": [
+          [
+            "ADH (vasopressin)",
+            "Increases water reabsorption by kidney tubules; decreases sweating; in large amounts causes vasoconstriction"
+          ],
+          [
+            "Oxytocin",
+            "Promotes uterine myometrium contraction during labour and milk release from mammary glands"
+          ]
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t13-q1",
+      "type": "single_choice",
+      "text": "Endocrine glands release their chemical messengers mainly into the:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t13-q1-a",
+          "text": "Bloodstream"
+        },
+        {
+          "id": "biology-g12-u5-t13-q1-b",
+          "text": "Digestive tract"
+        },
+        {
+          "id": "biology-g12-u5-t13-q1-c",
+          "text": "Urinary bladder"
+        },
+        {
+          "id": "biology-g12-u5-t13-q1-d",
+          "text": "External environment"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t13-q1-a",
+      "explanation": "Endocrine glands are ductless and release hormones into the blood.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t13-q2",
+      "type": "single_choice",
+      "text": "A hormone is best defined as:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t13-q2-a",
+          "text": "A chemical messenger produced by an endocrine tissue"
+        },
+        {
+          "id": "biology-g12-u5-t13-q2-b",
+          "text": "An electrical impulse along an axon"
+        },
+        {
+          "id": "biology-g12-u5-t13-q2-c",
+          "text": "A structural protein in bone"
+        },
+        {
+          "id": "biology-g12-u5-t13-q2-d",
+          "text": "A digestive enzyme in the mouth"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t13-q2-a",
+      "explanation": "Hormones travel through body fluids, especially blood, to affect target cells.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t13-q3",
+      "type": "single_choice",
+      "text": "Which brain region links nervous regulation with endocrine control through its relationship with the pituitary gland?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t13-q3-a",
+          "text": "Hypothalamus"
+        },
+        {
+          "id": "biology-g12-u5-t13-q3-b",
+          "text": "Cerebellum"
+        },
+        {
+          "id": "biology-g12-u5-t13-q3-c",
+          "text": "Occipital lobe"
+        },
+        {
+          "id": "biology-g12-u5-t13-q3-d",
+          "text": "Medulla only"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t13-q3-a",
+      "explanation": "The hypothalamus connects neural information with endocrine regulation and controls pituitary activity.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t13-q4",
+      "type": "single_choice",
+      "text": "Which gland is often called the master gland because it regulates several other endocrine glands?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t13-q4-a",
+          "text": "Pituitary gland"
+        },
+        {
+          "id": "biology-g12-u5-t13-q4-b",
+          "text": "Salivary gland"
+        },
+        {
+          "id": "biology-g12-u5-t13-q4-c",
+          "text": "Sweat gland"
+        },
+        {
+          "id": "biology-g12-u5-t13-q4-d",
+          "text": "Sebaceous gland"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t13-q4-a",
+      "explanation": "The pituitary releases hormones that regulate several other endocrine glands, although it is itself controlled by the hypothalamus.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t13-q5",
+      "type": "single_choice",
+      "text": "A target cell responds to a particular hormone because it has:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t13-q5-a",
+          "text": "Specific receptors for that hormone"
+        },
+        {
+          "id": "biology-g12-u5-t13-q5-b",
+          "text": "A larger nucleus than all other cells"
+        },
+        {
+          "id": "biology-g12-u5-t13-q5-c",
+          "text": "No cell membrane"
+        },
+        {
+          "id": "biology-g12-u5-t13-q5-d",
+          "text": "No cytoplasm"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t13-q5-a",
+      "explanation": "Hormones act on target cells that possess receptors able to recognize them.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

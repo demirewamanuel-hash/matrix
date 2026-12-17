@@ -1,0 +1,230 @@
+{
+  "id": "biology-g12-u5-t3",
+  "unitId": "biology-g12-u5",
+  "title": "Nerve Impulse and Action Potential",
+  "description": "Covers resting potential, polarization, depolarization, repolarization and the conduction of action potentials along a neuron.",
+  "learningObjectives": [
+    "Define resting potential and action potential",
+    "Explain polarization and depolarization",
+    "Describe repolarization and the role of Na⁺ and K⁺"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t3-h1",
+        "level": 2,
+        "content": "Nerve impulses"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t3-p1",
+        "content": "The nervous system relies on nerve impulses travelling along a neuron. Each nerve impulse is a minute electrical event resulting from charge differences across the axon membrane. The wave of positive charge inside the axon when the neuron is stimulated is called the action potential."
+      },
+      {
+        "type": "heading",
+        "id": "u5t3-h2",
+        "level": 2,
+        "content": "Resting potential and polarization"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t3-p2",
+        "content": "When an axon is resting, its membrane is polarized: the outside is positive compared with the inside, which is negative. The textbook gives a resting membrane potential of about −65 mV and describes a resting range of about −40 mV to −90 mV. At rest, the membrane is more permeable to K⁺ than to Na⁺, so K⁺ leaves the neuron faster than Na⁺ enters. The Na⁺–K⁺ pump uses ATP to transport ions against their concentration gradients."
+      },
+      {
+        "type": "figure",
+        "id": "u5t3-f1",
+        "figure": {
+          "src": "/figures/figure-5-4.png",
+          "alt": "Resting potential across the axonal membrane",
+          "caption": "Figure 5.4 — Resting potential across the axonal membrane. Source: Grade 12 Biology, printed page 247."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t3-h3",
+        "level": 2,
+        "content": "Depolarization or action potential"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t3-p3",
+        "content": "A stimulus above threshold can initiate an impulse. During depolarization, sodium channels open and Na⁺ ions enter the axon, reversing the charge difference so the inside becomes positive compared with the outside. The textbook describes the peak as about +40 mV and the change as very brief, lasting about 3 milliseconds. Depolarization stimulates adjacent voltage channels so the action potential passes as a wave along the neuron."
+      },
+      {
+        "type": "figure",
+        "id": "u5t3-f2",
+        "figure": {
+          "src": "/figures/figure-5-5.png",
+          "alt": "Action potential begins as depolarization occurs",
+          "caption": "Figure 5.5 — Action potential begins as depolarization occurs. Source: Grade 12 Biology, printed page 248."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t3-h4",
+        "level": 2,
+        "content": "Repolarization"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t3-p4",
+        "content": "During repolarization, sodium channels close and potassium channels open. K⁺ ions diffuse out along their concentration gradient, making the inside negative again. The Na⁺–K⁺ pump restores normal Na⁺ and K⁺ concentrations, and the membrane returns to its resting potential."
+      },
+      {
+        "type": "figure",
+        "id": "u5t3-f3",
+        "figure": {
+          "src": "/figures/figure-5-6.png",
+          "alt": "Conduction of action potentials and action-potential graph",
+          "caption": "Figure 5.6 — Conduction of action potentials and action-potential graph. Source: Grade 12 Biology, printed page 249."
+        }
+      },
+      {
+        "type": "callout",
+        "id": "u5t3-c1",
+        "title": "Sequence to remember",
+        "content": "Resting polarized state → threshold stimulus → depolarization (Na⁺ enters) → repolarization (K⁺ leaves) → restoration of resting potential.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t3-q1",
+      "type": "single_choice",
+      "text": "Which ion enters a neuron and causes depolarization of the cell membrane?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t3-q1-a",
+          "text": "Sodium"
+        },
+        {
+          "id": "biology-g12-u5-t3-q1-b",
+          "text": "Chloride"
+        },
+        {
+          "id": "biology-g12-u5-t3-q1-c",
+          "text": "Potassium"
+        },
+        {
+          "id": "biology-g12-u5-t3-q1-d",
+          "text": "Diphosphate"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t3-q1-a",
+      "explanation": "During depolarization, sodium channels open and Na⁺ ions enter the axon, reversing the charge difference.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t3-q2",
+      "type": "single_choice",
+      "text": "The resting potential of a neuron refers to the electrical potential difference when the neuron is:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t3-q2-a",
+          "text": "Transmitting an impulse"
+        },
+        {
+          "id": "biology-g12-u5-t3-q2-b",
+          "text": "At rest and not conducting an action potential"
+        },
+        {
+          "id": "biology-g12-u5-t3-q2-c",
+          "text": "Dividing by mitosis"
+        },
+        {
+          "id": "biology-g12-u5-t3-q2-d",
+          "text": "Releasing a hormone"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t3-q2-b",
+      "explanation": "At rest, the neuron maintains a potential difference across its membrane.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t3-q3",
+      "type": "single_choice",
+      "text": "During depolarization, which ion movement is primarily responsible for the rising phase of a typical action potential?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t3-q3-a",
+          "text": "Sodium ions enter the neuron"
+        },
+        {
+          "id": "biology-g12-u5-t3-q3-b",
+          "text": "Potassium ions enter the neuron"
+        },
+        {
+          "id": "biology-g12-u5-t3-q3-c",
+          "text": "Calcium ions leave the neuron"
+        },
+        {
+          "id": "biology-g12-u5-t3-q3-d",
+          "text": "Chloride ions leave the neuron"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t3-q3-a",
+      "explanation": "Opening of voltage-gated sodium channels allows sodium ions to enter, making the inside less negative.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t3-q4",
+      "type": "single_choice",
+      "text": "Repolarization of a neuron membrane is mainly associated with:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t3-q4-a",
+          "text": "Sodium influx continuing"
+        },
+        {
+          "id": "biology-g12-u5-t3-q4-b",
+          "text": "Potassium ions moving out of the neuron"
+        },
+        {
+          "id": "biology-g12-u5-t3-q4-c",
+          "text": "Glucose entering the nucleus"
+        },
+        {
+          "id": "biology-g12-u5-t3-q4-d",
+          "text": "Neurotransmitter entering the axon"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t3-q4-b",
+      "explanation": "Potassium ions leave through voltage-gated channels, helping restore the membrane potential.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t3-q5",
+      "type": "single_choice",
+      "text": "Why is the sodium-potassium pump important in nerve cells?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t3-q5-a",
+          "text": "It permanently stops ion movement"
+        },
+        {
+          "id": "biology-g12-u5-t3-q5-b",
+          "text": "It helps maintain the ion gradients needed for resting potential"
+        },
+        {
+          "id": "biology-g12-u5-t3-q5-c",
+          "text": "It converts impulses into sound"
+        },
+        {
+          "id": "biology-g12-u5-t3-q5-d",
+          "text": "It forms the myelin sheath"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t3-q5-b",
+      "explanation": "The pump moves sodium out and potassium into the cell, maintaining concentration gradients.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

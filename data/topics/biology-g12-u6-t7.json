@@ -1,0 +1,238 @@
+{
+  "id": "biology-g12-u6-t7",
+  "unitId": "biology-g12-u6",
+  "title": "Climate Change, Natural Disasters, and Human Health",
+  "description": "Covers climate hazards, changing storm and rainfall patterns, melting ice and rising seas, and health risks associated with climate change. Based on section 6.2.4, printed pp. 343–345.",
+  "learningObjectives": [
+    "Identify natural hazards discussed in the unit",
+    "Explain how warming contributes to sea-level rise",
+    "Describe effects of extreme weather and climate change on human health"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "cc-t7-h1",
+        "level": 2,
+        "content": "Climate change and natural disasters"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t7-p1",
+        "content": "Climate hazards are natural events in weather cycles. The textbook lists hurricanes, droughts, wildfires, high winds, and flooding. With increasing global surface temperatures, the possibility of more droughts and increased storm intensity is likely to occur. More water vapour evaporating into the atmosphere can provide fuel for more powerful storms."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t7-h2",
+        "level": 2,
+        "content": "Melting ice and rising seas"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t7-p2",
+        "content": "When water warms, it expands. At the same time, global warming causes polar ice sheets and glaciers to melt. The combination of these changes causes sea levels to rise, resulting in flooding and erosion of coastal and low-lying areas."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t7-h3",
+        "level": 2,
+        "content": "Extreme weather and shifting rainfall"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t7-p3",
+        "content": "Heavy rain and other extreme weather events are becoming more frequent. The textbook states that these events can lead to floods and decreasing water quality, as well as decreasing availability of water resources in some regions."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t7-h4",
+        "level": 2,
+        "content": "Risks of climate change for human health"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t7-p4",
+        "content": "The textbook reports an increase in heat-related deaths in some regions and a decrease in cold-related deaths in other parts of the world. It also describes observed changes in the spread of some water-borne illnesses and disease vectors."
+      },
+      {
+        "type": "callout",
+        "id": "cc-t7-c1",
+        "title": "Examples from Ethiopia",
+        "content": "Figures 6.9–6.11 show flooding at the Lietchuor camp in Gambella, dust storms in Eastern Ethiopia, and failed crops attributed to climate change.",
+        "variant": "info"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t7-fig1",
+        "content": "Figure 6.9. Flooding at Lietchuor camp, Gambella.",
+        "figure": {
+          "src": "/figures/fig-6-9-flooding-gambella.png",
+          "alt": "Photograph showing flooding at Lietchuor camp in Gambella.",
+          "caption": "Figure 6.9. Flooding at Lietchuor camp, Gambella."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t7-fig2",
+        "content": "Figure 6.10. Dust storms in Eastern Ethiopia.",
+        "figure": {
+          "src": "/figures/fig-6-10-dust-storm-eastern-ethiopia.png",
+          "alt": "Photograph showing dust storms in Eastern Ethiopia.",
+          "caption": "Figure 6.10. Dust storms in Eastern Ethiopia."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t7-fig3",
+        "content": "Figure 6.11. Failed crops attributed to climate change, Ethiopia.",
+        "figure": {
+          "src": "/figures/fig-6-11-failed-crops.png",
+          "alt": "Photograph showing failed crops attributed to climate change in Ethiopia.",
+          "caption": "Figure 6.11. Failed crops attributed to climate change, Ethiopia."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u6-t7-q1",
+      "type": "single_choice",
+      "text": "What two processes are described as contributing to sea-level rise?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t7-q1-a",
+          "text": "Water expansion as it warms and melting of polar ice sheets and glaciers"
+        },
+        {
+          "id": "biology-g12-u6-t7-q1-b",
+          "text": "Increased photosynthesis and rock weathering"
+        },
+        {
+          "id": "biology-g12-u6-t7-q1-c",
+          "text": "Reduced rainfall and forest recovery"
+        },
+        {
+          "id": "biology-g12-u6-t7-q1-d",
+          "text": "Ocean cooling and increased salinity"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t7-q1-a",
+      "explanation": "The textbook explains that warming water expands while global warming melts polar ice sheets and glaciers; together these changes raise sea levels.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t7-q2",
+      "type": "single_choice",
+      "text": "Which health-related change is mentioned in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t7-q2-a",
+          "text": "A decrease in all water-borne illnesses"
+        },
+        {
+          "id": "biology-g12-u6-t7-q2-b",
+          "text": "An increase in heat-related deaths in some regions and changes in disease-vector spread"
+        },
+        {
+          "id": "biology-g12-u6-t7-q2-c",
+          "text": "The disappearance of all disease vectors"
+        },
+        {
+          "id": "biology-g12-u6-t7-q2-d",
+          "text": "An increase in cold-related deaths everywhere"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t7-q2-b",
+      "explanation": "The textbook notes increased heat-related deaths in some regions and changes in the spread of water-borne illnesses and disease vectors.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t7-q3",
+      "type": "single_choice",
+      "text": "Why can increasing global surface temperatures contribute to more powerful storms?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t7-q3-a",
+          "text": "More water vapour evaporates into the atmosphere and can fuel storm development"
+        },
+        {
+          "id": "biology-g12-u6-t7-q3-b",
+          "text": "The atmosphere loses all its moisture"
+        },
+        {
+          "id": "biology-g12-u6-t7-q3-c",
+          "text": "Ocean water stops evaporating"
+        },
+        {
+          "id": "biology-g12-u6-t7-q3-d",
+          "text": "Wind disappears from weather systems"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t7-q3-a",
+      "explanation": "The textbook explains that as more water vapour evaporates into the atmosphere, it becomes fuel for more powerful storms.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t7-q4",
+      "type": "single_choice",
+      "text": "What causes sea levels to rise in the explanation given by the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t7-q4-a",
+          "text": "Warming water expands and polar ice sheets and glaciers melt"
+        },
+        {
+          "id": "biology-g12-u6-t7-q4-b",
+          "text": "Ocean water freezes and contracts"
+        },
+        {
+          "id": "biology-g12-u6-t7-q4-c",
+          "text": "Rainfall stops over all continents"
+        },
+        {
+          "id": "biology-g12-u6-t7-q4-d",
+          "text": "The Moon moves farther from Earth"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t7-q4-a",
+      "explanation": "The textbook identifies thermal expansion of warming water and melting polar ice sheets and glaciers as the combined causes of sea-level rise.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t7-q5",
+      "type": "single_choice",
+      "text": "Which change in illness patterns does the textbook say is already being observed?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t7-q5-a",
+          "text": "Changes in the spread of some water-borne illnesses and disease vectors"
+        },
+        {
+          "id": "biology-g12-u6-t7-q5-b",
+          "text": "The disappearance of all water-borne illnesses"
+        },
+        {
+          "id": "biology-g12-u6-t7-q5-c",
+          "text": "An identical increase in every disease in every region"
+        },
+        {
+          "id": "biology-g12-u6-t7-q5-d",
+          "text": "The complete disappearance of disease vectors"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t7-q5-a",
+      "explanation": "The textbook reports observed changes in the spread of some water-borne illnesses and disease vectors.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/fig-6-9-flooding-gambella.png",
+    "alt": "Photograph showing heavy rain and storm damage with flooding at the Lietchuor camp in Gambella, Ethiopia.",
+    "caption": "Figure 6.9. Heavy rains and storms caused damage and flooding to the Lietchuor camp in Ethiopia, Gambella region (printed p. 344)."
+  }
+}

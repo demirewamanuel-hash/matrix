@@ -1,0 +1,216 @@
+{
+  "id": "biology-g12-u5-t4",
+  "unitId": "biology-g12-u5",
+  "title": "Synapses and Neurotransmitters",
+  "description": "Explains synaptic structure, one-way synaptic transmission and the roles of neurotransmitters.",
+  "learningObjectives": [
+    "Define synapse and synaptic cleft",
+    "Describe the sequence of synaptic transmission",
+    "Distinguish excitatory and inhibitory neurotransmitters"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t4-h1",
+        "level": 2,
+        "content": "Synapse and synaptic transmission"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t4-p1",
+        "content": "A synapse is the junction between two neurons, or between a neuron and a muscle. Neuron–neuron synapses usually connect the axon of one neuron with the dendrites, cell body or axon of another neuron. The axon terminal of the presynaptic neuron ends in a swelling called the synaptic knob. The space between the presynaptic and postsynaptic neurons is the synaptic cleft."
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t4-p2",
+        "content": "Synaptic transmission is the process by which an impulse in the presynaptic neuron signals the postsynaptic cell. It is a one-way process carried out by neurotransmitters. Synaptic knobs contain synaptic vesicles that store neurotransmitter molecules. When an impulse reaches a synaptic knob, voltage-sensitive calcium channels open; calcium enters, causing vesicles to fuse with the cell membrane and release neurotransmitter by exocytosis. The neurotransmitter crosses the cleft and binds to receptors on the postsynaptic cell."
+      },
+      {
+        "type": "figure",
+        "id": "u5t4-f1",
+        "figure": {
+          "src": "/figures/figure-5-7.png",
+          "alt": "Synapse between neurons and direction of impulse conduction",
+          "caption": "Figure 5.7 — Synapse between neurons and direction of impulse conduction. Source: Grade 12 Biology, printed page 251."
+        }
+      },
+      {
+        "type": "figure",
+        "id": "u5t4-f2",
+        "figure": {
+          "src": "/figures/figure-5-8.png",
+          "alt": "Signal transmission through a synapse",
+          "caption": "Figure 5.8 — Signal transmission through a synapse. Source: Grade 12 Biology, printed page 252."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t4-h2",
+        "level": 2,
+        "content": "Neurotransmitters"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t4-p3",
+        "content": "Neurotransmitters are often called the body’s chemical messengers. They transmit messages between neurons or from neurons to muscles. Acetylcholine (ACh) is described as an abundant neurotransmitter in the human body and is found in both the CNS and PNS."
+      },
+      {
+        "type": "definition",
+        "id": "u5t4-d1",
+        "title": "Excitatory transmitter",
+        "content": "Promotes the generation of an action potential in the receiving neuron."
+      },
+      {
+        "type": "definition",
+        "id": "u5t4-d2",
+        "title": "Inhibitory transmitter",
+        "content": "Decreases the likelihood that the receiving neuron will generate an action potential. Whether a neurotransmitter is excitatory or inhibitory depends on the receptor to which it binds."
+      },
+      {
+        "type": "callout",
+        "id": "u5t4-c1",
+        "title": "Textbook activity",
+        "content": "The textbook asks learners to research special types of synapses and neuromuscular junctions, including their role and location. It also asks learners to research different neurotransmitters and their roles; these research tasks are not answered in the supplied unit text.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t4-q1",
+      "type": "single_choice",
+      "text": "A synapse is the junction where:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t4-q1-a",
+          "text": "Two bones meet"
+        },
+        {
+          "id": "biology-g12-u5-t4-q1-b",
+          "text": "A neuron communicates with another cell"
+        },
+        {
+          "id": "biology-g12-u5-t4-q1-c",
+          "text": "Blood enters the heart"
+        },
+        {
+          "id": "biology-g12-u5-t4-q1-d",
+          "text": "A hormone is stored in the thyroid"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t4-q1-b",
+      "explanation": "A synapse is a communication junction between a neuron and another neuron or target cell.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t4-q2",
+      "type": "single_choice",
+      "text": "In a typical chemical synapse, neurotransmitters are released from the:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t4-q2-a",
+          "text": "Presynaptic terminal"
+        },
+        {
+          "id": "biology-g12-u5-t4-q2-b",
+          "text": "Postsynaptic nucleus"
+        },
+        {
+          "id": "biology-g12-u5-t4-q2-c",
+          "text": "Myelin sheath"
+        },
+        {
+          "id": "biology-g12-u5-t4-q2-d",
+          "text": "Dendritic nucleus"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t4-q2-a",
+      "explanation": "Neurotransmitters are released from vesicles in the presynaptic terminal.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t4-q3",
+      "type": "single_choice",
+      "text": "Why is transmission across a typical chemical synapse one-way?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t4-q3-a",
+          "text": "The postsynaptic side contains receptor proteins for the transmitter"
+        },
+        {
+          "id": "biology-g12-u5-t4-q3-b",
+          "text": "The synaptic cleft is completely sealed"
+        },
+        {
+          "id": "biology-g12-u5-t4-q3-c",
+          "text": "The axon has no membrane"
+        },
+        {
+          "id": "biology-g12-u5-t4-q3-d",
+          "text": "Both cells release identical impulses simultaneously"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t4-q3-a",
+      "explanation": "The transmitter is released from the presynaptic side and binds to receptors on the postsynaptic membrane.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t4-q4",
+      "type": "single_choice",
+      "text": "What happens when a neurotransmitter binds to its receptor on the postsynaptic membrane?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t4-q4-a",
+          "text": "It may change the electrical state of the postsynaptic cell"
+        },
+        {
+          "id": "biology-g12-u5-t4-q4-b",
+          "text": "It turns into a red blood cell"
+        },
+        {
+          "id": "biology-g12-u5-t4-q4-c",
+          "text": "It destroys the synapse immediately"
+        },
+        {
+          "id": "biology-g12-u5-t4-q4-d",
+          "text": "It becomes part of the myelin sheath"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t4-q4-a",
+      "explanation": "Receptor binding changes ion-channel activity and can excite or inhibit the postsynaptic cell.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t4-q5",
+      "type": "single_choice",
+      "text": "A neuromuscular junction is a synapse between:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t4-q5-a",
+          "text": "Two sensory neurons"
+        },
+        {
+          "id": "biology-g12-u5-t4-q5-b",
+          "text": "A motor neuron and a muscle fibre"
+        },
+        {
+          "id": "biology-g12-u5-t4-q5-c",
+          "text": "Two endocrine glands"
+        },
+        {
+          "id": "biology-g12-u5-t4-q5-d",
+          "text": "A receptor and the spinal cord"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t4-q5-b",
+      "explanation": "The neuromuscular junction transmits signals from a motor neuron to a skeletal muscle fibre.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

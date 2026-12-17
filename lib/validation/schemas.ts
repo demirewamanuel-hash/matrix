@@ -93,6 +93,11 @@ export const noteBlockSchema = z.discriminatedUnion("type", [
     rows: z.array(z.array(nonEmptyText)),
   }),
   z.object({
+    type: z.literal("figure"),
+    id: blockId,
+    figure: figureSchema,
+  }),
+  z.object({
     type: z.literal("image"),
     id: blockId,
     src: nonEmptyText,

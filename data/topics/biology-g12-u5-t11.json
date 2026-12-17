@@ -1,0 +1,283 @@
+{
+  "id": "biology-g12-u5-t11",
+  "unitId": "biology-g12-u5",
+  "title": "The Eye: Structure, Vision and Visual Response",
+  "description": "Describes external and internal eye structures, focusing, pupil response, rods and cones, visual transmission and refraction activities.",
+  "learningObjectives": [
+    "Identify the external and internal structures of the eye",
+    "Explain accommodation and pupil response",
+    "Distinguish rods and cones",
+    "Describe how visual impulses reach the brain"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t11-h1",
+        "level": 2,
+        "content": "The eye as a sense organ"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t11-p1",
+        "content": "The eye transmits visual stimuli to the brain for interpretation. The eyeball lies in a bony orbit and is surrounded by a cushion of fat; the orbit and fat cushion protect it."
+      },
+      {
+        "type": "heading",
+        "id": "u5t11-h2",
+        "level": 2,
+        "content": "External structures"
+      },
+      {
+        "type": "list",
+        "id": "u5t11-l1",
+        "ordered": false,
+        "items": [
+          "Eyebrows prevent perspiration from running into the eyes and help shade them from direct sunlight.",
+          "Eyelids and eyelashes protect the eye from foreign bodies, limit incoming light and distribute tears.",
+          "The conjunctiva is a thin, transparent membrane lining the inside of the eyelids and covering most of the anterior eye.",
+          "The lacrimal apparatus contains glands and ducts that lubricate the eye; the lacrimal gland produces tears.",
+          "Six extraocular muscles move the eyeball: four rectus muscles produce straight movement and two oblique muscles produce diagonal movement.",
+          "Cornea: transparent front part that permits light to enter and refracts it.",
+          "Iris: coloured part that controls pupil diameter. Pupil: opening at the centre of the iris through which light enters."
+        ]
+      },
+      {
+        "type": "figure",
+        "id": "u5t11-f1",
+        "figure": {
+          "src": "/figures/figure-5-24.png",
+          "alt": "External structures of the eye",
+          "caption": "Figure 5.24 — External structures of the eye. Source: Grade 12 Biology, printed page 283."
+        }
+      },
+      {
+        "type": "figure",
+        "id": "u5t11-f2",
+        "figure": {
+          "src": "/figures/figure-5-25.png",
+          "alt": "Lacrimal apparatus in the human eye",
+          "caption": "Figure 5.25 — Lacrimal apparatus in the human eye. Source: Grade 12 Biology, printed page 284."
+        }
+      },
+      {
+        "type": "figure",
+        "id": "u5t11-f3",
+        "figure": {
+          "src": "/figures/figure-5-26.png",
+          "alt": "Extraocular muscles of the human eye",
+          "caption": "Figure 5.26 — Extraocular muscles of the human eye. Source: Grade 12 Biology, printed page 284."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t11-h3",
+        "level": 2,
+        "content": "Internal structure and focusing"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t11-p2",
+        "content": "The eyeball has three coats or layers. The external layer consists of the sclera and cornea. The sclera is a dense, protective, white covering that supports internal structures. The lens is a convex, transparent, avascular, encapsulated structure behind the iris. Suspensory ligaments attach it to the ciliary muscles. The lens changes shape to refract light onto the retina: it bulges for close objects and flattens for distant objects. The choroid contains blood vessels that nourish the retina and prevents internal reflection of light."
+      },
+      {
+        "type": "figure",
+        "id": "u5t11-f4",
+        "figure": {
+          "src": "/figures/figure-5-27.png",
+          "alt": "Anatomy of the human eye",
+          "caption": "Figure 5.27 — Anatomy of the human eye. Source: Grade 12 Biology, printed page 284."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t11-h4",
+        "level": 2,
+        "content": "Pupil response and retina"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t11-p3",
+        "content": "In dim light, radial muscles of the iris contract and circular muscles relax, causing the pupil to dilate and admit more light. In bright light, circular muscles contract and radial muscles relax, constricting the pupil and reducing the amount of light entering the eye."
+      },
+      {
+        "type": "figure",
+        "id": "u5t11-f5",
+        "figure": {
+          "src": "/figures/figure-5-28.png",
+          "alt": "Constriction and relaxation of the pupil",
+          "caption": "Figure 5.28 — Constriction and relaxation of the pupil. Source: Grade 12 Biology, printed page 288."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t11-p4",
+        "content": "The retina is the innermost layer and receives visual stimuli, sending impulses to the brain. It contains photoreceptors called rods and cones. Rods are highly sensitive to light and function in dim light for black-and-white vision. Cones function in bright light and are sensitive to colour. The optic disc is where the optic nerve enters the eyeball; there is no retina at the point where the optic nerve leaves the eye, producing a blind spot. The fovea centralis and macular area are concentrated with cones and provide high visual resolution and colour vision."
+      },
+      {
+        "type": "figure",
+        "id": "u5t11-f6",
+        "figure": {
+          "src": "/figures/figure-5-29.png",
+          "alt": "Rods and cones in the retina",
+          "caption": "Figure 5.29 — Rods and cones in the retina. Source: Grade 12 Biology, printed page 289."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t11-h5",
+        "level": 2,
+        "content": "Eye chambers and refraction"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t11-p5",
+        "content": "The anterior chamber lies between the cornea and iris; the posterior chamber lies between the iris and lens. Both contain aqueous humour, which helps nourish the cornea and lens and maintain intraocular pressure. The vitreous chamber lies behind the lens and is filled with gelatinous vitreous humour. The textbook activities investigate pupil-size changes in different light conditions and refraction by observing a rod, ruler or finger in water."
+      },
+      {
+        "type": "callout",
+        "id": "u5t11-c1",
+        "title": "Textbook review topics",
+        "content": "The unit asks learners to research eye defects, cataract and glaucoma. The supplied pages mention short sight, long sight and astigmatism in the unit summary, but do not provide full correction details in the extracted section.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t11-q1",
+      "type": "single_choice",
+      "text": "Which of the following is not part of the eye?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t11-q1-a",
+          "text": "Lens"
+        },
+        {
+          "id": "biology-g12-u5-t11-q1-b",
+          "text": "Retina"
+        },
+        {
+          "id": "biology-g12-u5-t11-q1-c",
+          "text": "Pinna"
+        },
+        {
+          "id": "biology-g12-u5-t11-q1-d",
+          "text": "Eyelid"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t11-q1-c",
+      "explanation": "The pinna is part of the outer ear, while the lens, retina and eyelid are structures of the eye.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t11-q2",
+      "type": "single_choice",
+      "text": "A person moves from bright sunlight into shade to read a book. Which response allows more light to enter the eye and helps focus on a near object?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t11-q2-a",
+          "text": "Pupils constrict and the lens becomes flatter"
+        },
+        {
+          "id": "biology-g12-u5-t11-q2-b",
+          "text": "Pupils constrict and the lens becomes more convex"
+        },
+        {
+          "id": "biology-g12-u5-t11-q2-c",
+          "text": "Pupils dilate and the lens becomes flatter"
+        },
+        {
+          "id": "biology-g12-u5-t11-q2-d",
+          "text": "Pupils dilate and the lens becomes more convex"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t11-q2-d",
+      "explanation": "In dimmer light the pupil dilates. For a close object, the lens bulges and becomes more convex.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t11-q3",
+      "type": "single_choice",
+      "text": "Which part of the eye controls the amount of light entering through the pupil?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t11-q3-a",
+          "text": "Iris"
+        },
+        {
+          "id": "biology-g12-u5-t11-q3-b",
+          "text": "Retina"
+        },
+        {
+          "id": "biology-g12-u5-t11-q3-c",
+          "text": "Optic nerve"
+        },
+        {
+          "id": "biology-g12-u5-t11-q3-d",
+          "text": "Sclera"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t11-q3-a",
+      "explanation": "The iris changes pupil size and regulates the amount of light entering the eye.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t11-q4",
+      "type": "single_choice",
+      "text": "Which structure contains light-sensitive photoreceptor cells?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t11-q4-a",
+          "text": "Retina"
+        },
+        {
+          "id": "biology-g12-u5-t11-q4-b",
+          "text": "Cornea"
+        },
+        {
+          "id": "biology-g12-u5-t11-q4-c",
+          "text": "Sclera"
+        },
+        {
+          "id": "biology-g12-u5-t11-q4-d",
+          "text": "Choroid only"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t11-q4-a",
+      "explanation": "The retina contains rods and cones that detect light.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t11-q5",
+      "type": "single_choice",
+      "text": "What is the main function of the lens?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t11-q5-a",
+          "text": "To focus light onto the retina"
+        },
+        {
+          "id": "biology-g12-u5-t11-q5-b",
+          "text": "To produce tears"
+        },
+        {
+          "id": "biology-g12-u5-t11-q5-c",
+          "text": "To detect sound vibrations"
+        },
+        {
+          "id": "biology-g12-u5-t11-q5-d",
+          "text": "To connect the eye to the brain"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t11-q5-a",
+      "explanation": "The lens changes shape to help focus light on the retina.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

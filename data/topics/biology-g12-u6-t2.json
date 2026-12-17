@@ -1,0 +1,239 @@
+{
+  "id": "biology-g12-u6-t2",
+  "unitId": "biology-g12-u6",
+  "title": "Greenhouse Effect and Greenhouse Gases",
+  "description": "Explains how greenhouse gases trap heat in the atmosphere, describes the natural greenhouse effect, and identifies major greenhouse gases and their sources. Based on section 6.1.2, printed pp. 334–335.",
+  "learningObjectives": [
+    "Explain the greenhouse effect as described in the textbook",
+    "Identify the major greenhouse gases",
+    "Match greenhouse gases with their major sources"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "cc-t2-h1",
+        "level": 2,
+        "content": "The greenhouse effect"
+      },
+      {
+        "type": "definition",
+        "id": "cc-t2-d1",
+        "title": "Greenhouse gases (GHGs)",
+        "content": "Gases in the Earth's atmosphere that trap heat. The textbook identifies water vapour, carbon dioxide (CO2), methane, and nitrous oxide as major greenhouse gases."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t2-p1",
+        "content": "During the day, the sun shines through the atmosphere and warms the Earth's surface. At night, the Earth's surface cools and releases heat back into the air. Some of this heat is trapped by greenhouse gases in the atmosphere, keeping the Earth's temperature at an average of 14°C (57°F)."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t2-p2",
+        "content": "The textbook explains that greenhouse gases act like glass walls of a greenhouse. Without this greenhouse effect, temperatures would drop to as low as -18°C (-0.4°F), too cold to sustain life on Earth."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t2-p3",
+        "content": "Since the Industrial Revolution, human activities have added very large quantities of greenhouse gases to the atmosphere. These gases trap the sun's energy and heat rather than allowing it to reflect back into space. When their concentration is too high, too much heat is trapped and the Earth's temperature rises outside the range of natural variability."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t2-h2",
+        "level": 2,
+        "content": "Types of greenhouse gases and their major sources"
+      },
+      {
+        "type": "table",
+        "id": "cc-t2-tab1",
+        "headers": [
+          "GHG category",
+          "Major sources"
+        ],
+        "rows": [
+          [
+            "Carbon dioxide (CO2)",
+            "Fossil-fuel combustion and deforestation"
+          ],
+          [
+            "Methane (CH4)",
+            "Landfills, rice paddies, and digestive tracts of cattle and sheep"
+          ],
+          [
+            "Nitrous oxide (N2O)",
+            "Fertilizer and animal waste"
+          ],
+          [
+            "Hydrofluorocarbons (HFCs)",
+            "Semiconductor manufacturing and other industrial processes"
+          ],
+          [
+            "Perfluorocarbons (PFCs)",
+            "Same sources as HFCs, plus aluminum smelting"
+          ],
+          [
+            "Sulfur hexafluoride (SF6)",
+            "Electrical transmission systems, magnesium and aluminum production"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t2-p4",
+        "content": "The textbook notes that greenhouse gases differ in their ability to trap heat and in how long they remain in the atmosphere. They are sometimes called climate-active pollutants because most have additional notable effects on human health."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t2-fig1",
+        "content": "Figure 6.1. Source–path relationship of greenhouse gases.",
+        "figure": {
+          "src": "/figures/fig-6-1-greenhouse-gas-sources.png",
+          "alt": "Diagram showing the sources and pathways of greenhouse gases.",
+          "caption": "Figure 6.1. Source–path relationship of greenhouse gases."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u6-t2-q1",
+      "type": "single_choice",
+      "text": "What happens to some of the heat released by the Earth's surface at night?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t2-q1-a",
+          "text": "It is all reflected into space immediately"
+        },
+        {
+          "id": "biology-g12-u6-t2-q1-b",
+          "text": "It is trapped by greenhouse gases in the atmosphere"
+        },
+        {
+          "id": "biology-g12-u6-t2-q1-c",
+          "text": "It is converted into oxygen"
+        },
+        {
+          "id": "biology-g12-u6-t2-q1-d",
+          "text": "It stops the atmosphere from cooling"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t2-q1-b",
+      "explanation": "The textbook explains that greenhouse gases trap some of the heat released by the Earth's surface, keeping the planet warmer.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t2-q2",
+      "type": "single_choice",
+      "text": "Which greenhouse gas is associated with landfills, rice paddies, and the digestive tracts of cattle and sheep?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t2-q2-a",
+          "text": "Carbon dioxide"
+        },
+        {
+          "id": "biology-g12-u6-t2-q2-b",
+          "text": "Methane"
+        },
+        {
+          "id": "biology-g12-u6-t2-q2-c",
+          "text": "Nitrous oxide"
+        },
+        {
+          "id": "biology-g12-u6-t2-q2-d",
+          "text": "Sulfur hexafluoride"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t2-q2-b",
+      "explanation": "Table 6.1 lists landfills, rice paddies, and the digestive tracts of cattle and sheep as major sources of methane.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t2-q3",
+      "type": "single_choice",
+      "text": "According to the textbook, what would happen without the greenhouse effect?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t2-q3-a",
+          "text": "Earth's temperature would drop to about -18°C"
+        },
+        {
+          "id": "biology-g12-u6-t2-q3-b",
+          "text": "Earth's temperature would remain at 14°C"
+        },
+        {
+          "id": "biology-g12-u6-t2-q3-c",
+          "text": "All atmospheric gases would disappear"
+        },
+        {
+          "id": "biology-g12-u6-t2-q3-d",
+          "text": "Ocean temperatures would immediately rise"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t2-q3-a",
+      "explanation": "The textbook states that without the greenhouse effect, temperatures would drop to as low as -18°C, too cold to sustain life on Earth.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t2-q4",
+      "type": "single_choice",
+      "text": "Which group contains the major greenhouse gases identified in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t2-q4-a",
+          "text": "Water vapour, carbon dioxide, methane, and nitrous oxide"
+        },
+        {
+          "id": "biology-g12-u6-t2-q4-b",
+          "text": "Oxygen, nitrogen, hydrogen, and helium"
+        },
+        {
+          "id": "biology-g12-u6-t2-q4-c",
+          "text": "Argon, neon, oxygen, and nitrogen"
+        },
+        {
+          "id": "biology-g12-u6-t2-q4-d",
+          "text": "Hydrogen, ozone, helium, and nitrogen"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t2-q4-a",
+      "explanation": "The textbook identifies water vapour, carbon dioxide, methane, and nitrous oxide as major greenhouse gases.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t2-q5",
+      "type": "single_choice",
+      "text": "Which greenhouse gas is associated with fertilizer and animal waste in Table 6.1?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t2-q5-a",
+          "text": "Methane"
+        },
+        {
+          "id": "biology-g12-u6-t2-q5-b",
+          "text": "Carbon dioxide"
+        },
+        {
+          "id": "biology-g12-u6-t2-q5-c",
+          "text": "Nitrous oxide"
+        },
+        {
+          "id": "biology-g12-u6-t2-q5-d",
+          "text": "Sulfur hexafluoride"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t2-q5-c",
+      "explanation": "Table 6.1 lists fertilizer and animal waste as major sources of nitrous oxide.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/fig-6-1-greenhouse-gas-sources.png",
+    "alt": "Source–path relationship of greenhouse gases, showing scopes of emissions and sources.",
+    "caption": "Figure 6.1. Source–Path relationship of greenhouse gases (printed p. 334)."
+  }
+}

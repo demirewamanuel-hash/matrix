@@ -1,0 +1,221 @@
+{
+  "id": "biology-g12-u5-t15",
+  "unitId": "biology-g12-u5",
+  "title": "Adrenal Glands and Their Hormones",
+  "description": "Explains the adrenal cortex and medulla and the effects of adrenaline, noradrenaline, aldosterone and glucocorticoids.",
+  "learningObjectives": [
+    "Identify the adrenal cortex and medulla",
+    "Name the three regions of the adrenal cortex",
+    "Describe the roles of adrenal medulla hormones",
+    "Summarize the functions of adrenal cortex hormones"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t15-h1",
+        "level": 2,
+        "content": "Adrenal glands"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t15-p1",
+        "content": "The adrenal glands (suprarenal glands) are small, triangular-shaped glands located on top of both kidneys. Each gland has an outer cortex and an inner medulla, which produce different hormones."
+      },
+      {
+        "type": "figure",
+        "id": "u5t15-f1",
+        "figure": {
+          "src": "/figures/figure-5-43.png",
+          "alt": "Adrenal glands",
+          "caption": "Figure 5.43 — Adrenal glands. Source: Grade 12 Biology, printed page 305."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t15-h2",
+        "level": 2,
+        "content": "Adrenal cortex"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t15-p2",
+        "content": "The adrenal cortex is the outer portion attached to the superior surface of the kidney. It is divided from outside to inside into zona glomerulosa, zona fasciculata and zona reticularis. The textbook states that the cortex secretes more than 30 steroid-based substances and several steroid hormones important for homeostasis."
+      },
+      {
+        "type": "heading",
+        "id": "u5t15-h3",
+        "level": 2,
+        "content": "Adrenal medulla"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t15-p3",
+        "content": "The adrenal medulla is the inner portion. It is made of modified nerve tissue under direct regulation of sympathetic nerves of the autonomic nervous system. Chromaffin cells secrete epinephrine (adrenaline) and norepinephrine (noradrenaline). Adrenaline prepares the body for action during stress, anger or excitement; it dilates pupils and speeds up the heartbeat."
+      },
+      {
+        "type": "table",
+        "id": "u5t15-table1",
+        "headers": [
+          "Hormone",
+          "Functions stated in the textbook"
+        ],
+        "rows": [
+          [
+            "Norepinephrine",
+            "Causes vasoconstriction in skin, viscera and skeletal muscles."
+          ],
+          [
+            "Epinephrine (adrenaline)",
+            "Increases heart rate and force of contraction; dilates bronchioles; decreases peristalsis; increases conversion of glycogen to glucose in the liver; causes vasodilation in skeletal muscles and vasoconstriction in skin and viscera; increases use of fats for energy and the rate of cell respiration."
+          ],
+          [
+            "Aldosterone",
+            "Increases reabsorption of Na⁺ ions by the kidneys into blood and increases excretion of K⁺ ions by the kidneys. Secretion is associated with low blood Na⁺, low blood volume and high blood K⁺."
+          ],
+          [
+            "Glucocorticoids (including cortisol, hydrocortisone, cortisone and corticosterone)",
+            "Influence metabolism; promote glycogen storage in the liver; stimulate glucose generation during fasting; increase blood glucose; help resist stress; suppress immune and inflammatory processes."
+          ]
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t15-q1",
+      "type": "single_choice",
+      "text": "The adrenal glands are located:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t15-q1-a",
+          "text": "Above the kidneys"
+        },
+        {
+          "id": "biology-g12-u5-t15-q1-b",
+          "text": "Inside the lungs"
+        },
+        {
+          "id": "biology-g12-u5-t15-q1-c",
+          "text": "Behind the eyes"
+        },
+        {
+          "id": "biology-g12-u5-t15-q1-d",
+          "text": "Within the pancreas"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t15-q1-a",
+      "explanation": "The adrenal glands are situated on top of each kidney.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t15-q2",
+      "type": "single_choice",
+      "text": "Which part of the adrenal gland produces adrenaline?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t15-q2-a",
+          "text": "Adrenal medulla"
+        },
+        {
+          "id": "biology-g12-u5-t15-q2-b",
+          "text": "Adrenal cortex"
+        },
+        {
+          "id": "biology-g12-u5-t15-q2-c",
+          "text": "Thyroid follicle"
+        },
+        {
+          "id": "biology-g12-u5-t15-q2-d",
+          "text": "Pancreatic islet"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t15-q2-a",
+      "explanation": "The adrenal medulla secretes adrenaline and noradrenaline.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t15-q3",
+      "type": "single_choice",
+      "text": "Adrenaline prepares the body mainly for:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t15-q3-a",
+          "text": "Fight-or-flight responses"
+        },
+        {
+          "id": "biology-g12-u5-t15-q3-b",
+          "text": "Long-term bone storage"
+        },
+        {
+          "id": "biology-g12-u5-t15-q3-c",
+          "text": "Production of bile"
+        },
+        {
+          "id": "biology-g12-u5-t15-q3-d",
+          "text": "Formation of visual pigments"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t15-q3-a",
+      "explanation": "Adrenaline helps prepare the body for rapid action during stress or danger.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t15-q4",
+      "type": "single_choice",
+      "text": "Which region forms the outer part of the adrenal gland?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t15-q4-a",
+          "text": "Adrenal cortex"
+        },
+        {
+          "id": "biology-g12-u5-t15-q4-b",
+          "text": "Adrenal medulla"
+        },
+        {
+          "id": "biology-g12-u5-t15-q4-c",
+          "text": "Renal pelvis"
+        },
+        {
+          "id": "biology-g12-u5-t15-q4-d",
+          "text": "Pituitary stalk"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t15-q4-a",
+      "explanation": "The adrenal cortex is the outer region and produces steroid hormones.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t15-q5",
+      "type": "single_choice",
+      "text": "An effect associated with adrenaline release is:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t15-q5-a",
+          "text": "Increased heart rate"
+        },
+        {
+          "id": "biology-g12-u5-t15-q5-b",
+          "text": "Permanent reduction in breathing"
+        },
+        {
+          "id": "biology-g12-u5-t15-q5-c",
+          "text": "Immediate cessation of blood circulation"
+        },
+        {
+          "id": "biology-g12-u5-t15-q5-d",
+          "text": "Loss of all sensory responses"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t15-q5-a",
+      "explanation": "Adrenaline can increase heart rate and support rapid delivery of oxygen and nutrients during stress.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

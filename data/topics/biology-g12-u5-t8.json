@@ -1,0 +1,264 @@
+{
+  "id": "biology-g12-u5-t8",
+  "unitId": "biology-g12-u5",
+  "title": "Drug Abuse and Its Effects",
+  "description": "Defines drug use, abuse, dependence and addiction and summarizes the textbook discussion of nicotine, alcohol, khat and cannabis.",
+  "learningObjectives": [
+    "Distinguish drug use, abuse, dependence and addiction",
+    "Describe the textbook examples of nicotine, alcohol, khat and cannabis",
+    "Explain the dopamine link described for nicotine"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t8-h1",
+        "level": 2,
+        "content": "Drug use, abuse and dependence"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t8-p1",
+        "content": "Drugs are substances that change a person’s mental or physical state. They can affect how the brain works, feelings, behaviour, understanding and senses. Drug use is the use of a substance to an extent that affects brain or body function and mental activity. Drug abuse occurs when a person uses a substance to the point of excess and/or dependence. Drug dependence is repeated use leading to addiction. Addiction is marked by behavioural change associated with biochemical changes in the brain after continued substance abuse."
+      },
+      {
+        "type": "definition",
+        "id": "u5t8-d1",
+        "title": "Withdrawal symptoms",
+        "content": "A set of unpleasant effects upon the body caused by suddenly stopping the use of a drug."
+      },
+      {
+        "type": "definition",
+        "id": "u5t8-d2",
+        "title": "Addiction",
+        "content": "Compulsive use of a habit-forming substance, associated in the textbook with dependence and changes in behaviour."
+      },
+      {
+        "type": "heading",
+        "id": "u5t8-h2",
+        "level": 2,
+        "content": "Substances discussed in the Ethiopian context"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t8-p2",
+        "content": "The textbook identifies alcohol, khat and tobacco as substances widely used in Ethiopia and describes cannabis as illegal in Ethiopia. It also mentions LSD, ecstasy, cocaine and heroin as illegal substances that are rarely used in Ethiopia, according to the textbook."
+      },
+      {
+        "type": "heading",
+        "id": "u5t8-h3",
+        "level": 2,
+        "content": "Nicotine and tobacco"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t8-p3",
+        "content": "Nicotine is the addictive drug in cigarette smoke. It affects the brain and can produce a sensation of calm, well-being and being able to cope. Cigarette smoke also contains harmful chemicals linked to serious health problems. Nicotine causes dopamine release in the brain within seconds of inhalation. Over time, the brain begins to crave the feeling and a person may need more tobacco to obtain the same effect."
+      },
+      {
+        "type": "figure",
+        "id": "u5t8-f1",
+        "figure": {
+          "src": "/figures/figure-5-17.png",
+          "alt": "Cigarette and nicotine as an addictive drug",
+          "caption": "Figure 5.17 — Cigarette and nicotine as an addictive drug. Source: Grade 12 Biology, printed page 270."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t8-h4",
+        "level": 2,
+        "content": "Alcohol"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t8-p4",
+        "content": "Alcohol has a powerful effect on the brain, producing pleasurable feelings and blunting negative feelings. These effects can motivate repeated drinking despite risks to health and well-being. The textbook describes alcohol addiction as a chronic relapsing disorder associated with compulsive drinking, loss of control over intake and negative emotional state when alcohol is unavailable."
+      },
+      {
+        "type": "figure",
+        "id": "u5t8-f2",
+        "figure": {
+          "src": "/figures/figure-5-18.png",
+          "alt": "Alcohol and its addictive and poisonous effects",
+          "caption": "Figure 5.18 — Alcohol and its addictive and poisonous effects. Source: Grade 12 Biology, printed page 271."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t8-h5",
+        "level": 2,
+        "content": "Khat"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t8-p5",
+        "content": "Catha edulis (khat) is grown in the Horn of Africa. Its young buds and tender leaves are chewed for stimulant effects. The textbook describes khat as containing cathinone, an amphetamine-like stimulant absorbed through membranes lining the mouth and stomach. It acts quickly and is then broken down and removed by the liver. Repeated use can lead to tolerance, dependence and addiction; people unable to obtain it may feel depressed, tired and unable to concentrate."
+      },
+      {
+        "type": "figure",
+        "id": "u5t8-f3",
+        "figure": {
+          "src": "/figures/figure-5-19.png",
+          "alt": "Khat plant cultivation in Ethiopia",
+          "caption": "Figure 5.19 — Khat plant cultivation in Ethiopia. Source: Grade 12 Biology, printed page 271."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t8-h6",
+        "level": 2,
+        "content": "Cannabis"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t8-p6",
+        "content": "Cannabis is a plant containing many chemicals, including cannabinoids. The textbook identifies delta-9-tetrahydrocannabinol (THC) as the most potent. Cannabis is usually smoked but can also be eaten. It is described as a mild hallucinogenic drug that can produce vivid waking dreams or a distorted view of the world. Its effects vary between people and with the way it is used."
+      },
+      {
+        "type": "callout",
+        "id": "u5t8-c1",
+        "title": "Textbook activity",
+        "content": "Learners are asked to investigate health and social effects of drug abuse on individuals, families and communities. The supplied unit text does not provide a complete list of those effects for every substance.",
+        "variant": "info"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t8-q1",
+      "type": "single_choice",
+      "text": "Drug abuse refers most appropriately to:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t8-q1-a",
+          "text": "Using any medicine exactly as prescribed"
+        },
+        {
+          "id": "biology-g12-u5-t8-q1-b",
+          "text": "Using a substance in a harmful or inappropriate way"
+        },
+        {
+          "id": "biology-g12-u5-t8-q1-c",
+          "text": "Drinking enough water daily"
+        },
+        {
+          "id": "biology-g12-u5-t8-q1-d",
+          "text": "Eating a balanced diet"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t8-q1-b",
+      "explanation": "Drug abuse involves harmful or improper use of substances, rather than correct medical use.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t8-q2",
+      "type": "single_choice",
+      "text": "Which system is directly affected by many psychoactive drugs?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t8-q2-a",
+          "text": "Nervous system"
+        },
+        {
+          "id": "biology-g12-u5-t8-q2-b",
+          "text": "Skeletal system only"
+        },
+        {
+          "id": "biology-g12-u5-t8-q2-c",
+          "text": "Integumentary system only"
+        },
+        {
+          "id": "biology-g12-u5-t8-q2-d",
+          "text": "Plant vascular system"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t8-q2-a",
+      "explanation": "Psychoactive substances alter brain activity and can affect perception, mood and behaviour.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t8-q3",
+      "type": "single_choice",
+      "text": "Drug dependence is characterized by:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t8-q3-a",
+          "text": "A complete absence of effects"
+        },
+        {
+          "id": "biology-g12-u5-t8-q3-b",
+          "text": "A physical or psychological need to continue using a substance"
+        },
+        {
+          "id": "biology-g12-u5-t8-q3-c",
+          "text": "Improved immunity in every case"
+        },
+        {
+          "id": "biology-g12-u5-t8-q3-d",
+          "text": "The inability to absorb nutrients"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t8-q3-b",
+      "explanation": "Dependence involves a continued need for a substance and may include withdrawal symptoms.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t8-q4",
+      "type": "single_choice",
+      "text": "Which is a possible consequence of substance abuse?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t8-q4-a",
+          "text": "Impaired judgement and coordination"
+        },
+        {
+          "id": "biology-g12-u5-t8-q4-b",
+          "text": "Guaranteed improvement in memory"
+        },
+        {
+          "id": "biology-g12-u5-t8-q4-c",
+          "text": "Permanent immunity to disease"
+        },
+        {
+          "id": "biology-g12-u5-t8-q4-d",
+          "text": "Increased oxygen production"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t8-q4-a",
+      "explanation": "Substance abuse can impair judgement, coordination and other physical or mental functions.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t8-q5",
+      "type": "single_choice",
+      "text": "Which approach helps reduce the risk of drug abuse?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t8-q5-a",
+          "text": "Ignoring reliable health information"
+        },
+        {
+          "id": "biology-g12-u5-t8-q5-b",
+          "text": "Using substances to manage every difficulty"
+        },
+        {
+          "id": "biology-g12-u5-t8-q5-c",
+          "text": "Learning the risks and seeking appropriate support"
+        },
+        {
+          "id": "biology-g12-u5-t8-q5-d",
+          "text": "Sharing prescription medicines"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t8-q5-c",
+      "explanation": "Accurate education and appropriate support help people make safer decisions and reduce harmful use.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": "biology-g12-u5-t19",
+  "unitId": "biology-g12-u5",
+  "title": "Liver and Respiratory Regulation in Homeostasis",
+  "description": "Explains how liver activities support a stable internal environment and how chemoreceptors regulate respiratory activity.",
+  "learningObjectives": [
+    "Describe liver functions that contribute to homeostasis",
+    "Define deamination",
+    "Distinguish central and peripheral chemoreceptors",
+    "Explain why respiratory regulation helps maintain internal balance"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t19-h1",
+        "level": 2,
+        "content": "The liver in homeostasis"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t19-p1",
+        "content": "The liver plays a vital role in maintaining a constant internal environment. It receives blood through the hepatic artery and hepatic vein and also through the hepatic portal vein, which brings products of digestion from the gut."
+      },
+      {
+        "type": "figure",
+        "id": "u5t19-f1",
+        "figure": {
+          "src": "/figures/figure-5-53.png",
+          "alt": "Liver and its blood vessels",
+          "caption": "Figure 5.53 — Liver and its blood vessels. Source: Grade 12 Biology, printed page 324."
+        }
+      },
+      {
+        "type": "list",
+        "id": "u5t19-l1",
+        "ordered": false,
+        "items": [
+          "Controls blood sugar levels through glycogen stored in the liver.",
+          "Controls and balances fats in the diet and cholesterol levels in the blood.",
+          "Carries out protein metabolism: excess amino acids are broken down; the amino group is removed and converted into ammonia and then urea. Removal of the amino group is called deamination.",
+          "Breaks down worn-out red blood cells, particularly the red pigment haemoglobin.",
+          "Forms bile, which is stored in the gall bladder and released into the gut to emulsify fats and help digestion.",
+          "Breaks down many toxins, including alcohol.",
+          "Contributes to temperature control; the textbook describes many reactions taking place in the liver and heat being distributed by the bloodstream."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "u5t19-h2",
+        "level": 2,
+        "content": "Respiratory regulation and chemoreceptors"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t19-p2",
+        "content": "The regulation of tissue oxygenation is another example of chemical regulation in the body. Chemoreceptors sense pH through the concentration of hydrogen ions. Because much carbon dioxide is converted to carbonic acid and bicarbonate in the bloodstream, chemoreceptors can use blood plasma to assess carbon dioxide levels."
+      },
+      {
+        "type": "list",
+        "id": "u5t19-l2",
+        "ordered": false,
+        "items": [
+          "Central chemoreceptors are located on the ventrolateral surface of the medulla oblongata and detect changes in the pH of spinal fluid. The textbook notes that they can become desensitized over time from chronic hypoxia and increased carbon dioxide.",
+          "Peripheral chemoreceptors include the aortic body, which detects changes in blood oxygen and carbon dioxide but not pH, and the carotid body, which detects all three. They do not desensitize, but have less impact on respiratory rate than central chemoreceptors."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t19-p3",
+        "content": "The need for different levels of respiration varies with the physiological state, such as sleep, excitement or exercise. The respiratory system attempts to maintain relatively constant levels of O₂, CO₂ and H⁺ in arterial blood, supporting cellular metabolic requirements and acid–base balance. The textbook describes respiratory compensation for acid–base disturbances as rapid but usually incomplete."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t19-q4",
+      "type": "single_choice",
+      "text": "A chemoreceptor is sensitive to which of the following?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t19-q4-a",
+          "text": "Light"
+        },
+        {
+          "id": "biology-g12-u5-t19-q4-b",
+          "text": "Sound"
+        },
+        {
+          "id": "biology-g12-u5-t19-q4-c",
+          "text": "Molecules"
+        },
+        {
+          "id": "biology-g12-u5-t19-q4-d",
+          "text": "Vibration"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t19-q4-c",
+      "explanation": "The textbook explains that chemoreceptors sense chemical conditions through hydrogen-ion concentration and carbon dioxide levels.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t19-q2",
+      "type": "single_choice",
+      "text": "Which organ plays a major role in regulating blood glucose by storing glucose as glycogen?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t19-q2-a",
+          "text": "Liver"
+        },
+        {
+          "id": "biology-g12-u5-t19-q2-b",
+          "text": "Lung"
+        },
+        {
+          "id": "biology-g12-u5-t19-q2-c",
+          "text": "Spleen"
+        },
+        {
+          "id": "biology-g12-u5-t19-q2-d",
+          "text": "Skin"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t19-q2-a",
+      "explanation": "The liver stores glucose as glycogen and can release glucose when blood levels fall.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t19-q3",
+      "type": "single_choice",
+      "text": "Which process allows the liver to release glucose from stored glycogen?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t19-q3-a",
+          "text": "Glycogenolysis"
+        },
+        {
+          "id": "biology-g12-u5-t19-q3-b",
+          "text": "Photosynthesis"
+        },
+        {
+          "id": "biology-g12-u5-t19-q3-c",
+          "text": "Osmosis"
+        },
+        {
+          "id": "biology-g12-u5-t19-q3-d",
+          "text": "Ventilation"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t19-q3-a",
+      "explanation": "Glycogenolysis is the breakdown of glycogen to release glucose.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t19-q4",
+      "type": "single_choice",
+      "text": "Homeostasis refers to the maintenance of:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t19-q4-a",
+          "text": "Relatively stable internal conditions"
+        },
+        {
+          "id": "biology-g12-u5-t19-q4-b",
+          "text": "A constant external temperature everywhere"
+        },
+        {
+          "id": "biology-g12-u5-t19-q4-c",
+          "text": "The same heart rate during all activities"
+        },
+        {
+          "id": "biology-g12-u5-t19-q4-d",
+          "text": "A fixed body position"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t19-q4-a",
+      "explanation": "Homeostasis keeps internal conditions within suitable limits despite external or internal changes.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t19-q5",
+      "type": "single_choice",
+      "text": "Which part of the brain contains important centres involved in regulating breathing?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t19-q5-a",
+          "text": "Brainstem, including the medulla oblongata"
+        },
+        {
+          "id": "biology-g12-u5-t19-q5-b",
+          "text": "Occipital lobe only"
+        },
+        {
+          "id": "biology-g12-u5-t19-q5-c",
+          "text": "Cerebellar cortex only"
+        },
+        {
+          "id": "biology-g12-u5-t19-q5-d",
+          "text": "Pineal gland"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t19-q5-a",
+      "explanation": "The brainstem, especially the medulla and pons, contains centres involved in respiratory regulation.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

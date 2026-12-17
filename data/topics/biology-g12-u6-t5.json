@@ -1,0 +1,205 @@
+{
+  "id": "biology-g12-u6-t5",
+  "unitId": "biology-g12-u6",
+  "title": "Effects of Climate Change on Agriculture",
+  "description": "Explains agricultural biodiversity and the ways temperature, precipitation, extreme weather, and reduced water availability can affect food availability and agricultural productivity. Based on section 6.2.2, printed p. 341–342.",
+  "learningObjectives": [
+    "Define agricultural biodiversity",
+    "Identify components of agricultural biodiversity",
+    "Explain how climate change can reduce agricultural productivity"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "cc-t5-h1",
+        "level": 2,
+        "content": "Agricultural biodiversity"
+      },
+      {
+        "type": "definition",
+        "id": "cc-t5-d1",
+        "title": "Agricultural biodiversity",
+        "content": "All components of biological diversity of relevance to food and agriculture."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t5-p1",
+        "content": "Agricultural biodiversity includes plant genetic resources, crops, wild plants harvested and managed for food, trees on farms, pastures, rangeland species, medicinal plants, and ornamental plants of aesthetic value."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t5-p2",
+        "content": "Animal genetic resources include domesticated animals, wild animals hunted for food, wild and farmed fish, other aquatic organisms, insect pollinators, and microbial and fungal genetic resources."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t5-h2",
+        "level": 2,
+        "content": "Climate change and agricultural productivity"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t5-p3",
+        "content": "Climate change can disrupt food availability, reduce access to food, and affect food quality. The textbook identifies projected increases in temperature, changes in precipitation patterns, changes in extreme weather events, and reductions in water availability as factors that may reduce agricultural productivity."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t5-p4",
+        "content": "Figure 6.7 presents potential agricultural impacts associated with climate change, including changes in soil fertility, desertification area, crop water requirements, crop productivity, production, farm net revenue, sufficiency rates, and production gaps."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t5-fig1",
+        "content": "Figure 6.7. Potential agricultural impacts.",
+        "figure": {
+          "src": "/figures/fig-6-7-agriculture-impacts.png",
+          "alt": "Illustration of potential impacts of climate change on agriculture.",
+          "caption": "Figure 6.7. Potential agricultural impacts."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u6-t5-q1",
+      "type": "single_choice",
+      "text": "Which of the following is included in agricultural biodiversity?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t5-q1-a",
+          "text": "Only cultivated cereal crops"
+        },
+        {
+          "id": "biology-g12-u6-t5-q1-b",
+          "text": "Plant and animal genetic resources, pollinators, and microbial resources relevant to food and agriculture"
+        },
+        {
+          "id": "biology-g12-u6-t5-q1-c",
+          "text": "Only ornamental plants"
+        },
+        {
+          "id": "biology-g12-u6-t5-q1-d",
+          "text": "Only domesticated livestock"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t5-q1-b",
+      "explanation": "The textbook includes a broad range of plant, animal, aquatic, pollinator, microbial, and fungal resources in agricultural biodiversity.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t5-q2",
+      "type": "single_choice",
+      "text": "Which combination may result in reduced agricultural productivity?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t5-q2-a",
+          "text": "Increased temperature, changing precipitation, extreme weather, and reduced water availability"
+        },
+        {
+          "id": "biology-g12-u6-t5-q2-b",
+          "text": "Stable rainfall and increased water availability only"
+        },
+        {
+          "id": "biology-g12-u6-t5-q2-c",
+          "text": "Reduced temperature with no weather changes"
+        },
+        {
+          "id": "biology-g12-u6-t5-q2-d",
+          "text": "Increased biodiversity alone"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t5-q2-a",
+      "explanation": "The textbook lists increased temperatures, changing precipitation patterns, extreme weather events, and reduced water availability as factors that may reduce agricultural productivity.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t5-q3",
+      "type": "single_choice",
+      "text": "Which of the following is included among plant genetic resources relevant to agricultural biodiversity?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t5-q3-a",
+          "text": "Crops and wild plants harvested or managed for food"
+        },
+        {
+          "id": "biology-g12-u6-t5-q3-b",
+          "text": "Only ornamental plastic plants"
+        },
+        {
+          "id": "biology-g12-u6-t5-q3-c",
+          "text": "Only forest predators"
+        },
+        {
+          "id": "biology-g12-u6-t5-q3-d",
+          "text": "Only mineral resources"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t5-q3-a",
+      "explanation": "The textbook includes crops, wild plants harvested and managed for food, trees on farms, pastures, rangeland species, medicinal plants, and ornamental plants among plant-related agricultural biodiversity.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t5-q4",
+      "type": "single_choice",
+      "text": "Which group is included in animal genetic resources described in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t5-q4-a",
+          "text": "Domesticated animals, wild animals hunted for food, and wild and farmed fish"
+        },
+        {
+          "id": "biology-g12-u6-t5-q4-b",
+          "text": "Only crop plants and trees"
+        },
+        {
+          "id": "biology-g12-u6-t5-q4-c",
+          "text": "Only insects that damage crops"
+        },
+        {
+          "id": "biology-g12-u6-t5-q4-d",
+          "text": "Only microorganisms in soil"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t5-q4-a",
+      "explanation": "The textbook describes animal genetic resources as including domesticated animals, wild animals hunted for food, and wild and farmed fish, among others.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t5-q5",
+      "type": "single_choice",
+      "text": "How can climate change affect food systems, according to the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t5-q5-a",
+          "text": "It can disrupt food availability, reduce access to food, and affect food quality"
+        },
+        {
+          "id": "biology-g12-u6-t5-q5-b",
+          "text": "It always increases food quality"
+        },
+        {
+          "id": "biology-g12-u6-t5-q5-c",
+          "text": "It removes the need for water in agriculture"
+        },
+        {
+          "id": "biology-g12-u6-t5-q5-d",
+          "text": "It affects only ornamental plants"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t5-q5-a",
+      "explanation": "The textbook states that climate change can disrupt food availability, reduce access to food, and affect food quality.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/fig-6-7-agriculture-impacts.png",
+    "alt": "Concept diagram showing potential effects of climate change and increased CO2 on soil fertility, desertification, crop water requirements, crop productivity, production, farm revenue, and sufficiency.",
+    "caption": "Figure 6.7. Climate change and its potential impacts on agriculture (printed p. 342)."
+  }
+}

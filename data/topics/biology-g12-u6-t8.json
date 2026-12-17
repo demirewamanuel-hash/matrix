@@ -1,0 +1,250 @@
+{
+  "id": "biology-g12-u6-t8",
+  "unitId": "biology-g12-u6",
+  "title": "Disaster Risk Management and Safety Precautions",
+  "description": "Explains disaster risk management and the textbook's safety precautions for earthquakes, tsunamis, cyclones, and floods. Based on the safety rules section, printed pp. 345–348.",
+  "learningObjectives": [
+    "Describe disaster risk management as presented in the textbook",
+    "Identify elements of comprehensive risk management",
+    "State safety precautions for earthquakes, tsunamis, cyclones, and floods"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "cc-t8-h1",
+        "level": 2,
+        "content": "Disaster risk management"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t8-p1",
+        "content": "Disaster risk management is a comprehensive approach involving identification of threats and implementation of proposed mitigation measures. Natural disasters can occur without warning and disrupt ecosystems, damaging lives, property, transportation, and livelihoods. Although a disaster cannot always be prevented, timely preparation can minimize damage."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t8-p2",
+        "content": "Figure 6.12 presents elements of comprehensive risk management: threat recognition and vulnerability identification; risk analysis and assessment; risk control options; strategic planning; response, recovery, reconstruction, and rehabilitation; knowledge management and sustainable development; and resilience building and community participation."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t8-h2",
+        "level": 2,
+        "content": "Earthquake precautions"
+      },
+      {
+        "type": "list",
+        "id": "cc-t8-l1",
+        "ordered": false,
+        "items": [
+          "If indoors, take cover under a sturdy table or other furniture and hold on until shaking stops.",
+          "Stay away from glass, windows, outside doors and walls, and objects that could fall.",
+          "Stay inside until shaking stops and it is safe to go outside; do not use elevators.",
+          "If outdoors, stay away from buildings, streetlights, and utility wires, and stand in open ground until shaking stops."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "cc-t8-h3",
+        "level": 2,
+        "content": "Tsunami precautions"
+      },
+      {
+        "type": "list",
+        "id": "cc-t8-l2",
+        "ordered": false,
+        "items": [
+          "Turn on radio or TV and follow precautionary instructions during a tsunami warning, especially near a coastal area.",
+          "Move inland to higher ground immediately and stay there.",
+          "A noticeable recession of water away from the shoreline is identified as a natural tsunami warning.",
+          "Stay away from flooded and damaged areas until officials say it is safe to return, and avoid debris in the water."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "cc-t8-h4",
+        "level": 2,
+        "content": "Cyclone precautions"
+      },
+      {
+        "type": "list",
+        "id": "cc-t8-l3",
+        "ordered": false,
+        "items": [
+          "Be alert to changing weather conditions and listen to radio or TV for the latest information.",
+          "Look for approaching storms and warning signs described in the textbook.",
+          "Be prepared to take shelter immediately; use designated cyclone shelters where available."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "cc-t8-h5",
+        "level": 2,
+        "content": "Flood precautions"
+      },
+      {
+        "type": "list",
+        "id": "cc-t8-l4",
+        "ordered": false,
+        "items": [
+          "Do not attempt to walk, swim, or drive through floodwater.",
+          "Stay clear of bridges over fast-moving water.",
+          "Watch for evacuation alerts and move to higher ground.",
+          "If a vehicle is trapped and water starts filling it, seek refuge on the roof."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t8-fig1",
+        "content": "Figure 6.12. Elements of comprehensive risk management.",
+        "figure": {
+          "src": "/figures/fig-6-12-disaster-risk-management.png",
+          "alt": "Diagram showing the elements of comprehensive disaster risk management.",
+          "caption": "Figure 6.12. Elements of comprehensive risk management."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u6-t8-q1",
+      "type": "single_choice",
+      "text": "Which action does the textbook recommend during an earthquake when indoors?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t8-q1-a",
+          "text": "Use the elevator to leave immediately"
+        },
+        {
+          "id": "biology-g12-u6-t8-q1-b",
+          "text": "Take cover under sturdy furniture and hold on until shaking stops"
+        },
+        {
+          "id": "biology-g12-u6-t8-q1-c",
+          "text": "Stand beside windows"
+        },
+        {
+          "id": "biology-g12-u6-t8-q1-d",
+          "text": "Run to an exterior wall"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t8-q1-b",
+      "explanation": "The textbook advises taking cover under a sturdy table or other furniture and holding on until the shaking stops.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t8-q2",
+      "type": "single_choice",
+      "text": "What should people do when a tsunami warning is issued?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t8-q2-a",
+          "text": "Move inland to higher ground immediately"
+        },
+        {
+          "id": "biology-g12-u6-t8-q2-b",
+          "text": "Remain on the shoreline to observe the water"
+        },
+        {
+          "id": "biology-g12-u6-t8-q2-c",
+          "text": "Drive through flooded areas"
+        },
+        {
+          "id": "biology-g12-u6-t8-q2-d",
+          "text": "Wait below sea level"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t8-q2-a",
+      "explanation": "The textbook instructs people to move inland to higher ground immediately and stay there.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t8-q3",
+      "type": "single_choice",
+      "text": "Which action is recommended during flooding?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t8-q3-a",
+          "text": "Walk through floodwater if it looks shallow"
+        },
+        {
+          "id": "biology-g12-u6-t8-q3-b",
+          "text": "Stay clear of bridges over fast-moving water"
+        },
+        {
+          "id": "biology-g12-u6-t8-q3-c",
+          "text": "Drive across flooded roads"
+        },
+        {
+          "id": "biology-g12-u6-t8-q3-d",
+          "text": "Ignore evacuation alerts"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t8-q3-b",
+      "explanation": "The textbook specifically advises staying clear of bridges over fast-moving water and watching for evacuation alerts.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t8-q4",
+      "type": "single_choice",
+      "text": "What is the main purpose of disaster risk management as described in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t8-q4-a",
+          "text": "Identify threats and implement proposed mitigation measures"
+        },
+        {
+          "id": "biology-g12-u6-t8-q4-b",
+          "text": "Prevent every natural hazard from occurring"
+        },
+        {
+          "id": "biology-g12-u6-t8-q4-c",
+          "text": "Replace all emergency services"
+        },
+        {
+          "id": "biology-g12-u6-t8-q4-d",
+          "text": "Move all people away from cities"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t8-q4-a",
+      "explanation": "The textbook describes disaster risk management as a comprehensive approach involving threat identification and implementation of mitigation measures.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t8-q5",
+      "type": "single_choice",
+      "text": "What should a person do outdoors during an earthquake?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t8-q5-a",
+          "text": "Move to open ground away from buildings, streetlights, and utility wires"
+        },
+        {
+          "id": "biology-g12-u6-t8-q5-b",
+          "text": "Stand beside an exterior wall"
+        },
+        {
+          "id": "biology-g12-u6-t8-q5-c",
+          "text": "Enter an elevator"
+        },
+        {
+          "id": "biology-g12-u6-t8-q5-d",
+          "text": "Stand beneath overhead power lines"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t8-q5-a",
+      "explanation": "The textbook advises people outdoors to stay away from buildings, streetlights, and utility wires and stand in open ground until shaking stops.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/fig-6-12-disaster-risk-management.png",
+    "alt": "Diagram of comprehensive disaster risk management elements surrounding the central concept of disaster risk management.",
+    "caption": "Figure 6.12. Elements of comprehensive risk management (printed p. 346)."
+  }
+}

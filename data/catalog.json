@@ -92,7 +92,7 @@
       "subjectId": "biology",
       "gradeNumber": 12,
       "title": "Grade 12",
-      "unitIds": ["biology-g12-u1", "biology-g12-u2", "biology-g12-u3", "biology-g12-u4"]
+      "unitIds": ["biology-g12-u1", "biology-g12-u2", "biology-g12-u3", "biology-g12-u4", "biology-g12-u5", "biology-g12-u6"]
     },
     {
       "id": "chemistry-g9",
@@ -307,6 +307,22 @@
       "description": "Photosynthesis in detail, transport in plants, plant hormones, and homeostasis in plants and animals.",
       "topicIds": ["biology-g12-u4-t1", "biology-g12-u4-t2", "biology-g12-u4-t3", "biology-g12-u4-t4", "biology-g12-u4-t5", "biology-g12-u4-t6", "biology-g12-u4-t7", "biology-g12-u4-t8", "biology-g12-u4-t9", "biology-g12-u4-t10", "biology-g12-u4-t11", "biology-g12-u4-t12", "biology-g12-u4-t13", "biology-g12-u4-t14", "biology-g12-u4-t15", "biology-g12-u4-t16"],
       "order": 4
+    },
+    {
+      "id": "biology-g12-u5",
+      "gradeId": "biology-g12",
+      "title": "Human Physiology and Homeostasis",
+      "description": "Human body systems, regulation and coordination, homeostasis, and the interdependence of organ systems.",
+      "topicIds": ["biology-g12-u5-t1", "biology-g12-u5-t2", "biology-g12-u5-t3", "biology-g12-u5-t4", "biology-g12-u5-t5", "biology-g12-u5-t6", "biology-g12-u5-t7", "biology-g12-u5-t8", "biology-g12-u5-t9", "biology-g12-u5-t10", "biology-g12-u5-t11", "biology-g12-u5-t12", "biology-g12-u5-t13", "biology-g12-u5-t14", "biology-g12-u5-t15", "biology-g12-u5-t16", "biology-g12-u5-t17", "biology-g12-u5-t18", "biology-g12-u5-t19"],
+      "order": 5
+    },
+    {
+      "id": "biology-g12-u6",
+      "gradeId": "biology-g12",
+      "title": "Ecology and Environmental Biology",
+      "description": "Ecosystems, biogeochemical cycles, population ecology, biodiversity, conservation, and human impact on the environment.",
+      "topicIds": ["biology-g12-u6-t1", "biology-g12-u6-t2", "biology-g12-u6-t3", "biology-g12-u6-t4", "biology-g12-u6-t5", "biology-g12-u6-t6", "biology-g12-u6-t7", "biology-g12-u6-t8", "biology-g12-u6-t9", "biology-g12-u6-t10"],
+      "order": 6
     },
     {
       "id": "chemistry-g9-u1",

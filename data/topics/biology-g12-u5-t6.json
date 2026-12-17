@@ -1,0 +1,224 @@
+{
+  "id": "biology-g12-u5-t6",
+  "unitId": "biology-g12-u5",
+  "title": "Peripheral Nervous System and Its Divisions",
+  "description": "Explains afferent and efferent divisions, somatic control and autonomic control through sympathetic and parasympathetic branches.",
+  "learningObjectives": [
+    "Distinguish afferent and efferent divisions",
+    "Describe the somatic nervous system",
+    "Compare sympathetic and parasympathetic responses"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t6-h1",
+        "level": 2,
+        "content": "Peripheral nervous system"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t6-p1",
+        "content": "The peripheral nervous system (PNS) contains all nerves outside the CNS. Its afferent division carries signals to the CNS and includes neurons that transmit sensory information from receptors. Its efferent division carries signals from the CNS to muscles and glands, which act as effectors. The textbook states that mammals have 31 pairs of spinal nerves and 12 pairs of cranial nerves."
+      },
+      {
+        "type": "heading",
+        "id": "u5t6-h2",
+        "level": 2,
+        "content": "Somatic nervous system"
+      },
+      {
+        "type": "figure",
+        "id": "u5t6-f2",
+        "figure": {
+          "src": "/figures/figure-5-13.png",
+          "alt": "Peripheral nervous system showing brain, spinal cord, ganglia and nerves",
+          "caption": "Figure 5.13 — Peripheral nervous system, showing the brain, spinal cord, ganglia and nerves. Source: Grade 12 Biology, printed page 260."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t6-p2",
+        "content": "The somatic nervous system is the part of the PNS responsible for carrying sensory and motor information to and from the CNS. It transmits sensory information and is responsible for voluntary movement."
+      },
+      {
+        "type": "heading",
+        "id": "u5t6-h3",
+        "level": 2,
+        "content": "Autonomic nervous system"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t6-p3",
+        "content": "The autonomic nervous system regulates involuntary body functions such as blood flow, heartbeat, digestion and breathing. These functions occur without conscious control."
+      },
+      {
+        "type": "table",
+        "id": "u5t6-table1",
+        "headers": [
+          "Branch",
+          "Main role",
+          "Responses described in the textbook"
+        ],
+        "rows": [
+          [
+            "Sympathetic",
+            "“Fight-or-flight”; prepares the body to expend energy in response to environmental threats",
+            "Accelerates heart rate and breathing, boosts blood flow to muscles, activates sweating and dilates pupils"
+          ],
+          [
+            "Parasympathetic",
+            "Maintains normal body functions and conserves physical resources; returns the body to a resting state",
+            "Slows heart rate and breathing, reduces blood flow to muscles and constricts pupils"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "id": "u5t6-f1",
+        "figure": {
+          "src": "/figures/figure-5-14.png",
+          "alt": "Autonomic nervous system: sympathetic and parasympathetic divisions",
+          "caption": "Figure 5.14 — Autonomic nervous system: sympathetic and parasympathetic divisions. Source: Grade 12 Biology, printed page 261."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t6-q1",
+      "type": "single_choice",
+      "text": "The peripheral nervous system consists mainly of:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t6-q1-a",
+          "text": "The brain and spinal cord"
+        },
+        {
+          "id": "biology-g12-u5-t6-q1-b",
+          "text": "Nerves that branch from the brain and spinal cord"
+        },
+        {
+          "id": "biology-g12-u5-t6-q1-c",
+          "text": "Only the cerebral hemispheres"
+        },
+        {
+          "id": "biology-g12-u5-t6-q1-d",
+          "text": "The meninges and CSF"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t6-q1-b",
+      "explanation": "The PNS includes nerves outside the brain and spinal cord that connect the CNS with the body.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t6-q2",
+      "type": "single_choice",
+      "text": "The afferent division of the PNS carries information:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t6-q2-a",
+          "text": "From the CNS to effectors"
+        },
+        {
+          "id": "biology-g12-u5-t6-q2-b",
+          "text": "From receptors toward the CNS"
+        },
+        {
+          "id": "biology-g12-u5-t6-q2-c",
+          "text": "Only between endocrine glands"
+        },
+        {
+          "id": "biology-g12-u5-t6-q2-d",
+          "text": "From muscles to bones"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t6-q2-b",
+      "explanation": "Afferent or sensory pathways carry information from receptors toward the CNS.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t6-q3",
+      "type": "single_choice",
+      "text": "The efferent division carries impulses:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t6-q3-a",
+          "text": "Toward sensory receptors only"
+        },
+        {
+          "id": "biology-g12-u5-t6-q3-b",
+          "text": "From the CNS to muscles or glands"
+        },
+        {
+          "id": "biology-g12-u5-t6-q3-c",
+          "text": "Only within the brain"
+        },
+        {
+          "id": "biology-g12-u5-t6-q3-d",
+          "text": "From the skin to the spinal cord"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t6-q3-b",
+      "explanation": "Efferent pathways carry commands from the CNS to effectors.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t6-q4",
+      "type": "single_choice",
+      "text": "Which division controls voluntary skeletal muscle activity?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t6-q4-a",
+          "text": "Somatic nervous system"
+        },
+        {
+          "id": "biology-g12-u5-t6-q4-b",
+          "text": "Autonomic nervous system"
+        },
+        {
+          "id": "biology-g12-u5-t6-q4-c",
+          "text": "Endocrine system"
+        },
+        {
+          "id": "biology-g12-u5-t6-q4-d",
+          "text": "Limbic system"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t6-q4-a",
+      "explanation": "The somatic nervous system is associated with conscious sensation and voluntary skeletal muscle control.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t6-q5",
+      "type": "single_choice",
+      "text": "The autonomic nervous system primarily regulates:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t6-q5-a",
+          "text": "Voluntary writing"
+        },
+        {
+          "id": "biology-g12-u5-t6-q5-b",
+          "text": "Involuntary activities of internal organs"
+        },
+        {
+          "id": "biology-g12-u5-t6-q5-c",
+          "text": "Only vision"
+        },
+        {
+          "id": "biology-g12-u5-t6-q5-d",
+          "text": "Bone growth"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t6-q5-b",
+      "explanation": "The autonomic system regulates involuntary functions such as heart activity and digestive processes.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

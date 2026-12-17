@@ -112,6 +112,10 @@ export function ImageNoteBlock({ block }: { block: BlockOfType<"image"> }) {
   return <NoteImage src={block.src} alt={block.alt} caption={block.caption} />;
 }
 
+export function FigureNoteBlock({ block }: { block: BlockOfType<"figure"> }) {
+  return <NoteImage src={block.figure.src} alt={block.figure.alt} caption={block.figure.caption} />;
+}
+
 const calloutVariants = {
   info: { container: "border-accent/40 bg-accent/10", label: "Note" },
   warning: { container: "border-warning/50 bg-warning-soft", label: "Warning" },

@@ -1,0 +1,222 @@
+{
+  "id": "biology-g12-u5-t12",
+  "unitId": "biology-g12-u5",
+  "title": "The Ear: Hearing and Balance",
+  "description": "Explains the outer, middle and inner ear, sound transmission, cochlear sensory cells and the role of semicircular canals in balance.",
+  "learningObjectives": [
+    "Identify the three regions of the ear",
+    "Trace the pathway of sound",
+    "Explain how the cochlea produces nerve impulses",
+    "Explain how semicircular canals contribute to balance"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t12-h1",
+        "level": 2,
+        "content": "Regions of the ear"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t12-p1",
+        "content": "The ears are specialized organs for hearing and are also concerned with balance and body position. The ear is divided into the outer ear, middle ear and inner ear. The outer ear includes the pinna, ear canal and eardrum. The pinna traps and funnels sound into the ear; the ear canal is about 2 cm long in humans, and the eardrum (tympanum) is a thin membrane at its end. Small hairs at the entrance of the canal filter dust."
+      },
+      {
+        "type": "figure",
+        "id": "u5t12-f1",
+        "figure": {
+          "src": "/figures/figure-5-30.png",
+          "alt": "Pinna of the human ear",
+          "caption": "Figure 5.30 — Pinna of the human ear. Source: Grade 12 Biology, printed page 291."
+        }
+      },
+      {
+        "type": "figure",
+        "id": "u5t12-f2",
+        "figure": {
+          "src": "/figures/figure-5-31.png",
+          "alt": "Structure of the human ear",
+          "caption": "Figure 5.31 — Structure of the human ear. Source: Grade 12 Biology, printed page 293."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t12-h2",
+        "level": 2,
+        "content": "Hearing"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t12-p2",
+        "content": "Sound waves are collected by the pinna and pass through the ear canal to the eardrum, which vibrates. The vibrations pass through the ear ossicles (malleus, incus and stapes) to the oval window. The ossicles amplify the vibrations. Movement of fluid in the cochlea moves sensory hair cells; this produces nerve impulses in afferent nerve fibres that travel to the brain for interpretation."
+      },
+      {
+        "type": "figure",
+        "id": "u5t12-f3",
+        "figure": {
+          "src": "/figures/figure-5-32.png",
+          "alt": "Cross-section of the cochlea and sensory hair cells",
+          "caption": "Figure 5.32 — Cross-section of the cochlea and sensory hair cells. Source: Grade 12 Biology, printed page 294."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t12-h3",
+        "level": 2,
+        "content": "Balance and equilibrium"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t12-p3",
+        "content": "The inner ear contains the sacculus, utriculus, semicircular canals and cochlea, which are filled with liquid. The semicircular canals detect motion. Their ampullae contain sensory cells with hairs enclosed in a jelly-like cupula. When the head moves, fluid movement tilts the cupula and presses the sensory hairs, producing impulses that travel to the brain. The three semicircular canals lie at right angles to one another, so each responds to movement in a different plane. Dizziness after spinning occurs because fluid continues moving after the body stops."
+      },
+      {
+        "type": "figure",
+        "id": "u5t12-f4",
+        "figure": {
+          "src": "/figures/figure-5-33.png",
+          "alt": "Balance organs of the ear",
+          "caption": "Figure 5.33 — Balance organs of the ear. Source: Grade 12 Biology, printed page 295."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t12-q1",
+      "type": "single_choice",
+      "text": "Which structure detects rotational acceleration of the head and body?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t12-q1-a",
+          "text": "Ossicles"
+        },
+        {
+          "id": "biology-g12-u5-t12-q1-b",
+          "text": "Cochlea"
+        },
+        {
+          "id": "biology-g12-u5-t12-q1-c",
+          "text": "Tympanic membrane"
+        },
+        {
+          "id": "biology-g12-u5-t12-q1-d",
+          "text": "Semicircular canals"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t12-q1-d",
+      "explanation": "The textbook states that the semicircular canals detect motion and respond to head movement in different planes.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t12-q2",
+      "type": "single_choice",
+      "text": "Which section of the ear contains the malleus, incus and stapes bones?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t12-q2-a",
+          "text": "Outer ear"
+        },
+        {
+          "id": "biology-g12-u5-t12-q2-b",
+          "text": "Middle ear"
+        },
+        {
+          "id": "biology-g12-u5-t12-q2-c",
+          "text": "Inner ear"
+        },
+        {
+          "id": "biology-g12-u5-t12-q2-d",
+          "text": "Pinna"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t12-q2-b",
+      "explanation": "The three ossicles are located in the middle ear.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t12-q3",
+      "type": "single_choice",
+      "text": "Which sequence correctly traces sound from the external environment to the structures that carry the signal to the brain?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t12-q3-a",
+          "text": "Cochlea, tympanic membrane, ossicles, pinna, external auditory meatus"
+        },
+        {
+          "id": "biology-g12-u5-t12-q3-b",
+          "text": "Pinna, external auditory meatus, tympanic membrane, ossicles, cochlea"
+        },
+        {
+          "id": "biology-g12-u5-t12-q3-c",
+          "text": "Tympanic membrane, cochlea, ossicles, pinna, external auditory meatus"
+        },
+        {
+          "id": "biology-g12-u5-t12-q3-d",
+          "text": "External auditory meatus, pinna, tympanic membrane, ossicles, cochlea"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t12-q3-b",
+      "explanation": "The pinna funnels sound into the ear canal, which leads to the eardrum; vibrations then pass through the ossicles to the cochlea.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t12-q4",
+      "type": "single_choice",
+      "text": "Which is the correct order of the bones in the middle ear, from the eardrum inwards?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t12-q4-a",
+          "text": "Hammer, anvil, stirrup"
+        },
+        {
+          "id": "biology-g12-u5-t12-q4-b",
+          "text": "Anvil, hammer, stirrup"
+        },
+        {
+          "id": "biology-g12-u5-t12-q4-c",
+          "text": "Stirrup, anvil, hammer"
+        },
+        {
+          "id": "biology-g12-u5-t12-q4-d",
+          "text": "None of these"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t12-q4-a",
+      "explanation": "The textbook identifies the malleus (hammer) as attached to the eardrum, followed by the incus (anvil) and stapes (stirrup).",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t12-q5",
+      "type": "single_choice",
+      "text": "The human ear is divided into which three main regions?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t12-q5-a",
+          "text": "Outer, middle and inner ear"
+        },
+        {
+          "id": "biology-g12-u5-t12-q5-b",
+          "text": "Upper, lower and central ear"
+        },
+        {
+          "id": "biology-g12-u5-t12-q5-c",
+          "text": "Front, back and side ear"
+        },
+        {
+          "id": "biology-g12-u5-t12-q5-d",
+          "text": "Sensory, motor and mixed ear"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t12-q5-a",
+      "explanation": "The ear consists of outer, middle and inner regions.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

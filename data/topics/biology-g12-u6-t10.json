@@ -1,0 +1,206 @@
+{
+  "id": "biology-g12-u6-t10",
+  "unitId": "biology-g12-u6",
+  "title": "Ethiopia's Climate Policy and Adaptation Responses",
+  "description": "Summarizes the textbook's description of Ethiopia's climate adaptation and green-economy initiatives, the Green Legacy Initiative, and the Grand Ethiopian Renaissance Dam example. Based on section 6.3, printed pp. 351–352.",
+  "learningObjectives": [
+    "Identify national climate policy initiatives named in the textbook",
+    "Describe the Green Legacy Initiative as presented in the unit",
+    "Explain the textbook's example of the GERD in relation to Ethiopia's climate-resilient green economy strategy"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "cc-t10-h1",
+        "level": 2,
+        "content": "Ethiopia's policy response to climate change"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t10-p1",
+        "content": "The textbook states that Ethiopia's policy response to climate change progressively evolved after ratification of the UNFCCC in 1994. Ethiopia launched the National Adaptation Plan of Action in 2007 and the Ethiopian Programme of Adaptation on Climate Change and Nationally Appropriate Mitigation Actions in 2010."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t10-h2b",
+        "level": 2,
+        "content": "Ethiopia's vulnerability and national practices"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t10-p2b",
+        "content": "The textbook describes Ethiopia as drought-prone and highly vulnerable to hydro-meteorological hazards and natural disasters. It identifies dependence on climate-sensitive sectors such as rain-fed agriculture, water, tourism, and forestry, together with a high level of poverty, as factors that exacerbate this vulnerability."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t10-p2",
+        "content": "Ethiopia endorsed a Climate Resilient Green Economy (CRGE) strategy in 2011 to build a green and resilient economy. The textbook describes programs within these policy frameworks as part of Ethiopia's response to climate change."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t10-h2",
+        "level": 2,
+        "content": "Green Legacy Initiative"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t10-p3",
+        "content": "The Green Legacy Initiative (GLI) was launched in 2019 with a vision of building a green and climate-resilient Ethiopia and a target of planting 20 billion seedlings within four years. The textbook presents it as a demonstration of Ethiopia's long-term commitment to responding to climate change and environmental degradation."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t10-h3",
+        "level": 2,
+        "content": "Grand Ethiopian Renaissance Dam"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t10-p4",
+        "content": "The Grand Ethiopian Renaissance Dam (GERD) is described as a hydroelectric dam on the Abay (Blue Nile) River, under construction since 2011. Its primary purpose is to generate electricity, with a capacity of 5.15 gigawatts, to help relieve Ethiopia's acute energy shortage and support electricity exports to neighboring countries."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t10-p5",
+        "content": "The textbook locates the dam in the Benishangul-Gumuz region and describes it as an example of Ethiopia's Climate Resilient Green Economy strategy. It states that the reservoir lake has potential for fishing and irrigation development, and that Ethiopia exports electricity to Djibouti and Sudan and has concluded power-export deals with Kenya and South Sudan."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u6-t10-q1",
+      "type": "single_choice",
+      "text": "Which national strategy did the textbook say Ethiopia launched in 2011?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t10-q1-a",
+          "text": "Climate Resilient Green Economy (CRGE) strategy"
+        },
+        {
+          "id": "biology-g12-u6-t10-q1-b",
+          "text": "Kyoto Protocol"
+        },
+        {
+          "id": "biology-g12-u6-t10-q1-c",
+          "text": "Green Legacy Initiative"
+        },
+        {
+          "id": "biology-g12-u6-t10-q1-d",
+          "text": "National Adaptation Plan of Action"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t10-q1-a",
+      "explanation": "The textbook states that Ethiopia launched the Climate Resilient Green Economy strategy in 2011.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t10-q2",
+      "type": "single_choice",
+      "text": "In which year does the textbook say Ethiopia launched the Green Legacy Initiative?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t10-q2-a",
+          "text": "1991"
+        },
+        {
+          "id": "biology-g12-u6-t10-q2-b",
+          "text": "2007"
+        },
+        {
+          "id": "biology-g12-u6-t10-q2-c",
+          "text": "2011"
+        },
+        {
+          "id": "biology-g12-u6-t10-q2-d",
+          "text": "2019"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t10-q2-d",
+      "explanation": "The textbook identifies the Green Legacy Initiative as having been launched in 2019.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t10-q3",
+      "type": "single_choice",
+      "text": "According to the textbook, where is the GERD located?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t10-q3-a",
+          "text": "Gambella Region"
+        },
+        {
+          "id": "biology-g12-u6-t10-q3-b",
+          "text": "Benishangul-Gumuz Region"
+        },
+        {
+          "id": "biology-g12-u6-t10-q3-c",
+          "text": "Oromia Region"
+        },
+        {
+          "id": "biology-g12-u6-t10-q3-d",
+          "text": "Afar Region"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t10-q3-b",
+      "explanation": "The textbook describes the GERD as being in the Benishangul-Gumuz region on the Abay (Blue Nile) River.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t10-q4",
+      "type": "single_choice",
+      "text": "In which year did Ethiopia ratify the UNFCCC, according to the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t10-q4-a",
+          "text": "1992"
+        },
+        {
+          "id": "biology-g12-u6-t10-q4-b",
+          "text": "1994"
+        },
+        {
+          "id": "biology-g12-u6-t10-q4-c",
+          "text": "2007"
+        },
+        {
+          "id": "biology-g12-u6-t10-q4-d",
+          "text": "2011"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t10-q4-b",
+      "explanation": "The textbook says Ethiopia’s policy response evolved after the country ratified the UNFCCC in 1994.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t10-q5",
+      "type": "single_choice",
+      "text": "What was the Green Legacy Initiative’s seedling-planting target described in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t10-q5-a",
+          "text": "2 billion seedlings in one year"
+        },
+        {
+          "id": "biology-g12-u6-t10-q5-b",
+          "text": "5 billion seedlings in ten years"
+        },
+        {
+          "id": "biology-g12-u6-t10-q5-c",
+          "text": "20 billion seedlings within four years"
+        },
+        {
+          "id": "biology-g12-u6-t10-q5-d",
+          "text": "50 million seedlings within four years"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t10-q5-c",
+      "explanation": "The textbook states that the Green Legacy Initiative targeted planting 20 billion seedlings within a period of four years.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

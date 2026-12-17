@@ -1,0 +1,241 @@
+{
+  "id": "biology-g12-u6-t3",
+  "unitId": "biology-g12-u6",
+  "title": "Carbon Dioxide, the Carbon Cycle, and Atmospheric Trends",
+  "description": "Covers the importance and sources of carbon dioxide, natural carbon exchange, human disruption of the carbon cycle, and the increase in atmospheric CO2 shown in the textbook figures. Based on section 6.1.2, printed pp. 335–338.",
+  "learningObjectives": [
+    "Describe major sources of atmospheric carbon dioxide",
+    "Explain how carbon dioxide is exchanged in nature",
+    "Interpret the textbook figures showing atmospheric CO2 and Ethiopia's annual CO2 emissions"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "cc-t3-h1",
+        "level": 2,
+        "content": "Carbon dioxide as a greenhouse gas"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t3-p1",
+        "content": "Carbon dioxide is the greenhouse gas responsible for the greatest amount of warming to date, according to the textbook. Most CO2 is released from incomplete combustion of fossil fuels—coal, oil, and gas—used for electricity production, transportation, and industrial processes."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t3-p2",
+        "content": "Carbon dioxide absorbs and radiates heat warmed by sunlight and thermal infrared energy. Unlike oxygen or nitrogen, which make up most of the atmosphere, greenhouse gases absorb that heat and release it gradually over time, trapping additional heat and raising the Earth's average temperature."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t3-p3",
+        "content": "CO2 is one of the Earth's important long-lived greenhouse gases. It absorbs less heat per molecule than methane or nitrous oxide, but it is more abundant and remains in the atmosphere much longer. The textbook states that increases in atmospheric carbon dioxide are responsible for about two-thirds of the total energy imbalance causing the Earth's temperature to rise."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t3-h2",
+        "level": 2,
+        "content": "Natural exchange and the carbon cycle"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t3-p4",
+        "content": "In nature, CO2 is continually exchanged between the atmosphere, plants, and animals through photosynthesis, respiration, and decomposition, and between the atmosphere and the ocean through gas exchange."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t3-p5",
+        "content": "The textbook states that a very small amount of CO2—roughly 1% emitted from fossil-fuel combustion—is also from volcanic eruptions. This is balanced by an equivalent amount removed by chemical weathering of rocks."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t3-h3",
+        "level": 2,
+        "content": "Human disruption of the carbon cycle"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t3-p6",
+        "content": "Most of the recent rise in CO2 is from fossil-fuel combustion. Deforestation and other land-use changes also release carbon from the biosphere. The additional CO2 from fossil-fuel burning and deforestation has disturbed the carbon-cycle balance because natural processes that could restore the balance are too slow compared with the rate at which human activities add CO2."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t3-p7",
+        "content": "A substantial fraction of CO2 emitted by human activities accumulates in the atmosphere. The textbook notes that some remains for decades or centuries, and some for thousands of years. It also states that the 2019 CO2 level was more than 40% higher than in the 19th century and that current concentrations were higher than at any time in at least 800,000 years, based on comparisons with ice-core measurements."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t3-h4",
+        "level": 2,
+        "content": "Atmospheric CO2 and Ethiopia's emissions"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t3-p8",
+        "content": "Figure 6.2 shows the progressive increase in atmospheric carbon dioxide concentrations since 1750. Figure 6.3 presents Ethiopia's annual CO2 emissions, with the graph showing a marked increase toward 2019."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t3-fig1",
+        "content": "Figure 6.2. Atmospheric CO2 concentration trend since 1750.",
+        "figure": {
+          "src": "/figures/fig-6-2-atmospheric-co2-increase.png",
+          "alt": "Graph showing the increase in atmospheric carbon dioxide concentration since 1750.",
+          "caption": "Figure 6.2. Atmospheric CO2 concentration trend since 1750."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t3-fig2",
+        "content": "Figure 6.3. Ethiopia's annual CO2 emissions.",
+        "figure": {
+          "src": "/figures/fig-6-3-ethiopia-co2-emissions.png",
+          "alt": "Graph showing Ethiopia's annual carbon dioxide emissions.",
+          "caption": "Figure 6.3. Ethiopia's annual CO2 emissions."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u6-t3-q1",
+      "type": "single_choice",
+      "text": "Which natural processes exchange carbon dioxide between the atmosphere, plants, and animals?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t3-q1-a",
+          "text": "Photosynthesis, respiration, and decomposition"
+        },
+        {
+          "id": "biology-g12-u6-t3-q1-b",
+          "text": "Combustion, smelting, and mining"
+        },
+        {
+          "id": "biology-g12-u6-t3-q1-c",
+          "text": "Evaporation, condensation, and precipitation"
+        },
+        {
+          "id": "biology-g12-u6-t3-q1-d",
+          "text": "Erosion, flooding, and sedimentation"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t3-q1-a",
+      "explanation": "The textbook identifies photosynthesis, respiration, and decomposition as processes through which CO2 is exchanged between the atmosphere, plants, and animals.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t3-q2",
+      "type": "single_choice",
+      "text": "Why does additional carbon dioxide from human activities accumulate in the atmosphere?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t3-q2-a",
+          "text": "Natural processes restore the balance faster than emissions"
+        },
+        {
+          "id": "biology-g12-u6-t3-q2-b",
+          "text": "Natural processes that could restore the balance are too slow compared with the rate of human emissions"
+        },
+        {
+          "id": "biology-g12-u6-t3-q2-c",
+          "text": "Plants no longer exchange carbon dioxide"
+        },
+        {
+          "id": "biology-g12-u6-t3-q2-d",
+          "text": "The oceans do not exchange gases with the atmosphere"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t3-q2-b",
+      "explanation": "The textbook explains that natural processes are too slow compared with the rate at which human activities add CO2 to the atmosphere.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t3-q3",
+      "type": "single_choice",
+      "text": "What does Figure 6.2 illustrate?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t3-q3-a",
+          "text": "The number of forest fires in Ethiopia"
+        },
+        {
+          "id": "biology-g12-u6-t3-q3-b",
+          "text": "The progressive increase in atmospheric CO2 concentrations since 1750"
+        },
+        {
+          "id": "biology-g12-u6-t3-q3-c",
+          "text": "The annual rainfall in Ethiopia"
+        },
+        {
+          "id": "biology-g12-u6-t3-q3-d",
+          "text": "The change in ocean salinity"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t3-q3-b",
+      "explanation": "The caption of Figure 6.2 identifies it as the progressive increase of atmospheric carbon dioxide concentrations since 1750.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t3-q4",
+      "type": "single_choice",
+      "text": "Which statement about carbon dioxide is given in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t3-q4-a",
+          "text": "It is the greenhouse gas responsible for the greatest amount of warming to date"
+        },
+        {
+          "id": "biology-g12-u6-t3-q4-b",
+          "text": "It is less abundant and disappears immediately"
+        },
+        {
+          "id": "biology-g12-u6-t3-q4-c",
+          "text": "It is not exchanged naturally between living things and the atmosphere"
+        },
+        {
+          "id": "biology-g12-u6-t3-q4-d",
+          "text": "It is produced only by volcanic eruptions"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t3-q4-a",
+      "explanation": "The textbook states that carbon dioxide is responsible for the greatest amount of warming to date and is emitted from several human activities, especially fossil-fuel use.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t3-q5",
+      "type": "single_choice",
+      "text": "Approximately what fraction of carbon dioxide emitted from fossil-fuel combustion does the textbook attribute to volcanic eruptions?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t3-q5-a",
+          "text": "About 25%"
+        },
+        {
+          "id": "biology-g12-u6-t3-q5-b",
+          "text": "About 10%"
+        },
+        {
+          "id": "biology-g12-u6-t3-q5-c",
+          "text": "About 1%"
+        },
+        {
+          "id": "biology-g12-u6-t3-q5-d",
+          "text": "About 50%"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t3-q5-c",
+      "explanation": "The textbook says a very small amount, roughly 1%, is also from volcanic eruptions, balanced by chemical weathering of rocks.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/fig-6-2-atmospheric-co2-increase.png",
+    "alt": "Graph showing atmospheric CO2 concentration and annual emissions from 1750 to 2019.",
+    "caption": "Figure 6.2. Progressive increase of atmospheric carbon dioxide concentrations since 1750 (printed p. 336)."
+  }
+}

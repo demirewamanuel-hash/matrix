@@ -1,0 +1,225 @@
+{
+  "id": "biology-g12-u5-t16",
+  "unitId": "biology-g12-u5",
+  "title": "Pancreas and Regulation of Blood Glucose",
+  "description": "Explains the endocrine and exocrine functions of the pancreas, the islets of Langerhans, insulin and glucagon.",
+  "learningObjectives": [
+    "Identify alpha, beta and delta cells",
+    "Explain the effects of insulin and glucagon",
+    "Compare Type I and Type II diabetes as described in the textbook"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t16-h1",
+        "level": 2,
+        "content": "Pancreas and pancreatic islets"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t16-p1",
+        "content": "The pancreas is a small pink organ below the stomach and has both exocrine and endocrine functions. In its exocrine aspect, most of its mass consists of acini that secrete digestive enzymes and fluids into the small intestine through pancreatic ducts. In its endocrine aspect, groups of cells called islets of Langerhans secrete hormones that regulate blood glucose."
+      },
+      {
+        "type": "figure",
+        "id": "u5t16-f1",
+        "figure": {
+          "src": "/figures/figure-5-44.png",
+          "alt": "Islets of Langerhans in the pancreas",
+          "caption": "Figure 5.44 — Islets of Langerhans in the pancreas. Source: Grade 12 Biology, printed page 308."
+        }
+      },
+      {
+        "type": "list",
+        "id": "u5t16-l1",
+        "ordered": false,
+        "items": [
+          "Alpha cells secrete glucagon, which raises blood glucose.",
+          "Beta cells secrete insulin, which lowers blood glucose.",
+          "Delta cells secrete somatostatin (growth hormone-inhibiting hormone, GHIH), which helps regulate carbohydrate metabolism by inhibiting glucagon secretion."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "u5t16-h2",
+        "level": 2,
+        "content": "Insulin"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t16-p2",
+        "content": "Insulin reduces blood glucose levels by increasing conversion of glucose into glycogen and its deposition in the liver and muscles, increasing glucose use in tissues, and increasing conversion of glucose into fat for storage in adipose tissue. The textbook also describes insulin as regulating the rate at which amino acids are catabolized into water and carbon dioxide."
+      },
+      {
+        "type": "heading",
+        "id": "u5t16-h3",
+        "level": 2,
+        "content": "Glucagon"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t16-p3",
+        "content": "Glucagon has the opposite effect to insulin. It stimulates breakdown of glycogen stored in the liver and activates hepatic gluconeogenesis (creation of glucose from substrates such as amino acids). It also has a minor effect in enhancing triglyceride breakdown in adipose tissue. Glucagon secretion is stimulated by reduced blood glucose and elevated blood amino acids; the textbook also notes increased glucagon levels during exercise."
+      },
+      {
+        "type": "figure",
+        "id": "u5t16-f2",
+        "figure": {
+          "src": "/figures/figure-5-45.png",
+          "alt": "Regulation of blood sugar level",
+          "caption": "Figure 5.45 — Regulation of blood sugar level. Source: Grade 12 Biology, printed page 310."
+        }
+      },
+      {
+        "type": "callout",
+        "id": "u5t16-c1",
+        "title": "Antagonistic hormones",
+        "content": "Insulin lowers blood glucose, whereas glucagon raises blood glucose. Together they help maintain normal blood glucose levels.",
+        "variant": "info"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t16-p4",
+        "content": "The textbook distinguishes Type I diabetes, in which the pancreas can no longer manufacture insulin because beta cells are targeted, from Type II diabetes, which is associated with insulin resistance. The text links insulin resistance with obesity, overeating and lack of exercise."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t16-q1",
+      "type": "single_choice",
+      "text": "Which statement correctly describes insulin and glucagon?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t16-q1-a",
+          "text": "Both raise blood glucose"
+        },
+        {
+          "id": "biology-g12-u5-t16-q1-b",
+          "text": "Insulin raises and glucagon lowers blood glucose"
+        },
+        {
+          "id": "biology-g12-u5-t16-q1-c",
+          "text": "Insulin lowers and glucagon raises blood glucose"
+        },
+        {
+          "id": "biology-g12-u5-t16-q1-d",
+          "text": "Neither affects blood glucose"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t16-q1-c",
+      "explanation": "Insulin promotes glucose storage and use, lowering blood glucose; glucagon stimulates glycogen breakdown and gluconeogenesis, raising blood glucose.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t16-q2",
+      "type": "single_choice",
+      "text": "The pancreas has which two major functional roles?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t16-q2-a",
+          "text": "Endocrine and exocrine"
+        },
+        {
+          "id": "biology-g12-u5-t16-q2-b",
+          "text": "Sensory and motor"
+        },
+        {
+          "id": "biology-g12-u5-t16-q2-c",
+          "text": "Respiratory and skeletal"
+        },
+        {
+          "id": "biology-g12-u5-t16-q2-d",
+          "text": "Filtration and hearing"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t16-q2-a",
+      "explanation": "The pancreas produces hormones for blood-glucose regulation and digestive secretions.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t16-q3",
+      "type": "single_choice",
+      "text": "Which pancreatic hormone lowers blood glucose concentration?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t16-q3-a",
+          "text": "Insulin"
+        },
+        {
+          "id": "biology-g12-u5-t16-q3-b",
+          "text": "Glucagon"
+        },
+        {
+          "id": "biology-g12-u5-t16-q3-c",
+          "text": "Adrenaline"
+        },
+        {
+          "id": "biology-g12-u5-t16-q3-d",
+          "text": "Thyroxine"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t16-q3-a",
+      "explanation": "Insulin promotes glucose uptake and storage, lowering blood glucose.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t16-q4",
+      "type": "single_choice",
+      "text": "Which hormone raises blood glucose concentration when it becomes too low?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t16-q4-a",
+          "text": "Glucagon"
+        },
+        {
+          "id": "biology-g12-u5-t16-q4-b",
+          "text": "Insulin"
+        },
+        {
+          "id": "biology-g12-u5-t16-q4-c",
+          "text": "Melatonin"
+        },
+        {
+          "id": "biology-g12-u5-t16-q4-d",
+          "text": "Calcitonin"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t16-q4-a",
+      "explanation": "Glucagon stimulates processes that increase blood glucose, including glycogen breakdown in the liver.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t16-q5",
+      "type": "single_choice",
+      "text": "Which pancreatic cells secrete insulin?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t16-q5-a",
+          "text": "Beta cells"
+        },
+        {
+          "id": "biology-g12-u5-t16-q5-b",
+          "text": "Alpha cells"
+        },
+        {
+          "id": "biology-g12-u5-t16-q5-c",
+          "text": "Red blood cells"
+        },
+        {
+          "id": "biology-g12-u5-t16-q5-d",
+          "text": "Neurons"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t16-q5-a",
+      "explanation": "Beta cells in the pancreatic islets produce insulin.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

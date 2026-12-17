@@ -1,0 +1,195 @@
+{
+  "id": "biology-g12-u6-t1",
+  "unitId": "biology-g12-u6",
+  "title": "Definition and Human Causes of Climate Change",
+  "description": "Introduces climate change as a long-term transformation in the usual climate and explains how human activities influence atmospheric composition and the Earth's energy balance. Based on sections 6.1.1–6.1.2, printed pp. 333–334.",
+  "learningObjectives": [
+    "Define climate change using the textbook description",
+    "Identify major human activities that contribute to climate change",
+    "Explain how changes in the Earth's energy balance contribute to climate change"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "cc-t1-h1",
+        "level": 2,
+        "content": "Definition of climate change"
+      },
+      {
+        "type": "definition",
+        "id": "cc-t1-d1",
+        "title": "Climate change",
+        "content": "Climate change is the global phenomenon of climate transformation characterized by changes in the usual climate of the planet, including temperature, precipitation, and wind. The textbook describes it as a systematic change in the long-term state of the atmosphere over multiple decades or longer."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t1-h2",
+        "level": 2,
+        "content": "Causes of climate change"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t1-p1",
+        "content": "Natural and anthropogenic substances and processes that alter the Earth's energy budget are drivers of climate change. The Earth's energy balance concerns how much energy from the sun enters the Earth and its atmosphere and how much energy is released back into space."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t1-p2",
+        "content": "Human activities increasingly influence the climate and the Earth's temperature. The textbook identifies burning fossil fuels, cutting down forests, and farming livestock as activities that increase the concentration of atmospheric carbon dioxide and other greenhouse gases."
+      },
+      {
+        "type": "list",
+        "id": "cc-t1-l1",
+        "ordered": false,
+        "items": [
+          "Burning fossil fuels",
+          "Cutting down forests (deforestation)",
+          "Farming livestock"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t1-p3",
+        "content": "The textbook states that human activities have increased atmospheric CO2 concentration by more than 40%, with over half of the increase occurring since 1970. Added greenhouse gases strengthen the greenhouse effect and contribute to global warming."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u6-t1-q1",
+      "type": "single_choice",
+      "text": "Which description best matches the textbook's definition of climate change?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t1-q1-a",
+          "text": "A short-term change in daily weather"
+        },
+        {
+          "id": "biology-g12-u6-t1-q1-b",
+          "text": "A systematic long-term change in the state of the atmosphere over multiple decades or longer"
+        },
+        {
+          "id": "biology-g12-u6-t1-q1-c",
+          "text": "A change only in wind direction"
+        },
+        {
+          "id": "biology-g12-u6-t1-q1-d",
+          "text": "A seasonal change in precipitation"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t1-q1-b",
+      "explanation": "The textbook defines climate change as a systematic change in the long-term state of the atmosphere over multiple decades or longer.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t1-q2",
+      "type": "single_choice",
+      "text": "Which set contains human activities identified in the textbook as contributing to climate change?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t1-q2-a",
+          "text": "Burning fossil fuels, deforestation, and livestock farming"
+        },
+        {
+          "id": "biology-g12-u6-t1-q2-b",
+          "text": "Photosynthesis, respiration, and rock weathering"
+        },
+        {
+          "id": "biology-g12-u6-t1-q2-c",
+          "text": "Ocean gas exchange and cloud formation"
+        },
+        {
+          "id": "biology-g12-u6-t1-q2-d",
+          "text": "Earthquakes, tides, and volcanic cooling"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t1-q2-a",
+      "explanation": "The textbook names fossil-fuel burning, cutting down forests, and farming livestock as human activities that influence climate change.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t1-q3",
+      "type": "single_choice",
+      "text": "Which three weather or climate characteristics are named in the textbook when defining climate change?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t1-q3-a",
+          "text": "Temperature, precipitation, and wind"
+        },
+        {
+          "id": "biology-g12-u6-t1-q3-b",
+          "text": "Soil type, altitude, and minerals"
+        },
+        {
+          "id": "biology-g12-u6-t1-q3-c",
+          "text": "Ocean salinity, tides, and waves"
+        },
+        {
+          "id": "biology-g12-u6-t1-q3-d",
+          "text": "Day length, moon phase, and earthquakes"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t1-q3-a",
+      "explanation": "The textbook defines climate change in relation to changes in the usual climate of the planet, including temperature, precipitation, and wind.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t1-q4",
+      "type": "single_choice",
+      "text": "How does the textbook describe the time scale of climate change?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t1-q4-a",
+          "text": "A few hours"
+        },
+        {
+          "id": "biology-g12-u6-t1-q4-b",
+          "text": "A single rainy season"
+        },
+        {
+          "id": "biology-g12-u6-t1-q4-c",
+          "text": "Multiple decades or longer"
+        },
+        {
+          "id": "biology-g12-u6-t1-q4-d",
+          "text": "Only one calendar year"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t1-q4-c",
+      "explanation": "Climate change is described as a systematic change in the long-term state of the atmosphere over multiple decades or longer.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t1-q5",
+      "type": "single_choice",
+      "text": "Which statement best explains how burning fossil fuels and deforestation contribute to climate change?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t1-q5-a",
+          "text": "They remove all greenhouse gases from the atmosphere"
+        },
+        {
+          "id": "biology-g12-u6-t1-q5-b",
+          "text": "They add greenhouse gases and affect the Earth’s energy balance"
+        },
+        {
+          "id": "biology-g12-u6-t1-q5-c",
+          "text": "They stop the Sun from reaching Earth"
+        },
+        {
+          "id": "biology-g12-u6-t1-q5-d",
+          "text": "They reduce the amount of heat trapped in the atmosphere"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t1-q5-b",
+      "explanation": "The textbook explains that burning fossil fuels and cutting down forests increase greenhouse gases, strengthening the greenhouse effect and contributing to global warming.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

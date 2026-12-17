@@ -1,0 +1,252 @@
+{
+  "id": "biology-g12-u6-t4",
+  "unitId": "biology-g12-u6",
+  "title": "General Effects of Climate Change and Biodiversity",
+  "description": "Describes direct and indirect consequences of climate change and explains how changing habitats affect biodiversity and species survival. Based on section 6.2 and 6.2.1, printed pp. 339–340.",
+  "learningObjectives": [
+    "Distinguish direct and indirect consequences of climate change",
+    "Describe potential impacts on human and environmental systems",
+    "Explain how climate change can contribute to biodiversity loss"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "cc-t4-h1",
+        "level": 2,
+        "content": "Effects of climate change"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t4-p1",
+        "content": "Climate change destabilizes the Earth's temperature equilibrium and has far-reaching effects on human beings and the environment. The textbook states that global warming changes the Earth's energy balance and temperature and is likely to increase the probability of extreme weather events."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t4-h2",
+        "level": 2,
+        "content": "Direct consequences"
+      },
+      {
+        "type": "list",
+        "id": "cc-t4-l1",
+        "ordered": false,
+        "items": [
+          "Rising maximum temperatures",
+          "Rising sea levels",
+          "Higher ocean temperatures",
+          "An increase in heavy precipitation",
+          "Shrinking of glaciers",
+          "Thawing of permafrost"
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "cc-t4-h3",
+        "level": 2,
+        "content": "Indirect consequences"
+      },
+      {
+        "type": "list",
+        "id": "cc-t4-l2",
+        "ordered": false,
+        "items": [
+          "Increased hunger and water crises, especially in developing countries",
+          "Health risks due to rising air temperatures and heat waves",
+          "Economic crisis",
+          "Increasing spread of pests and pathogens",
+          "Loss of biodiversity due to limited adaptability of flora and fauna",
+          "Ocean acidification due to increased bicarbonate (HCO3) concentrations in water as a consequence of increased CO2 concentrations"
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "cc-t4-h4",
+        "level": 2,
+        "content": "Effects on biodiversity"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t4-p1b",
+        "content": "Biodiversity provides direct benefits to humans. The textbook states that at least 40% of the world's economy is derived from biological resources. Maintaining biodiversity provides greater food security, opportunities for economic development, and a foundation for new pharmaceuticals and other medical advances."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t4-p2",
+        "content": "Climate change affects the habitats of several species. Species may have to adapt or migrate to areas with more favorable conditions. The textbook explains that projected climate changes, together with land-use change and the spread of exotic or alien species, may limit some species' ability to migrate and accelerate their loss."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t4-fig1",
+        "content": "Figure 6.4. Greta Thunberg.",
+        "figure": {
+          "src": "/figures/fig-6-4-greta-thunberg.png",
+          "alt": "Photograph of Greta Thunberg included in the textbook discussion.",
+          "caption": "Figure 6.4. Greta Thunberg."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t4-fig2",
+        "content": "Figure 6.5. Potential climate change impacts.",
+        "figure": {
+          "src": "/figures/fig-6-5-climate-change-impacts.png",
+          "alt": "Illustration of potential impacts of climate change.",
+          "caption": "Figure 6.5. Potential climate change impacts."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t4-fig3",
+        "content": "Figure 6.6. Rainfall-pattern changes and damage to land, plants, and animals.",
+        "figure": {
+          "src": "/figures/fig-6-6-rainfall-land-damage.png",
+          "alt": "Photograph illustrating rainfall-pattern changes and damage to land, plants, and animals.",
+          "caption": "Figure 6.6. Rainfall-pattern changes and damage to land, plants, and animals."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u6-t4-q1",
+      "type": "single_choice",
+      "text": "Which of the following is listed as a direct consequence of climate change?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t4-q1-a",
+          "text": "Economic crisis"
+        },
+        {
+          "id": "biology-g12-u6-t4-q1-b",
+          "text": "Rising sea levels"
+        },
+        {
+          "id": "biology-g12-u6-t4-q1-c",
+          "text": "Spread of pathogens"
+        },
+        {
+          "id": "biology-g12-u6-t4-q1-d",
+          "text": "Loss of biodiversity"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t4-q1-b",
+      "explanation": "Rising sea levels are listed among the direct consequences; the other options are listed as indirect consequences.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t4-q2",
+      "type": "single_choice",
+      "text": "How can climate change contribute to biodiversity loss, according to the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t4-q2-a",
+          "text": "It always increases the ability of species to migrate"
+        },
+        {
+          "id": "biology-g12-u6-t4-q2-b",
+          "text": "It affects habitats and may limit species' ability to adapt or migrate"
+        },
+        {
+          "id": "biology-g12-u6-t4-q2-c",
+          "text": "It removes all land-use changes"
+        },
+        {
+          "id": "biology-g12-u6-t4-q2-d",
+          "text": "It prevents the spread of alien species"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t4-q2-b",
+      "explanation": "The textbook explains that climate change affects habitats and that combined pressures can limit species' ability to migrate, accelerating their loss.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t4-q3",
+      "type": "single_choice",
+      "text": "Which option is an indirect consequence of climate change listed in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t4-q3-a",
+          "text": "Rising maximum temperatures"
+        },
+        {
+          "id": "biology-g12-u6-t4-q3-b",
+          "text": "Shrinking glaciers"
+        },
+        {
+          "id": "biology-g12-u6-t4-q3-c",
+          "text": "Increasing spread of pests and pathogens"
+        },
+        {
+          "id": "biology-g12-u6-t4-q3-d",
+          "text": "Higher ocean temperatures"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t4-q3-c",
+      "explanation": "The textbook lists the increasing spread of pests and pathogens among the indirect consequences of climate change.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t4-q4",
+      "type": "single_choice",
+      "text": "According to the textbook, what may species do when climate change affects their habitats?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t4-q4-a",
+          "text": "Adapt or migrate to areas with more favorable conditions"
+        },
+        {
+          "id": "biology-g12-u6-t4-q4-b",
+          "text": "Stop depending on their habitats"
+        },
+        {
+          "id": "biology-g12-u6-t4-q4-c",
+          "text": "All move to the same location"
+        },
+        {
+          "id": "biology-g12-u6-t4-q4-d",
+          "text": "Become unaffected by land-use change"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t4-q4-a",
+      "explanation": "The textbook explains that affected species may need to adapt or migrate to areas with more favorable conditions.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t4-q5",
+      "type": "single_choice",
+      "text": "Which combination is described as likely to limit the ability of some species to migrate?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t4-q5-a",
+          "text": "Climate change, land-use change, and spread of exotic or alien species"
+        },
+        {
+          "id": "biology-g12-u6-t4-q5-b",
+          "text": "Photosynthesis, respiration, and decomposition"
+        },
+        {
+          "id": "biology-g12-u6-t4-q5-c",
+          "text": "Ocean tides, moonlight, and soil minerals"
+        },
+        {
+          "id": "biology-g12-u6-t4-q5-d",
+          "text": "Crop harvesting and food storage only"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t4-q5-a",
+      "explanation": "The textbook links projected climate changes, land-use change, and the spread of exotic or alien species with limits on some species’ ability to migrate.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/fig-6-5-climate-change-impacts.png",
+    "alt": "Diagram connecting climate changes in temperature, precipitation, and sea-level rise with health, agriculture, forest, water, coastal, and species impacts.",
+    "caption": "Figure 6.5. Potential climate change impacts (printed p. 340)."
+  }
+}

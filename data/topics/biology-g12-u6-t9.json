@@ -1,0 +1,237 @@
+{
+  "id": "biology-g12-u6-t9",
+  "unitId": "biology-g12-u6",
+  "title": "International Climate Change Conventions",
+  "description": "Introduces international conventions and explains the United Nations Framework Convention on Climate Change and the Kyoto Protocol, including the textbook's account of their objectives and commitments. Based on section 6.3 and subsections 6.3.1–6.3.2, printed pp. 348–351.",
+  "learningObjectives": [
+    "Explain why international conventions are used to address climate change",
+    "Describe the objective of the UNFCCC",
+    "Summarize the Kyoto Protocol and its commitments as described in the textbook"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "cc-t9-h1",
+        "level": 2,
+        "content": "International conventions"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t9-p1",
+        "content": "Climate change is a long-term global problem. Long-term problems generally require stable but flexible policy implementation over time. The textbook explains that international conventions have evolved to address increasingly complex and changing environmental priorities."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t9-h2",
+        "level": 2,
+        "content": "United Nations Framework Convention on Climate Change"
+      },
+      {
+        "type": "definition",
+        "id": "cc-t9-d1",
+        "title": "UNFCCC",
+        "content": "The United Nations Framework Convention on Climate Change, agreed in 1992, is the main international treaty to combat dangerous human interference with the climate system, in part by stabilizing greenhouse gas concentrations in the atmosphere."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t9-p1b",
+        "content": "Its objective is to prevent dangerous human-made interference with the global climate system. The textbook states that Ethiopia and all its member countries are among the 197 Parties to the Convention."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t9-h3",
+        "level": 2,
+        "content": "Kyoto Protocol on Climate Change"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t9-p2",
+        "content": "The Kyoto Protocol was adopted on 11 December 1997. It operationalizes the UNFCCC by committing industrialized countries and economies in transition to limit and reduce greenhouse gas emissions in accordance with agreed individual targets."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t9-p3",
+        "content": "The textbook states that industrialized countries were legally obliged to cut greenhouse gas emissions by 5% from 1990 levels during 2008–2012. Developing countries—including China, India, Brazil, and South Africa—would face no restriction on their emissions under this arrangement but were encouraged to adopt policies promoting greener growth."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t9-p4",
+        "content": "The Kyoto Protocol offered market mechanisms to help countries meet targets, including enabling richer countries to offset emissions by investing in low-carbon projects in poorer parts of the world. The textbook also mentions the Doha Amendment and the Paris Climate Agreement as other accords that tried to curb the global-warming crisis."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t9-h4",
+        "level": 2,
+        "content": "Copenhagen and key provisions"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t9-p5",
+        "content": "The textbook describes the 2009 Copenhagen meeting (COP15), where countries proposed national contributions (INDCs). It lists three key provisions: holding the increase in global average temperature to well below 2°C above pre-industrial levels while pursuing efforts to limit it to 1.5°C; increasing the ability to adapt to adverse impacts and foster climate resilience and low-greenhouse-gas development without threatening food production; and making finance flows consistent with low-emission and climate-resilient development."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t9-fig1",
+        "content": "Figure 6.13. Climate policy timeline.",
+        "figure": {
+          "src": "/figures/fig-6-13-climate-policy-timeline.png",
+          "alt": "Timeline showing major climate-policy milestones.",
+          "caption": "Figure 6.13. Climate policy timeline."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t9-fig2",
+        "content": "Timeline diagram showing the process of negotiating the Kyoto Protocol (printed p. 350; figure number/caption not visible).",
+        "figure": {
+          "src": "/figures/fig-6-14-kyoto-protocol-process.png",
+          "alt": "Diagram showing the process of negotiating the Kyoto Protocol.",
+          "caption": "Timeline diagram showing the process of negotiating the Kyoto Protocol (printed p. 350; figure number/caption not visible)."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u6-t9-q1",
+      "type": "single_choice",
+      "text": "What is the main objective of the UNFCCC as described in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t9-q1-a",
+          "text": "To increase fossil-fuel production"
+        },
+        {
+          "id": "biology-g12-u6-t9-q1-b",
+          "text": "To prevent dangerous human-made interference with the global climate system"
+        },
+        {
+          "id": "biology-g12-u6-t9-q1-c",
+          "text": "To regulate only local weather forecasts"
+        },
+        {
+          "id": "biology-g12-u6-t9-q1-d",
+          "text": "To replace all national environmental policies"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t9-q1-b",
+      "explanation": "The textbook states that the UNFCCC aims to prevent dangerous man-made interference with the global climate system.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t9-q2",
+      "type": "single_choice",
+      "text": "Which countries were legally obliged under the Kyoto Protocol arrangement described in the textbook to reduce emissions?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t9-q2-a",
+          "text": "All developing countries equally"
+        },
+        {
+          "id": "biology-g12-u6-t9-q2-b",
+          "text": "Industrialized countries and economies in transition"
+        },
+        {
+          "id": "biology-g12-u6-t9-q2-c",
+          "text": "Only island countries"
+        },
+        {
+          "id": "biology-g12-u6-t9-q2-d",
+          "text": "Only countries with tropical forests"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t9-q2-b",
+      "explanation": "The textbook explains that the Kyoto Protocol committed industrialized countries and economies in transition to limit and reduce greenhouse gas emissions.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t9-q3",
+      "type": "single_choice",
+      "text": "Which temperature goal is included among the Copenhagen provisions summarized in the textbook?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t9-q3-a",
+          "text": "Keep warming well below 2°C and pursue efforts to limit it to 1.5°C above pre-industrial levels"
+        },
+        {
+          "id": "biology-g12-u6-t9-q3-b",
+          "text": "Increase global temperature by 3°C"
+        },
+        {
+          "id": "biology-g12-u6-t9-q3-c",
+          "text": "Keep every country's temperature below 0°C"
+        },
+        {
+          "id": "biology-g12-u6-t9-q3-d",
+          "text": "Limit ocean temperature to 1.5°C"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t9-q3-a",
+      "explanation": "The textbook lists holding global average temperature rise well below 2°C and pursuing efforts to limit it to 1.5°C above pre-industrial levels.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t9-q4",
+      "type": "single_choice",
+      "text": "In which year was the United Nations Framework Convention on Climate Change agreed?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t9-q4-a",
+          "text": "1987"
+        },
+        {
+          "id": "biology-g12-u6-t9-q4-b",
+          "text": "1992"
+        },
+        {
+          "id": "biology-g12-u6-t9-q4-c",
+          "text": "1997"
+        },
+        {
+          "id": "biology-g12-u6-t9-q4-d",
+          "text": "2009"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t9-q4-b",
+      "explanation": "The textbook states that the UNFCCC was agreed in 1992.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u6-t9-q5",
+      "type": "single_choice",
+      "text": "When was the Kyoto Protocol adopted?",
+      "options": [
+        {
+          "id": "biology-g12-u6-t9-q5-a",
+          "text": "11 December 1997"
+        },
+        {
+          "id": "biology-g12-u6-t9-q5-b",
+          "text": "1 January 1992"
+        },
+        {
+          "id": "biology-g12-u6-t9-q5-c",
+          "text": "15 December 2009"
+        },
+        {
+          "id": "biology-g12-u6-t9-q5-d",
+          "text": "20 November 2015"
+        }
+      ],
+      "correctOptionId": "biology-g12-u6-t9-q5-a",
+      "explanation": "The textbook states that the Kyoto Protocol was adopted on 11 December 1997.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ],
+  "figure": {
+    "src": "/figures/fig-6-13-climate-policy-timeline.png",
+    "alt": "Timeline showing milestones in international climate policy, including the UNFCCC, Kyoto Protocol, and later COP decisions.",
+    "caption": "Figure 6.13. Climate Policy Timeline (printed p. 349)."
+  }
+}

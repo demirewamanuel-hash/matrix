@@ -1,0 +1,224 @@
+{
+  "id": "biology-g12-u5-t1",
+  "unitId": "biology-g12-u5",
+  "title": "Body Coordination and the Nervous System",
+  "description": "Introduces nervous and hormonal coordination, compares their speed and duration, and explains the main functions and divisions of the nervous system.",
+  "learningObjectives": [
+    "Compare nervous and hormonal coordination",
+    "Describe the central and peripheral divisions of the nervous system",
+    "Identify sensory input, integration and motor output"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t1-h1",
+        "level": 2,
+        "content": "Body coordination"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t1-p1",
+        "content": "There are two main forms of coordination in animals: nervous coordination and hormonal coordination. The nervous system and endocrine system are the two important systems responsible for body coordination. The nervous system uses nerve cells to pass electrical impulses. Neurotransmitters are secreted directly onto target cells. The endocrine system produces hormones that are transported in blood plasma to target cells, which have specific receptors on their cell-surface membranes."
+      },
+      {
+        "type": "table",
+        "id": "u5t1-table1",
+        "headers": [
+          "Feature",
+          "Nervous system",
+          "Endocrine system"
+        ],
+        "rows": [
+          [
+            "Speed of action",
+            "Seconds",
+            "Minutes to hours (even days)"
+          ],
+          [
+            "Duration of action",
+            "Seconds to minutes",
+            "Minutes to days"
+          ],
+          [
+            "Method of transmitting messages",
+            "Electrical",
+            "Chemical"
+          ],
+          [
+            "Transport method",
+            "Neurones",
+            "Hormones"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "u5t1-h2",
+        "level": 2,
+        "content": "The nervous system"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t1-p2",
+        "content": "The nervous system is responsible for receiving and processing sensory information from both external and internal environments. It has two major divisions: the central nervous system (CNS), consisting of the brain and spinal cord, and the peripheral nervous system (PNS), consisting of nerves outside the CNS."
+      },
+      {
+        "type": "list",
+        "id": "u5t1-l1",
+        "ordered": false,
+        "items": [
+          "Sensory input: sensory receptors in the skin and other organs respond to external and internal stimuli and send nerve signals through the PNS to the CNS.",
+          "Information processing and integration: the CNS sums up and processes input received from throughout the body.",
+          "Motor output: nerve signals travel from the CNS through the PNS to muscles, glands and organs."
+        ]
+      },
+      {
+        "type": "figure",
+        "id": "u5t1-f1",
+        "figure": {
+          "src": "/figures/figure-5-1.png",
+          "alt": "Nervous system divisions and brief functions",
+          "caption": "Figure 5.1 — Nervous system divisions and brief functions. Source: Grade 12 Biology, printed page 239."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t1-q1",
+      "type": "single_choice",
+      "text": "Which two systems are primarily responsible for coordinating activities in the human body?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t1-q1-a",
+          "text": "Digestive and respiratory systems"
+        },
+        {
+          "id": "biology-g12-u5-t1-q1-b",
+          "text": "Nervous and endocrine systems"
+        },
+        {
+          "id": "biology-g12-u5-t1-q1-c",
+          "text": "Skeletal and muscular systems"
+        },
+        {
+          "id": "biology-g12-u5-t1-q1-d",
+          "text": "Urinary and circulatory systems"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t1-q1-b",
+      "explanation": "The nervous system coordinates rapid responses using nerve impulses, while the endocrine system uses hormones.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t1-q2",
+      "type": "single_choice",
+      "text": "Which feature best distinguishes nervous coordination from hormonal coordination?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t1-q2-a",
+          "text": "It always acts more slowly"
+        },
+        {
+          "id": "biology-g12-u5-t1-q2-b",
+          "text": "It uses chemical messengers carried in blood only"
+        },
+        {
+          "id": "biology-g12-u5-t1-q2-c",
+          "text": "It generally produces rapid and targeted responses"
+        },
+        {
+          "id": "biology-g12-u5-t1-q2-d",
+          "text": "It affects every cell in the body equally"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t1-q2-c",
+      "explanation": "Nerve impulses travel along neurons and usually produce rapid responses in particular effectors.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t1-q3",
+      "type": "single_choice",
+      "text": "A stimulus is best described as:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t1-q3-a",
+          "text": "A change that can be detected by a receptor"
+        },
+        {
+          "id": "biology-g12-u5-t1-q3-b",
+          "text": "A response made by a muscle"
+        },
+        {
+          "id": "biology-g12-u5-t1-q3-c",
+          "text": "A hormone released by a gland"
+        },
+        {
+          "id": "biology-g12-u5-t1-q3-d",
+          "text": "A connection between two bones"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t1-q3-a",
+      "explanation": "A stimulus is a detectable change in the internal or external environment.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t1-q4",
+      "type": "single_choice",
+      "text": "Which sequence correctly represents a simple response pathway?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t1-q4-a",
+          "text": "Effector → receptor → coordinator"
+        },
+        {
+          "id": "biology-g12-u5-t1-q4-b",
+          "text": "Receptor → coordinator → effector"
+        },
+        {
+          "id": "biology-g12-u5-t1-q4-c",
+          "text": "Coordinator → effector → receptor"
+        },
+        {
+          "id": "biology-g12-u5-t1-q4-d",
+          "text": "Receptor → effector → coordinator"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t1-q4-b",
+      "explanation": "A receptor detects a stimulus, a coordinating centre processes information, and an effector carries out the response.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t1-q5",
+      "type": "single_choice",
+      "text": "Which statement about effectors is correct?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t1-q5-a",
+          "text": "They detect all stimuli"
+        },
+        {
+          "id": "biology-g12-u5-t1-q5-b",
+          "text": "They interpret sensory information in the brain"
+        },
+        {
+          "id": "biology-g12-u5-t1-q5-c",
+          "text": "They produce a response, such as muscle contraction or gland secretion"
+        },
+        {
+          "id": "biology-g12-u5-t1-q5-d",
+          "text": "They carry impulses only toward the CNS"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t1-q5-c",
+      "explanation": "Effectors are muscles or glands that produce the response to a stimulus.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

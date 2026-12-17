@@ -1,0 +1,258 @@
+{
+  "id": "biology-g12-u5-t17",
+  "unitId": "biology-g12-u5",
+  "title": "Reproductive, Pineal and Thymus Glands",
+  "description": "Describes gonadal hormones and puberty, melatonin and circadian rhythms, and thymosin from the thymus gland.",
+  "learningObjectives": [
+    "Describe the roles of estrogen, progesterone and testosterone",
+    "Explain the role of FSH and LH in puberty",
+    "Describe melatonin and circadian rhythms",
+    "Identify the role of thymosin"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t17-h1",
+        "level": 2,
+        "content": "Gonads and puberty"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t17-p1",
+        "content": "The gonads are endocrine glands that produce sex hormones. The testes in boys and ovaries in girls become active at puberty. Physical changes occur in response to hormones released by the brain and gonads."
+      },
+      {
+        "type": "figure",
+        "id": "u5t17-f1",
+        "figure": {
+          "src": "/figures/figure-5-46.png",
+          "alt": "Hormones produced by testes and ovaries",
+          "caption": "Figure 5.46 — Hormones produced by testes and ovaries. Source: Grade 12 Biology, printed page 311."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t17-h2",
+        "level": 2,
+        "content": "Ovarian hormones"
+      },
+      {
+        "type": "list",
+        "id": "u5t17-l1",
+        "ordered": false,
+        "items": [
+          "Follicle-stimulating hormone (FSH) from the anterior pituitary stimulates the ovaries to become active and produce hormones.",
+          "Estrogen is secreted by follicle cells of the ovary. It promotes maturation of the ovum and growth of blood vessels in the uterine endometrium in preparation for possible fertilization. It also contributes to female secondary sex characteristics.",
+          "After a mature follicle releases an ovum, it becomes the corpus luteum and secretes progesterone as well as estrogen. LH from the anterior pituitary stimulates this process. Progesterone promotes glycogen storage and further growth of blood vessels in the endometrium and development of secretory cells in the mammary glands."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "u5t17-h3",
+        "level": 2,
+        "content": "Testicular hormone"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t17-p2",
+        "content": "The testes are male sex organs and endocrine glands. Interstitial (Leydig) cells secrete testosterone, which supports development of male secondary sexual characteristics. The textbook describes FSH from the pituitary as stimulating the male gonads to develop and produce testosterone during puberty."
+      },
+      {
+        "type": "figure",
+        "id": "u5t17-f2",
+        "figure": {
+          "src": "/figures/figure-5-47.png",
+          "alt": "Hormones secreted by ovaries and testes",
+          "caption": "Figure 5.47 — Hormones secreted by ovaries and testes. Source: Grade 12 Biology, printed page 313."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t17-h4",
+        "level": 2,
+        "content": "Pineal gland and melatonin"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t17-p3",
+        "content": "The pineal gland is pine-cone shaped and located deep in the cerebrum. It secretes melatonin, which regulates circadian rhythms associated with the 24-hour day–night cycle and the sleep–wake rhythm. Melatonin secretion is suppressed by bright light and increases during the night. The textbook states that melatonin promotes sleep in diurnal animals such as humans and that levels naturally decrease with age."
+      },
+      {
+        "type": "figure",
+        "id": "u5t17-f3",
+        "figure": {
+          "src": "/figures/figure-5-48.png",
+          "alt": "Pineal gland",
+          "caption": "Figure 5.48 — Pineal gland. Source: Grade 12 Biology, printed page 314."
+        }
+      },
+      {
+        "type": "figure",
+        "id": "u5t17-f4",
+        "figure": {
+          "src": "/figures/figure-5-49.png",
+          "alt": "Pineal gland and melatonin",
+          "caption": "Figure 5.49 — Pineal gland and melatonin. Source: Grade 12 Biology, printed page 315."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t17-h5",
+        "level": 2,
+        "content": "Thymus gland"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t17-p4",
+        "content": "The thymus is a diminishing gland located between the lungs. It secretes hormones such as thymosin, which affect the production and maturation of lymphocytes involved in body defence."
+      },
+      {
+        "type": "figure",
+        "id": "u5t17-f5",
+        "figure": {
+          "src": "/figures/figure-5-50.png",
+          "alt": "Thymus gland",
+          "caption": "Figure 5.50 — Thymus gland. Source: Grade 12 Biology, printed page 316."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t17-q1",
+      "type": "single_choice",
+      "text": "Which reproductive hormone is produced by the pituitary gland?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t17-q1-a",
+          "text": "Oestrogen"
+        },
+        {
+          "id": "biology-g12-u5-t17-q1-b",
+          "text": "Testosterone"
+        },
+        {
+          "id": "biology-g12-u5-t17-q1-c",
+          "text": "Follicle-stimulating hormone"
+        },
+        {
+          "id": "biology-g12-u5-t17-q1-d",
+          "text": "Progesterone"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t17-q1-c",
+      "explanation": "The textbook identifies FSH and LH as hormones secreted by the anterior pituitary; estrogen and progesterone are produced by the ovaries, and testosterone by the testes.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t17-q2",
+      "type": "single_choice",
+      "text": "Which hormones are produced by the ovaries?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t17-q2-a",
+          "text": "Oestrogen and progesterone"
+        },
+        {
+          "id": "biology-g12-u5-t17-q2-b",
+          "text": "Insulin and glucagon"
+        },
+        {
+          "id": "biology-g12-u5-t17-q2-c",
+          "text": "Thyroxine and calcitonin"
+        },
+        {
+          "id": "biology-g12-u5-t17-q2-d",
+          "text": "Adrenaline and cortisol"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t17-q2-a",
+      "explanation": "The ovaries produce oestrogens and progesterone, which regulate reproductive functions.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t17-q3",
+      "type": "single_choice",
+      "text": "Which male reproductive hormone is mainly produced by the testes?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t17-q3-a",
+          "text": "Testosterone"
+        },
+        {
+          "id": "biology-g12-u5-t17-q3-b",
+          "text": "Melatonin"
+        },
+        {
+          "id": "biology-g12-u5-t17-q3-c",
+          "text": "Thyroxine"
+        },
+        {
+          "id": "biology-g12-u5-t17-q3-d",
+          "text": "Insulin"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t17-q3-a",
+      "explanation": "Testosterone is produced mainly by the testes and supports male reproductive development and function.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t17-q4",
+      "type": "single_choice",
+      "text": "Which gland secretes melatonin and helps regulate circadian rhythms?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t17-q4-a",
+          "text": "Pineal gland"
+        },
+        {
+          "id": "biology-g12-u5-t17-q4-b",
+          "text": "Thyroid gland"
+        },
+        {
+          "id": "biology-g12-u5-t17-q4-c",
+          "text": "Pancreas"
+        },
+        {
+          "id": "biology-g12-u5-t17-q4-d",
+          "text": "Adrenal cortex"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t17-q4-a",
+      "explanation": "The pineal gland secretes melatonin, which is involved in sleep-wake timing.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t17-q5",
+      "type": "single_choice",
+      "text": "The thymus is associated with the development and maturation of:",
+      "options": [
+        {
+          "id": "biology-g12-u5-t17-q5-a",
+          "text": "T lymphocytes"
+        },
+        {
+          "id": "biology-g12-u5-t17-q5-b",
+          "text": "Red blood cells only"
+        },
+        {
+          "id": "biology-g12-u5-t17-q5-c",
+          "text": "Platelets only"
+        },
+        {
+          "id": "biology-g12-u5-t17-q5-d",
+          "text": "Olfactory receptors"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t17-q5-a",
+      "explanation": "The thymus provides an environment for T lymphocyte maturation.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

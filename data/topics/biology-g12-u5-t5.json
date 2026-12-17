@@ -1,0 +1,261 @@
+{
+  "id": "biology-g12-u5-t5",
+  "unitId": "biology-g12-u5",
+  "title": "Central Nervous System: Brain and Spinal Cord",
+  "description": "Describes the protection and structure of the CNS, the major brain regions, gray and white matter, and the spinal cord.",
+  "learningObjectives": [
+    "Describe the meninges and cerebrospinal fluid",
+    "Identify major brain regions and their functions",
+    "Compare gray and white matter",
+    "Describe the structure of the spinal cord"
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u5t5-h1",
+        "level": 2,
+        "content": "Protection of the central nervous system"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t5-p1",
+        "content": "The CNS consists of the brain and spinal cord. Central nervous tissue is delicate and damaged nerve cells cannot be replaced. The brain is enclosed by the cranium (skull), and the spinal cord is surrounded by the vertebral column. Three protective and nourishing membranes, the meninges, lie between the bony covering and nervous tissue."
+      },
+      {
+        "type": "list",
+        "id": "u5t5-l1",
+        "ordered": false,
+        "items": [
+          "Dura mater: the tough, fibrous outer meningeal layer closest to the skull bone.",
+          "Arachnoid mater: a delicate membrane between dura mater and pia mater. The subarachnoid space contains cerebrospinal fluid (CSF) and some larger blood vessels serving the brain.",
+          "Pia mater: a delicate connective tissue layer that clings tightly to the brain and contains many tiny blood vessels."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t5-p2",
+        "content": "Cerebrospinal fluid (CSF) cushions the brain, supports its weight, protects it from damage, helps maintain uniform pressure around the brain and spinal cord, and allows limited exchange of nutrients and waste products between neurons and CSF."
+      },
+      {
+        "type": "heading",
+        "id": "u5t5-h2",
+        "level": 2,
+        "content": "The brain"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t5-p3",
+        "content": "The brain is composed of the cerebrum, cerebellum and brainstem (medulla)."
+      },
+      {
+        "type": "list",
+        "id": "u5t5-l2",
+        "ordered": false,
+        "items": [
+          "Cerebrum: the largest portion of the human brain, composed of right and left hemispheres. It performs higher functions such as interpreting touch, vision and hearing, speech, reasoning, emotions, learning and fine control of movement.",
+          "Hypothalamus: the centre for homeostatic control of the internal environment. It receives signals about the state of the body and regulates thirst, appetite and body temperature. It also controls sex drive and interacts with the adjacent pituitary gland.",
+          "Thalamus: lies superior to the hypothalamus and inferior to the cerebrum; many of its functions are concerned with sensation.",
+          "Midbrain: acts as a relay station for tracts passing between the cerebrum and spinal cord or cerebellum. The brainstem tracts cross so that each side of the brain controls the opposite side of the body.",
+          "Cerebellum: receives sensory information about body-part position and motor output from the cerebral cortex. It integrates this information and sends impulses to skeletal muscles, maintaining posture and balance and coordinating smooth voluntary movement.",
+          "Brainstem: consists of the medulla oblongata, pons and midbrain. It connects the spinal cord to the rest of the brain. The pons helps regulate breathing and has reflex centres for head movements. The medulla has reflex centres for heartbeat, breathing, blood pressure, vomiting, coughing, sneezing, hiccuping and swallowing."
+        ]
+      },
+      {
+        "type": "figure",
+        "id": "u5t5-f1",
+        "figure": {
+          "src": "/figures/figure-5-9.png",
+          "alt": "Parts of the human brain",
+          "caption": "Figure 5.9 — Parts of the human brain. Source: Grade 12 Biology, printed page 255."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t5-h3",
+        "level": 2,
+        "content": "Gray matter and white matter"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t5-p4",
+        "content": "Gray matter is primarily made up of neuron cell bodies. White matter consists of bundled axons. In the spinal cord, white matter forms the outer layer; in the brain, white matter is predominantly in the interior."
+      },
+      {
+        "type": "figure",
+        "id": "u5t5-f2",
+        "figure": {
+          "src": "/figures/figure-5-10.png",
+          "alt": "White and gray matter of a brain",
+          "caption": "Figure 5.10 — White and gray matter of a brain. Source: Grade 12 Biology, printed page 257."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "u5t5-h4",
+        "level": 2,
+        "content": "The spinal cord"
+      },
+      {
+        "type": "paragraph",
+        "id": "u5t5-p5",
+        "content": "The spinal cord is a tubular structure of nervous tissue extending from the brainstem and continuing down the body before tapering at the conus medullaris. It is protected by the vertebrae. Spinal nerves extend to the arms, legs, trunk and the rest of the body. In the spinal cord, gray matter is in the middle and white matter is on the outside. Afferent nerves enter the CNS and efferent nerves leave it."
+      },
+      {
+        "type": "figure",
+        "id": "u5t5-f3",
+        "figure": {
+          "src": "/figures/figure-5-11.png",
+          "alt": "Spinal cord and spinal nerves",
+          "caption": "Figure 5.11 — Spinal cord and spinal nerves. Source: Grade 12 Biology, printed page 258."
+        }
+      },
+      {
+        "type": "figure",
+        "id": "u5t5-f4",
+        "figure": {
+          "src": "/figures/figure-5-12.png",
+          "alt": "Cross-section of the CNS showing gray and white matter",
+          "caption": "Figure 5.12 — Cross-section of the CNS showing gray and white matter. Source: Grade 12 Biology, printed page 259."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "biology-g12-u5-t5-q1",
+      "type": "single_choice",
+      "text": "Which structures make up the central nervous system?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t5-q1-a",
+          "text": "Brain and spinal cord"
+        },
+        {
+          "id": "biology-g12-u5-t5-q1-b",
+          "text": "Brain and cranial nerves only"
+        },
+        {
+          "id": "biology-g12-u5-t5-q1-c",
+          "text": "Spinal nerves and ganglia"
+        },
+        {
+          "id": "biology-g12-u5-t5-q1-d",
+          "text": "Sensory receptors and muscles"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t5-q1-a",
+      "explanation": "The CNS consists of the brain and spinal cord.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t5-q2",
+      "type": "single_choice",
+      "text": "Which protective membranes surround the brain and spinal cord?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t5-q2-a",
+          "text": "Pleura"
+        },
+        {
+          "id": "biology-g12-u5-t5-q2-b",
+          "text": "Meninges"
+        },
+        {
+          "id": "biology-g12-u5-t5-q2-c",
+          "text": "Pericardium"
+        },
+        {
+          "id": "biology-g12-u5-t5-q2-d",
+          "text": "Peritoneum"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t5-q2-b",
+      "explanation": "The meninges are three connective-tissue membranes that protect and support the CNS.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t5-q3",
+      "type": "single_choice",
+      "text": "Which meningeal layer lies closest to and closely follows the surface of the brain?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t5-q3-a",
+          "text": "Dura mater"
+        },
+        {
+          "id": "biology-g12-u5-t5-q3-b",
+          "text": "Arachnoid mater"
+        },
+        {
+          "id": "biology-g12-u5-t5-q3-c",
+          "text": "Pia mater"
+        },
+        {
+          "id": "biology-g12-u5-t5-q3-d",
+          "text": "Periosteum"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t5-q3-c",
+      "explanation": "The pia mater is the delicate innermost layer that adheres closely to the brain.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t5-q4",
+      "type": "single_choice",
+      "text": "What is one important function of cerebrospinal fluid (CSF)?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t5-q4-a",
+          "text": "Digesting proteins"
+        },
+        {
+          "id": "biology-g12-u5-t5-q4-b",
+          "text": "Cushioning the brain and helping protect it from injury"
+        },
+        {
+          "id": "biology-g12-u5-t5-q4-c",
+          "text": "Producing red blood cells"
+        },
+        {
+          "id": "biology-g12-u5-t5-q4-d",
+          "text": "Carrying oxygen to the lungs"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t5-q4-b",
+      "explanation": "CSF cushions the CNS and helps maintain a stable environment around the brain and spinal cord.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "biology-g12-u5-t5-q5",
+      "type": "single_choice",
+      "text": "Which part of the brain is especially important for balance and coordination of movement?",
+      "options": [
+        {
+          "id": "biology-g12-u5-t5-q5-a",
+          "text": "Cerebellum"
+        },
+        {
+          "id": "biology-g12-u5-t5-q5-b",
+          "text": "Thalamus"
+        },
+        {
+          "id": "biology-g12-u5-t5-q5-c",
+          "text": "Hypothalamus"
+        },
+        {
+          "id": "biology-g12-u5-t5-q5-d",
+          "text": "Medulla oblongata"
+        }
+      ],
+      "correctOptionId": "biology-g12-u5-t5-q5-a",
+      "explanation": "The cerebellum integrates sensory and motor information to coordinate movement, posture and balance.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}
