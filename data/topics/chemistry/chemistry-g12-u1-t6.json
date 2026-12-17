@@ -1,0 +1,143 @@
+{
+  "id": "chemistry-g12-u1-t6",
+  "unitId": "chemistry-g12-u1",
+  "title": "Understanding the $\\mathrm{pH}$ and $\\mathrm{pOH}$ Scales",
+  "description": "Grade 12 Chemistry, Unit 1. Covers understanding the ph and poh scales. Based on the supplied Chemistry Grade 12 textbook, printed pp. 18–21.",
+  "learningObjectives": [
+    "Define $\\mathrm{pH}$ and $\\mathrm{pOH}$.",
+    "Calculate $\\mathrm{pH}$ or $\\mathrm{pOH}$ from ion concentration.",
+    "Calculate ion concentration from $\\mathrm{pH}$ or $\\mathrm{pOH}$.",
+    "Use $\\mathrm{pH}$ + $\\mathrm{pOH} = 14.00$ at $25 \\,^\\circ\\mathrm{C}$ to relate the two scales."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "ab-u1-h14",
+        "level": 3,
+        "content": "The $\\mathrm{pH}$ and $\\mathrm{pOH}$ scales"
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d11",
+        "term": "$\\mathrm{pH}$",
+        "content": "The negative logarithm of the molar hydronium-ion concentration: $\\mathrm{pH} = -\\log[H_{3}O^{+}]$. The textbook also writes $[H^{+}]$ for $[H_{3}O^{+}]$ in this relationship."
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d12",
+        "term": "$\\mathrm{pOH}$",
+        "content": "The negative logarithm of the molar hydroxide-ion concentration: $\\mathrm{pOH} = -\\log[OH^{-}]$. Its inverse relation is $[OH^{-}] = 10^{-\\mathrm{pOH}}$."
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p020",
+        "content": "The $\\mathrm{pH}$ scale expresses hydronium concentration conveniently because the concentrations may be very small. A lower $\\mathrm{pH}$ indicates a higher hydronium concentration and greater acidity; a higher $\\mathrm{pH}$ indicates a lower hydronium concentration and greater basicity. $\\mathrm{pH}$ is dimensionless. The textbook notes that although many $\\mathrm{pH}$ meters display 1–14, $\\mathrm{pH}$ values can lie below 1 or above 14. (Printed pp. 18–19.)"
+      },
+      {
+        "type": "list",
+        "id": "ab-u1-l04",
+        "ordered": false,
+        "items": [
+          "At $25 \\,^\\circ\\mathrm{C}$, neutral: $\\mathrm{pH} = 7$; acidic: $\\mathrm{pH} < 7$; basic: $\\mathrm{pH} > 7$.",
+          "At $25 \\,^\\circ\\mathrm{C}$, $\\mathrm{pH}$ + $\\mathrm{pOH} = pK_{w} = 14.00$.",
+          "For calculations at $25 \\,^\\circ\\mathrm{C}$: $[H_{3}O^{+}] = 10^{-\\mathrm{pH}}$ and $[OH^{-}] = 10^{-\\mathrm{pOH}}$."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p021",
+        "content": "Figure 1.1 on printed p. 19 shows a laboratory $\\mathrm{pH}$ meter with an electrode placed in a solution. The instrument is used to determine the $\\mathrm{pH}$ of a solution."
+      },
+      {
+        "type": "example",
+        "id": "ab-u1-ex10",
+        "title": "Textbook Example 1.4: $\\mathrm{pH}$ and $\\mathrm{pOH}$ calculations",
+        "content": "(a) For a juice solution with $[H_{3}O^{+}] = 5.0 \\times 10^{-3}\\,\\mathrm{M}$, $\\mathrm{pH} = -\\log(5.0 \\times 10^{-3}) = 2.3$, and $\\mathrm{pOH} = 14 - 2.3 = 11.7$. (b) For blood at $\\mathrm{pH} = 7.40$, $\\mathrm{pOH} = 6.60$; $[H_{3}O^{+}] = 10^{-7.40} = 4.0 \\times 10^{-8}\\,\\mathrm{M}$ and $[OH^{-}] = 10^{-6.60} = 2.51 \\times 10^{-7}\\,\\mathrm{M}$. (Printed p. 21.)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u1-t6-q1",
+      "type": "single_choice",
+      "text": "What is the $\\mathrm{pH}$ of a solution with $[H_{3}O^{+}] = 5.0 \\times 10^{-3}\\,\\mathrm{M}$?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t6-q1-a",
+          "text": "2.30"
+        },
+        {
+          "id": "chemistry-g12-u1-t6-q1-b",
+          "text": "3.00"
+        },
+        {
+          "id": "chemistry-g12-u1-t6-q1-c",
+          "text": "11.70"
+        },
+        {
+          "id": "chemistry-g12-u1-t6-q1-d",
+          "text": "5.00"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t6-q1-a",
+      "explanation": "$\\mathrm{pH} = -\\log(5.0 \\times 10^{-3}) \\approx 2.30$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t6-q2",
+      "type": "single_choice",
+      "text": "A solution has $[OH^{-}] = 1.0 \\times 10^{-4}\\,\\mathrm{M}$ at $25 \\,^\\circ\\mathrm{C}$. What is its $\\mathrm{pOH}$?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t6-q2-a",
+          "text": "4.00"
+        },
+        {
+          "id": "chemistry-g12-u1-t6-q2-b",
+          "text": "10.00"
+        },
+        {
+          "id": "chemistry-g12-u1-t6-q2-c",
+          "text": "7.00"
+        },
+        {
+          "id": "chemistry-g12-u1-t6-q2-d",
+          "text": "14.00"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t6-q2-a",
+      "explanation": "$\\mathrm{pOH} = -\\log[OH^{-}] = -\\log(1.0 \\times 10^{-4}) = 4.00$.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t6-q3",
+      "type": "single_choice",
+      "text": "At $25 \\,^\\circ\\mathrm{C}$, a solution has $\\mathrm{pH} = 4.50$. Which expression gives its hydronium-ion concentration?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t6-q3-a",
+          "text": "$10^{4.50}\\,\\mathrm{M}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t6-q3-b",
+          "text": "$10^{-4.50}\\,\\mathrm{M}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t6-q3-c",
+          "text": "$14 - 4.50$"
+        },
+        {
+          "id": "chemistry-g12-u1-t6-q3-d",
+          "text": "$4.50 \\times 10^{-7}\\,\\mathrm{M}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t6-q3-b",
+      "explanation": "Rearranging $\\mathrm{pH} = -\\log[H_{3}O^{+}]$ gives $[H_{3}O^{+}] = 10^{-\\mathrm{pH}}$. Therefore, for $\\mathrm{pH} = 4.50$, the concentration is $10^{-4.50}\\,\\mathrm{M}$.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

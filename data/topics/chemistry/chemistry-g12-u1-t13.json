@@ -1,0 +1,138 @@
+{
+  "id": "chemistry-g12-u1-t13",
+  "unitId": "chemistry-g12-u1",
+  "title": "Acid-Base Indicators and Color Changes",
+  "description": "Grade 12 Chemistry, Unit 1. Covers acid-base indicators and color changes. Based on the supplied Chemistry Grade 12 textbook, printed pp. 42–43.",
+  "learningObjectives": [
+    "Explain how indicator equilibria produce different colors in acidic and basic solutions.",
+    "Identify common indicators and their transition ranges.",
+    "Select an indicator based on the $\\mathrm{pH}$ range shown in the textbook."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "ab-u1-h28",
+        "level": 2,
+        "content": "1.5 Acid–Base Indicators and Titrations"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p046",
+        "content": "This section explains how indicators change color, how equivalents and normality describe acid/base reacting capacity, and how titration determines the amount or concentration of an acid or base. (Printed pp. 42–48.)"
+      },
+      {
+        "type": "heading",
+        "id": "ab-u1-h29",
+        "level": 3,
+        "content": "1.5.1 Acid–Base Indicators"
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d19",
+        "term": "Acid–base indicator",
+        "content": "A weak organic acid (represented as $HIn$) or weak organic base (represented as $In^{-}$) whose color depends on the $\\mathrm{pH}$ of the solution."
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p047",
+        "content": "For the indicator equilibrium $HIn + H_{2}O \\rightleftharpoons H_{3}O^{+} + In^{-}$, the non-ionized form $HIn$ has the acid color and the ionized form $In^{-}$ has the base color. In an acidic solution, the higher hydronium concentration shifts the equilibrium to the left, so the acid color predominates. In a basic solution, the equilibrium shifts to the right, so the base color predominates. (Printed pp. 42–43.)"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p048",
+        "content": "Indicators are commonly supplied as solutions; a few drops are added during titration. Indicator solution can also be used to impregnate porous paper, which becomes $\\mathrm{pH}$ test paper when dried and later moistened by a test solution. (Printed p. 43.)"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p049",
+        "content": "Table 1.5 on printed p. 43 lists common indicators and their color-transition ranges:"
+      },
+      {
+        "type": "list",
+        "id": "ab-u1-l07",
+        "ordered": false,
+        "items": [
+          "Methyl violet: yellow in acid, violet in base; $\\mathrm{pH}$ range 0.0–1.6.",
+          "Methyl orange: red in acid, yellow in base; $\\mathrm{pH}$ range 3.2–4.4.",
+          "Bromcresol green: yellow in acid, blue in base; $\\mathrm{pH}$ range 3.8–5.4.",
+          "Methyl red: red in acid, yellow in base; $\\mathrm{pH}$ range 4.8–6.0.",
+          "Litmus: red in acid, blue in base; $\\mathrm{pH}$ range 5.0–8.0.",
+          "Phenolphthalein: colorless in acid, pink in base; $\\mathrm{pH}$ range 8.2–10.0."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p050",
+        "content": "The transition ranges are also shown in Figure 1.5, reproducing the ranges and color descriptions listed in Table 1.5.",
+        "figure": {
+          "src": "/figures/fig-1-6-indicator-transition-ranges.png",
+          "alt": "Horizontal range chart for methyl violet, methyl orange, bromcresol green, methyl red, litmus and phenolphthalein showing their textbook $\\mathrm{pH}$ transition intervals and color changes.",
+          "caption": "Figure 1.5. Indicator color-transition intervals from Table 1.5."
+        }
+      },
+      {
+        "type": "example",
+        "id": "ab-u1-ex19",
+        "title": "Textbook Example 1.10: $\\mathrm{pH}$ of an acetic-acid/acetate buffer",
+        "content": "For a buffer containing $0.40\\,\\mathrm{M}$ $CH_{3}COOH$ and $0.20\\,\\mathrm{M}$ $CH_{3}COO^{-}$, with $K_{a} = 1.8 \\times 10^{-5}$, the textbook calculates $[H_{3}O^{+}] = K_{a} \\times \\frac{[CH_{3}COOH]}{[CH_{3}COO^{-}]} = 3.6 \\times 10^{-5}\\,\\mathrm{M}$. Therefore $\\mathrm{pH} = -\\log(3.6 \\times 10^{-5}) = 4.44$, so the solution is acidic. (Printed p. 43.)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u1-t13-q1",
+      "type": "single_choice",
+      "text": "What are the acid and base colors of phenolphthalein in Table 1.5?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t13-q1-a",
+          "text": "Red and yellow"
+        },
+        {
+          "id": "chemistry-g12-u1-t13-q1-b",
+          "text": "Yellow and blue"
+        },
+        {
+          "id": "chemistry-g12-u1-t13-q1-c",
+          "text": "Colorless and pink"
+        },
+        {
+          "id": "chemistry-g12-u1-t13-q1-d",
+          "text": "Blue and red"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t13-q1-c",
+      "explanation": "The textbook table lists phenolphthalein as colorless in acid and pink in base, with $\\mathrm{pH}$ range 8.2–10.0.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t13-q2",
+      "type": "single_choice",
+      "text": "Which indicator has the transition range 3.2–4.4 in Table 1.5?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t13-q2-a",
+          "text": "Methyl orange"
+        },
+        {
+          "id": "chemistry-g12-u1-t13-q2-b",
+          "text": "Litmus"
+        },
+        {
+          "id": "chemistry-g12-u1-t13-q2-c",
+          "text": "Methyl violet"
+        },
+        {
+          "id": "chemistry-g12-u1-t13-q2-d",
+          "text": "Phenolphthalein"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t13-q2-a",
+      "explanation": "Methyl orange changes from red to yellow over $\\mathrm{pH} = 3.2$–4.4.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

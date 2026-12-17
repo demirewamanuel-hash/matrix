@@ -1,0 +1,212 @@
+{
+  "id": "chemistry-g12-u1-t12",
+  "unitId": "chemistry-g12-u1",
+  "title": "Hydrolysis of Salts",
+  "description": "Grade 12 Chemistry, Unit 1. Covers hydrolysis of salts. Based on the supplied Chemistry Grade 12 textbook, printed pp. 39–41.",
+  "learningObjectives": [
+    "Define salt hydrolysis.",
+    "Predict whether salts from strong and weak parent acids/bases produce acidic, basic or neutral solutions.",
+    "Use $K_{a}$ and $K_{b}$ comparisons for salts formed from weak acids and weak bases."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "ab-u1-h23",
+        "level": 2,
+        "content": "1.4 Hydrolysis of Salts"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p038",
+        "content": "Salt hydrolysis is the interaction of the anion, cation, or both ions of a salt with water. Whether a salt solution is acidic, basic or neutral depends on the strengths of the parent acid and base and on whether the salt ions react with water. (Printed pp. 39–41.)"
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d18",
+        "term": "Salt hydrolysis",
+        "content": "The interaction of the anion and/or cation of a salt with water."
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p039",
+        "content": "Hydrolysis is described in the textbook as a reaction in which water participates in breaking or rearranging chemical bonds; in salt hydrolysis, an ion from the salt reacts with water and changes the hydronium- or hydroxide-ion concentration. (Printed p. 39.)"
+      },
+      {
+        "type": "heading",
+        "id": "ab-u1-h24",
+        "level": 3,
+        "content": "1.4.1 Salt of a strong acid and a strong base"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p040",
+        "content": "For $HCl$ and $NaOH$, the neutralization reaction is $NaOH(aq) + HCl(aq) \\rightarrow NaCl(aq) + H_{2}O(l)$, with net ionic equation $H^{+}(aq) + OH^{-}(aq) \\rightarrow H_{2}O(l)$. The chloride ion is the weak conjugate base of a strong acid and does not hydrolyze appreciably; sodium is the weak conjugate acid of a strong base and also does not hydrolyze appreciably. The salt solution is neutral, $\\mathrm{pH} = 7$. (Printed p. 39.)"
+      },
+      {
+        "type": "heading",
+        "id": "ab-u1-h25",
+        "level": 3,
+        "content": "1.4.2 Salt of a weak acid and a strong base"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p041",
+        "content": "Acetic acid and sodium hydroxide form sodium acetate: $CH_{3}COOH + NaOH \\rightarrow CH_{3}COONa + H_{2}O$. The acetate ion reacts with water: $CH_{3}COO^{-}(aq) + H_{2}O(l) \\rightleftharpoons CH_{3}COOH(aq) + OH^{-}(aq)$. The generated $OH^{-}$ makes the solution basic; the textbook states that such salt solutions have $\\mathrm{pH}$ greater than 7. (Printed p. 40.)"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p042",
+        "content": "Activity 1.8 asks students to analyze $Na_{2}CO_{3}$ by identifying the parent acid and base, the ion(s) that hydrolyze, and the resulting solution character. The unit gives this as a practice application of the same classification. (Printed p. 40.)"
+      },
+      {
+        "type": "heading",
+        "id": "ab-u1-h26",
+        "level": 3,
+        "content": "1.4.3 Salt of a strong acid and a weak base"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p043",
+        "content": "Ammonium chloride, $NH_{4}Cl$, is formed from ammonia, a weak base, and $HCl$, a strong acid. Chloride is a very weak base and does not accept a proton to a measurable extent. Ammonium reacts with water: $NH_{4}^{+}(aq) + H_{2}O(l) \\rightleftharpoons H_{3}O^{+}(aq) + NH_{3}(aq)$. This increases hydronium concentration, so the solution is acidic. (Printed pp. 40–41.)"
+      },
+      {
+        "type": "heading",
+        "id": "ab-u1-h27",
+        "level": 3,
+        "content": "1.4.4 Salt of a weak acid and a weak base"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p044",
+        "content": "Both the cation and anion can undergo hydrolysis. Compare $K_{a}$ for the acidic cation with $K_{b}$ for the basic anion: if $K_{a}$ is greater than $K_{b}$, the solution is acidic; if $K_{a}$ is less than $K_{b}$, it is basic; if they are equal, it is neutral. (Printed p. 41.)"
+      },
+      {
+        "type": "example",
+        "id": "ab-u1-ex18",
+        "title": "Textbook example: ammonium formate",
+        "content": "The textbook states that ammonium formate, $NH_{4}CHO_{2}$, gives a slightly acidic solution because $K_{a}$ for $NH_{4}^{+}$ is $5.6 \\times 10^{-10}$, which is larger than $K_{b}$ for formate, $CHO_{2}^{-}$, at $5.9 \\times 10^{-11}$. (Printed p. 41.)"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p045",
+        "content": "Figure 1.4 organizes the four salt categories from Section 1.4. For weak-acid/weak-base salts, it applies the textbook’s comparison of $K_{a}$ and $K_{b}$ rather than assigning a fixed $\\mathrm{pH}$ to every such salt.",
+        "figure": {
+          "src": "/figures/fig-1-4-salt-hydrolysis-classification.png",
+          "alt": "Decision flowchart for salt hydrolysis: strong/strong neutral; weak-acid/strong-base basic; strong-acid/weak-base acidic; weak/weak determined by comparing $K_{a}$ and $K_{b}$.",
+          "caption": "Figure 1.4. Predicting salt-solution behavior from parent acid/base strengths."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u1-t12-q1",
+      "type": "single_choice",
+      "text": "Which salt is expected to produce a neutral solution because it comes from a strong acid and a strong base?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t12-q1-a",
+          "text": "$NaCl$"
+        },
+        {
+          "id": "chemistry-g12-u1-t12-q1-b",
+          "text": "$CH_{3}COONa$"
+        },
+        {
+          "id": "chemistry-g12-u1-t12-q1-c",
+          "text": "$NH_{4}Cl$"
+        },
+        {
+          "id": "chemistry-g12-u1-t12-q1-d",
+          "text": "$NH_{4}CHO_{2}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t12-q1-a",
+      "explanation": "The unit explains that $NaCl$ ions do not undergo appreciable hydrolysis, so its solution is neutral.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t12-q2",
+      "type": "single_choice",
+      "text": "Why is sodium acetate solution basic?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t12-q2-a",
+          "text": "$Na^{+}$ produces $OH^{-}$ directly."
+        },
+        {
+          "id": "chemistry-g12-u1-t12-q2-b",
+          "text": "$CH_{3}COO^{-}$ reacts with water and produces $OH^{-}$."
+        },
+        {
+          "id": "chemistry-g12-u1-t12-q2-c",
+          "text": "$Cl^{-}$ accepts $H^{+}$."
+        },
+        {
+          "id": "chemistry-g12-u1-t12-q2-d",
+          "text": "The salt contains a strong acid anion."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t12-q2-b",
+      "explanation": "Acetate, the conjugate base of a weak acid, hydrolyzes: $CH_{3}COO^{-} + H_{2}O \\rightleftharpoons CH_{3}COOH + OH^{-}$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t12-q3",
+      "type": "single_choice",
+      "text": "Which ion causes an $NH_{4}Cl$ solution to be acidic in the textbook explanation?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t12-q3-a",
+          "text": "$Cl^{-}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t12-q3-b",
+          "text": "$Na^{+}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t12-q3-c",
+          "text": "$NH_{4}^{+}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t12-q3-d",
+          "text": "$OH^{-}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t12-q3-c",
+      "explanation": "$NH_{4}^{+}$ reacts with water to form $H_{3}O^{+}$ and $NH_{3}$; chloride does not hydrolyze appreciably.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t12-q4",
+      "type": "single_choice",
+      "text": "For a salt formed from a weak acid and a weak base, what comparison does the textbook use to predict solution character?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t12-q4-a",
+          "text": "Compare the molar masses."
+        },
+        {
+          "id": "chemistry-g12-u1-t12-q4-b",
+          "text": "Compare $K_{a}$ of the cation and $K_{b}$ of the anion."
+        },
+        {
+          "id": "chemistry-g12-u1-t12-q4-c",
+          "text": "Compare the volumes of the parent solutions only."
+        },
+        {
+          "id": "chemistry-g12-u1-t12-q4-d",
+          "text": "Compare $\\mathrm{pH}$ and $\\mathrm{pOH}$ before mixing."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t12-q4-b",
+      "explanation": "The unit states that $K_{a} > K_{b} gives acidic$, $K_{a} < K_{b} gives basic$, and equality gives neutral solution.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

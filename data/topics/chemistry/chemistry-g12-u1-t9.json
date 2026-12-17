@@ -1,0 +1,99 @@
+{
+  "id": "chemistry-g12-u1-t9",
+  "unitId": "chemistry-g12-u1",
+  "title": "Weak Base Equilibrium and Base Dissociation Constant ($K_{b}$)",
+  "description": "Grade 12 Chemistry, Unit 1. Covers weak base equilibrium and base dissociation constant (kb). Based on the supplied Chemistry Grade 12 textbook, printed pp. 29–31.",
+  "learningObjectives": [
+    "Write the ionization equilibrium and $K_{b}$ expression for a weak base.",
+    "Use an ICE arrangement to determine equilibrium hydroxide concentration.",
+    "Calculate $\\mathrm{pOH}$ and $\\mathrm{pH}$ for a weak-base solution."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "ab-u1-h18",
+        "level": 3,
+        "content": "Base-dissociation constant, $K_{b}$"
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d15",
+        "term": "Base-dissociation constant, $K_{b}$",
+        "content": "For $B(aq) + H_{2}O(l) \\rightleftharpoons HB^{+}(aq) + OH^{-}(aq)$, $K_{b} = \\frac{[HB^{+}][OH^{-}]}{[B]}$."
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p027",
+        "content": "Weak-base calculations follow the same equilibrium method used for weak acids, but hydroxide concentration is calculated first. For ammonia: $NH_{3}(aq) + H_{2}O(l) \\rightleftharpoons NH_{4}^{+}(aq) + OH^{-}(aq)$. A larger $K_{b}$ indicates a stronger base among bases being compared. (Printed pp. 29–30.)"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p028",
+        "content": "Table 1.3 on printed p. 30 lists $K_{b}$ values at $25 \\,^\\circ\\mathrm{C}$: ammonia, $NH_{3}$, $1.8 \\times 10^{-5}$; aniline, $C_{6}H_{5}NH_{2}$, $4.0 \\times 10^{-10}$; ethylamine, $C_{2}H_{5}NH_{2}$, $4.7 \\times 10^{-4}$; hydrazine, formula printed as $C_{2}H_{4}$, $1.7 \\times 10^{-6}$; hydroxylamine, $NH_{2}OH$, $1.1 \\times 10^{-6}$; methylamine, $CH_{3}NH_{2}$, $4.4 \\times 10^{-4}$; and pyridine, $C_{5}H_{5}\\,\\mathrm{N}$, $1.7 \\times 10^{-9}$. The hydrazine formula is reproduced as printed in the textbook rather than silently amended."
+      },
+      {
+        "type": "example",
+        "id": "ab-u1-ex14",
+        "title": "Textbook Example 1.6: ammonia equilibrium",
+        "content": "For $0.20\\,\\mathrm{M}$ $NH_{3}$ and $K_{b} = 1.8 \\times 10^{-5}$, the ICE table gives $[NH_{3}] = 0.20 - x$, $[NH_{4}^{+}] = x$ and $[OH^{-}] = x$. Using 0.20 − $x \\approx 0.20 gives x \\approx \\sqrt{(1.8 \\times 10^{-5})(0.20)} = 1.897 \\times 10^{-3}\\,\\mathrm{M}$. This x is the hydroxide concentration shown by the worked calculation. Note: although the printed example question asks for hydronium concentration, the visible worked solution stops after calculating $x = [OH^{-}]$; it does not display the final conversion to $[H_{3}O^{+}]$. (Printed pp. 30–31.)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u1-t9-q1",
+      "type": "single_choice",
+      "text": "Which expression is the base-dissociation constant for $B + H_{2}O \\rightleftharpoons HB^{+} + OH^{-}$?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t9-q1-a",
+          "text": "$\\frac{[HB^{+}][OH^{-}]}{[B]}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t9-q1-b",
+          "text": "$[B]/([HB^{+}][OH^{-}])$"
+        },
+        {
+          "id": "chemistry-g12-u1-t9-q1-c",
+          "text": "$\\frac{[H_{3}O^{+}][B]}{[HB^{+}]}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t9-q1-d",
+          "text": "$\\frac{[OH^{-}]}{[B]}$²"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t9-q1-a",
+      "explanation": "The textbook defines $K_{b}$ as $[HB^{+}]$$[OH^{-}]$ divided by [$B$].",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t9-q2",
+      "type": "single_choice",
+      "text": "What is the approximate $[OH^{-}]$ for $0.20\\,\\mathrm{M}$ $NH_{3}$ when $K_{b} = 1.8 \\times 10^{-5}$, using the small-x approximation shown in the textbook?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t9-q2-a",
+          "text": "$1.9 \\times 10^{-3}\\,\\mathrm{M}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t9-q2-b",
+          "text": "$1.8 \\times 10^{-5}\\,\\mathrm{M}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t9-q2-c",
+          "text": "$3.6 \\times 10^{-6}\\,\\mathrm{M}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t9-q2-d",
+          "text": "$2.0 \\times 10^{-1}\\,\\mathrm{M}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t9-q2-a",
+      "explanation": "$x \\approx \\sqrt{K_{b}C} = \\sqrt{(1.8 \\times 10^{-5})(0.20)} = 1.897 \\times 10^{-3}\\,\\mathrm{M}$; x is $[OH^{-}]$.",
+      "difficulty": "hard",
+      "marks": 1
+    }
+  ]
+}

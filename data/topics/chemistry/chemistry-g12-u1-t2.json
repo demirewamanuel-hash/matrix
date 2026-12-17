@@ -1,0 +1,219 @@
+{
+  "id": "chemistry-g12-u1-t2",
+  "unitId": "chemistry-g12-u1",
+  "title": "Brønsted–Lowry Acids, Bases and Conjugate Pairs",
+  "description": "Grade 12 Chemistry, Unit 1. Covers brønsted–lowry acids, bases and conjugate pairs. Based on the supplied Chemistry Grade 12 textbook, printed pp. 5–9.",
+  "learningObjectives": [
+    "Define Brønsted–Lowry acids and bases as proton donors and acceptors.",
+    "Identify acids, bases and their conjugates in proton-transfer reactions.",
+    "Explain relative strengths of conjugate acid–base pairs."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "ab-u1-h05",
+        "level": 3,
+        "content": "1.1.2 Brønsted–Lowry Concept of Acids and Bases"
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d03",
+        "term": "Brønsted–Lowry acid",
+        "content": "A proton ($H^{+}$) donor."
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d04",
+        "term": "Brønsted–Lowry base",
+        "content": "A proton ($H^{+}$) acceptor."
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p006",
+        "content": "J. N. Brønsted and T. M. Lowry independently proposed this theory in 1923. It treats an acid–base reaction as a proton-transfer reaction. Unlike the Arrhenius definition, it does not require the base to contain $OH^{-}$ in its formula and it is not restricted to aqueous solutions. (Printed p. 5 and Unit Summary, pp. 49–50.)"
+      },
+      {
+        "type": "example",
+        "id": "ab-u1-ex03",
+        "title": "Ammonia reacting with water",
+        "content": "$NH_{3}(aq) + H_{2}O(l) \\rightleftharpoons NH_{4}^{+}(aq) + OH^{-}(aq)$. $NH_{3}$ accepts $H^{+}$ and is the base; $H_{2}O$ donates $H^{+}$ and is the acid. The products are $NH_{4}^{+}$ and $OH^{-}$. (Printed p. 5.)"
+      },
+      {
+        "type": "heading",
+        "id": "ab-u1-h06",
+        "level": 3,
+        "content": "1.1.2.1 Conjugate Acid–Base Pairs"
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d05",
+        "term": "Conjugate acid–base pair",
+        "content": "An acid and the base formed from it, or a base and the acid formed from it, related by the gain or loss of one proton."
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p007",
+        "content": "When a Brønsted–Lowry acid loses one proton, the species that remains is its conjugate base. When a Brønsted–Lowry base gains one proton, the product is its conjugate acid. Every Brønsted–Lowry acid has a conjugate base, and every Brønsted–Lowry base has a conjugate acid. (Printed p. 6.)"
+      },
+      {
+        "type": "list",
+        "id": "ab-u1-l01",
+        "ordered": false,
+        "items": [
+          "The conjugate base has one fewer H and one more negative charge than its acid.",
+          "The conjugate acid has one more H and one fewer negative charge than its base.",
+          "Members of a conjugate pair differ by exactly one $H^{+}$."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p008",
+        "content": "In the acetic-acid reaction, $CH_{3}COOH$ donates $H^{+}$ to $H_{2}O$. The conjugate pairs are $CH_{3}COOH$ / $CH_{3}COO^{-}$ and $H_{2}O$ / $H_{3}O^{+}$. The reverse reaction can also be described: $H_{3}O^{+}$ acts as an acid and $CH_{3}COO^{-}$ acts as a base. The diagram follows the conjugate-pair arrangement shown in the textbook on printed p. 6.",
+        "figure": {
+          "src": "/figures/fig-1-1-conjugate-acid-base-pairs.png",
+          "alt": "Acetic acid transfers a proton to water, producing acetate and hydronium; acid, base and both conjugate partners are labeled.",
+          "caption": "Figure 1.1. Proton transfer and conjugate acid–base pairs in the acetic-acid reaction."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p009",
+        "content": "Table 1.1 on printed p. 7 gives further conjugate-pair examples, including $HF$ / $F^{-}$, $H_{2}O$ / $H_{3}O^{+}$, $HCOOH$ / $HCOO^{-}$, $CN^{-}$ / $HCN$, $NH_{4}^{+}$ / $NH_{3}$, $CO_{3}^{2-}$ / $HCO_{3}^{-}$, $H_{2}PO_{4}^{-}$ / $HPO_{4}^{2-}$, and $HPO_{4}^{2-}$ / $PO_{4}^{3-}$. These pairs can be identified by checking which reactant loses $H^{+}$ and which one gains it."
+      },
+      {
+        "type": "example",
+        "id": "ab-u1-ex04",
+        "title": "Textbook Example 1.1: identifying proton donors and acceptors",
+        "content": "(a) $NH_{3} + H_{2}PO_{4}^{-} \\rightleftharpoons NH_{4}^{+} + HPO_{4}^{2-}$. $H_{2}PO_{4}^{-}$ donates $H^{+}$ and is the acid; $HPO_{4}^{2-}$ is its conjugate base. $NH_{3}$ accepts $H^{+}$ and is the base; $NH_{4}^{+}$ is its conjugate acid. (b) $HCl + H_{2}PO_{4}^{-} \\rightleftharpoons Cl^{-} + H_{3}PO_{4}$. $HCl$ is the acid and $Cl^{-}$ its conjugate base; $H_{2}PO_{4}^{-}$ is the base and $H_{3}PO_{4}$ its conjugate acid. (Printed p. 7.)"
+      },
+      {
+        "type": "heading",
+        "id": "ab-u1-h07",
+        "level": 3,
+        "content": "Relative strengths of conjugate acid–base pairs"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p010",
+        "content": "The net direction of an acid–base reaction depends on relative acid and base strengths. The reaction proceeds to a greater extent in the direction in which a stronger acid and stronger base form a weaker acid and weaker base. A stronger acid has a weaker conjugate base; a stronger base has a weaker conjugate acid. (Printed p. 8.)"
+      },
+      {
+        "type": "example",
+        "id": "ab-u1-ex05",
+        "title": "Textbook comparison",
+        "content": "$HCl$ is a strong acid and $Cl^{-}$ is a weak base. Acetic acid, $CH_{3}COOH$, is a weak acid and its conjugate base $CH_{3}COO^{-}$ is stronger than $Cl^{-}$. Chart 1.1 on printed p. 9 arranges several acid–base conjugate pairs from strong to weak; acid strength increases upward in the chart while base strength increases downward."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u1-t2-q1",
+      "type": "single_choice",
+      "text": "In $NH_{3} + H_{2}O \\rightleftharpoons NH_{4}^{+} + OH^{-}$, which reactant is the Brønsted–Lowry acid?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t2-q1-a",
+          "text": "$NH_{3}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t2-q1-b",
+          "text": "$H_{2}O$"
+        },
+        {
+          "id": "chemistry-g12-u1-t2-q1-c",
+          "text": "$NH_{4}^{+}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t2-q1-d",
+          "text": "$OH^{-}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t2-q1-b",
+      "explanation": "Water donates $H^{+}$ to $NH_{3}$, so water is the Brønsted–Lowry acid and ammonia is the base.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t2-q2",
+      "type": "single_choice",
+      "text": "For $CH_{3}COOH + H_{2}O \\rightleftharpoons CH_{3}COO^{-} + H_{3}O^{+}$, what is the conjugate base of $CH_{3}COOH$?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t2-q2-a",
+          "text": "$H_{2}O$"
+        },
+        {
+          "id": "chemistry-g12-u1-t2-q2-b",
+          "text": "$H_{3}O^{+}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t2-q2-c",
+          "text": "$CH_{3}COO^{-}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t2-q2-d",
+          "text": "$CH_{3}COOH_{2}^{+}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t2-q2-c",
+      "explanation": "Acetic acid loses one proton to become acetate, $CH_{3}COO^{-}$.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t2-q3",
+      "type": "single_choice",
+      "text": "Which statement correctly describes a conjugate acid–base pair?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t2-q3-a",
+          "text": "Its members differ by one electron pair."
+        },
+        {
+          "id": "chemistry-g12-u1-t2-q3-b",
+          "text": "Its members differ by one $H^{+}$."
+        },
+        {
+          "id": "chemistry-g12-u1-t2-q3-c",
+          "text": "Its members must have the same charge."
+        },
+        {
+          "id": "chemistry-g12-u1-t2-q3-d",
+          "text": "Its members must both be neutral molecules."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t2-q3-b",
+      "explanation": "The textbook defines conjugate partners as species that differ by one proton.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t2-q4",
+      "type": "single_choice",
+      "text": "Which direction is favored in a Brønsted–Lowry acid–base reaction according to the strength discussion?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t2-q4-a",
+          "text": "Toward formation of a stronger acid and stronger base."
+        },
+        {
+          "id": "chemistry-g12-u1-t2-q4-b",
+          "text": "Toward formation of a stronger acid and weaker base only."
+        },
+        {
+          "id": "chemistry-g12-u1-t2-q4-c",
+          "text": "Toward formation of a weaker acid and weaker base."
+        },
+        {
+          "id": "chemistry-g12-u1-t2-q4-d",
+          "text": "Toward formation of two species with equal strength in every case."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t2-q4-c",
+      "explanation": "The reaction proceeds to a greater extent in the direction where a stronger acid and stronger base form a weaker acid and weaker base.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

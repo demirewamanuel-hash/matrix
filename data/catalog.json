@@ -351,9 +351,25 @@
     {
       "id": "chemistry-g12-u1",
       "gradeId": "chemistry-g12",
-      "title": "Organic Compounds",
-      "description": "Hydrocarbons and functional groups.",
-      "topicIds": ["chemistry-g12-u1-t1"],
+      "title": "Acid-Base Equilibria",
+      "description": "Acid and base concepts (Arrhenius, Brønsted–Lowry, Lewis), water autoionization and pH, weak-acid and weak-base equilibria, common-ion effect, buffer solutions, salt hydrolysis, acid–base indicators, equivalents and normality, and acid–base titrations.",
+      "topicIds": [
+        "chemistry-g12-u1-t1",
+        "chemistry-g12-u1-t2",
+        "chemistry-g12-u1-t3",
+        "chemistry-g12-u1-t4",
+        "chemistry-g12-u1-t5",
+        "chemistry-g12-u1-t6",
+        "chemistry-g12-u1-t7",
+        "chemistry-g12-u1-t8",
+        "chemistry-g12-u1-t9",
+        "chemistry-g12-u1-t10",
+        "chemistry-g12-u1-t11",
+        "chemistry-g12-u1-t12",
+        "chemistry-g12-u1-t13",
+        "chemistry-g12-u1-t14",
+        "chemistry-g12-u1-t15"
+      ],
       "order": 1
     },
     {

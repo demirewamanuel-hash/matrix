@@ -1,0 +1,72 @@
+{
+  "id": "chemistry-g12-u1-t7",
+  "unitId": "chemistry-g12-u1",
+  "title": "Strength of Acids and Bases and Percent Ionization",
+  "description": "Grade 12 Chemistry, Unit 1. Covers strength of acids and bases and percent ionization. Based on the supplied Chemistry Grade 12 textbook, printed pp. 22–23.",
+  "learningObjectives": [
+    "Compare acid and base strength using hydronium and hydroxide concentrations.",
+    "Explain how $\\mathrm{pH}$ and $\\mathrm{pOH}$ relate to acid and base strength.",
+    "Calculate and interpret percent ionization."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "ab-u1-h15",
+        "level": 3,
+        "content": "1.2.2 Measures of the Strength of Acids and Bases in Aqueous Solution"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p022",
+        "content": "The textbook compares acid and base strength using hydronium or hydroxide concentration, $\\mathrm{pH}$ or $\\mathrm{pOH}$, percent ionization, and the dissociation constants $K_{a}$ or $K_{b}$. For solutions of equal concentration, a stronger acid ionizes to a greater extent and produces a higher hydronium concentration. A stronger base accepts protons more readily and produces a larger hydroxide concentration. (Printed pp. 22–23.)"
+      },
+      {
+        "type": "heading",
+        "id": "ab-u1-h16",
+        "level": 3,
+        "content": "Percent ionization"
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d13",
+        "term": "Percent ionization",
+        "content": "The proportion of the initial acid or base concentration that is ionized at equilibrium, expressed as a percentage."
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p023",
+        "content": "$Percent ionization = (equilibrium concentration of ionized acid / initial acid concentration) \\times 100\\%$. For a base, use equilibrium concentration of ionized base divided by initial base concentration, then multiply by $100\\%$. Strong acids and strong bases ionize nearly completely; weak acids and weak bases ionize only partially, so their percent ionization is smaller. (Printed p. 23.)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u1-t7-q1",
+      "type": "single_choice",
+      "text": "A weak acid has an initial concentration of $0.100\\,\\mathrm{M}$ and an equilibrium ionized concentration of $0.0020\\,\\mathrm{M}$. What is its percent ionization?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t7-q1-a",
+          "text": "$0.20\\%$"
+        },
+        {
+          "id": "chemistry-g12-u1-t7-q1-b",
+          "text": "$2.0\\%$"
+        },
+        {
+          "id": "chemistry-g12-u1-t7-q1-c",
+          "text": "$20\\%$"
+        },
+        {
+          "id": "chemistry-g12-u1-t7-q1-d",
+          "text": "$50\\%$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t7-q1-b",
+      "explanation": "$Percent ionization = (0.0020 / 0.100) \\times 100\\% = 2.0\\%$.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "chemistry-g12-u1-t14",
+  "unitId": "chemistry-g12-u1",
+  "title": "Equivalents of Acids, Bases and Normality",
+  "description": "Grade 12 Chemistry, Unit 1. Covers equivalents of acids, bases and normality. Based on the supplied Chemistry Grade 12 textbook, printed pp. 44–45.",
+  "learningObjectives": [
+    "Define an equivalent in an acid–base reaction.",
+    "Determine equivalent counts for acids and bases from the reacting $H^{+}$ or $OH^{-}$.",
+    "Calculate normality and apply $N_{1}V_{1} = N_{2}V_{2}$."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "ab-u1-h30",
+        "level": 3,
+        "content": "1.5.2 Equivalents of Acids and Bases"
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d20",
+        "term": "Equivalent",
+        "content": "The amount of a substance that reacts with, or supplies, one mole of hydrogen ions in an acid–base reaction."
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p051",
+        "content": "For acids, the equivalent count is related to the number of $H^{+}$ ions supplied in the reaction. The textbook gives sulfuric acid, $H_{2}SO_{4}$, as having 2 equivalents. For bases, the count is related to the number of $OH^{-}$ ions supplied; $Ba(OH)_{2}$ has 2 equivalents. The equivalent depends on the substance and the reaction under consideration. (Printed p. 44.)"
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d21",
+        "term": "Normality (N)",
+        "content": "The number of equivalents of solute per litre of solution: $\\mathrm{N} = \\frac{\\text{number of equivalents}}{\\text{volume in litres}}$."
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p052",
+        "content": "The number of equivalents is normality multiplied by solution volume in litres. Equal numbers of acid and base equivalents react at neutralization. Therefore, for acid/base neutralization, $N_{1}V_{1} = N_{2}V_{2}$, where $N_{1}$ and $V_{1}$ are the acid normality and volume and $N_{2}$ and $V_{2}$ are the base normality and volume. Keep volume units consistent. (Printed pp. 44–45.)"
+      },
+      {
+        "type": "example",
+        "id": "ab-u1-ex20",
+        "title": "Textbook Example 1.10: neutralization volume",
+        "content": "To neutralize $25.0\\,\\mathrm{mL}$ of $2.70\\,\\mathrm{N}$ $H_{2}SO_{4}$ using $2.0\\,\\mathrm{N}$ $NaOH$, use $N_{1}V_{1} = N_{2}V_{2}$. Thus, $V_{2} = \\frac{(2.70\\,\\mathrm{N})(25.0\\,\\mathrm{mL})}{2.0\\,\\mathrm{N}} = 33.8\\,\\mathrm{mL}$. (Printed p. 45.)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u1-t14-q1",
+      "type": "single_choice",
+      "text": "How many equivalents does the textbook assign to $H_{2}SO_{4}$ in an acid–base reaction?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t14-q1-a",
+          "text": "1"
+        },
+        {
+          "id": "chemistry-g12-u1-t14-q1-b",
+          "text": "2"
+        },
+        {
+          "id": "chemistry-g12-u1-t14-q1-c",
+          "text": "3"
+        },
+        {
+          "id": "chemistry-g12-u1-t14-q1-d",
+          "text": "4"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t14-q1-b",
+      "explanation": "The textbook gives sulfuric acid as an example with two equivalents.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t14-q2",
+      "type": "single_choice",
+      "text": "A solution contains 0.50 equivalents of solute in $0.25\\,\\mathrm{L}$. What is its normality?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t14-q2-a",
+          "text": "$0.125\\,\\mathrm{N}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t14-q2-b",
+          "text": "$0.50\\,\\mathrm{N}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t14-q2-c",
+          "text": "$2.0\\,\\mathrm{N}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t14-q2-d",
+          "text": "$4.0\\,\\mathrm{N}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t14-q2-c",
+      "explanation": "Normality is equivalents per litre: $\\mathrm{N} = \\frac{0.50\\,\\text{equivalents}}{0.25\\,\\mathrm{L}} = 2.0\\,\\mathrm{N}$. ",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

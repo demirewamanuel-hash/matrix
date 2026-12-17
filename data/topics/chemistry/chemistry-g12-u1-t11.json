@@ -1,0 +1,164 @@
+{
+  "id": "chemistry-g12-u1-t11",
+  "unitId": "chemistry-g12-u1",
+  "title": "Buffer Solutions and Buffer Calculations",
+  "description": "Grade 12 Chemistry, Unit 1. Covers buffer solutions and buffer calculations. Based on the supplied Chemistry Grade 12 textbook, printed pp. 34–38.",
+  "learningObjectives": [
+    "Define a buffer solution and identify its conjugate acid–base components.",
+    "Explain how buffers consume added $H^{+}$ and $OH^{-}$ ions.",
+    "Describe the importance of buffering in chemical and biological systems.",
+    "Use the Henderson–Hasselbalch equations for acid and base buffers."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "ab-u1-h21",
+        "level": 3,
+        "content": "1.3.2 Buffer Solutions"
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d17",
+        "term": "Buffer solution",
+        "content": "A solution that resists changes in $\\mathrm{pH}$ when a small amount of acid or base is added, or when the solution is diluted with pure solvent."
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p032",
+        "content": "A buffer is a mixture of a weak acid and its conjugate base, or a weak base and its conjugate acid. The components must be present in appreciable amounts so that the acid component can react with added $OH^{-}$ and the base component can react with added $H^{+}$. The conjugate pair does not consume itself rapidly in a neutralization reaction. (Printed pp. 34–35.)"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p033",
+        "content": "A common acid buffer is prepared from acetic acid, $CH_{3}COOH$, and sodium acetate, $CH_{3}COONa$. Sodium acetate is a strong electrolyte and dissociates completely in water to give $CH_{3}COO^{-}$ and $Na^{+}$. The textbook explains that the extent of acetate hydrolysis is very small and that the common-ion effect suppresses acetic-acid ionization. (Printed p. 35.)"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p034",
+        "content": "When acid is added, acetate consumes it: $CH_{3}COO^{-}(aq) + H^{+}(aq) \\rightarrow CH_{3}COOH(aq)$. When base is added, acetic acid consumes it: $CH_{3}COOH(aq) + OH^{-}(aq) \\rightarrow CH_{3}COO^{-}(aq) + H_{2}O(l)$. This conversion of one buffer component into the other limits the $\\mathrm{pH}$ change. (Printed p. 36.)",
+        "figure": {
+          "src": "/figures/fig-1-3-buffer-action.png",
+          "alt": "Acetic acid and acetate are shown as a conjugate buffer pair; acetate consumes added H+ and acetic acid consumes added OH−.",
+          "caption": "Figure 1.3. Buffer action against added acid and added base."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p035",
+        "content": "Table 1.4 on printed p. 35 compares an unbuffered solution and an acetic-acid/acetate buffer. Both begin at $\\mathrm{pH} = 4.8$. After adding $0.010\\,\\mathrm{mol}$ $NaOH$, the unbuffered sample reaches $\\mathrm{pH} = 12.0$ while the buffered sample remains at $\\mathrm{pH} = 4.8$. After adding $0.010\\,\\mathrm{mol}$ $HCl$, the unbuffered sample reaches $\\mathrm{pH} = 2.0$ while the buffered sample changes to $\\mathrm{pH} = 4.7$. The table illustrates the smaller $\\mathrm{pH}$ change in the buffer."
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p036",
+        "content": "The textbook gives blood $\\mathrm{pH} = 7.4$ and gastric-juice $\\mathrm{pH} = 1.5$, and explains that buffers help maintain these values, which are important for enzyme function and osmotic-pressure balance. (Printed p. 36.)"
+      },
+      {
+        "type": "heading",
+        "id": "ab-u1-h22",
+        "level": 3,
+        "content": "Henderson–Hasselbalch equations"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p037",
+        "content": "Starting from $K_{a} = \\frac{[H_{3}O^{+}][A^{-}]}{[HA]}$, rearranging and taking negative logarithms gives the Henderson–Hasselbalch equation for a weak-acid/conjugate-base buffer: $\\mathrm{pH} = pK_{a} + \\log(\\frac{[conjugate base]}{[weak acid]})$. The textbook gives the analogous weak-base form: $\\mathrm{pOH} = pK_{b} + \\log(\\frac{[conjugate acid]}{[weak base]})$. (Printed pp. 36–37.)"
+      },
+      {
+        "type": "example",
+        "id": "ab-u1-ex16",
+        "title": "Textbook Example 1.8: ammonia/ammonium buffer",
+        "content": "For $0.035\\,\\mathrm{M}$ $NH_{3}$ and $0.050\\,\\mathrm{M}$ $NH_{4}^{+}$, with $K_{a}$ for $NH_{4}^{+}$ = $5.6 \\times 10^{-10}$, $pK_{a} = 9.23$. $\\mathrm{pH} = 9.23 + \\log(0.035/0.050) = 9.095$. (Printed p. 37.)"
+      },
+      {
+        "type": "example",
+        "id": "ab-u1-ex17",
+        "title": "Textbook Example 1.8: a second ammonia buffer",
+        "content": "For $0.060\\,\\mathrm{M}$ $NH_{3}$ and $0.040\\,\\mathrm{M}$ $NH_{4}Cl$, with $K_{b} = 1.8 \\times 10^{-5}$, use $\\mathrm{pOH} = pK_{b} + \\log(\\frac{[NH_{4}^{+}]}{[NH_{3}]}) = 4.745 + \\log(0.040/0.060) = 4.5689$. Then $\\mathrm{pH} = 14 - 4.5689 = 9.4311$ at $25 \\,^\\circ\\mathrm{C}$. (Printed p. 38.)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u1-t11-q1",
+      "type": "single_choice",
+      "text": "Which mixture is an example of an acid buffer described in the textbook?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t11-q1-a",
+          "text": "$HCl$ and $NaCl$"
+        },
+        {
+          "id": "chemistry-g12-u1-t11-q1-b",
+          "text": "$CH_{3}COOH$ and $CH_{3}COONa$"
+        },
+        {
+          "id": "chemistry-g12-u1-t11-q1-c",
+          "text": "$NaOH$ and $NaCl$"
+        },
+        {
+          "id": "chemistry-g12-u1-t11-q1-d",
+          "text": "$HNO_{3}$ and $KNO_{3}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t11-q1-b",
+      "explanation": "An acid buffer contains a weak acid and its conjugate base; acetic acid and sodium acetate provide this pair.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t11-q2",
+      "type": "single_choice",
+      "text": "When a small amount of $HCl$ is added to an acetic-acid/acetate buffer, which reaction consumes the added $H^{+}$?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t11-q2-a",
+          "text": "$CH_{3}COOH + OH^{-} \\rightarrow CH_{3}COO^{-} + H_{2}O$"
+        },
+        {
+          "id": "chemistry-g12-u1-t11-q2-b",
+          "text": "$CH_{3}COO^{-} + H^{+} \\rightarrow CH_{3}COOH$"
+        },
+        {
+          "id": "chemistry-g12-u1-t11-q2-c",
+          "text": "$Na^{+} + H^{+} \\rightarrow NaH$"
+        },
+        {
+          "id": "chemistry-g12-u1-t11-q2-d",
+          "text": "$H_{2}O + H^{+} \\rightarrow OH^{-}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t11-q2-b",
+      "explanation": "The conjugate base acetate accepts added $H^{+}$ and is converted into acetic acid.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t11-q3",
+      "type": "single_choice",
+      "text": "A buffer contains equal concentrations of a weak acid and its conjugate base. According to the acid-buffer Henderson–Hasselbalch equation, what is its $\\mathrm{pH}$?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t11-q3-a",
+          "text": "$\\mathrm{pH} = 0$"
+        },
+        {
+          "id": "chemistry-g12-u1-t11-q3-b",
+          "text": "$\\mathrm{pH} = pK_{a}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t11-q3-c",
+          "text": "$\\mathrm{pH} = 14 - pK_{a}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t11-q3-d",
+          "text": "$\\mathrm{pH} = 2pK_{a}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t11-q3-b",
+      "explanation": "When the ratio $\\frac{[conjugate base]}{[weak acid]}$ is 1, log(1) = 0, so $\\mathrm{pH} = pK_{a}$.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

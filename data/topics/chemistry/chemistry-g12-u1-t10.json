@@ -1,0 +1,83 @@
+{
+  "id": "chemistry-g12-u1-t10",
+  "unitId": "chemistry-g12-u1",
+  "title": "Common Ion Effect",
+  "description": "Grade 12 Chemistry, Unit 1. Covers common ion effect. Based on the supplied Chemistry Grade 12 textbook, printed pp. 32–34.",
+  "learningObjectives": [
+    "Define the common-ion effect.",
+    "Predict the direction of an equilibrium shift when a common ion is added.",
+    "Explain how a common ion changes the ionization of a weak acid."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "ab-u1-h19",
+        "level": 2,
+        "content": "1.3 Common Ion Effect and Buffer Solution"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p029",
+        "content": "This section applies Le Châtelier’s principle to an ionic equilibrium and explains how a buffer solution reduces $\\mathrm{pH}$ changes when small amounts of acid or base are introduced. It also develops the Henderson–Hasselbalch equations for acid and base buffers. (Printed pp. 31–38.)"
+      },
+      {
+        "type": "heading",
+        "id": "ab-u1-h20",
+        "level": 3,
+        "content": "1.3.1 The Common-Ion Effect"
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d16",
+        "term": "Common-ion effect",
+        "content": "The shift in an ionic equilibrium caused by adding a solute that supplies an ion already participating in that equilibrium."
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p030",
+        "content": "For acetic acid, $CH_{3}COOH(aq) + H_{2}O(l) \\rightleftharpoons CH_{3}COO^{-}(aq) + H_{3}O^{+}(aq)$. Adding $HCl$ supplies $H_{3}O^{+}$, which is already a product in the acetic-acid equilibrium. By Le Châtelier’s principle, the equilibrium shifts to the left and the degree of ionization of acetic acid decreases. (Printed pp. 32–33.)"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p031",
+        "content": "A second example is mixing acetic acid with sodium acetate. Both provide $CH_{3}COO^{-}$ ions in solution. The added common acetate ion suppresses the ionization of acetic acid. (Printed p. 33.)"
+      },
+      {
+        "type": "example",
+        "id": "ab-u1-ex15",
+        "title": "Textbook Example 1.7: common-ion calculation",
+        "content": "A solution is $0.10\\,\\mathrm{M}$ in both $CH_{3}COOH$ and $HCl$. $HCl$ ionizes completely, giving $0.10\\,\\mathrm{M}$ $H_{3}O^{+}$ and $0.10\\,\\mathrm{M}$ $Cl^{-}$. Chloride is a spectator ion. Applying $K_{a}$ for acetic acid with the initial common-ion concentration gives $x = [CH_{3}COO^{-}] \\approx 1.8 \\times 10^{-5}\\,\\mathrm{M}$ and $[H_{3}O^{+}] \\approx 0.100018\\,\\mathrm{M}$. (Printed pp. 33–34.)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u1-t10-q1",
+      "type": "single_choice",
+      "text": "Adding $HCl$ to an acetic-acid equilibrium mixture decreases acetic-acid ionization because:",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t10-q1-a",
+          "text": "$HCl$ removes acetate ions."
+        },
+        {
+          "id": "chemistry-g12-u1-t10-q1-b",
+          "text": "$HCl$ supplies the common ion $H_{3}O^{+}$ and shifts equilibrium left."
+        },
+        {
+          "id": "chemistry-g12-u1-t10-q1-c",
+          "text": "$HCl$ is a weak base."
+        },
+        {
+          "id": "chemistry-g12-u1-t10-q1-d",
+          "text": "The equilibrium constant becomes zero."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t10-q1-b",
+      "explanation": "$HCl$ ionizes to give $H_{3}O^{+}$, a product in the acetic-acid ionization equation; the common-ion effect shifts the equilibrium left.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

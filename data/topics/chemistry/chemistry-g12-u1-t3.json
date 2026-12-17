@@ -1,0 +1,94 @@
+{
+  "id": "chemistry-g12-u1-t3",
+  "unitId": "chemistry-g12-u1",
+  "title": "Autoionization of Water and Amphiprotic Species",
+  "description": "Grade 12 Chemistry, Unit 1. Covers autoionization of water and amphiprotic species. Based on the supplied Chemistry Grade 12 textbook, printed pp. 10–11.",
+  "learningObjectives": [
+    "Describe autoionization (self-ionization) of substances.",
+    "Explain how water can act as an acid or a base.",
+    "Identify amphiprotic species and interpret textbook examples."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "ab-u1-h08",
+        "level": 3,
+        "content": "1.1.2.2 Autoionization of Substances"
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d06",
+        "term": "Autoionization (self-ionization)",
+        "content": "A reaction between two identical neutral molecules that produces an anion and a cation. The textbook describes a pure liquid that partially dissociates into ions as self-ionizing."
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p011",
+        "content": "Water is amphiprotic: it can act as an acid in reactions with bases such as $NH_{3}$ and as a base in reactions with acids such as $HCl$ or $CH_{3}COOH$. Because water is a very weak electrolyte, only a small extent of ionization occurs. Its self-ionization is represented as $2 H_{2}O(l) \\rightleftharpoons H_{3}O^{+}(aq) + OH^{-}(aq)$. Some water molecules donate protons while other water molecules accept them. (Printed p. 10.)",
+        "figure": {
+          "src": "/figures/fig-1-2-water-autoionization.png",
+          "alt": "Two water molecules undergo self-ionization: one donates a proton, the other accepts it, producing hydronium and hydroxide ions.",
+          "caption": "Figure 1.2. Autoionization of water and the acid/base roles of water molecules."
+        }
+      },
+      {
+        "type": "heading",
+        "id": "ab-u1-h09",
+        "level": 3,
+        "content": "1.1.2.3 Amphiprotic Species"
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d07",
+        "term": "Amphiprotic species",
+        "content": "A molecule or ion that can either donate or accept a proton, depending on the other reactant."
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p012",
+        "content": "Water is the most important example in this unit. The bicarbonate ion, $HCO_{3}^{-}$, is another example: the textbook states that it acts as an acid in the presence of $OH^{-}$ but as a base in the presence of $HF$. Water acts as an acid when it reacts with $NH_{3}$ and as a base when it reacts with $CH_{3}COOH$. (Printed pp. 10–11.)"
+      },
+      {
+        "type": "example",
+        "id": "ab-u1-ex06",
+        "title": "Water acting as an acid and as a base",
+        "content": "With ammonia: $NH_{3}(aq) + H_{2}O(l) \\rightleftharpoons NH_{4}^{+}(aq) + OH^{-}(aq)$; water donates $H^{+}$. With acetic acid: $CH_{3}COOH(aq) + H_{2}O(l) \\rightleftharpoons CH_{3}COO^{-}(aq) + H_{3}O^{+}(aq)$; water accepts $H^{+}$. (Printed p. 11.)"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p013",
+        "content": "The textbook also asks students to write the self-ionization of ammonia in an activity: $2 NH_{3} \\rightleftharpoons NH_{4}^{+} + NH_{2}^{-}$. It is presented as an analogous example of autoionization. (Printed p. 11 and Activity 1.4, p. 16.)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u1-t3-q1",
+      "type": "single_choice",
+      "text": "Which species is identified in the textbook as amphiprotic?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t3-q1-a",
+          "text": "$NO_{3}^{-}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t3-q1-b",
+          "text": "$CH_{3}COO^{-}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t3-q1-c",
+          "text": "$H_{2}O$"
+        },
+        {
+          "id": "chemistry-g12-u1-t3-q1-d",
+          "text": "$Cl^{-}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t3-q1-c",
+      "explanation": "Water can donate or accept a proton depending on the other reactant, so it is amphiprotic.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

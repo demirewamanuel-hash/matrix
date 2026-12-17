@@ -1,0 +1,216 @@
+{
+  "id": "chemistry-g12-u1-t15",
+  "unitId": "chemistry-g12-u1",
+  "title": "Acid-Base Titrations and Titration Calculations",
+  "description": "Grade 12 Chemistry, Unit 1. Covers acid-base titrations and titration calculations. Based on the supplied Chemistry Grade 12 textbook, printed pp. 45–48.",
+  "learningObjectives": [
+    "Describe the purpose and basic procedure of an acid–base titration.",
+    "Distinguish the equivalence point from the indicator endpoint.",
+    "Identify the titrant, analyte and main parts of a titration apparatus.",
+    "Calculate an unknown concentration using the textbook titration relationships."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "ab-u1-h31",
+        "level": 3,
+        "content": "1.5.3 Acid–Base Titrations"
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d22",
+        "term": "Acid–base titration",
+        "content": "A procedure for determining the amount of acid or base in a solution by measuring the volume of a solution of known concentration needed to react completely with it."
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d23",
+        "term": "Titrant",
+        "content": "The solution of known concentration delivered from a burette during a titration."
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d24",
+        "term": "Titrand (analyte)",
+        "content": "The solution being analyzed or neutralized in the flask or beaker."
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d25",
+        "term": "Equivalence point",
+        "content": "The point at which the amount of titrant added is just sufficient to completely neutralize the analyte."
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d26",
+        "term": "End point",
+        "content": "The point at which the indicator changes color during the titration."
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p053",
+        "content": "In the textbook’s acid–base description, the equivalence point is the stoichiometric neutralization point. The endpoint is observed through the indicator color change. A suitable indicator is selected so its transition $\\mathrm{pH}$ range includes the $\\mathrm{pH}$ at the equivalence point; the endpoint should be close to the equivalence point. The book states that at equivalence, moles of base equal moles of acid and the solution contains salt and water. (Printed pp. 45–46.)"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p054",
+        "content": "For the 1:1 concentration relationship given in the textbook, $\\text{volume of base}\\times\\text{concentration of base}=\\text{volume of acid}\\times\\text{unknown concentration of acid}$. Rearranging: $\\text{unknown acid concentration}=\\frac{\\text{volume of base}\\times\\text{concentration of base}}{\\text{volume of acid}}$. For normality calculations, the unit also gives $N_{1}V_{1} = N_{2}V_{2}$. (Printed pp. 45–46.)"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p055",
+        "content": "Figure 1.6 shows a labeled titration arrangement: a burette containing the titrant is held by a clamp on a stand; a stopcock controls delivery into an Erlenmeyer flask containing the analyte and indicator. The textbook photograph on printed p. 48 labels the clamp, burette, stand, stopcock and Erlenmeyer flask.",
+        "figure": {
+          "src": "/figures/fig-1-5-acid-base-titration-apparatus.png",
+          "alt": "Labeled diagram of a titration stand, clamp, burette, stopcock and Erlenmeyer flask containing analyte and indicator.",
+          "caption": "Figure 1.6. Basic acid–base titration apparatus."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p056",
+        "content": "The acid–base titration curve is defined as a plot of solution $\\mathrm{pH}$ against the volume of added base or acid. The textbook says such curves are used to gain insight into the titration process; it does not give a specific curve shape in this unit. (Printed p. 46.)"
+      },
+      {
+        "type": "heading",
+        "id": "ab-u1-h32",
+        "level": 3,
+        "content": "Textbook Experiment 1.1: acid–base titration"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p057",
+        "content": "Objective: determine the normality of a given hydrochloric acid solution by titrating it against standard $0.1\\,\\mathrm{N}$ sodium hydroxide. Apparatus: $10\\,\\mathrm{mL}$ pipette, burette, $150\\,\\mathrm{mL}$ Erlenmeyer flask, beaker, funnel, burette clamp and metal stand. (Printed p. 47.)"
+      },
+      {
+        "type": "list",
+        "id": "ab-u1-l08",
+        "ordered": true,
+        "items": [
+          "Clean the burette with distilled water, then rinse it with the $0.1\\,\\mathrm{N}$ $NaOH$ solution and mount it vertically.",
+          "Fill the burette with $NaOH$; allow some solution to flow out and ensure there are no air bubbles.",
+          "Record the initial level at the bottom of the meniscus to the nearest $0.1\\,\\mathrm{mL}$.",
+          "Pipette exactly $10\\,\\mathrm{mL}$ of the given $HCl$ into a clean Erlenmeyer flask and add two or three drops of phenolphthalein.",
+          "Add $NaOH$ while gently and continuously swirling the flask. Approach the endpoint slowly, then add $NaOH$ dropwise until a faint pink color persists for a few seconds.",
+          "Record the final burette reading and subtract the initial reading to find the volume of $NaOH$ delivered."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p058",
+        "content": "The textbook cautions students not to suck hydrochloric acid or any reagent solution into the mouth when using a pipette. The experiment asks students to record the endpoint color change, the $NaOH$ volume, the $HCl$ normality, and the similarity and difference between endpoint and equivalence point. (Printed pp. 47–48.)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u1-t15-q1",
+      "type": "single_choice",
+      "text": "At which point is the titrant amount just sufficient to neutralize the analyte?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t15-q1-a",
+          "text": "The color endpoint only"
+        },
+        {
+          "id": "chemistry-g12-u1-t15-q1-b",
+          "text": "The equivalence point"
+        },
+        {
+          "id": "chemistry-g12-u1-t15-q1-c",
+          "text": "The first burette reading"
+        },
+        {
+          "id": "chemistry-g12-u1-t15-q1-d",
+          "text": "The halfway point"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t15-q1-b",
+      "explanation": "The equivalence point is the stoichiometric point at which the titrant has just completely neutralized the analyte.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t15-q2",
+      "type": "single_choice",
+      "text": "What is the role of the titrant in the textbook titration arrangement?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t15-q2-a",
+          "text": "It is the unknown solution kept in the flask."
+        },
+        {
+          "id": "chemistry-g12-u1-t15-q2-b",
+          "text": "It is the known-concentration solution delivered from the burette."
+        },
+        {
+          "id": "chemistry-g12-u1-t15-q2-c",
+          "text": "It is the indicator added to the flask."
+        },
+        {
+          "id": "chemistry-g12-u1-t15-q2-d",
+          "text": "It is the water used to wash the burette."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t15-q2-b",
+      "explanation": "The titrant is the solution of known concentration added from the burette to the analyte.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t15-q3",
+      "type": "single_choice",
+      "text": "What indicator condition helps the endpoint signal the equivalence point?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t15-q3-a",
+          "text": "Its transition range includes the equivalence-point $\\mathrm{pH}$."
+        },
+        {
+          "id": "chemistry-g12-u1-t15-q3-b",
+          "text": "It must be a strong acid."
+        },
+        {
+          "id": "chemistry-g12-u1-t15-q3-c",
+          "text": "It must change color at $\\mathrm{pH} = 7$ in every titration."
+        },
+        {
+          "id": "chemistry-g12-u1-t15-q3-d",
+          "text": "It must be added in a large amount."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t15-q3-a",
+      "explanation": "The textbook says the selected indicator should change color over a $\\mathrm{pH}$ range that includes the equivalence-point $\\mathrm{pH}$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t15-q4",
+      "type": "single_choice",
+      "text": "What volume of $2.0\\,\\mathrm{N}$ $NaOH$ neutralizes $25.0\\,\\mathrm{mL}$ of $2.70\\,\\mathrm{N}$ $H_{2}SO_{4}$ using $N_{1}V_{1} = N_{2}V_{2}?$",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t15-q4-a",
+          "text": "$18.5\\,\\mathrm{mL}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t15-q4-b",
+          "text": "$25.0\\,\\mathrm{mL}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t15-q4-c",
+          "text": "$33.8\\,\\mathrm{mL}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t15-q4-d",
+          "text": "$54.0\\,\\mathrm{mL}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t15-q4-c",
+      "explanation": "$V_{2} = (2.70 \\times 25.0) / 2.0 = 33.75\\,\\mathrm{mL}$, which rounds to $33.8\\,\\mathrm{mL}$.",
+      "difficulty": "hard",
+      "marks": 1
+    }
+  ]
+}

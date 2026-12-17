@@ -1,0 +1,144 @@
+{
+  "id": "chemistry-g12-u1-t1",
+  "unitId": "chemistry-g12-u1",
+  "title": "Introduction to Acids and Bases: Arrhenius Concept",
+  "description": "Grade 12 Chemistry, Unit 1. Covers introduction to acids and bases: arrhenius concept. Based on the supplied Chemistry Grade 12 textbook, printed pp. 1–4.",
+  "learningObjectives": [
+    "Describe the Arrhenius definitions of acids and bases.",
+    "Identify strong acids and strong bases named in the textbook.",
+    "Recognize the scope and limitations introduced for the Arrhenius concept."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "ab-u1-h01",
+        "level": 2,
+        "content": "Unit introduction: Acid–Base Equilibria"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p001",
+        "content": "This unit develops three ways of defining acids and bases, then uses equilibrium ideas to describe water, weak acids and weak bases. It proceeds to common-ion effects, buffer solutions, salt hydrolysis, indicators, equivalents, and acid–base titrations. The textbook introduces familiar acids such as acetic acid in vinegar, citric acid in citrus fruits, and phosphoric acid in carbonated beverages, as well as bases such as sodium hydroxide and ammonia. Amino acids are noted as substances that can behave as both weak acids and weak bases. (Textbook Unit 1, printed pp. 1–2.)"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p002",
+        "content": "The unit outcomes include describing the drawbacks of the Arrhenius concept; defining Brønsted–Lowry and Lewis acids and bases; describing the dissociation of water, weak monoprotic and polyprotic acids, and weak bases; solving equilibrium problems involving concentrations, $K_{a}$, $K_{b}$, $\\mathrm{pH}$ and $\\mathrm{pOH}$; discussing common-ion effect, buffers, salt hydrolysis, indicators and titrations; applying equivalents to neutralization; and predicting the acidic, basic or neutral nature of salt solutions. (Printed p. 1.)"
+      },
+      {
+        "type": "heading",
+        "id": "ab-u1-h02",
+        "level": 2,
+        "content": "1.1 Acid–Base Concepts"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p003",
+        "content": "This section introduces the Arrhenius, Brønsted–Lowry and Lewis definitions. They describe acid–base behavior using different criteria: the ions produced in aqueous solution, transfer of a proton, and transfer of an electron pair. These definitions overlap in many reactions but are not identical. (Printed pp. 3–13.)"
+      },
+      {
+        "type": "heading",
+        "id": "ab-u1-h03",
+        "level": 3,
+        "content": "1.1.1 Arrhenius Concept of Acids and Bases"
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d01",
+        "term": "Arrhenius acid",
+        "content": "A substance that increases the concentration of $H^{+}$ ions in aqueous solution. The textbook often represents the aqueous proton as $H_{3}O^{+}$."
+      },
+      {
+        "type": "definition",
+        "id": "ab-u1-d02",
+        "term": "Arrhenius base",
+        "content": "A substance that increases the concentration of $OH^{-}$ ions in aqueous solution."
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p004",
+        "content": "The Swedish chemist Svante Arrhenius framed the first successful concept of acids and bases in terms of their effects on water. A strong acid completely ionizes in aqueous solution to form $H_{3}O^{+}$ and an anion. A strong base completely ionizes in aqueous solution to form $OH^{-}$ and a cation. (Printed p. 4.)"
+      },
+      {
+        "type": "example",
+        "id": "ab-u1-ex01",
+        "title": "Arrhenius strong-acid example",
+        "content": "Perchloric acid ionizes in water: $HClO_{4}(aq) + H_{2}O(l) \\rightarrow H_{3}O^{+}(aq) + ClO_{4}^{-}(aq)$. The textbook also lists $H_{2}SO_{4}$, $HI$, $HBr$, $HCl$ and $HNO_{3}$ as other strong acids."
+      },
+      {
+        "type": "example",
+        "id": "ab-u1-ex02",
+        "title": "Arrhenius strong-base example",
+        "content": "Sodium hydroxide dissociates in water: $NaOH(s) \\rightarrow Na^{+}(aq) + OH^{-}(aq)$. The textbook identifies the principal strong bases as hydroxides of Group IA and Group IIA elements, except Be. (Printed p. 4.)"
+      },
+      {
+        "type": "heading",
+        "id": "ab-u1-h04",
+        "level": 3,
+        "content": "Scope and limitation of the Arrhenius definition"
+      },
+      {
+        "type": "paragraph",
+        "id": "ab-u1-p005",
+        "content": "The textbook states that the Arrhenius theory has limitations and then develops the Brønsted–Lowry definition, which is not limited to aqueous solutions. It also shows that $NH_{3}$ accepts a proton from water and produces $OH^{-}$ through reaction with water; $NH_{3}$ itself is not classified as an Arrhenius base in the discussion because it does not dissociate to form $OH^{-}$. From this comparison, the key limitation emphasized in the unit is the Arrhenius definition’s restriction to substances that increase $H^{+}$ or $OH^{-}$ in aqueous solution. The textbook does not provide a separate exhaustive list of limitations. (Printed pp. 4–5, 49.)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u1-t1-q1",
+      "type": "single_choice",
+      "text": "According to the Arrhenius definition, which change identifies an Arrhenius base in water?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t1-q1-a",
+          "text": "It increases $[OH^{-}]$."
+        },
+        {
+          "id": "chemistry-g12-u1-t1-q1-b",
+          "text": "It donates an electron pair."
+        },
+        {
+          "id": "chemistry-g12-u1-t1-q1-c",
+          "text": "It accepts a proton without producing ions."
+        },
+        {
+          "id": "chemistry-g12-u1-t1-q1-d",
+          "text": "It decreases $[H_{3}O^{+}]$ by dilution only."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t1-q1-a",
+      "explanation": "An Arrhenius base is defined as a substance that increases hydroxide-ion concentration in aqueous solution.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t1-q2",
+      "type": "single_choice",
+      "text": "Which limitation of the Arrhenius definition is emphasized by the transition to the Brønsted–Lowry concept in this unit?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t1-q2-a",
+          "text": "It applies only to aqueous solutions and describes acids/bases through $H^{+}$ or $OH^{-}$ production."
+        },
+        {
+          "id": "chemistry-g12-u1-t1-q2-b",
+          "text": "It cannot describe a reaction that forms water."
+        },
+        {
+          "id": "chemistry-g12-u1-t1-q2-c",
+          "text": "It defines every acid as an electron-pair donor."
+        },
+        {
+          "id": "chemistry-g12-u1-t1-q2-d",
+          "text": "It requires all bases to be negatively charged."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t1-q2-a",
+      "explanation": "The unit explains that Brønsted–Lowry theory is not limited to aqueous solutions and does not require a base to contain $OH^{-}$ in its formula.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}
