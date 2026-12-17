@@ -1,0 +1,157 @@
+{
+  "id": "chemistry-g12-u3-t11",
+  "unitId": "chemistry-g12-u3",
+  "title": "Manufacturing of Ceramics",
+  "description": "Mineral raw materials, shaping, heating and applications of ceramic products.",
+  "learningObjectives": [
+    "Describe the raw materials and main steps in ceramic manufacture.",
+    "Explain the purpose of heating or firing ceramics.",
+    "Identify common and specialized uses of ceramics."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t11-h1",
+        "level": 2,
+        "content": "Raw materials"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t11-p1",
+        "content": "Ceramic minerals are obtained from the earth and crushed before processing. The selected mineral composition determines the properties of the final ceramic."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t11-h2",
+        "level": 2,
+        "content": "Manufacturing stages"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t11-p2",
+        "content": "The general process includes preparing and mixing the raw materials, shaping the body, drying it and heating or firing it. Firing develops strength and other useful properties."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t11-h3",
+        "level": 2,
+        "content": "Applications"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t11-p3",
+        "content": "Ceramics are used in art objects and sculptures. Other applications include electrical insulators and specialized materials; the textbook also discusses possible future uses in environmental applications."
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Raw materials",
+        "body": "Ceramic minerals are obtained from the earth and crushed before processing. The selected mineral composition determines the properties of the final ceramic."
+      },
+      {
+        "heading": "Manufacturing stages",
+        "body": "The general process includes preparing and mixing the raw materials, shaping the body, drying it and heating or firing it. Firing develops strength and other useful properties."
+      },
+      {
+        "heading": "Applications",
+        "body": "Ceramics are used in art objects and sculptures. Other applications include electrical insulators and specialized materials; the textbook also discusses possible future uses in environmental applications."
+      }
+    ],
+    "figures": [
+      {
+        "src": "assets/figure-3.13-p45.png",
+        "alt": "Some ceramics and pottery products in Ethiopia.",
+        "caption": "Some ceramics and pottery products in Ethiopia.",
+        "figureNumber": "Figure 3.13",
+        "sourcePage": 45,
+        "source": "Grade 12 Chemistry, Unit 3"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u3-t11-q1",
+      "type": "single_choice",
+      "text": "What is the purpose of firing (heating) in ceramic manufacturing?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t11-q1-a",
+          "text": "To develop strength and other useful properties in the ceramic body"
+        },
+        {
+          "id": "chemistry-g12-u3-t11-q1-b",
+          "text": "To dissolve the ceramic completely into a liquid"
+        },
+        {
+          "id": "chemistry-g12-u3-t11-q1-c",
+          "text": "To convert clay minerals into nitrogen fertilizer"
+        },
+        {
+          "id": "chemistry-g12-u3-t11-q1-d",
+          "text": "To skip drying before shaping"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t11-q1-a",
+      "explanation": "After preparing/mixing, shaping, and drying the body, firing heats the ceramic so it develops strength and other desired properties.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t11-q2",
+      "type": "single_choice",
+      "text": "What primarily determines the properties of the final ceramic product?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t11-q2-a",
+          "text": "The mineral composition selected and processed"
+        },
+        {
+          "id": "chemistry-g12-u3-t11-q2-b",
+          "text": "The amount of ammonia recycled during synthesis"
+        },
+        {
+          "id": "chemistry-g12-u3-t11-q2-c",
+          "text": "Whether the product is stored in a glass bottle"
+        },
+        {
+          "id": "chemistry-g12-u3-t11-q2-d",
+          "text": "Using only liquid hydrogen as a raw material"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t11-q2-a",
+      "explanation": "Ceramic minerals are mined/obtained from the earth, crushed, and combined so the chosen mineral composition governs the properties of the finished ceramic.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t11-q3",
+      "type": "single_choice",
+      "text": "Which uses of ceramics are highlighted in the unit?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t11-q3-a",
+          "text": "Art objects and sculptures, electrical insulators, specialized materials, and potential environmental applications"
+        },
+        {
+          "id": "chemistry-g12-u3-t11-q3-b",
+          "text": "Liquid fuels and selective herbicides only"
+        },
+        {
+          "id": "chemistry-g12-u3-t11-q3-c",
+          "text": "Ammonium nitrate and urea fertilizers only"
+        },
+        {
+          "id": "chemistry-g12-u3-t11-q3-d",
+          "text": "Concentrated oleum and soda ash only"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t11-q3-a",
+      "explanation": "The unit notes ceramics in art objects and sculptures, electrical insulators, specialized materials, and possible future environmental applications.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

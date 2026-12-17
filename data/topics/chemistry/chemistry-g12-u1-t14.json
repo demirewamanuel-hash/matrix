@@ -19,8 +19,8 @@
       {
         "type": "definition",
         "id": "ab-u1-d20",
-        "term": "Equivalent",
-        "content": "The amount of a substance that reacts with, or supplies, one mole of hydrogen ions in an acid–base reaction."
+        "content": "The amount of a substance that reacts with, or supplies, one mole of hydrogen ions in an acid–base reaction.",
+        "title": "Equivalent"
       },
       {
         "type": "paragraph",
@@ -30,8 +30,8 @@
       {
         "type": "definition",
         "id": "ab-u1-d21",
-        "term": "Normality (N)",
-        "content": "The number of equivalents of solute per litre of solution: $\\mathrm{N} = \\frac{\\text{number of equivalents}}{\\text{volume in litres}}$."
+        "content": "The number of equivalents of solute per litre of solution: $\\mathrm{N} = \\frac{\\text{number of equivalents}}{\\text{volume in litres}}$.",
+        "title": "Normality (N)"
       },
       {
         "type": "paragraph",
@@ -98,6 +98,33 @@
       ],
       "correctOptionId": "chemistry-g12-u1-t14-q2-c",
       "explanation": "Normality is equivalents per litre: $\\mathrm{N} = \\frac{0.50\\,\\text{equivalents}}{0.25\\,\\mathrm{L}} = 2.0\\,\\mathrm{N}$. ",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t14-q3",
+      "type": "single_choice",
+      "text": "To neutralize an acid and a base, the relationship used is:",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t14-q3-a",
+          "text": "$N_{1}V_{1} = N_{2}V_{2}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t14-q3-b",
+          "text": "$N_{1} + N_{2} = V_{1} + V_{2}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t14-q3-c",
+          "text": "$N_{1}/V_{1} = N_{2}/V_{2}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t14-q3-d",
+          "text": "$N_{1}V_{2} = N_{2}V_{1}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t14-q3-a",
+      "explanation": "Equal numbers of acid and base equivalents react at neutralization, so $N_{1}V_{1} = N_{2}V_{2}$.",
       "difficulty": "medium",
       "marks": 1
     }

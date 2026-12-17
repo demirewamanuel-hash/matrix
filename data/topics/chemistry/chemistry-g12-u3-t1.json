@@ -1,0 +1,162 @@
+{
+  "id": "chemistry-g12-u3-t1",
+  "unitId": "chemistry-g12-u3",
+  "title": "Introduction to Industrial Chemistry",
+  "description": "Grade 12 Chemistry, Unit 3, section 3.1. Covers the meaning, historical development, general characteristics, and societal role of industrial chemistry and chemical industries.",
+  "learningObjectives": [
+    "Define industrial chemistry.",
+    "Explain the relationship between industrial chemistry and the chemical industry.",
+    "Identify the general characteristics and societal roles of chemical industries."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "u3-t1-h1",
+        "level": 2,
+        "content": "Development and importance"
+      },
+      {
+        "type": "paragraph",
+        "id": "u3-t1-p1",
+        "content": "The industrial revolution accelerated the development of chemical industries and increased demand for manufactured goods. Chemical industries produce products such as synthetic fibres, plastics, rubber, fertilizers, dyes and drugs. Chemistry and chemical technology contribute to economic growth by transforming locally available raw materials into useful products."
+      },
+      {
+        "type": "heading",
+        "id": "u3-t1-h2",
+        "level": 2,
+        "content": "Definition"
+      },
+      {
+        "type": "definition",
+        "id": "u3-t1-d1",
+        "title": "Industrial chemistry",
+        "content": "Industrial chemistry is the branch of chemistry that applies physical and chemical procedures to transform natural raw materials and their derivatives into products beneficial to humanity. It connects chemistry as taught in school with chemistry practiced commercially."
+      },
+      {
+        "type": "heading",
+        "id": "u3-t1-h3",
+        "level": 2,
+        "content": "Chemical industry"
+      },
+      {
+        "type": "definition",
+        "id": "u3-t1-d2",
+        "title": "Chemical industry",
+        "content": "A chemical industry manufactures chemical products such as food, medicine, building materials and plastics. It uses chemical reactions, extraction, separation, refining and purification to produce materials with desired properties and quality."
+      },
+      {
+        "type": "heading",
+        "id": "u3-t1-h4",
+        "level": 2,
+        "content": "General characteristics"
+      },
+      {
+        "type": "paragraph",
+        "id": "u3-t1-p2",
+        "content": "Chemical industries operate on a commercial scale using structured unit processes and strict safety and quality standards."
+      },
+      {
+        "type": "list",
+        "id": "u3-t1-l1",
+        "ordered": false,
+        "items": [
+          "Use natural or artificial raw materials.",
+          "Transform materials through chemical reactions and physical separation/purification processes.",
+          "Consume substantial energy.",
+          "Apply safe operating methods.",
+          "Test products during and after manufacture in quality-control laboratories."
+        ]
+      },
+      {
+        "type": "example",
+        "id": "u3-t1-ex1",
+        "title": "Basic steps in a manufacturing process",
+        "content": "A typical manufacturing workflow moves from raw material preparation and reaction/conversion to separation, purification, quality control, and distribution of finished goods."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u3-t1-q1",
+      "type": "single_choice",
+      "text": "What does industrial chemistry primarily do?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t1-q1-a",
+          "text": "Transforms natural raw materials and derivatives into beneficial products using physical and chemical procedures"
+        },
+        {
+          "id": "chemistry-g12-u3-t1-q1-b",
+          "text": "Studies only reactions that occur in living cells"
+        },
+        {
+          "id": "chemistry-g12-u3-t1-q1-c",
+          "text": "Avoids energy use and raw material processing"
+        },
+        {
+          "id": "chemistry-g12-u3-t1-q1-d",
+          "text": "Limits chemical work strictly to small-scale academic glassware"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t1-q1-a",
+      "explanation": "Industrial chemistry applies physical and chemical procedures to convert raw materials and derivatives into useful commercial products.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t1-q2",
+      "type": "single_choice",
+      "text": "Which of the following is a general characteristic of chemical industries?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t1-q2-a",
+          "text": "They skip testing until after products are sold to consumers"
+        },
+        {
+          "id": "chemistry-g12-u3-t1-q2-b",
+          "text": "They consume substantial energy and test products in quality-control laboratories"
+        },
+        {
+          "id": "chemistry-g12-u3-t1-q2-c",
+          "text": "They never use chemical reactions or separation steps"
+        },
+        {
+          "id": "chemistry-g12-u3-t1-q2-d",
+          "text": "They only produce unrefined ores"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t1-q2-b",
+      "explanation": "Chemical industries consume substantial energy, use chemical reactions and separation/purification, follow safe operating methods, and perform quality-control testing.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t1-q3",
+      "type": "single_choice",
+      "text": "Which set of products is manufactured by chemical industries?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t1-q3-a",
+          "text": "Synthetic fibres, plastics, fertilizers, and drugs"
+        },
+        {
+          "id": "chemistry-g12-u3-t1-q3-b",
+          "text": "Only unprocessed timber and raw stones"
+        },
+        {
+          "id": "chemistry-g12-u3-t1-q3-c",
+          "text": "Exclusively musical instruments and furniture"
+        },
+        {
+          "id": "chemistry-g12-u3-t1-q3-d",
+          "text": "Only computer hardware and cables"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t1-q3-a",
+      "explanation": "Chemical industries manufacture synthetic fibres, plastics, rubber, fertilizers, dyes, medicines, food products, and building materials.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

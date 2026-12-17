@@ -1,0 +1,172 @@
+{
+  "id": "chemistry-g12-u3-t12",
+  "unitId": "chemistry-g12-u3",
+  "title": "Cement Manufacturing",
+  "description": "Raw materials, kiln processing, clinker formation and the chemistry of cement manufacture.",
+  "learningObjectives": [
+    "Identify the principal raw materials used to manufacture cement.",
+    "Explain the main stages of cement manufacture.",
+    "Describe the formation of cement clinker and the principal cement compounds."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t12-h1",
+        "level": 2,
+        "content": "Raw materials"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t12-p1",
+        "content": "The principal raw materials include limestone, clay and silica sand. These provide calcium, silica, aluminium and iron-containing compounds."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t12-h2",
+        "level": 2,
+        "content": "Preparation and heating"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t12-p2",
+        "content": "Raw materials are crushed, proportioned, mixed and heated in a kiln. High-temperature reactions produce a mixture of calcium silicates and aluminates."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t12-h3",
+        "level": 2,
+        "content": "Clinker and finishing"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t12-p3",
+        "content": "The product formed in the kiln is cement clinker. Clinker is cooled and ground, with appropriate additions, to produce cement."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t12-h4",
+        "level": 2,
+        "content": "Composition"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t12-p4",
+        "content": "Cement is a mixture of compounds formed from lime and materials containing silica, alumina and iron oxides. The textbook contrasts cement with glass in terms of composition and manufacture."
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Raw materials",
+        "body": "The principal raw materials include limestone, clay and silica sand. These provide calcium, silica, aluminium and iron-containing compounds."
+      },
+      {
+        "heading": "Preparation and heating",
+        "body": "Raw materials are crushed, proportioned, mixed and heated in a kiln. High-temperature reactions produce a mixture of calcium silicates and aluminates."
+      },
+      {
+        "heading": "Clinker and finishing",
+        "body": "The product formed in the kiln is cement clinker. Clinker is cooled and ground, with appropriate additions, to produce cement."
+      },
+      {
+        "heading": "Composition",
+        "body": "Cement is a mixture of compounds formed from lime and materials containing silica, alumina and iron oxides. The textbook contrasts cement with glass in terms of composition and manufacture."
+      }
+    ],
+    "figures": [
+      {
+        "src": "assets/figure-3.14-p47.png",
+        "alt": "Cement manufacturing process.",
+        "caption": "Cement manufacturing process.",
+        "figureNumber": "Figure 3.14",
+        "sourcePage": 47,
+        "source": "Grade 12 Chemistry, Unit 3"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u3-t12-q1",
+      "type": "single_choice",
+      "text": "Which principal raw materials are used to manufacture cement and supply calcium, silica, aluminium, and iron compounds?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t12-q1-a",
+          "text": "Limestone, clay, and silica sand"
+        },
+        {
+          "id": "chemistry-g12-u3-t12-q1-b",
+          "text": "Ammonia, nitric acid, and phosphoric acid"
+        },
+        {
+          "id": "chemistry-g12-u3-t12-q1-c",
+          "text": "Brine, sulphur, and vanadium(V) oxide"
+        },
+        {
+          "id": "chemistry-g12-u3-t12-q1-d",
+          "text": "Neem oil, salt spray, and atrazine"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t12-q1-a",
+      "explanation": "Cement manufacture relies on raw materials such as limestone, clay, and silica sand to provide calcium, silica, aluminium, and iron-containing compounds.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t12-q2",
+      "type": "single_choice",
+      "text": "What is produced in the kiln during high-temperature heating of the proportioned raw materials?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t12-q2-a",
+          "text": "Cement clinker (a mixture of calcium silicates and aluminates)"
+        },
+        {
+          "id": "chemistry-g12-u3-t12-q2-b",
+          "text": "Pure liquid ammonia"
+        },
+        {
+          "id": "chemistry-g12-u3-t12-q2-c",
+          "text": "Solid sodium bicarbonate"
+        },
+        {
+          "id": "chemistry-g12-u3-t12-q2-d",
+          "text": "Oleum ($\\mathrm{H_2S_2O_7}$)"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t12-q2-a",
+      "explanation": "High-temperature reactions in the kiln produce cement clinker containing calcium silicates and aluminates, which is then cooled and ground with appropriate additions to form cement.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t12-q3",
+      "type": "single_choice",
+      "text": "What happens after cement clinker leaves the kiln?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t12-q3-a",
+          "text": "It is cooled and ground, with appropriate additions, to produce finished cement"
+        },
+        {
+          "id": "chemistry-g12-u3-t12-q3-b",
+          "text": "It is absorbed into warm water to form an acid"
+        },
+        {
+          "id": "chemistry-g12-u3-t12-q3-c",
+          "text": "It is electrolyzed in a diaphragm cell"
+        },
+        {
+          "id": "chemistry-g12-u3-t12-q3-d",
+          "text": "It is distilled fractionally from air"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t12-q3-a",
+      "explanation": "Clinker is cooled and ground along with appropriate additions to produce the final cement powder.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

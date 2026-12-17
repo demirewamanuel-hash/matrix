@@ -18,6 +18,7 @@ import {
 } from "@/lib/content/registry";
 import { toPublicTopic } from "@/lib/content/public";
 import { TopicExam } from "@/components/study/topic-exam";
+import { RichText } from "@/components/math/rich-text";
 
 type TopicPageProps = {
   params: Promise<{ subjectId: string; topicId: string }>;
@@ -103,10 +104,10 @@ export default async function TopicPage({ params }: TopicPageProps) {
 
         <header className="space-y-3">
           <h1 className="text-balance text-3xl font-semibold tracking-tight text-foreground">
-            {topic.title}
+            <RichText text={topic.title} />
           </h1>
           <p className="text-pretty leading-7 text-muted">
-            {topic.description}
+            <RichText text={topic.description} />
           </p>
         </header>
 
@@ -129,7 +130,9 @@ export default async function TopicPage({ params }: TopicPageProps) {
                     </h2>
                     <ul className="list-disc space-y-2 pl-5 leading-7 text-foreground">
                       {topic.learningObjectives.map((objective) => (
-                        <li key={objective}>{objective}</li>
+                        <li key={objective}>
+                          <RichText text={objective} />
+                        </li>
                       ))}
                     </ul>
                   </section>

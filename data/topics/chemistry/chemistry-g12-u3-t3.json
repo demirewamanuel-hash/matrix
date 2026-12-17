@@ -1,0 +1,220 @@
+{
+  "id": "chemistry-g12-u3-t3",
+  "unitId": "chemistry-g12-u3",
+  "title": "Ammonia (NH3)",
+  "description": "Properties, uses, laboratory preparation and industrial manufacture of ammonia by the Haber–Bosch process.",
+  "learningObjectives": [
+    "Describe the physical and chemical properties and uses of ammonia.",
+    "Write the equilibrium equation for ammonia in water.",
+    "Explain laboratory preparation of ammonia.",
+    "Describe the Haber–Bosch process and conditions used to produce ammonia."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t3-h1",
+        "level": 2,
+        "content": "Properties"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t3-p1",
+        "content": "Ammonia is a colourless gas with a sharp, irritating smell and is less dense than air. It is highly soluble in water and behaves as a weak base. In water it establishes the equilibrium $\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-}$. The textbook gives a melting point of $-77.7\\,\\mathrm{^\\circ C}$ and boiling point of $-33.35\\,\\mathrm{^\\circ C}$."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t3-h2",
+        "level": 2,
+        "content": "Uses"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t3-p2",
+        "content": "Ammonia is used as a cleaning and antimicrobial agent and as a raw material for nitrogen fertilizers. It is also used in the manufacture of soda ash and in the Ostwald process for nitric acid."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t3-h3",
+        "level": 2,
+        "content": "Laboratory preparation"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t3-p3",
+        "content": "Heating an ammonium salt with a strong alkali releases ammonia. One example is $\\mathrm{2NH_4Cl + Ca(OH)_2 \\rightarrow CaCl_2 + 2H_2O + 2NH_3(g)}$. The gas is less dense than air and can be collected by upward displacement of air. Ammonia is toxic and must not be inhaled; experiments require a fume cupboard or good ventilation."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t3-h4",
+        "level": 2,
+        "content": "Haber–Bosch process"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t3-p4",
+        "content": "Nitrogen is obtained by fractional distillation of air. Hydrogen may be produced from methane derived from natural gas. The gases react over an iron catalyst at approximately $15$–$25\\,\\mathrm{MPa}$ and $300$–$500\\,\\mathrm{^\\circ C}$: $\\mathrm{N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)}$. Ammonia is condensed and removed, while unreacted nitrogen and hydrogen are recycled."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t3-h5",
+        "level": 2,
+        "content": "Yield considerations"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t3-p5",
+        "content": "The reaction is reversible and exothermic. High pressure favours the side with fewer gas molecules, while lower temperature favours the exothermic forward reaction. An industrial compromise is used to obtain a useful rate and yield; the iron catalyst increases reaction rate."
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Properties",
+        "body": "Ammonia is a colourless gas with a sharp, irritating smell and is less dense than air. It is highly soluble in water and behaves as a weak base. In water it establishes the equilibrium $\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-}$. The textbook gives a melting point of $-77.7\\,\\mathrm{^\\circ C}$ and boiling point of $-33.35\\,\\mathrm{^\\circ C}$."
+      },
+      {
+        "heading": "Uses",
+        "body": "Ammonia is used as a cleaning and antimicrobial agent and as a raw material for nitrogen fertilizers. It is also used in the manufacture of soda ash and in the Ostwald process for nitric acid."
+      },
+      {
+        "heading": "Laboratory preparation",
+        "body": "Heating an ammonium salt with a strong alkali releases ammonia. One example is $\\mathrm{2NH_4Cl + Ca(OH)_2 \\rightarrow CaCl_2 + 2H_2O + 2NH_3(g)}$. The gas is less dense than air and can be collected by upward displacement of air. Ammonia is toxic and must not be inhaled; experiments require a fume cupboard or good ventilation."
+      },
+      {
+        "heading": "Haber–Bosch process",
+        "body": "Nitrogen is obtained by fractional distillation of air. Hydrogen may be produced from methane derived from natural gas. The gases react over an iron catalyst at approximately $15$–$25\\,\\mathrm{MPa}$ and $300$–$500\\,\\mathrm{^\\circ C}$: $\\mathrm{N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)}$. Ammonia is condensed and removed, while unreacted nitrogen and hydrogen are recycled."
+      },
+      {
+        "heading": "Yield considerations",
+        "body": "The reaction is reversible and exothermic. High pressure favours the side with fewer gas molecules, while lower temperature favours the exothermic forward reaction. An industrial compromise is used to obtain a useful rate and yield; the iron catalyst increases reaction rate."
+      }
+    ],
+    "figures": [
+      {
+        "src": "assets/figure-3.2-p11.png",
+        "alt": "Production of NH3 using the Haber–Bosch process.",
+        "caption": "Production of NH3 using the Haber–Bosch process.",
+        "figureNumber": "Figure 3.2",
+        "sourcePage": 11,
+        "source": "Grade 12 Chemistry, Unit 3"
+      },
+      {
+        "src": "assets/figure-3.3-p13.png",
+        "alt": "The setup required for producing ammonia gas.",
+        "caption": "The setup required for producing ammonia gas.",
+        "figureNumber": "Figure 3.3",
+        "sourcePage": 13,
+        "source": "Grade 12 Chemistry, Unit 3"
+      },
+      {
+        "src": "assets/figures-3.4-3.5-p14.png",
+        "alt": "Equipment setup for collecting ammonia gas and ammonia dissolved in water.",
+        "caption": "Equipment setup for collecting ammonia gas and ammonia dissolved in water.",
+        "figureNumber": "Figures 3.4–3.5",
+        "sourcePage": 14,
+        "source": "Grade 12 Chemistry, Unit 3"
+      },
+      {
+        "src": "assets/figure-3.6a-p16.png",
+        "alt": "Generation of ammonia.",
+        "caption": "Generation of ammonia.",
+        "figureNumber": "Figure 3.6a",
+        "sourcePage": 16,
+        "source": "Grade 12 Chemistry, Unit 3"
+      },
+      {
+        "src": "assets/figure-3.6b-p17.png",
+        "alt": "Set-up of the ammonia fountain demonstration experiment.",
+        "caption": "Set-up of the ammonia fountain demonstration experiment.",
+        "figureNumber": "Figure 3.6b",
+        "sourcePage": 17,
+        "source": "Grade 12 Chemistry, Unit 3"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u3-t3-q1",
+      "type": "single_choice",
+      "text": "Which equilibrium equation represents ammonia dissolving and behaving as a weak base in water?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t3-q1-a",
+          "text": "$\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t3-q1-b",
+          "text": "$\\mathrm{N_2 + 3H_2 \\rightleftharpoons 2NH_3}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t3-q1-c",
+          "text": "$\\mathrm{2NH_4Cl + Ca(OH)_2 \\rightarrow CaCl_2 + 2H_2O + 2NH_3}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t3-q1-d",
+          "text": "$\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_2^- + H_3O^+}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t3-q1-a",
+      "explanation": "In water, ammonia accepts a proton to establish $\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-}$, producing hydroxide ions.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t3-q2",
+      "type": "single_choice",
+      "text": "Why can ammonia gas be collected by upward displacement of air in the laboratory?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t3-q2-a",
+          "text": "It is insoluble in water"
+        },
+        {
+          "id": "chemistry-g12-u3-t3-q2-b",
+          "text": "It is less dense than air"
+        },
+        {
+          "id": "chemistry-g12-u3-t3-q2-c",
+          "text": "It is denser than air"
+        },
+        {
+          "id": "chemistry-g12-u3-t3-q2-d",
+          "text": "It reacts with air to form a solid precipitate"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t3-q2-b",
+      "explanation": "Because ammonia is less dense than air, it rises and can be collected by upward displacement of air.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t3-q3",
+      "type": "single_choice",
+      "text": "In the Haber–Bosch process, why is a compromise temperature used instead of a very low temperature?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t3-q3-a",
+          "text": "Very low temperatures make the reaction rate too slow even though equilibrium yield is favoured"
+        },
+        {
+          "id": "chemistry-g12-u3-t3-q3-b",
+          "text": "The forward reaction is endothermic and requires high heat to shift equilibrium right"
+        },
+        {
+          "id": "chemistry-g12-u3-t3-q3-c",
+          "text": "Nitrogen cannot be separated from air at low temperatures"
+        },
+        {
+          "id": "chemistry-g12-u3-t3-q3-d",
+          "text": "High pressure lowers equilibrium yield at low temperatures"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t3-q3-a",
+      "explanation": "Although lower temperature favours the exothermic forward reaction at equilibrium, the reaction rate would be too slow without a moderate industrial temperature ($300$–$500\\,\\mathrm{^\\circ C}$) and an iron catalyst.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

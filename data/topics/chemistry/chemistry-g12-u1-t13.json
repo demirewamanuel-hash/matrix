@@ -30,8 +30,8 @@
       {
         "type": "definition",
         "id": "ab-u1-d19",
-        "term": "Acid–base indicator",
-        "content": "A weak organic acid (represented as $HIn$) or weak organic base (represented as $In^{-}$) whose color depends on the $\\mathrm{pH}$ of the solution."
+        "content": "A weak organic acid (represented as $HIn$) or weak organic base (represented as $In^{-}$) whose color depends on the $\\mathrm{pH}$ of the solution.",
+        "title": "Acid–base indicator"
       },
       {
         "type": "paragraph",
@@ -131,6 +131,33 @@
       ],
       "correctOptionId": "chemistry-g12-u1-t13-q2-a",
       "explanation": "Methyl orange changes from red to yellow over $\\mathrm{pH} = 3.2$–4.4.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t13-q3",
+      "type": "single_choice",
+      "text": "For the indicator equilibrium $HIn + H_{2}O \\rightleftharpoons H_{3}O^{+} + In^{-}$, the non-ionized form $HIn$ has the:",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t13-q3-a",
+          "text": "Base color."
+        },
+        {
+          "id": "chemistry-g12-u1-t13-q3-b",
+          "text": "Acid color."
+        },
+        {
+          "id": "chemistry-g12-u1-t13-q3-c",
+          "text": "No color."
+        },
+        {
+          "id": "chemistry-g12-u1-t13-q3-d",
+          "text": "Both colors equally."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t13-q3-b",
+      "explanation": "The non-ionized form $HIn$ has the acid color; in acid the equilibrium shifts left so the acid color predominates.",
       "difficulty": "easy",
       "marks": 1
     }

@@ -1,0 +1,179 @@
+{
+  "id": "chemistry-g12-u3-t2",
+  "unitId": "chemistry-g12-u3",
+  "title": "Natural Resources and Industry",
+  "description": "Natural resources as industrial raw materials, their classification, and the classification of manufacturing and chemical industries.",
+  "learningObjectives": [
+    "Define natural resources and identify their sources.",
+    "Distinguish renewable from non-renewable resources.",
+    "Describe industry and manufacturing industry.",
+    "Classify chemical industries by raw material and product type."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t2-h1",
+        "level": 2,
+        "content": "Sources of natural resources"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t2-p1",
+        "content": "The atmosphere supplies gases such as nitrogen, oxygen and carbon dioxide. The hydrosphere supplies sodium chloride, magnesium and bromine from seawater. The lithosphere supplies mineral ores, coal, natural gas and petroleum. The biosphere supplies oils, fats, waxes, resins, sugar, natural fibres and leather."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t2-h2",
+        "level": 2,
+        "content": "Renewable resources"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t2-p2",
+        "content": "Renewable resources can be replenished through natural cycles. Examples in the textbook include plants, crops, forests, animals, wood products, natural rubber, fibres, pulp products, leather, water, soil and solar energy."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t2-h3",
+        "level": 2,
+        "content": "Non-renewable resources"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t2-p3",
+        "content": "Non-renewable resources cannot be regenerated through natural processes at a rate that replaces their use. They occur in limited amounts and include fossil fuels, metals, minerals and salts such as carbonates, phosphates and nitrates."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t2-h4",
+        "level": 2,
+        "content": "Industry and manufacturing"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t2-p4",
+        "content": "Industry is an organized facility where goods are manufactured on a large scale, often with automation and specialization. Manufacturing industry makes goods from raw materials through organised labour and production systems."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t2-h5",
+        "level": 2,
+        "content": "Chemical-industry classification"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t2-p5",
+        "content": "By raw material, industries may use natural resources directly or use products processed by other industries. By product type, examples include food processing, beverages, textiles, wearing apparel, leather, paper and chemical industries."
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Sources of natural resources",
+        "body": "The atmosphere supplies gases such as nitrogen, oxygen and carbon dioxide. The hydrosphere supplies sodium chloride, magnesium and bromine from seawater. The lithosphere supplies mineral ores, coal, natural gas and petroleum. The biosphere supplies oils, fats, waxes, resins, sugar, natural fibres and leather."
+      },
+      {
+        "heading": "Renewable resources",
+        "body": "Renewable resources can be replenished through natural cycles. Examples in the textbook include plants, crops, forests, animals, wood products, natural rubber, fibres, pulp products, leather, water, soil and solar energy."
+      },
+      {
+        "heading": "Non-renewable resources",
+        "body": "Non-renewable resources cannot be regenerated through natural processes at a rate that replaces their use. They occur in limited amounts and include fossil fuels, metals, minerals and salts such as carbonates, phosphates and nitrates."
+      },
+      {
+        "heading": "Industry and manufacturing",
+        "body": "Industry is an organized facility where goods are manufactured on a large scale, often with automation and specialization. Manufacturing industry makes goods from raw materials through organized labour and production systems."
+      },
+      {
+        "heading": "Chemical-industry classification",
+        "body": "By raw material, industries may use natural resources directly or use products processed by other industries. By product type, examples include food processing, beverages, textiles, wearing apparel, leather, paper and chemical industries."
+      }
+    ],
+    "figures": []
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u3-t2-q1",
+      "type": "single_choice",
+      "text": "Which natural resource is primarily obtained from the hydrosphere?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t2-q1-a",
+          "text": "Sodium chloride, magnesium, and bromine from seawater"
+        },
+        {
+          "id": "chemistry-g12-u3-t2-q1-b",
+          "text": "Coal, natural gas, and petroleum"
+        },
+        {
+          "id": "chemistry-g12-u3-t2-q1-c",
+          "text": "Natural rubber, resins, and leather"
+        },
+        {
+          "id": "chemistry-g12-u3-t2-q1-d",
+          "text": "Nitrogen and oxygen gases"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t2-q1-a",
+      "explanation": "The hydrosphere supplies seawater resources such as sodium chloride, magnesium, and bromine.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t2-q2",
+      "type": "single_choice",
+      "text": "What distinguishes non-renewable resources from renewable resources?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t2-q2-a",
+          "text": "Non-renewable resources are replenished rapidly every year"
+        },
+        {
+          "id": "chemistry-g12-u3-t2-q2-b",
+          "text": "Non-renewable resources cannot be regenerated naturally at a rate that replaces their use and exist in limited amounts"
+        },
+        {
+          "id": "chemistry-g12-u3-t2-q2-c",
+          "text": "Non-renewable resources include crops, forests, and solar energy"
+        },
+        {
+          "id": "chemistry-g12-u3-t2-q2-d",
+          "text": "Non-renewable resources are never used as industrial raw materials"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t2-q2-b",
+      "explanation": "Non-renewable resources—such as fossil fuels, metals, minerals, and salts like carbonates, phosphates, and nitrates—occur in limited amounts and do not replenish at a rate that replaces consumption.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t2-q3",
+      "type": "single_choice",
+      "text": "Which examples belong to non-renewable mineral salts mentioned in the unit?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t2-q3-a",
+          "text": "Carbonates, phosphates, and nitrates"
+        },
+        {
+          "id": "chemistry-g12-u3-t2-q3-b",
+          "text": "Wood pulp, sugar, and natural fibres"
+        },
+        {
+          "id": "chemistry-g12-u3-t2-q3-c",
+          "text": "Soil, water, and solar energy"
+        },
+        {
+          "id": "chemistry-g12-u3-t2-q3-d",
+          "text": "Oils, fats, and waxes from crops"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t2-q3-a",
+      "explanation": "Non-renewable resources include fossil fuels, metals, minerals, and salts such as carbonates, phosphates, and nitrates.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

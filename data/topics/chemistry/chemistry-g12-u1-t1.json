@@ -46,14 +46,14 @@
       {
         "type": "definition",
         "id": "ab-u1-d01",
-        "term": "Arrhenius acid",
-        "content": "A substance that increases the concentration of $H^{+}$ ions in aqueous solution. The textbook often represents the aqueous proton as $H_{3}O^{+}$."
+        "content": "A substance that increases the concentration of $H^{+}$ ions in aqueous solution. The textbook often represents the aqueous proton as $H_{3}O^{+}$.",
+        "title": "Arrhenius acid"
       },
       {
         "type": "definition",
         "id": "ab-u1-d02",
-        "term": "Arrhenius base",
-        "content": "A substance that increases the concentration of $OH^{-}$ ions in aqueous solution."
+        "content": "A substance that increases the concentration of $OH^{-}$ ions in aqueous solution.",
+        "title": "Arrhenius base"
       },
       {
         "type": "paragraph",
@@ -138,6 +138,21 @@
       "correctOptionId": "chemistry-g12-u1-t1-q2-a",
       "explanation": "The unit explains that Brønsted–Lowry theory is not limited to aqueous solutions and does not require a base to contain $OH^{-}$ in its formula.",
       "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t1-q3",
+      "type": "single_choice",
+      "text": "According to the textbook, which of the following is a strong Arrhenius acid?",
+      "options": [
+        { "id": "chemistry-g12-u1-t1-q3-a", "text": "$HCl$" },
+        { "id": "chemistry-g12-u1-t1-q3-b", "text": "$CH_{3}COOH$" },
+        { "id": "chemistry-g12-u1-t1-q3-c", "text": "$NH_{3}$" },
+        { "id": "chemistry-g12-u1-t1-q3-d", "text": "$H_{2}O$" }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t1-q3-a",
+      "explanation": "The textbook lists $HCl$ among the strong acids that completely ionize in aqueous solution; acetic acid is weak, and ammonia and water are not strong Arrhenius acids.",
+      "difficulty": "easy",
       "marks": 1
     }
   ]

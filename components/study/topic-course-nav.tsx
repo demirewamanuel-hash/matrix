@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils/cn";
+import { RichText } from "@/components/math/rich-text";
 
 type CourseTopic = { id: string; title: string };
 
@@ -25,8 +26,8 @@ export function TopicCourseNav({ subjectId, subjectName, gradeTitle, units, curr
   return (
     <nav aria-label="Course navigation" className="space-y-4 rounded-xl border border-border bg-surface p-4">
       <div className="space-y-1 px-2">
-        <p className="text-sm text-muted">{subjectName}</p>
-        <p className="font-semibold text-foreground">{gradeTitle}</p>
+        <p className="text-sm text-muted"><RichText text={subjectName} /></p>
+        <p className="font-semibold text-foreground"><RichText text={gradeTitle} /></p>
       </div>
 
       <div className="space-y-2">
@@ -41,7 +42,7 @@ export function TopicCourseNav({ subjectId, subjectName, gradeTitle, units, curr
                 )}
               >
                 <span>
-                  Unit {unit.order}: {unit.title}
+                  Unit {unit.order}: <RichText text={unit.title} />
                 </span>
                 <ChevronDown aria-hidden className="size-4 shrink-0 text-muted transition-transform group-open:rotate-180" />
               </summary>
@@ -62,7 +63,7 @@ export function TopicCourseNav({ subjectId, subjectName, gradeTitle, units, curr
                             : "text-muted hover:bg-background hover:text-foreground",
                         )}
                       >
-                        {topic.title}
+                        <RichText text={topic.title} />
                         {isCurrent ? <span className="sr-only"> (current topic)</span> : null}
                       </Link>
                     </li>

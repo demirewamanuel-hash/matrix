@@ -1,0 +1,301 @@
+{
+  "id": "chemistry-g12-u2-t3",
+  "unitId": "chemistry-g12-u2",
+  "title": "Quantitative Aspects of Electrolysis",
+  "description": "Grade 12 Chemistry, Unit 2, section 2.3. Covers Faraday’s first and second laws, charge calculations, electrochemical equivalent, equivalent mass, and textbook numerical examples. Textbook printed pages 80–85.",
+  "learningObjectives": [
+    "State Faraday’s first law and express it mathematically.",
+    "Calculate charge and mass deposited or dissolved during electrolysis.",
+    "Use electrode half-reactions to relate electron amount to product amount.",
+    "State Faraday’s second law and solve comparisons using equivalent masses."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "cc-t3-h1",
+        "level": 2,
+        "content": "Quantitative aspects of electrolysis"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t3-p1",
+        "content": "Section 2.3 explains how the quantity of material deposited or liberated at electrodes depends on the electrical charge passed through an electrolyte. The quantitative treatment described in the textbook was developed primarily by Michael Faraday in 1834. Textbook printed pages 80–85."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t3-h2",
+        "level": 2,
+        "content": "Faraday’s first law of electrolysis"
+      },
+      {
+        "type": "definition",
+        "id": "cc-t3-d1",
+        "content": "When an electrolyte in molten or solution state is electrolyzed, the mass of a substance deposited or dissolved at an electrode is directly proportional to the quantity of electricity passed through the electrolyte.",
+        "title": "Faraday’s first law"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t3-p2",
+        "content": "The law is written as $m \\propto Q$ and $m = zQ$, where $z$ is the electrochemical equivalent. Since $Q = It$ and $z = E/F$, the mass can be calculated using the equivalent weight or molar mass."
+      },
+      {
+        "type": "example",
+        "id": "cc-t3-ex1",
+        "title": "Equations used in Faraday’s first law",
+        "content": "$Q = It$; $m = zQ$; $m = \\frac{EIt}{F}$; and, using $E = \\frac{M}{n}$, $m = \\frac{MIt}{nF}$. Here $m$ is mass, $Q$ is charge, $I$ is current in amperes, $t$ is time in seconds, $E$ is equivalent weight, $M$ is molar mass, $n$ is valence/electron number in the electrode reaction, and $F$ is the Faraday constant, given in the textbook as $96,500\\,\\mathrm{C}$."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t3-h3",
+        "level": 2,
+        "content": "Using electrode equations to count electrons"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t3-p3",
+        "content": "Before calculating a deposited or liberated amount, identify the electrode half-reaction and determine how many moles of electrons correspond to one mole of product. The stoichiometric coefficients in the half-reaction provide this relationship."
+      },
+      {
+        "type": "list",
+        "id": "cc-t3-l1",
+        "ordered": false,
+        "items": [
+          "For chlorine: $\\mathrm{2Cl^- \\rightarrow Cl_2 + 2e^-}$, so 2 mol electrons correspond to 1 mol $\\mathrm{Cl_2}$.",
+          "For magnesium: $\\mathrm{Mg^{2+} + 2e^- \\rightarrow Mg}$, so 2 mol electrons correspond to 1 mol Mg.",
+          "For aluminum: $\\mathrm{Al^{3+} + 3e^- \\rightarrow Al}$, so 3 mol electrons correspond to 1 mol Al."
+        ]
+      },
+      {
+        "type": "example",
+        "id": "cc-t3-ex2",
+        "title": "Textbook Example 2.4: calcium and chlorine from molten CaCl2",
+        "content": "For molten calcium chloride, the half-reactions are $\\mathrm{2Cl^- \\rightarrow Cl_2 + 2e^-}$ and $\\mathrm{Ca^{2+} + 2e^- \\rightarrow Ca}$. With $I=0.452\\,\\mathrm{A}$ and $t=1.5\\,\\mathrm{h}=5400\\,\\mathrm{s}$, $Q=It=2.44\\times10^3\\,\\mathrm{C}$. The amount of electrons is $Q/F=0.0253\\,\\mathrm{mol}$. Using the 2:1 electron-to-product ratios, the textbook obtains approximately $0.507\\,\\mathrm{g}$ Ca and $0.898\\,\\mathrm{g}$ $\\mathrm{Cl_2}$."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t3-h4",
+        "level": 2,
+        "content": "Faraday’s second law of electrolysis"
+      },
+      {
+        "type": "definition",
+        "id": "cc-t3-d2",
+        "content": "When the same quantity of electricity passes through different electrolytic solutions connected in series, the masses of substances liberated or dissolved at the electrodes are proportional to their equivalent masses.",
+        "title": "Faraday’s second law"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t3-p4",
+        "content": "For substances 1, 2 and 3, the law can be expressed as $\\frac{m_1}{E_1}=\\frac{m_2}{E_2}=\\frac{m_3}{E_3}$, where $m$ is the mass deposited or dissolved and $E$ is equivalent mass. Equivalent mass is molar mass divided by the number of electrons involved per ion in the electrode reaction."
+      },
+      {
+        "type": "example",
+        "id": "cc-t3-ex3",
+        "title": "Textbook Example 2.5: copper and silver",
+        "content": "When CuSO4 and AgNO3 solutions are connected in series, the same charge passes through both. For silver, $E_{Ag}=108\\,\\mathrm{g/eq}$; for copper, $E_{Cu}=63.5/2=31.75\\,\\mathrm{g/eq}$. If $0.108\\,\\mathrm{g}$ Ag is deposited, then $m_{Cu}=E_{Cu}m_{Ag}/E_{Ag}=0.032\\,\\mathrm{g}$ Cu."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t3-h5",
+        "level": 2,
+        "content": "A reliable calculation procedure"
+      },
+      {
+        "type": "list",
+        "id": "cc-t3-l2",
+        "ordered": true,
+        "items": [
+          "Write the electrode half-reaction and identify the number of electrons per mole of product.",
+          "Convert time to seconds.",
+          "Calculate charge using $Q=It$.",
+          "Convert charge to moles of electrons using $n(e^-)=Q/F$.",
+          "Use the half-reaction mole ratio to calculate moles of product.",
+          "Convert moles to mass or gas volume using the data supplied in the problem.",
+          "For cells in series, use Faraday’s second law and equivalent masses."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "cc-t3-h6",
+        "level": 2,
+        "content": "Key learning points"
+      },
+      {
+        "type": "list",
+        "id": "cc-t3-l3",
+        "ordered": false,
+        "items": [
+          "The first law relates mass to charge passed.",
+          "The second law compares masses produced by the same charge in different electrolytes.",
+          "Use the balanced electrode reaction to determine electron stoichiometry.",
+          "Use seconds for time when applying $Q=It$."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u2-t3-q1",
+      "type": "single_choice",
+      "text": "According to Faraday’s first law, the mass deposited is directly proportional to:",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t3-q1-a",
+          "text": "The resistance"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q1-b",
+          "text": "The quantity of electricity passed"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q1-c",
+          "text": "The electrode area only"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q1-d",
+          "text": "The solution volume only"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t3-q1-b",
+      "explanation": "The first law states that deposited or dissolved mass is directly proportional to charge passed.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t3-q2",
+      "type": "single_choice",
+      "text": "Which expression gives the charge passed when current and time are known?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t3-q2-a",
+          "text": "$Q=I/t$"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q2-b",
+          "text": "$Q=It$"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q2-c",
+          "text": "$Q=t/I$"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q2-d",
+          "text": "$Q=F/I$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t3-q2-b",
+      "explanation": "Electric charge is current multiplied by time: $Q=It$.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t3-q3",
+      "type": "single_choice",
+      "text": "What value of the Faraday constant is used in the textbook?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t3-q3-a",
+          "text": "$9,650\\,\\mathrm{C}$"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q3-b",
+          "text": "$96,500\\,\\mathrm{C}$"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q3-c",
+          "text": "$965,000\\,\\mathrm{C}$"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q3-d",
+          "text": "$6.02\\times10^{23}\\,\\mathrm{C}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t3-q3-b",
+      "explanation": "The textbook gives the Faraday constant as 96,500 coulombs.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t3-q4",
+      "type": "single_choice",
+      "text": "For $\\mathrm{Al^{3+}+3e^-\\rightarrow Al}$, how many moles of electrons are needed to deposit one mole of aluminum?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t3-q4-a",
+          "text": "1"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q4-b",
+          "text": "2"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q4-c",
+          "text": "3"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q4-d",
+          "text": "6"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t3-q4-c",
+      "explanation": "The half-reaction shows that three electrons are required for each aluminum ion reduced.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t3-q5",
+      "type": "single_choice",
+      "text": "Faraday’s second law compares deposited masses using which quantity?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t3-q5-a",
+          "text": "Atomic number"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q5-b",
+          "text": "Equivalent mass"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q5-c",
+          "text": "Density"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q5-d",
+          "text": "Electrode potential"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t3-q5-b",
+      "explanation": "For the same charge passed through cells in series, masses are proportional to equivalent masses.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t3-q6",
+      "type": "single_choice",
+      "text": "Two cells in series deposit silver and copper. If equal charge passes through them, which relation is correct?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t3-q6-a",
+          "text": "$m_{Ag}=m_{Cu}$"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q6-b",
+          "text": "$m_{Ag}/E_{Ag}=m_{Cu}/E_{Cu}$"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q6-c",
+          "text": "$m_{Ag}E_{Ag}=m_{Cu}E_{Cu}$"
+        },
+        {
+          "id": "chemistry-g12-u2-t3-q6-d",
+          "text": "$m_{Ag}/m_{Cu}=E_{Cu}/E_{Ag}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t3-q6-b",
+      "explanation": "Faraday’s second law states that mass divided by equivalent mass is the same for each cell receiving the same charge.",
+      "difficulty": "hard",
+      "marks": 1
+    }
+  ]
+}

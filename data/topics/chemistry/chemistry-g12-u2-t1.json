@@ -1,0 +1,348 @@
+{
+  "id": "chemistry-g12-u2-t1",
+  "unitId": "chemistry-g12-u2",
+  "title": "Oxidation–Reduction Reactions",
+  "description": "Grade 12 Chemistry, Unit 2, section 2.1. Covers oxidation, reduction, oxidizing and reducing agents, oxidation numbers, and balancing redox equations by the oxidation-number and half-reaction methods. Textbook printed pages 57–65.",
+  "learningObjectives": [
+    "Define redox reactions, oxidation and reduction in terms of electron transfer and oxidation-number change.",
+    "Identify oxidized and reduced species and the oxidizing and reducing agents.",
+    "Balance redox equations using the oxidation-number-change method.",
+    "Balance redox equations using the half-reaction method in acidic and basic media."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "cc-t1-h1",
+        "level": 2,
+        "content": "Understanding oxidation and reduction"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t1-p1",
+        "content": "An oxidation–reduction reaction (redox reaction) involves electron transfer. Oxidation and reduction always occur together: when one species loses electrons, another species gains them. This section follows textbook section 2.1, printed pages 57–65."
+      },
+      {
+        "type": "definition",
+        "id": "cc-t1-d1",
+        "title": "Oxidation",
+        "content": "Oxidation is the process in which an atom or element loses electrons and therefore increases its oxidation number."
+      },
+      {
+        "type": "definition",
+        "id": "cc-t1-d2",
+        "title": "Reduction",
+        "content": "Reduction is the process in which an atom gains electrons and therefore decreases its oxidation number."
+      },
+      {
+        "type": "definition",
+        "id": "cc-t1-d3",
+        "title": "Redox reaction",
+        "content": "A reaction in which oxidation and reduction occur together. The two processes cannot occur independently."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t1-h2",
+        "level": 2,
+        "content": "Oxidizing and reducing agents"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t1-p2",
+        "content": "The species that is oxidized loses electrons and acts as the reducing agent because it supplies electrons to another species. The species that is reduced gains electrons and acts as the oxidizing agent because it accepts electrons."
+      },
+      {
+        "type": "list",
+        "id": "cc-t1-l1",
+        "ordered": false,
+        "items": [
+          "Oxidized species: loses electrons; oxidation number increases.",
+          "Reduced species: gains electrons; oxidation number decreases.",
+          "Reducing agent: the electron donor; it is itself oxidized.",
+          "Oxidizing agent: the electron acceptor; it is itself reduced."
+        ]
+      },
+      {
+        "type": "example",
+        "id": "cc-t1-ex1",
+        "title": "Textbook reaction: magnesium and hydrochloric acid",
+        "content": "In $\\mathrm{Mg(s) + 2H^+(aq) \\rightarrow Mg^{2+}(aq) + H_2(g)}$, magnesium changes from oxidation number 0 to +2 and is oxidized. Hydrogen ions change from +1 to 0 and are reduced. Chloride ions are spectator ions in the molecular equation."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t1-h3",
+        "level": 2,
+        "content": "Oxidation numbers"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t1-p3",
+        "content": "Oxidation numbers are assigned to elements in a reaction to track electron transfer. Compare the oxidation number of each element before and after the reaction. An increase indicates oxidation; a decrease indicates reduction."
+      },
+      {
+        "type": "list",
+        "id": "cc-t1-l2",
+        "ordered": false,
+        "items": [
+          "An element in its free, uncombined form has oxidation number 0.",
+          "The sum of oxidation numbers in a neutral compound is 0.",
+          "For a polyatomic ion, the sum equals the net ionic charge.",
+          "Use known oxidation-number values and the total charge to solve for an unknown element."
+        ]
+      },
+      {
+        "type": "example",
+        "id": "cc-t1-ex2",
+        "title": "Identifying oxidation and reduction",
+        "content": "For $\\mathrm{Mg(s) + Zn^{2+}(aq) \\rightarrow Zn(s) + Mg^{2+}(aq)}$, Mg is oxidized (0 to +2), while $\\mathrm{Zn^{2+}}$ is reduced (+2 to 0). Mg is the reducing agent and $\\mathrm{Zn^{2+}}$ is the oxidizing agent."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t1-h4",
+        "level": 2,
+        "content": "Balancing redox equations by oxidation-number change"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t1-p4",
+        "content": "The textbook states that atoms are neither created nor destroyed in an ordinary chemical reaction, so each element must have the same number of atoms on both sides. The net electrical charge must also be equal on both sides. The oxidation-number method is useful for reactions that do not occur in aqueous solution and reactions that do not involve ions."
+      },
+      {
+        "type": "list",
+        "id": "cc-t1-l3",
+        "ordered": true,
+        "items": [
+          "Write the unbalanced chemical equation.",
+          "Assign oxidation numbers to all elements.",
+          "Identify the species oxidized and reduced from the changes in oxidation number.",
+          "Calculate the electrons lost and gained.",
+          "Choose coefficients so that total electrons lost equal total electrons gained.",
+          "Complete balancing by inspection and include physical states."
+        ]
+      },
+      {
+        "type": "example",
+        "id": "cc-t1-ex3",
+        "title": "Textbook Example 2.1: lead sulfide",
+        "content": "For $\\mathrm{PbS(s) + O_2(g) \\rightarrow PbO(s) + SO_2(g)}$, sulfur changes from −2 to +4 (loses 6 electrons per S), while oxygen changes from 0 to −2 (gains 2 electrons per O atom). The balanced equation is $\\mathrm{2PbS(s) + 3O_2(g) \\rightarrow 2PbO(s) + 2SO_2(g)}$. The electron loss and gain are equal."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t1-h5",
+        "level": 2,
+        "content": "Balancing by the half-reaction method"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t1-p5",
+        "content": "The half-reaction method separates the overall reaction into an oxidation half-reaction and a reduction half-reaction. Balance each separately, equalize the number of electrons, then add the half-reactions and cancel electrons."
+      },
+      {
+        "type": "list",
+        "id": "cc-t1-l4",
+        "ordered": true,
+        "items": [
+          "Separate the oxidation and reduction half-reactions.",
+          "Balance atoms other than O and H first, then O, then H.",
+          "In acidic medium, add $\\mathrm{H_2O}$ to balance oxygen and $\\mathrm{H^+}$ to balance hydrogen.",
+          "Balance charge by adding electrons: electrons appear on the product side for oxidation and on the reactant side for reduction.",
+          "Multiply half-reactions by integers so electrons lost equal electrons gained.",
+          "Add the half-reactions, cancel electrons and check atoms and charge."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t1-p6",
+        "content": "For a reaction in basic medium, first balance as if the medium were acidic. Then add an equal number of $\\mathrm{OH^-}$ ions to both sides for every $\\mathrm{H^+}$ ion. Combine $\\mathrm{H^+}$ and $\\mathrm{OH^-}$ on the same side to form water, cancel excess water, and verify the final equation."
+      },
+      {
+        "type": "example",
+        "id": "cc-t1-ex4",
+        "title": "Textbook Example 2.2: dichromate and iron(II)",
+        "content": "The balanced net ionic equation in acidic solution is $\\mathrm{6Fe^{2+} + Cr_2O_7^{2-} + 14H^+ \\rightarrow 6Fe^{3+} + 2Cr^{3+} + 7H_2O}$. The oxidation half-reaction is $\\mathrm{Fe^{2+} \\rightarrow Fe^{3+} + e^-}$; the reduction half-reaction uses six electrons. Multiply the iron half-reaction by 6 before adding."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t1-h6",
+        "level": 2,
+        "content": "Key learning points"
+      },
+      {
+        "type": "list",
+        "id": "cc-t1-l5",
+        "ordered": false,
+        "items": [
+          "Oxidation is electron loss and an increase in oxidation number.",
+          "Reduction is electron gain and a decrease in oxidation number.",
+          "Oxidation and reduction occur simultaneously.",
+          "A balanced redox equation conserves both atoms and total charge.",
+          "In the half-reaction method, electrons must cancel when the half-reactions are added."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u2-t1-q1",
+      "type": "single_choice",
+      "text": "Which change identifies oxidation?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t1-q1-a",
+          "text": "Gain of electrons and decrease in oxidation number"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q1-b",
+          "text": "Loss of electrons and increase in oxidation number"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q1-c",
+          "text": "Gain of protons and no oxidation-number change"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q1-d",
+          "text": "Loss of neutrons and decrease in oxidation number"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t1-q1-b",
+      "explanation": "Oxidation is electron loss, accompanied by an increase in oxidation number.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t1-q2",
+      "type": "single_choice",
+      "text": "For $\\mathrm{Mg + Zn^{2+} \\rightarrow Mg^{2+} + Zn}$, which species is the oxidizing agent?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t1-q2-a",
+          "text": "Mg"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q2-b",
+          "text": "Zn"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q2-c",
+          "text": " $\\mathrm{Zn^{2+}}$"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q2-d",
+          "text": " $\\mathrm{Mg^{2+}}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t1-q2-c",
+      "explanation": "$\\mathrm{Zn^{2+}}$ gains electrons and is reduced; therefore it is the oxidizing agent.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t1-q3",
+      "type": "single_choice",
+      "text": "In a redox reaction, the reducing agent is the species that:",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t1-q3-a",
+          "text": "Accepts electrons and is reduced"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q3-b",
+          "text": "Donates electrons and is oxidized"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q3-c",
+          "text": "Does not change oxidation number"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q3-d",
+          "text": "Always contains oxygen"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t1-q3-b",
+      "explanation": "The reducing agent donates electrons to another species and is itself oxidized.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t1-q4",
+      "type": "single_choice",
+      "text": "When balancing a redox reaction in acidic medium by the half-reaction method, which species is added to balance oxygen?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t1-q4-a",
+          "text": " $\\mathrm{H^+}$"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q4-b",
+          "text": " $\\mathrm{OH^-}$"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q4-c",
+          "text": " $\\mathrm{H_2O}$"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q4-d",
+          "text": " $\\mathrm{e^-}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t1-q4-c",
+      "explanation": "Water is added to balance oxygen atoms; hydrogen ions are then used to balance hydrogen atoms.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t1-q5",
+      "type": "single_choice",
+      "text": "In the reaction $\\mathrm{Fe^{2+} \\rightarrow Fe^{3+} + e^-}$, iron(II) is:",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t1-q5-a",
+          "text": "Reduced"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q5-b",
+          "text": "Oxidized"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q5-c",
+          "text": "A spectator ion"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q5-d",
+          "text": "Unchanged"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t1-q5-b",
+      "explanation": "The iron ion loses an electron and its oxidation number increases from +2 to +3.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t1-q6",
+      "type": "single_choice",
+      "text": "Why must the two half-reactions be multiplied before they are added in some redox balances?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t1-q6-a",
+          "text": "To make the number of atoms larger"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q6-b",
+          "text": "To make electrons lost equal electrons gained"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q6-c",
+          "text": "To remove all water molecules"
+        },
+        {
+          "id": "chemistry-g12-u2-t1-q6-d",
+          "text": "To change the reaction medium"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t1-q6-b",
+      "explanation": "The number of electrons released in oxidation must equal the number consumed in reduction so electrons cancel in the overall equation.",
+      "difficulty": "hard",
+      "marks": 1
+    }
+  ]
+}

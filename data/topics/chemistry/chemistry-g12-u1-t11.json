@@ -20,8 +20,8 @@
       {
         "type": "definition",
         "id": "ab-u1-d17",
-        "term": "Buffer solution",
-        "content": "A solution that resists changes in $\\mathrm{pH}$ when a small amount of acid or base is added, or when the solution is diluted with pure solvent."
+        "content": "A solution that resists changes in $\\mathrm{pH}$ when a small amount of acid or base is added, or when the solution is diluted with pure solvent.",
+        "title": "Buffer solution"
       },
       {
         "type": "paragraph",

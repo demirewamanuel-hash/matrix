@@ -19,8 +19,8 @@
       {
         "type": "definition",
         "id": "ab-u1-d06",
-        "term": "Autoionization (self-ionization)",
-        "content": "A reaction between two identical neutral molecules that produces an anion and a cation. The textbook describes a pure liquid that partially dissociates into ions as self-ionizing."
+        "content": "A reaction between two identical neutral molecules that produces an anion and a cation. The textbook describes a pure liquid that partially dissociates into ions as self-ionizing.",
+        "title": "Autoionization (self-ionization)"
       },
       {
         "type": "paragraph",
@@ -41,8 +41,8 @@
       {
         "type": "definition",
         "id": "ab-u1-d07",
-        "term": "Amphiprotic species",
-        "content": "A molecule or ion that can either donate or accept a proton, depending on the other reactant."
+        "content": "A molecule or ion that can either donate or accept a proton, depending on the other reactant.",
+        "title": "Amphiprotic species"
       },
       {
         "type": "paragraph",
@@ -87,6 +87,60 @@
       ],
       "correctOptionId": "chemistry-g12-u1-t3-q1-c",
       "explanation": "Water can donate or accept a proton depending on the other reactant, so it is amphiprotic.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t3-q2",
+      "type": "single_choice",
+      "text": "Which equation represents the autoionization of water?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t3-q2-a",
+          "text": "$H_{2}O \\rightleftharpoons H^{+} + O^{2-}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t3-q2-b",
+          "text": "$2H_{2}O \\rightleftharpoons H_{3}O^{+} + OH^{-}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t3-q2-c",
+          "text": "$H_{2}O + OH^{-} \\rightleftharpoons H_{3}O^{+}$"
+        },
+        {
+          "id": "chemistry-g12-u1-t3-q2-d",
+          "text": "$H_{2}O \\rightleftharpoons H_{2} + O_{2}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t3-q2-b",
+      "explanation": "Two water molecules exchange a proton to produce hydronium and hydroxide ions.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t3-q3",
+      "type": "single_choice",
+      "text": "In $NH_{3} + H_{2}O \\rightleftharpoons NH_{4}^{+} + OH^{-}$, what Brønsted–Lowry role does water play?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t3-q3-a",
+          "text": "It donates $H^{+}$ and is the acid."
+        },
+        {
+          "id": "chemistry-g12-u1-t3-q3-b",
+          "text": "It accepts $H^{+}$ and is the base."
+        },
+        {
+          "id": "chemistry-g12-u1-t3-q3-c",
+          "text": "It is both an acid and a base."
+        },
+        {
+          "id": "chemistry-g12-u1-t3-q3-d",
+          "text": "It is neither an acid nor a base."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t3-q3-a",
+      "explanation": "Water donates $H^{+}$ to $NH_{3}$, forming $OH^{-}$, so water is the Brønsted–Lowry acid.",
       "difficulty": "easy",
       "marks": 1
     }

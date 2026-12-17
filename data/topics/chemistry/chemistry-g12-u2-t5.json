@@ -1,0 +1,501 @@
+{
+  "id": "chemistry-g12-u2-t5",
+  "unitId": "chemistry-g12-u2",
+  "title": "Voltaic Cells, Cell Potential, Batteries and Corrosion",
+  "description": "Grade 12 Chemistry, Unit 2, section 2.5. Covers the Daniell cell, salt bridge, cell notation, standard electrode potentials, emf, Nernst equation, batteries, fuel cells, corrosion and corrosion prevention. Textbook printed pages 92–127.",
+  "learningObjectives": [
+    "Define voltaic cells and salt bridges and explain how a Daniell cell operates.",
+    "Write cell notation using the textbook conventions.",
+    "Explain electrode potential and the measurement of standard electrode potentials relative to the SHE.",
+    "Calculate standard cell potential and predict spontaneity.",
+    "Explain how concentration affects cell potential using the Nernst equation.",
+    "Compare voltaic and electrolytic cells and describe batteries and fuel cells.",
+    "Explain iron corrosion and methods of corrosion prevention."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "cc-t5-h1",
+        "level": 2,
+        "content": "Voltaic (galvanic) cells"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t5-p1",
+        "content": "Section 2.5 covers voltaic cells, cell notation, electrode potentials, cell emf, concentration effects, batteries, fuel cells and corrosion. A voltaic or galvanic cell uses a spontaneous redox reaction to generate electrical energy. Textbook printed pages 92–127."
+      },
+      {
+        "type": "definition",
+        "id": "cc-t5-d1",
+        "content": "An electrochemical cell in which a spontaneous redox reaction generates electrical energy.",
+        "title": "Voltaic (galvanic) cell"
+      },
+      {
+        "type": "definition",
+        "id": "cc-t5-d2",
+        "content": "A conducting connection between the two half-cell solutions that allows ions to migrate and maintains electrical neutrality. The textbook gives inert electrolyte solutions such as KCl, KNO3 or NH4NO3 as examples.",
+        "title": "Salt bridge"
+      },
+      {
+        "type": "heading",
+        "id": "cc-t5-h2",
+        "level": 2,
+        "content": "The Daniell cell"
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-13-p107",
+        "content": "Figure 2.13 presents the experimental construction of a Daniell cell, including the zinc and copper half-cells, salt bridge and voltage measurement. The textbook figure is from printed page 107.",
+        "figure": {
+          "src": "/figures/fig-2-13.png",
+          "alt": "Daniell cell experimental setup using zinc and copper half-cells, a salt bridge and a voltmeter.",
+          "caption": "Figure 2.13. Daniell cell."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-09-p94",
+        "content": "Figure 2.9 shows a Daniell cell made from zinc and copper half-cells. Zinc is the anode, copper is the cathode, electrons travel through the external wire, and the salt bridge maintains charge balance. The textbook figure is from printed page 94.",
+        "figure": {
+          "src": "/figures/fig-2-09.png",
+          "alt": "Labeled zinc-copper Daniell galvanic cell with a salt bridge and external electron-flow circuit.",
+          "caption": "Figure 2.9. Daniell cell."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t5-p2",
+        "content": "In the Daniell cell, a zinc electrode is immersed in zinc sulfate solution and a copper electrode is immersed in copper sulfate solution. Oxidation of zinc and reduction of copper ions occur in separate compartments. Electrons flow through the external wire from the zinc anode to the copper cathode. The salt bridge completes the circuit and prevents charge buildup."
+      },
+      {
+        "type": "example",
+        "id": "cc-t5-ex1",
+        "title": "Daniell-cell reactions",
+        "content": "Anode (oxidation): $\\mathrm{Zn(s) \\rightarrow Zn^{2+}(aq)+2e^-}$. Cathode (reduction): $\\mathrm{Cu^{2+}(aq)+2e^- \\rightarrow Cu(s)}$. Overall: $\\mathrm{Zn(s)+Cu^{2+}(aq) \\rightarrow Zn^{2+}(aq)+Cu(s)}$."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t5-h3",
+        "level": 2,
+        "content": "Cell notation"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t5-p3",
+        "content": "Cell notation places the anode compartment on the left and the cathode compartment on the right. A single vertical line represents a phase boundary; a double vertical line represents the boundary between the half-cell compartments, commonly the salt bridge. Species in the same aqueous solution are separated by commas."
+      },
+      {
+        "type": "example",
+        "id": "cc-t5-ex2",
+        "title": "Daniell-cell notation",
+        "content": "$\\mathrm{Zn(s)|Zn^{2+}(aq,1M)||Cu^{2+}(aq,1M)|Cu(s)}$. The left side represents oxidation at the anode and the right side represents reduction at the cathode."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t5-h4",
+        "level": 2,
+        "content": "Electrode potential and standard hydrogen electrode"
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-12-p101",
+        "content": "Figure 2.12 shows a copper half-cell connected to a standard hydrogen electrode to determine the standard reduction potential of the copper couple. The textbook figure is from printed page 101.",
+        "figure": {
+          "src": "/figures/fig-2-12.png",
+          "alt": "Electrochemical cell used to measure the standard electrode potential of copper relative to the standard hydrogen electrode.",
+          "caption": "Figure 2.12. A cell consisting of a copper electrode and a hydrogen electrode."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-11-p99",
+        "content": "Figure 2.11 shows a zinc half-cell connected to a standard hydrogen electrode to determine the electrode potential of the zinc couple. The textbook figure is from printed page 99.",
+        "figure": {
+          "src": "/figures/fig-2-11.png",
+          "alt": "Electrochemical cell used to measure the standard electrode potential of zinc relative to the standard hydrogen electrode.",
+          "caption": "Figure 2.11. A cell consisting of a zinc electrode and a hydrogen electrode."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-10-p98",
+        "content": "Figure 2.10 shows the standard hydrogen electrode, the reference electrode assigned a standard potential of zero volts. The textbook figure is from printed page 98.",
+        "figure": {
+          "src": "/figures/fig-2-10.png",
+          "alt": "Standard hydrogen electrode apparatus with hydrogen gas, platinum electrode and acidic solution.",
+          "caption": "Figure 2.10. The standard hydrogen electrode (SHE)."
+        }
+      },
+      {
+        "type": "definition",
+        "id": "cc-t5-d3",
+        "content": "The potential associated with a half-cell; standard electrode potentials are measured relative to the standard hydrogen electrode (SHE).",
+        "title": "Electrode potential"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t5-p4",
+        "content": "The textbook describes measuring standard electrode potentials by connecting a half-cell to the standard hydrogen electrode under standard conditions and measuring the cell potential. The SHE is assigned a standard potential of 0.00 V. Standard conditions in the discussion include solutions at 1 M and gases at standard pressure, with temperature specified for the data being used."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t5-h5",
+        "level": 2,
+        "content": "Cell potential and spontaneity"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t5-p5",
+        "content": "The standard cell potential is calculated from standard reduction potentials using $E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$. A positive standard cell potential indicates that the redox reaction favors products at equilibrium and is spontaneous as written under the stated standard conditions; a negative value indicates the reverse direction is favored."
+      },
+      {
+        "type": "example",
+        "id": "cc-t5-ex3",
+        "title": "Daniell-cell emf",
+        "content": "Using $E^\\circ_{Cu^{2+}/Cu}=+0.34\\,\\mathrm{V}$ and $E^\\circ_{Zn^{2+}/Zn}=-0.76\\,\\mathrm{V}$, $E^\\circ_{cell}=0.34-(-0.76)=1.10\\,\\mathrm{V}$. The positive value indicates a spontaneous reaction as written."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t5-h6",
+        "level": 2,
+        "content": "Concentration and the Nernst equation"
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-14-p116",
+        "content": "Figure 2.14 illustrates a copper concentration cell. A potential difference is produced because the two half-cells have different copper-ion concentrations. The textbook figure is from printed page 116.",
+        "figure": {
+          "src": "/figures/fig-2-14.png",
+          "alt": "Copper concentration cell with identical copper electrodes in solutions of different copper-ion concentrations.",
+          "caption": "Figure 2.14. A concentration cell based on the Cu/Cu²⁺ half-reaction."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t5-p6",
+        "content": "Electrode and cell potentials depend on concentration as well as the standard potential. The Nernst equation in the textbook relates cell potential to standard cell potential and the reaction quotient. At 298 K, the common form shown is $E_{cell}=E^\\circ_{cell}-\\frac{0.0592}{n}\\log Q$, where $n$ is the number of electrons transferred and $Q$ is the reaction quotient. Use the reaction quotient for the balanced cell reaction."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t5-p7",
+        "content": "The textbook also discusses concentration cells and determining pH from cell potential. For the specific hydrogen-electrode arrangement developed in the text, the relationship is written as $E_{cell}=0.76-0.0592\\,\\mathrm{pH}$, and rearranged as $\\mathrm{pH}=\\frac{0.76-E_{cell}}{0.0592}$. This relationship belongs to the described cell setup and should not be applied to unrelated cells."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t5-h7",
+        "level": 2,
+        "content": "Comparison of voltaic and electrolytic cells"
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-15-p119",
+        "content": "Figure 2.15 compares galvanic and electrolytic cells, highlighting the difference between spontaneous electricity generation and externally driven electrolysis. The textbook figure is from printed page 119.",
+        "figure": {
+          "src": "/figures/fig-2-15.png",
+          "alt": "Side-by-side diagrams comparing a galvanic (voltaic) cell with an electrolytic cell.",
+          "caption": "Figure 2.15. Comparison of a galvanic cell and an electrolytic cell."
+        }
+      },
+      {
+        "type": "list",
+        "id": "cc-t5-l1",
+        "ordered": false,
+        "items": [
+          "Voltaic cell: spontaneous redox reaction produces electrical energy; anode is negative and cathode is positive.",
+          "Electrolytic cell: supplied electrical energy drives a non-spontaneous reaction; anode is positive and cathode is negative.",
+          "In both cells, oxidation occurs at the anode and reduction occurs at the cathode."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "cc-t5-h8",
+        "level": 2,
+        "content": "Batteries and fuel cells"
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-16-p121",
+        "content": "Figure 2.16 shows a hydrogen–oxygen fuel cell. Hydrogen is supplied to the anode and oxygen to the cathode, producing water while generating electrical energy. The textbook figure is from printed page 121.",
+        "figure": {
+          "src": "/figures/fig-2-16.png",
+          "alt": "Hydrogen-oxygen fuel cell showing hydrogen oxidation, oxygen reduction and the electrolyte or membrane.",
+          "caption": "Figure 2.16. A hydrogen–oxygen fuel cell."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t5-p8",
+        "content": "A battery consists of one or more electrochemical cells. The textbook distinguishes primary batteries, which are not designed to be recharged, from secondary batteries, which can be recharged. Examples discussed include the dry cell and lead storage battery."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t5-p9",
+        "content": "A hydrogen–oxygen fuel cell converts the chemical energy of hydrogen and oxygen directly into electrical energy. The textbook gives the cathode reaction $\\mathrm{O_2(g)+2H_2O(l)+4e^- \\rightarrow 4OH^-(aq)}$ and the overall reaction $\\mathrm{2H_2(g)+O_2(g) \\rightarrow 2H_2O(l)}$. Applications listed include lighting, emergency generators, communications equipment, automobiles and buses."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t5-h9",
+        "level": 2,
+        "content": "Corrosion of metals"
+      },
+      {
+        "type": "definition",
+        "id": "cc-t5-d4",
+        "content": "The deterioration of metals by an electrochemical process.",
+        "title": "Corrosion"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t5-p10",
+        "content": "Iron corrosion requires both moisture and oxygen. The textbook states that iron does not rust in dry air or in air-free water. Rusting is faster at low pH, in ionic solutions, and when iron contacts a less active metal such as copper; it is slower when iron contacts a more active metal such as zinc."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t5-h10",
+        "level": 2,
+        "content": "Electrochemical mechanism of iron corrosion"
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-17-p123",
+        "content": "Figure 2.17 illustrates the electrochemical steps involved in iron corrosion, including iron oxidation at anodic regions and oxygen reduction at cathodic regions. The textbook figure is from printed page 123.",
+        "figure": {
+          "src": "/figures/fig-2-17.png",
+          "alt": "Diagram of local anodic and cathodic regions during iron corrosion, including ion and electron movement.",
+          "caption": "Figure 2.17. A small area of the surface, showing the steps in the corrosion process."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t5-p11",
+        "content": "Corrosion involves separate anodic and cathodic regions on the metal surface. At the anodic region iron is oxidized: $\\mathrm{Fe(s) \\rightarrow Fe^{2+}(aq)+2e^-}$. At the cathodic region oxygen is reduced in acidic medium: $\\mathrm{O_2(g)+4H^+(aq)+4e^- \\rightarrow 2H_2O(l)}$. The resulting iron(II) ions react further with oxygen and water to form hydrated iron(III) oxide, represented as rust, $\\mathrm{Fe_2O_3\\cdot nH_2O}$. The rust layer is porous and does not protect the underlying iron."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t5-p12",
+        "content": "The textbook explains that ionic solutions increase rusting by improving conductivity near anodic and cathodic regions. Aluminum behaves differently because a compact, insoluble aluminum oxide layer protects the metal beneath it. Copper can form a protective green patina, while silver can form silver sulfide."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t5-h11",
+        "level": 2,
+        "content": "Preventing corrosion"
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-19-p127",
+        "content": "Figure 2.19 illustrates cathodic protection: zinc acts as the sacrificial anode and protects the iron from oxidation. The textbook figure is from printed page 127.",
+        "figure": {
+          "src": "/figures/fig-2-19.png",
+          "alt": "Diagram showing iron protected from corrosion by contact with a sacrificial zinc metal.",
+          "caption": "Figure 2.19. Metal-metal contact and cathodic protection of iron with zinc."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-18-p126",
+        "content": "Figure 2.18 demonstrates that iron corrodes faster when electrically connected to a less active metal such as copper. The textbook figure is from printed page 126.",
+        "figure": {
+          "src": "/figures/fig-2-18.png",
+          "alt": "Diagram showing iron corrosion accelerated when iron is electrically connected to copper.",
+          "caption": "Figure 2.18. Metal-metal contact and corrosion of iron in contact with copper."
+        }
+      },
+      {
+        "type": "list",
+        "id": "cc-t5-l2",
+        "ordered": false,
+        "items": [
+          "Painting or coating: forms a barrier against water and oxygen, but damage to the coating can expose iron.",
+          "Alloying: stainless steel contains chromium; chromium oxide forms a protective layer.",
+          "Galvanizing: coating iron with zinc. Zinc acts as a sacrificial metal.",
+          "Cathodic protection: connect iron to a more active metal such as zinc; the active metal is oxidized while iron is protected.",
+          "Avoid direct contact between iron and a less active metal such as copper where this would accelerate corrosion."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "cc-t5-h12",
+        "level": 2,
+        "content": "Key learning points"
+      },
+      {
+        "type": "list",
+        "id": "cc-t5-l3",
+        "ordered": false,
+        "items": [
+          "Electrons flow externally from anode to cathode in a voltaic cell.",
+          "The salt bridge maintains electrical neutrality by allowing ion migration.",
+          "Calculate cell emf from cathode and anode standard reduction potentials.",
+          "A positive standard cell potential indicates a spontaneous reaction as written.",
+          "Corrosion is an electrochemical process that can be limited by barriers, alloying and cathodic protection."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u2-t5-q1",
+      "type": "single_choice",
+      "text": "In a Daniell cell, which electrode is the anode?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t5-q1-a",
+          "text": "Copper electrode"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q1-b",
+          "text": "Zinc electrode"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q1-c",
+          "text": "Salt bridge"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q1-d",
+          "text": "Both electrodes"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t5-q1-b",
+      "explanation": "Zinc is oxidized to zinc ions, so the zinc electrode is the anode.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t5-q2",
+      "type": "single_choice",
+      "text": "What is the main function of the salt bridge?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t5-q2-a",
+          "text": "Supply electrons to the cathode"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q2-b",
+          "text": "Maintain electrical neutrality by ion migration"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q2-c",
+          "text": "Increase the standard potential"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q2-d",
+          "text": "Stop all ion movement"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t5-q2-b",
+      "explanation": "The salt bridge allows ions to migrate between half-cells and prevents charge buildup.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t5-q3",
+      "type": "single_choice",
+      "text": "Which expression is used to calculate standard cell potential?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t5-q3-a",
+          "text": "$E^\\circ_{cell}=E^\\circ_{anode}+E^\\circ_{cathode}$"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q3-b",
+          "text": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q3-c",
+          "text": "$E^\\circ_{cell}=E^\\circ_{anode}-E^\\circ_{cathode}$"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q3-d",
+          "text": "$E^\\circ_{cell}=nF$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t5-q3-b",
+      "explanation": "The cell potential is the cathode standard reduction potential minus the anode standard reduction potential.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t5-q4",
+      "type": "single_choice",
+      "text": "A positive standard cell potential indicates that the reaction as written is:",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t5-q4-a",
+          "text": "Non-spontaneous"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q4-b",
+          "text": "Spontaneous under the stated standard conditions"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q4-c",
+          "text": "At absolute zero"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q4-d",
+          "text": "Impossible to balance"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t5-q4-b",
+      "explanation": "The textbook uses the sign of standard cell potential to predict spontaneity; positive values favor products.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t5-q5",
+      "type": "single_choice",
+      "text": "Which condition is necessary for iron to rust according to the textbook?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t5-q5-a",
+          "text": "Dry air only"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q5-b",
+          "text": "Moisture and oxygen"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q5-c",
+          "text": "Pure nitrogen"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q5-d",
+          "text": "Absence of water"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t5-q5-b",
+      "explanation": "The textbook states that iron does not rust in dry air or in air-free water; both moisture and oxygen are required.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t5-q6",
+      "type": "single_choice",
+      "text": "Why does galvanizing protect iron?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t5-q6-a",
+          "text": "Tin dissolves instead of iron"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q6-b",
+          "text": "Zinc acts as a sacrificial, more active metal"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q6-c",
+          "text": "It removes oxygen from the atmosphere"
+        },
+        {
+          "id": "chemistry-g12-u2-t5-q6-d",
+          "text": "It makes iron the anode"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t5-q6-b",
+      "explanation": "Zinc is more active and is oxidized in preference to iron, providing sacrificial protection.",
+      "difficulty": "hard",
+      "marks": 1
+    }
+  ]
+}

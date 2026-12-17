@@ -19,14 +19,14 @@
       {
         "type": "definition",
         "id": "ab-u1-d03",
-        "term": "Brønsted–Lowry acid",
-        "content": "A proton ($H^{+}$) donor."
+        "content": "A proton ($H^{+}$) donor.",
+        "title": "Brønsted–Lowry acid"
       },
       {
         "type": "definition",
         "id": "ab-u1-d04",
-        "term": "Brønsted–Lowry base",
-        "content": "A proton ($H^{+}$) acceptor."
+        "content": "A proton ($H^{+}$) acceptor.",
+        "title": "Brønsted–Lowry base"
       },
       {
         "type": "paragraph",
@@ -48,8 +48,8 @@
       {
         "type": "definition",
         "id": "ab-u1-d05",
-        "term": "Conjugate acid–base pair",
-        "content": "An acid and the base formed from it, or a base and the acid formed from it, related by the gain or loss of one proton."
+        "content": "An acid and the base formed from it, or a base and the acid formed from it, related by the gain or loss of one proton.",
+        "title": "Conjugate acid–base pair"
       },
       {
         "type": "paragraph",

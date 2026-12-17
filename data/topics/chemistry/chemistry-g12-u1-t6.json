@@ -20,14 +20,14 @@
       {
         "type": "definition",
         "id": "ab-u1-d11",
-        "term": "$\\mathrm{pH}$",
-        "content": "The negative logarithm of the molar hydronium-ion concentration: $\\mathrm{pH} = -\\log[H_{3}O^{+}]$. The textbook also writes $[H^{+}]$ for $[H_{3}O^{+}]$ in this relationship."
+        "content": "The negative logarithm of the molar hydronium-ion concentration: $\\mathrm{pH} = -\\log[H_{3}O^{+}]$. The textbook also writes $[H^{+}]$ for $[H_{3}O^{+}]$ in this relationship.",
+        "title": "$\\mathrm{pH}$"
       },
       {
         "type": "definition",
         "id": "ab-u1-d12",
-        "term": "$\\mathrm{pOH}$",
-        "content": "The negative logarithm of the molar hydroxide-ion concentration: $\\mathrm{pOH} = -\\log[OH^{-}]$. Its inverse relation is $[OH^{-}] = 10^{-\\mathrm{pOH}}$."
+        "content": "The negative logarithm of the molar hydroxide-ion concentration: $\\mathrm{pOH} = -\\log[OH^{-}]$. Its inverse relation is $[OH^{-}] = 10^{-\\mathrm{pOH}}$.",
+        "title": "$\\mathrm{pOH}$"
       },
       {
         "type": "paragraph",

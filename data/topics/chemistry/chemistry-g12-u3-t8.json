@@ -1,0 +1,167 @@
+{
+  "id": "chemistry-g12-u3-t8",
+  "unitId": "chemistry-g12-u3",
+  "title": "Sodium Carbonate (Na2CO3)",
+  "description": "Properties, uses and synthetic manufacture of sodium carbonate by the Solvay process.",
+  "learningObjectives": [
+    "Describe the properties and uses of sodium carbonate.",
+    "Identify the raw materials used in the Solvay process.",
+    "Write the main reactions and overall equation of the Solvay process."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t8-h1",
+        "level": 2,
+        "content": "Properties"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t8-p1",
+        "content": "Sodium carbonate is a white crystalline solid, also called washing soda in the textbook. It may occur as the decahydrate Na2CO3·10H2O. Its aqueous solution is moderately alkaline. It reacts with acids to release carbon dioxide."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t8-h2",
+        "level": 2,
+        "content": "Uses"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t8-p2",
+        "content": "About half of sodium carbonate production is used in glass manufacture, where it acts as a flux. It is also used in detergents and soaps, pulp and paper, textiles, water treatment, brick manufacture, food preparation and cleaning."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t8-h3",
+        "level": 2,
+        "content": "Solvay process raw materials"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t8-p3",
+        "content": "The process uses brine (sodium chloride solution), ammonia, carbon dioxide and water. Limestone is heated to supply carbon dioxide and lime."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t8-h4",
+        "level": 2,
+        "content": "Main reactions"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t8-p4",
+        "content": "Calcination: CaCO3 -> CaO + CO2. Slaking: CaO + H2O -> Ca(OH)2. Bicarbonate formation: 2NaCl + 2CO2 + 2NH3 + 2H2O -> 2NaHCO3 + 2NH4Cl. Heating: 2NaHCO3 -> Na2CO3 + H2O + CO2."
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Properties",
+        "body": "Sodium carbonate is a white crystalline solid, also called washing soda in the textbook. It may occur as the decahydrate $\\mathrm{Na_2CO_3\\cdot10H_2O}$. Its aqueous solution is moderately alkaline. It reacts with acids to release carbon dioxide."
+      },
+      {
+        "heading": "Uses",
+        "body": "About half of sodium carbonate production is used in glass manufacture, where it acts as a flux. It is also used in detergents and soaps, pulp and paper, textiles, water treatment, brick manufacture, food preparation and cleaning."
+      },
+      {
+        "heading": "Solvay process raw materials",
+        "body": "The process uses brine (sodium chloride solution), ammonia, carbon dioxide and water. Limestone is heated to supply carbon dioxide and lime."
+      },
+      {
+        "heading": "Main reactions",
+        "body": "Calcination: $\\mathrm{CaCO_3 \\rightarrow CaO + CO_2}$. Slaking: $\\mathrm{CaO + H_2O \\rightarrow Ca(OH)_2}$. Bicarbonate formation: $\\mathrm{2NaCl + 2CO_2 + 2NH_3 + 2H_2O \\rightarrow 2NaHCO_3 + 2NH_4Cl}$. Heating: $\\mathrm{2NaHCO_3 \\rightarrow Na_2CO_3 + H_2O + CO_2}$."
+      },
+      {
+        "heading": "Ammonia recovery and overall reaction",
+        "body": "Ammonia is recovered through $\\mathrm{Ca(OH)_2 + 2NH_4Cl \\rightarrow CaCl_2 + 2NH_3 + 2H_2O}$. The overall reaction is $\\mathrm{CaCO_3 + 2NaCl \\rightarrow Na_2CO_3 + CaCl_2}$."
+      }
+    ],
+    "figures": []
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u3-t8-q1",
+      "type": "single_choice",
+      "text": "What is the overall equation for the Solvay process as given in the unit?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t8-q1-a",
+          "text": "$\\mathrm{CaCO_3 + 2NaCl \\rightarrow Na_2CO_3 + CaCl_2}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t8-q1-b",
+          "text": "$\\mathrm{N_2 + 3H_2 \\rightleftharpoons 2NH_3}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t8-q1-c",
+          "text": "$\\mathrm{2SO_2 + O_2 \\rightleftharpoons 2SO_3}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t8-q1-d",
+          "text": "$\\mathrm{2KNO_3 + H_2SO_4 \\rightarrow K_2SO_4 + 2HNO_3}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t8-q1-a",
+      "explanation": "Combining the Solvay process steps and recycling ammonia gives the overall equation $\\mathrm{CaCO_3 + 2NaCl \\rightarrow Na_2CO_3 + CaCl_2}$.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t8-q2",
+      "type": "single_choice",
+      "text": "How is ammonia recovered in the Solvay process so it can be reused?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t8-q2-a",
+          "text": "By reacting $\\mathrm{Ca(OH)_2}$ with $\\mathrm{NH_4Cl}$: $\\mathrm{Ca(OH)_2 + 2NH_4Cl \\rightarrow CaCl_2 + 2NH_3 + 2H_2O}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t8-q2-b",
+          "text": "By burning $\\mathrm{Na_2CO_3}$ in excess oxygen"
+        },
+        {
+          "id": "chemistry-g12-u3-t8-q2-c",
+          "text": "By electrolyzing molten $\\mathrm{CaCl_2}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t8-q2-d",
+          "text": "By absorbing $\\mathrm{SO_3}$ into concentrated sulphuric acid"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t8-q2-a",
+      "explanation": "Slaked lime ($\\mathrm{Ca(OH)_2}$) reacts with ammonium chloride ($\\mathrm{NH_4Cl}$) to regenerate ammonia ($\\mathrm{NH_3}$).",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t8-q3",
+      "type": "single_choice",
+      "text": "Which industrial application accounts for about half of sodium carbonate production?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t8-q3-a",
+          "text": "Glass manufacture, where it acts as a flux"
+        },
+        {
+          "id": "chemistry-g12-u3-t8-q3-b",
+          "text": "Synthetic rubber vulcanization"
+        },
+        {
+          "id": "chemistry-g12-u3-t8-q3-c",
+          "text": "Precious-metal electroplating"
+        },
+        {
+          "id": "chemistry-g12-u3-t8-q3-d",
+          "text": "Selective herbicide formulation"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t8-q3-a",
+      "explanation": "Roughly half of sodium carbonate produced is used in glass manufacture as a flux, alongside uses in detergents/soaps, paper, textiles, water treatment, bricks, and food.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

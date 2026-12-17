@@ -1,0 +1,173 @@
+{
+  "id": "chemistry-g12-u3-t18",
+  "unitId": "chemistry-g12-u3",
+  "title": "Soap and Detergent",
+  "description": "Soap manufacture by saponification, the cleaning action of soap and detergents, and small-scale preparation.",
+  "learningObjectives": [
+    "Describe the raw materials used in soap manufacture.",
+    "Explain saponification.",
+    "Compare the cleaning action of soap and detergents.",
+    "Outline small-scale soap preparation and relevant safety precautions."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t18-h1",
+        "level": 2,
+        "content": "Soap raw materials"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t18-p1",
+        "content": "Soap is produced from vegetable oils or animal fats and an alkali. Sodium hydroxide is used for hard soap, while potassium hydroxide can be used for soft soap."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t18-h2",
+        "level": 2,
+        "content": "Saponification"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t18-p2",
+        "content": "Fats or oils react with a strong alkali to produce glycerol and salts of fatty acids (soap). A simplified representation is fat + 3NaOH -> glycerol + 3RCOONa, where R represents a hydrocarbon chain."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t18-h3",
+        "level": 2,
+        "content": "Cleaning action"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t18-p3",
+        "content": "Soap molecules have a water-attracting ionic end and an oil-attracting hydrocarbon end. They help disperse grease in water by forming aggregates that can be rinsed away. Detergents also contain molecules with hydrophilic and hydrophobic regions and can clean under conditions where soap is less effective."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t18-h4",
+        "level": 2,
+        "content": "Small-scale preparation and safety"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t18-p4",
+        "content": "The unit includes preparation of soap using available resources. Strong alkalis are corrosive; careful handling and appropriate protection are necessary."
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Soap raw materials",
+        "body": "Soap is produced from vegetable oils or animal fats and an alkali. Sodium hydroxide is used for hard soap, while potassium hydroxide can be used for soft soap."
+      },
+      {
+        "heading": "Saponification",
+        "body": "Fats or oils react with a strong alkali to produce glycerol and salts of fatty acids (soap). A simplified representation is $\\mathrm{fat + 3NaOH \\rightarrow glycerol + 3RCOONa}$, where $R$ represents a hydrocarbon chain."
+      },
+      {
+        "heading": "Cleaning action",
+        "body": "Soap molecules have a water-attracting ionic end and an oil-attracting hydrocarbon end. They help disperse grease in water by forming aggregates that can be rinsed away. Detergents also contain molecules with hydrophilic and hydrophobic regions and can clean under conditions where soap is less effective."
+      },
+      {
+        "heading": "Small-scale preparation and safety",
+        "body": "The unit includes preparation of soap using available resources. Strong alkalis are corrosive; careful handling and appropriate protection are necessary."
+      }
+    ],
+    "figures": [
+      {
+        "src": "assets/figure-3.19-p66.png",
+        "alt": "Flow chart showing the soap-making process.",
+        "caption": "Flow chart showing the soap-making process.",
+        "figureNumber": "Figure 3.19",
+        "sourcePage": 66,
+        "source": "Grade 12 Chemistry, Unit 3"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u3-t18-q1",
+      "type": "single_choice",
+      "text": "What products are formed when fats or oils undergo saponification with sodium hydroxide?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t18-q1-a",
+          "text": "Glycerol and salts of fatty acids (soap)"
+        },
+        {
+          "id": "chemistry-g12-u3-t18-q1-b",
+          "text": "Ethanol and carbon dioxide"
+        },
+        {
+          "id": "chemistry-g12-u3-t18-q1-c",
+          "text": "Oleum and sulphur dioxide"
+        },
+        {
+          "id": "chemistry-g12-u3-t18-q1-d",
+          "text": "Calcium silicate and aluminate clinker"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t18-q1-a",
+      "explanation": "Saponification reacts fats or oils with a strong alkali—such as $\\mathrm{NaOH}$ to give $\\mathrm{3RCOONa}$—producing glycerol and fatty acid salts (soap).",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t18-q2",
+      "type": "single_choice",
+      "text": "Which alkali is typically used for hard soap versus soft soap in the unit?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t18-q2-a",
+          "text": "Sodium hydroxide ($\\mathrm{NaOH}$) for hard soap; potassium hydroxide ($\\mathrm{KOH}$) for soft soap"
+        },
+        {
+          "id": "chemistry-g12-u3-t18-q2-b",
+          "text": "Potassium hydroxide ($\\mathrm{KOH}$) for hard soap; sodium hydroxide ($\\mathrm{NaOH}$) for soft soap"
+        },
+        {
+          "id": "chemistry-g12-u3-t18-q2-c",
+          "text": "Concentrated sulphuric acid for both hard and soft soap"
+        },
+        {
+          "id": "chemistry-g12-u3-t18-q2-d",
+          "text": "Limestone for both hard and soft soap"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t18-q2-a",
+      "explanation": "Sodium hydroxide is used for hard soap, whereas potassium hydroxide can be used for soft soap.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t18-q3",
+      "type": "single_choice",
+      "text": "How do soap and detergent molecules help remove grease in water?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t18-q3-a",
+          "text": "They have a water-attracting (hydrophilic) end and an oil-attracting (hydrophobic) hydrocarbon end that help disperse grease so it can be rinsed away"
+        },
+        {
+          "id": "chemistry-g12-u3-t18-q3-b",
+          "text": "They evaporate grease into the atmosphere without water"
+        },
+        {
+          "id": "chemistry-g12-u3-t18-q3-c",
+          "text": "They convert grease into solid limestone"
+        },
+        {
+          "id": "chemistry-g12-u3-t18-q3-d",
+          "text": "They neutralize grease using only inert gases"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t18-q3-a",
+      "explanation": "Both soap and detergent molecules combine hydrophilic and hydrophobic parts to disperse grease in water and allow rinsing, with detergents remaining effective where soap is less effective.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

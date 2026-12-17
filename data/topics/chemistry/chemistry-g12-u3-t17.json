@@ -1,0 +1,188 @@
+{
+  "id": "chemistry-g12-u3-t17",
+  "unitId": "chemistry-g12-u3",
+  "title": "Manufacturing of Ethanol and Beverages",
+  "description": "Production of ethanol by fermentation and preparation of selected alcoholic beverages, including local Ethiopian beverages.",
+  "learningObjectives": [
+    "Explain the principle of fermentation in ethanol production.",
+    "Describe the preparation of ethanol from sugar.",
+    "Outline the production of beer, wine, liquor and araki as described in the textbook."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t17-h1",
+        "level": 2,
+        "content": "Industrial ethanol"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t17-p1",
+        "content": "Ethanol can be manufactured by fermentation of sugar-containing materials using microorganisms. The fermented liquid is subsequently distilled to separate and concentrate ethanol."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t17-h2",
+        "level": 2,
+        "content": "Fermentation"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t17-p2",
+        "content": "Sugar is converted into ethanol and carbon dioxide by yeast under suitable conditions: C6H12O6 -> 2C2H5OH + 2CO2. The textbook includes a laboratory experiment for preparing ethanol from sugar."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t17-h3",
+        "level": 2,
+        "content": "Beer and wine"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t17-p3",
+        "content": "The textbook describes barley and hops as raw materials for beer. Wine production involves crushing fruit; the liquid obtained is called must and is fermented."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t17-h4",
+        "level": 2,
+        "content": "Liquor and araki"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t17-p4",
+        "content": "Liquor contains a higher percentage of pure alcohol than beer and wine. Araki is described as a locally prepared Ethiopian alcoholic beverage produced in many areas."
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Industrial ethanol",
+        "body": "Ethanol can be manufactured by fermentation of sugar-containing materials using microorganisms. The fermented liquid is subsequently distilled to separate and concentrate ethanol."
+      },
+      {
+        "heading": "Fermentation",
+        "body": "Sugar is converted into ethanol and carbon dioxide by yeast under suitable conditions: $\\mathrm{C_6H_{12}O_6 \\rightarrow 2C_2H_5OH + 2CO_2}$. The textbook includes a laboratory experiment for preparing ethanol from sugar."
+      },
+      {
+        "heading": "Beer and wine",
+        "body": "The textbook describes barley and hops as raw materials for beer. Wine production involves crushing fruit; the liquid obtained is called must and is fermented."
+      },
+      {
+        "heading": "Liquor and araki",
+        "body": "Liquor contains a higher percentage of pure alcohol than beer and wine. Araki is described as a locally prepared Ethiopian alcoholic beverage produced in many areas."
+      }
+    ],
+    "figures": [
+      {
+        "src": "assets/figure-3.16-p60.png",
+        "alt": "Separation of ethanol by distillation.",
+        "caption": "Separation of ethanol by distillation.",
+        "figureNumber": "Figure 3.16",
+        "sourcePage": 60,
+        "source": "Grade 12 Chemistry, Unit 3"
+      },
+      {
+        "src": "assets/figure-3.17-p62.png",
+        "alt": "Schematic diagram showing major steps of wine beverage production.",
+        "caption": "Schematic diagram showing major steps of wine beverage production.",
+        "figureNumber": "Figure 3.17",
+        "sourcePage": 62,
+        "source": "Grade 12 Chemistry, Unit 3"
+      },
+      {
+        "src": "assets/figure-3.18-p63.png",
+        "alt": "Preparation of local Araki.",
+        "caption": "Preparation of local Araki.",
+        "figureNumber": "Figure 3.18",
+        "sourcePage": 63,
+        "source": "Grade 12 Chemistry, Unit 3"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u3-t17-q1",
+      "type": "single_choice",
+      "text": "Which chemical equation represents the conversion of simple sugar into ethanol and carbon dioxide by yeast during fermentation?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t17-q1-a",
+          "text": "$\\mathrm{C_6H_{12}O_6 \\rightarrow 2C_2H_5OH + 2CO_2}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t17-q1-b",
+          "text": "$\\mathrm{N_2 + 3H_2 \\rightleftharpoons 2NH_3}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t17-q1-c",
+          "text": "$\\mathrm{2SO_2 + O_2 \\rightleftharpoons 2SO_3}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t17-q1-d",
+          "text": "$\\mathrm{CaCO_3 \\rightarrow CaO + CO_2}$"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t17-q1-a",
+      "explanation": "Yeast ferments sugar ($\\mathrm{C_6H_{12}O_6}$) into ethanol ($\\mathrm{2C_2H_5OH}$) and carbon dioxide ($\\mathrm{2CO_2}$), followed by distillation to separate and concentrate ethanol.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t17-q2",
+      "type": "single_choice",
+      "text": "In wine production, what is the liquid obtained from crushing fruit before fermentation called?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t17-q2-a",
+          "text": "Must"
+        },
+        {
+          "id": "chemistry-g12-u3-t17-q2-b",
+          "text": "Clinker"
+        },
+        {
+          "id": "chemistry-g12-u3-t17-q2-c",
+          "text": "Oleum"
+        },
+        {
+          "id": "chemistry-g12-u3-t17-q2-d",
+          "text": "Brine"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t17-q2-a",
+      "explanation": "Crushing fruit in wine making produces a liquid called must, which is then fermented.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t17-q3",
+      "type": "single_choice",
+      "text": "Which statement correctly describes beer, liquor, and araki in the textbook?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t17-q3-a",
+          "text": "Beer uses barley and hops; liquor has a higher alcohol percentage than beer and wine; araki is a locally prepared Ethiopian alcoholic beverage"
+        },
+        {
+          "id": "chemistry-g12-u3-t17-q3-b",
+          "text": "Liquor contains less alcohol than beer; araki is a non-alcoholic soft drink"
+        },
+        {
+          "id": "chemistry-g12-u3-t17-q3-c",
+          "text": "Beer is made by calcining limestone; liquor is made by absorbing $\\mathrm{SO_3}$ in water"
+        },
+        {
+          "id": "chemistry-g12-u3-t17-q3-d",
+          "text": "Araki is an inorganic fertilizer produced by the Haber–Bosch process"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t17-q3-a",
+      "explanation": "The unit identifies barley and hops for beer, notes that liquor has a higher percentage of pure alcohol than beer and wine, and describes araki as a locally prepared Ethiopian alcoholic beverage.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

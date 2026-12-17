@@ -30,8 +30,8 @@
       {
         "type": "definition",
         "id": "ab-u1-d16",
-        "term": "Common-ion effect",
-        "content": "The shift in an ionic equilibrium caused by adding a solute that supplies an ion already participating in that equilibrium."
+        "content": "The shift in an ionic equilibrium caused by adding a solute that supplies an ion already participating in that equilibrium.",
+        "title": "Common-ion effect"
       },
       {
         "type": "paragraph",
@@ -77,6 +77,60 @@
       "correctOptionId": "chemistry-g12-u1-t10-q1-b",
       "explanation": "$HCl$ ionizes to give $H_{3}O^{+}$, a product in the acetic-acid ionization equation; the common-ion effect shifts the equilibrium left.",
       "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t10-q2",
+      "type": "single_choice",
+      "text": "Adding sodium acetate to acetic acid suppresses acetic-acid ionization because:",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t10-q2-a",
+          "text": "Acetate is the common ion and shifts the equilibrium left."
+        },
+        {
+          "id": "chemistry-g12-u1-t10-q2-b",
+          "text": "Acetate reacts with water to form $H_{3}O^{+}$."
+        },
+        {
+          "id": "chemistry-g12-u1-t10-q2-c",
+          "text": "It increases $K_{a}$."
+        },
+        {
+          "id": "chemistry-g12-u1-t10-q2-d",
+          "text": "It removes $H_{3}O^{+}$."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t10-q2-a",
+      "explanation": "Sodium acetate supplies acetate, already a product in the acetic-acid equilibrium, shifting it left by the common-ion effect.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t10-q3",
+      "type": "single_choice",
+      "text": "The common-ion effect is an application of:",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t10-q3-a",
+          "text": "Le Châtelier’s principle."
+        },
+        {
+          "id": "chemistry-g12-u1-t10-q3-b",
+          "text": "The ideal gas law."
+        },
+        {
+          "id": "chemistry-g12-u1-t10-q3-c",
+          "text": "Avogadro’s hypothesis."
+        },
+        {
+          "id": "chemistry-g12-u1-t10-q3-d",
+          "text": "Raoult’s law."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t10-q3-a",
+      "explanation": "Adding a common ion shifts an ionic equilibrium, which is Le Châtelier’s principle in action.",
+      "difficulty": "easy",
       "marks": 1
     }
   ]

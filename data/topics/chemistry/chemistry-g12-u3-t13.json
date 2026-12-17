@@ -1,0 +1,171 @@
+{
+  "id": "chemistry-g12-u3-t13",
+  "unitId": "chemistry-g12-u3",
+  "title": "Sugar Manufacturing",
+  "description": "Industrial processing of sugarcane, from harvesting and juice extraction to refining and crystallization.",
+  "learningObjectives": [
+    "Outline the stages in sugar production from sugarcane.",
+    "Explain juice extraction, clarification, concentration and crystallization."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t13-h1",
+        "level": 2,
+        "content": "Harvesting and preparation"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t13-p1",
+        "content": "Sugarcane is planted, grown and harvested, then transported to the factory. The cane is prepared and shredded before juice extraction."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t13-h2",
+        "level": 2,
+        "content": "Juice extraction"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t13-p2",
+        "content": "Shredded sugarcane passes through heavy-duty rollers that squeeze juice from the fibrous pulp. This stage is commonly called milling or juicing."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t13-h3",
+        "level": 2,
+        "content": "Clarification and concentration"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t13-p3",
+        "content": "Extracted juice is treated to remove suspended and dissolved impurities. The clarified juice is concentrated by evaporation to produce syrup."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t13-h4",
+        "level": 2,
+        "content": "Crystallization and finishing"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t13-p4",
+        "content": "The concentrated syrup is processed to form sugar crystals. Crystals are separated from the remaining liquid, dried and prepared for storage or distribution."
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Harvesting and preparation",
+        "body": "Sugarcane is planted, grown and harvested, then transported to the factory. The cane is prepared and shredded before juice extraction."
+      },
+      {
+        "heading": "Juice extraction",
+        "body": "Shredded sugarcane passes through heavy-duty rollers that squeeze juice from the fibrous pulp. This stage is commonly called milling or juicing."
+      },
+      {
+        "heading": "Clarification and concentration",
+        "body": "Extracted juice is treated to remove suspended and dissolved impurities. The clarified juice is concentrated by evaporation to produce syrup."
+      },
+      {
+        "heading": "Crystallization and finishing",
+        "body": "The concentrated syrup is processed to form sugar crystals. Crystals are separated from the remaining liquid, dried and prepared for storage or distribution."
+      }
+    ],
+    "figures": [
+      {
+        "src": "assets/figure-3.15-p59.png",
+        "alt": "The fermentation of sugar.",
+        "caption": "The fermentation of sugar.",
+        "figureNumber": "Figure 3.15",
+        "sourcePage": 59,
+        "source": "Grade 12 Chemistry, Unit 3"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u3-t13-q1",
+      "type": "single_choice",
+      "text": "What happens during the milling (or juicing) stage of sugarcane processing?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t13-q1-a",
+          "text": "Shredded sugarcane passes through heavy-duty rollers to squeeze juice from the fibrous pulp"
+        },
+        {
+          "id": "chemistry-g12-u3-t13-q1-b",
+          "text": "Concentrated syrup is cooled slowly in a glass annealing kiln"
+        },
+        {
+          "id": "chemistry-g12-u3-t13-q1-c",
+          "text": "Raw cane is reacted with concentrated sulphuric acid"
+        },
+        {
+          "id": "chemistry-g12-u3-t13-q1-d",
+          "text": "Bagasse is electrolyzed in a diaphragm cell"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t13-q1-a",
+      "explanation": "After preparation and shredding, heavy-duty rollers squeeze juice from the fibrous sugarcane pulp in the milling or juicing stage.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t13-q2",
+      "type": "single_choice",
+      "text": "How is clarified sugarcane juice turned into syrup before crystallization?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t13-q2-a",
+          "text": "By concentration through evaporation"
+        },
+        {
+          "id": "chemistry-g12-u3-t13-q2-b",
+          "text": "By fractional distillation of air"
+        },
+        {
+          "id": "chemistry-g12-u3-t13-q2-c",
+          "text": "By calcination in a rotary kiln"
+        },
+        {
+          "id": "chemistry-g12-u3-t13-q2-d",
+          "text": "By catalytic oxidation over vanadium(V) oxide"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t13-q2-a",
+      "explanation": "Once impurities are removed during clarification, the juice is concentrated by evaporation to form syrup.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t13-q3",
+      "type": "single_choice",
+      "text": "What follows crystal formation in the final stages of sugar manufacturing?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t13-q3-a",
+          "text": "Separating crystals from remaining liquid, drying them, and preparing them for storage or distribution"
+        },
+        {
+          "id": "chemistry-g12-u3-t13-q3-b",
+          "text": "Absorbing the crystals in concentrated oleum"
+        },
+        {
+          "id": "chemistry-g12-u3-t13-q3-c",
+          "text": "Heating the crystals with limestone to form clinker"
+        },
+        {
+          "id": "chemistry-g12-u3-t13-q3-d",
+          "text": "Injecting the crystals six to eight inches below soil"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t13-q3-a",
+      "explanation": "After sugar crystals form from concentrated syrup, they are separated from the remaining liquid, dried, and readied for storage or distribution.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

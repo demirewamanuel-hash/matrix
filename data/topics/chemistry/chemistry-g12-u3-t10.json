@@ -1,0 +1,162 @@
+{
+  "id": "chemistry-g12-u3-t10",
+  "unitId": "chemistry-g12-u3",
+  "title": "Glass Manufacturing",
+  "description": "Raw materials and major stages in industrial glass manufacture.",
+  "learningObjectives": [
+    "Identify common raw materials used to manufacture glass.",
+    "Describe batch preparation, melting, forming, annealing and inspection."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t10-h1",
+        "level": 2,
+        "content": "Raw materials"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t10-p1",
+        "content": "Glass manufacture uses silica-rich material, commonly sand, together with substances such as soda ash and limestone. Recycled glass may also be included in the batch."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t10-h2",
+        "level": 2,
+        "content": "Batch preparation and melting"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t10-p2",
+        "content": "Raw materials are measured and mixed to the required composition. The batch is fed into a furnace and heated until it melts. The textbook notes that industrial furnaces may operate continuously."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t10-h3",
+        "level": 2,
+        "content": "Forming"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t10-p3",
+        "content": "Molten glass is shaped into the required product using an appropriate forming method."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t10-h4",
+        "level": 2,
+        "content": "Annealing and inspection"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t10-p4",
+        "content": "Annealing removes internal stresses by controlled cooling. Finished products are inspected and tested to determine whether they meet required specifications."
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Raw materials",
+        "body": "Glass manufacture uses silica-rich material, commonly sand, together with substances such as soda ash and limestone. Recycled glass may also be included in the batch."
+      },
+      {
+        "heading": "Batch preparation and melting",
+        "body": "Raw materials are measured and mixed to the required composition. The batch is fed into a furnace and heated until it melts. The textbook notes that industrial furnaces may operate continuously."
+      },
+      {
+        "heading": "Forming",
+        "body": "Molten glass is shaped into the required product using an appropriate forming method."
+      },
+      {
+        "heading": "Annealing and inspection",
+        "body": "Annealing removes internal stresses by controlled cooling. Finished products are inspected and tested to determine whether they meet required specifications."
+      }
+    ],
+    "figures": []
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u3-t10-q1",
+      "type": "single_choice",
+      "text": "Which raw materials are commonly combined in glass manufacture alongside silica-rich sand?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t10-q1-a",
+          "text": "Soda ash and limestone (plus optional recycled glass)"
+        },
+        {
+          "id": "chemistry-g12-u3-t10-q1-b",
+          "text": "Ammonium nitrate and phosphoric acid"
+        },
+        {
+          "id": "chemistry-g12-u3-t10-q1-c",
+          "text": "Vanadium(V) oxide and oleum"
+        },
+        {
+          "id": "chemistry-g12-u3-t10-q1-d",
+          "text": "Neem oil and liquid soap"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t10-q1-a",
+      "explanation": "Glass batches typically combine silica-rich sand with soda ash and limestone, and may also include recycled glass.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t10-q2",
+      "type": "single_choice",
+      "text": "What is the purpose of annealing during glass manufacturing?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t10-q2-a",
+          "text": "To remove internal stresses through controlled cooling"
+        },
+        {
+          "id": "chemistry-g12-u3-t10-q2-b",
+          "text": "To separate sodium chloride from seawater"
+        },
+        {
+          "id": "chemistry-g12-u3-t10-q2-c",
+          "text": "To oxidize sulphur dioxide to sulphur trioxide"
+        },
+        {
+          "id": "chemistry-g12-u3-t10-q2-d",
+          "text": "To convert limestone into ammonium chloride"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t10-q2-a",
+      "explanation": "Annealing cools glass in a controlled manner so internal stresses are relieved before inspection and testing.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t10-q3",
+      "type": "single_choice",
+      "text": "In what order do batch preparation, melting, forming, and annealing occur in glass production?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t10-q3-a",
+          "text": "Measure/mix batch -> melt in furnace -> shape molten glass -> anneal and inspect"
+        },
+        {
+          "id": "chemistry-g12-u3-t10-q3-b",
+          "text": "Anneal -> melt -> mix batch -> inspect"
+        },
+        {
+          "id": "chemistry-g12-u3-t10-q3-c",
+          "text": "Inspect -> shape solid glass -> melt -> mix batch"
+        },
+        {
+          "id": "chemistry-g12-u3-t10-q3-d",
+          "text": "Shape molten glass -> mix batch -> melt -> anneal"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t10-q3-a",
+      "explanation": "Raw materials are measured and mixed first, melted in a furnace, formed into shapes while molten, and then annealed (controlled cooling) and inspected.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

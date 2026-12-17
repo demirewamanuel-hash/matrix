@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ChevronDown } from "lucide-react";
 import { notFound } from "next/navigation";
 import { TopicStatus } from "@/components/study/topic-status";
+import { RichText } from "@/components/math/rich-text";
 import {
   getExamsForUnit,
   getGradesForSubject,
@@ -40,8 +41,12 @@ export default async function SubjectStudyPage({ params }: SubjectStudyPageProps
             Study and practice
           </Link>
         </p>
-        <h1 className="text-balance text-3xl font-semibold tracking-tight text-foreground">{subject.name}</h1>
-        <p className="text-pretty text-muted">{subject.description}</p>
+        <h1 className="text-balance text-3xl font-semibold tracking-tight text-foreground">
+          <RichText text={subject.name} />
+        </h1>
+        <p className="text-pretty text-muted">
+          <RichText text={subject.description} />
+        </p>
       </header>
 
       <div className="space-y-3">
@@ -71,7 +76,7 @@ export default async function SubjectStudyPage({ params }: SubjectStudyPageProps
                       <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-lg px-4 py-3 hover:bg-background focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent [&::-webkit-details-marker]:hidden">
                         <span className="min-w-0">
                           <span className="block font-semibold text-foreground">
-                            Unit {unit.order}: {unit.title}
+                            Unit {unit.order}: <RichText text={unit.title} />
                           </span>
                           <span className="mt-1 block text-sm text-muted">
                             {topics.length} {topics.length === 1 ? "topic" : "topics"}
@@ -81,7 +86,9 @@ export default async function SubjectStudyPage({ params }: SubjectStudyPageProps
                       </summary>
 
                       <div className="border-t border-border px-4 py-2">
-                        <p className="pb-2 pt-2 text-sm leading-6 text-muted">{unit.description}</p>
+                        <p className="pb-2 pt-2 text-sm leading-6 text-muted">
+                          <RichText text={unit.description} />
+                        </p>
                         <ul className="divide-y divide-border">
                           {topics.map((topic) => (
                             <li key={topic.id} className="flex flex-wrap items-center justify-between gap-3 py-3">
@@ -89,7 +96,7 @@ export default async function SubjectStudyPage({ params }: SubjectStudyPageProps
                                 href={`/study/${subject.id}/topic/${topic.id}`}
                                 className="font-medium text-primary underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                               >
-                                {topic.title}
+                                <RichText text={topic.title} />
                               </Link>
                               <TopicStatus topicId={topic.id} />
                             </li>
@@ -110,7 +117,7 @@ export default async function SubjectStudyPage({ params }: SubjectStudyPageProps
                                     href={`/exam-practice/${subject.id}/${exam.id}`}
                                     className="font-medium text-primary underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                                   >
-                                    {exam.title}
+                                    <RichText text={exam.title} />
                                   </Link>
                                   <span className="text-sm text-muted">
                                     {exam.durationMinutes} minutes ·

@@ -1,0 +1,439 @@
+{
+  "id": "chemistry-g12-u2-t2",
+  "unitId": "chemistry-g12-u2",
+  "title": "Electrolysis of Aqueous Solutions",
+  "description": "Grade 12 Chemistry, Unit 2, section 2.2. Covers metallic and electrolytic conduction, electrochemical and electrolytic cells, preferential discharge, and electrolysis of selected aqueous solutions. Textbook printed pages 66–79.",
+  "learningObjectives": [
+    "Explain metallic and electrolytic conduction.",
+    "Describe the components and operation of an electrolytic cell.",
+    "Define preferential discharge and explain its controlling factors.",
+    "Predict electrode products for the aqueous solutions treated in the textbook.",
+    "Write electrode half-reactions and overall reactions for the selected electrolysis examples."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "cc-t2-h1",
+        "level": 2,
+        "content": "Electrical conductivity"
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-02-p68",
+        "content": "Figure 2.2 compares the conductivity test setup for solid materials with the setup used for liquids and solutions. The textbook figure is from printed page 68.",
+        "figure": {
+          "src": "/figures/fig-2-02.png",
+          "alt": "Two electrical conductivity test arrangements: one for solid materials and one for liquids and solutions.",
+          "caption": "Figure 2.2. Electrical conductivity apparatus for solid materials and liquids or solutions."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-01-p67",
+        "content": "Figure 2.1 shows an electrical conductivity test apparatus. The circuit and test contacts are used to determine whether a sample allows electric current to pass. The textbook figure is from printed page 67.",
+        "figure": {
+          "src": "/figures/fig-2-01.png",
+          "alt": "Electrical conductivity test apparatus used to test whether a material conducts electricity.",
+          "caption": "Figure 2.1. Electrical conductivity apparatus."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t2-p1",
+        "content": "Section 2.2 introduces electrical conductivity before explaining electrolysis of aqueous solutions. Electrical conductivity is the ability of a substance to transmit electricity. Conductors are classified by the way electrical charge moves through them. Textbook printed pages 66–79."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t2-h2",
+        "level": 2,
+        "content": "Metallic conduction"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t2-p2",
+        "content": "Metals and alloys conduct electricity through the movement of delocalized outer-shell electrons. They are electronic or metallic conductors."
+      },
+      {
+        "type": "list",
+        "id": "cc-t2-l1",
+        "ordered": false,
+        "items": [
+          "There is a flow of electrical energy but no transfer of matter.",
+          "Electrical conduction through metals does not bring about chemical transformations.",
+          "Free and mobile electrons are responsible for conductance.",
+          "Metal conductivity decreases as temperature increases because stronger thermal vibration disrupts electron movement."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "cc-t2-h3",
+        "level": 2,
+        "content": "Electrolytic conduction"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t2-p3",
+        "content": "Ionic compounds conduct electricity when dissolved in solution or in the fused (molten) state. Their ions migrate in an applied electric field toward oppositely charged electrodes."
+      },
+      {
+        "type": "list",
+        "id": "cc-t2-l2",
+        "ordered": false,
+        "items": [
+          "Current through electrolytes is accompanied by chemical changes.",
+          "Matter is transferred because ions move toward electrodes.",
+          "Electrolyte conductivity increases with temperature because ionic mobility increases."
+        ]
+      },
+      {
+        "type": "definition",
+        "id": "cc-t2-d1",
+        "content": "The decomposition of ionic compounds into their elements by passing a direct electric current through the compound in aqueous solution, as defined in the textbook.",
+        "title": "Electrolysis"
+      },
+      {
+        "type": "heading",
+        "id": "cc-t2-h4",
+        "level": 2,
+        "content": "Electrochemical cells and electrolytic cells"
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-03-p70",
+        "content": "Figure 2.3 illustrates electrolysis of molten sodium chloride. Sodium ions move to the cathode and are reduced, while chloride ions move to the anode and are oxidized. The textbook figure is from printed page 70.",
+        "figure": {
+          "src": "/figures/fig-2-03.png",
+          "alt": "Electrolysis apparatus for molten sodium chloride, showing the electrodes and ion movement.",
+          "caption": "Figure 2.3. Electrolytic cell containing molten sodium chloride."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t2-p4",
+        "content": "An electrochemical cell can generate electrical energy from chemical reactions or use supplied electrical energy to facilitate chemical reactions. The two types introduced in the textbook are galvanic (voltaic) cells and electrolytic cells. In an electrolytic cell, an external electrical source drives a non-spontaneous reaction."
+      },
+      {
+        "type": "list",
+        "id": "cc-t2-l3",
+        "ordered": false,
+        "items": [
+          "Cations migrate to the cathode, where they gain electrons and are reduced.",
+          "Anions migrate to the anode, where they lose electrons and are oxidized.",
+          "The cathode is negative and the anode is positive in an electrolytic cell."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "cc-t2-h5",
+        "level": 2,
+        "content": "Preferential discharge"
+      },
+      {
+        "type": "definition",
+        "id": "cc-t2-d2",
+        "content": "When more than one cation or anion reaches an electrode during electrolysis, one ion is preferentially discharged. This is the choice among ions that are discharged at an electrode.",
+        "title": "Preferential discharge"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t2-p5",
+        "content": "The textbook identifies three factors affecting preferential discharge: position of ions in the electrochemical or activity series, concentration of ions, and the nature of the electrode. The reactivity series helps compare the tendency of metals to form ions or be deposited."
+      },
+      {
+        "type": "list",
+        "id": "cc-t2-l4",
+        "ordered": false,
+        "items": [
+          "Position in the electrochemical series: ions lower in the series are generally discharged in preference in the cases discussed in the textbook.",
+          "Concentration: a sufficiently high concentration of chloride ions favors chlorine formation at the anode; dilute chloride solutions can give oxygen.",
+          "Nature of electrode: an active electrode may participate in the electrode reaction, whereas an inert electrode does not normally take part."
+        ]
+      },
+      {
+        "type": "example",
+        "id": "cc-t2-ex1",
+        "title": "Displacement example",
+        "content": "Zinc is more active than copper and displaces copper ions from solution: $\\mathrm{Zn(s) + Cu^{2+}(aq) \\rightarrow Zn^{2+}(aq) + Cu(s)}$. Silver, which is below copper in the activity series, does not displace copper ions."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t2-h6",
+        "level": 2,
+        "content": "Electrolysis of selected aqueous solutions"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t2-p6",
+        "content": "In aqueous solutions, ions from the dissolved electrolyte and ions produced by water may compete for discharge. Therefore, products depend on the ions present, their relative concentrations, and the electrode material."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t2-h7",
+        "level": 2,
+        "content": "Concentrated sodium chloride solution (brine)"
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-04-p76",
+        "content": "Figure 2.4 shows electrolysis of concentrated sodium chloride solution (brine), in which chlorine is produced at the anode and hydrogen at the cathode, with sodium hydroxide remaining in solution. The textbook figure is from printed page 76.",
+        "figure": {
+          "src": "/figures/fig-2-04.png",
+          "alt": "Electrolysis of concentrated sodium chloride solution (brine), showing the cell and products.",
+          "caption": "Figure 2.4. Electrolysis of brine solution."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t2-p7",
+        "content": "In concentrated brine, the textbook gives hydrogen at the cathode and chlorine at the anode. Sodium ions are not reduced to sodium metal in aqueous solution. The electrode equations are:"
+      },
+      {
+        "type": "example",
+        "id": "cc-t2-ex2",
+        "title": "Electrolysis of concentrated NaCl",
+        "content": "Cathode (reduction): $\\mathrm{2H^+(aq) + 2e^- \\rightarrow H_2(g)}$. Anode (oxidation): $\\mathrm{2Cl^-(aq) \\rightarrow Cl_2(g) + 2e^-}$. Overall ionic equation as presented: $\\mathrm{2H^+(aq) + 2Cl^-(aq) \\rightarrow H_2(g) + Cl_2(g)}$. The solution becomes richer in $\\mathrm{OH^-}$ as chloride ions are consumed; sodium hydroxide can be obtained by evaporating the solution."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t2-h8",
+        "level": 2,
+        "content": "Dilute sodium chloride and dilute sulfuric acid"
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-05-p77",
+        "content": "Figure 2.5 shows the experimental arrangement for electrolyzing sodium chloride solution with graphite electrodes connected to a power source. The textbook figure is from printed page 77.",
+        "figure": {
+          "src": "/figures/fig-2-05.png",
+          "alt": "Experimental setup for electrolysis of sodium chloride solution using graphite electrodes.",
+          "caption": "Figure 2.5. Electrolysis of sodium chloride solution."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t2-p8",
+        "content": "The textbook explains that dilute sodium chloride gives hydrogen at the cathode and oxygen at the anode. For dilute sulfuric acid, hydrogen ions are discharged at the cathode and hydroxide ions are preferentially discharged at the anode; the net process decomposes water."
+      },
+      {
+        "type": "example",
+        "id": "cc-t2-ex3",
+        "title": "Electrolysis of dilute sulfuric acid",
+        "content": "Anode: $\\mathrm{4OH^-(aq) \\rightarrow 2H_2O(l) + O_2(g) + 4e^-}$. Cathode: $\\mathrm{4H^+(aq) + 4e^- \\rightarrow 2H_2(g)}$. Overall: $\\mathrm{2H_2O(l) \\rightarrow 2H_2(g) + O_2(g)}$."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t2-h9",
+        "level": 2,
+        "content": "Electrolysis of copper(II) sulfate"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t2-p9",
+        "content": "With inert platinum electrodes, copper(II) ions are reduced and hydroxide ions are oxidized, producing copper at the cathode and oxygen at the anode. The textbook notes that the solution becomes acidic due to sulfuric acid formation. With copper electrodes, the copper anode dissolves and copper is deposited at the cathode; the mass gained at the cathode equals the mass lost at the anode."
+      },
+      {
+        "type": "example",
+        "id": "cc-t2-ex4",
+        "title": "Copper electrodes in CuSO4",
+        "content": "Anode: $\\mathrm{Cu(s) \\rightarrow Cu^{2+}(aq) + 2e^-}$. Cathode: $\\mathrm{Cu^{2+}(aq) + 2e^- \\rightarrow Cu(s)}$. This is the basis of copper transfer during refining."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t2-h10",
+        "level": 2,
+        "content": "Practical work and key comparisons"
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-06-p84",
+        "content": "Figure 2.6 shows three electrolytic solutions connected in series to one battery. The arrangement is used to compare the products formed during electrolysis. The textbook figure is from printed page 84.",
+        "figure": {
+          "src": "/figures/fig-2-06.png",
+          "alt": "Three electrolytic solutions connected in series to a battery for comparing products formed at electrodes.",
+          "caption": "Figure 2.6. Solutions connected in series to a battery."
+        }
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t2-p10",
+        "content": "Experiment 2.1 tests conductivity using metals, distilled water, sodium chloride, sulfuric acid, ethanoic acid and sugar solutions. Experiment 2.2 investigates electrolysis of sodium chloride using graphite electrodes. The textbook diagrams on printed pages 67, 70, 75 and 77 show the conductivity apparatus, molten-salt electrolytic cell, brine electrolysis and sodium chloride electrolysis setups."
+      },
+      {
+        "type": "list",
+        "id": "cc-t2-l5",
+        "ordered": false,
+        "items": [
+          "Metallic conduction: electrons carry charge; no chemical change or matter transfer.",
+          "Electrolytic conduction: ions carry charge; chemical changes and matter transfer occur.",
+          "Electrolysis requires an external source of direct current.",
+          "Always identify electrode material and solution concentration before predicting products."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u2-t2-q1",
+      "type": "single_choice",
+      "text": "Which particles carry electrical charge through a metal?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t2-q1-a",
+          "text": "Positive metal ions"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q1-b",
+          "text": "Delocalized electrons"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q1-c",
+          "text": "Molecules of the metal"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q1-d",
+          "text": "Anions moving through the solid"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t2-q1-b",
+      "explanation": "Metallic conduction occurs through the mobility of delocalized outer-shell electrons.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t2-q2",
+      "type": "single_choice",
+      "text": "What distinguishes electrolytic conduction from metallic conduction?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t2-q2-a",
+          "text": "It involves no movement of matter"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q2-b",
+          "text": "It produces no chemical change"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q2-c",
+          "text": "Ions migrate and chemical changes occur"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q2-d",
+          "text": "Only electrons move through the electrolyte"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t2-q2-c",
+      "explanation": "In electrolytic conduction, ions move toward electrodes; current is accompanied by chemical change and transfer of matter.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t2-q3",
+      "type": "single_choice",
+      "text": "During electrolysis, where are cations reduced?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t2-q3-a",
+          "text": "At the anode"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q3-b",
+          "text": "At the cathode"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q3-c",
+          "text": "In the salt bridge"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q3-d",
+          "text": "At both electrodes equally"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t2-q3-b",
+      "explanation": "Cations migrate to the cathode, accept electrons and undergo reduction.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t2-q4",
+      "type": "single_choice",
+      "text": "Which factor explains why concentrated brine produces chlorine at the anode in the textbook example?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t2-q4-a",
+          "text": "High sodium concentration"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q4-b",
+          "text": "High chloride-ion concentration"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q4-c",
+          "text": "The use of copper electrodes"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q4-d",
+          "text": "Low temperature"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t2-q4-b",
+      "explanation": "The textbook states that sufficiently concentrated chloride favors chlorine formation at the anode.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t2-q5",
+      "type": "single_choice",
+      "text": "What occurs when CuSO4 solution is electrolyzed using copper electrodes?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t2-q5-a",
+          "text": "Oxygen is released at the anode"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q5-b",
+          "text": "The copper anode dissolves while copper deposits at the cathode"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q5-c",
+          "text": "Hydrogen is deposited at the cathode"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q5-d",
+          "text": "Both electrodes remain unchanged"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t2-q5-b",
+      "explanation": "The copper anode is oxidized to Cu2+ and Cu2+ is reduced and deposited at the cathode.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t2-q6",
+      "type": "single_choice",
+      "text": "Which statement about an electrolytic cell is correct?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t2-q6-a",
+          "text": "It converts spontaneous chemical energy into electrical energy"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q6-b",
+          "text": "Its anode is negative"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q6-c",
+          "text": "Its cathode is positive"
+        },
+        {
+          "id": "chemistry-g12-u2-t2-q6-d",
+          "text": "An external electrical source drives the reaction"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t2-q6-d",
+      "explanation": "An electrolytic cell uses supplied electrical energy to drive a non-spontaneous reaction; its anode is positive and cathode negative.",
+      "difficulty": "hard",
+      "marks": 1
+    }
+  ]
+}

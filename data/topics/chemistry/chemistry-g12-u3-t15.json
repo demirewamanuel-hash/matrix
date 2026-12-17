@@ -1,0 +1,162 @@
+{
+  "id": "chemistry-g12-u3-t15",
+  "unitId": "chemistry-g12-u3",
+  "title": "Tannery",
+  "description": "Processing animal hides and skins into leather through preparation, tanning and finishing.",
+  "learningObjectives": [
+    "Describe the purpose and main stages of tanning.",
+    "Explain the role of soaking, liming, hair removal and tanning."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t15-h1",
+        "level": 2,
+        "content": "Purpose of tanning"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t15-p1",
+        "content": "Tanning converts raw animal skin into durable leather by stabilizing the skin and preventing rapid decomposition."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t15-h2",
+        "level": 2,
+        "content": "Preparation of hides"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t15-p2",
+        "content": "Hides and skins are cleaned and soaked. Liming with slaked lime helps loosen hair and remove unwanted materials; subsequent operations prepare the hide for tanning."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t15-h3",
+        "level": 2,
+        "content": "Tanning"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t15-p3",
+        "content": "The prepared skin is treated with tanning agents. The textbook describes chrome-tanned leather as greenish-blue due to chromium compounds."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t15-h4",
+        "level": 2,
+        "content": "Finishing"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t15-p4",
+        "content": "After tanning, leather is washed and subjected to finishing operations to obtain the required appearance and properties. Local tanning methods are also included among the unit outcomes."
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Purpose of tanning",
+        "body": "Tanning converts raw animal skin into durable leather by stabilizing the skin and preventing rapid decomposition."
+      },
+      {
+        "heading": "Preparation of hides",
+        "body": "Hides and skins are cleaned and soaked. Liming with slaked lime helps loosen hair and remove unwanted materials; subsequent operations prepare the hide for tanning."
+      },
+      {
+        "heading": "Tanning",
+        "body": "The prepared skin is treated with tanning agents. The textbook describes chrome-tanned leather as greenish-blue due to chromium compounds."
+      },
+      {
+        "heading": "Finishing",
+        "body": "After tanning, leather is washed and subjected to finishing operations to obtain the required appearance and properties. Local tanning methods are also included among the unit outcomes."
+      }
+    ],
+    "figures": []
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u3-t15-q1",
+      "type": "single_choice",
+      "text": "What is the main purpose of tanning raw animal skins and hides?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t15-q1-a",
+          "text": "To convert raw skin into durable leather by stabilizing it and preventing rapid decomposition"
+        },
+        {
+          "id": "chemistry-g12-u3-t15-q1-b",
+          "text": "To melt silica and lime into glass sheets"
+        },
+        {
+          "id": "chemistry-g12-u3-t15-q1-c",
+          "text": "To ferment sucrose into ethanol"
+        },
+        {
+          "id": "chemistry-g12-u3-t15-q1-d",
+          "text": "To oxidize ammonia into nitric acid"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t15-q1-a",
+      "explanation": "Tanning stabilizes the hide/skin structure and prevents rapid decomposition so it becomes durable leather.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t15-q2",
+      "type": "single_choice",
+      "text": "What role does liming with slaked lime play during hide preparation?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t15-q2-a",
+          "text": "It helps loosen hair and remove unwanted materials to prepare the hide for tanning"
+        },
+        {
+          "id": "chemistry-g12-u3-t15-q2-b",
+          "text": "It dries the finished leather in a rotary kiln"
+        },
+        {
+          "id": "chemistry-g12-u3-t15-q2-c",
+          "text": "It converts chromium compounds into sodium carbonate"
+        },
+        {
+          "id": "chemistry-g12-u3-t15-q2-d",
+          "text": "It extracts sugar juice from fibrous stalks"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t15-q2-a",
+      "explanation": "After cleaning and soaking, liming with slaked lime helps loosen hair and clear unwanted material ahead of tanning.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t15-q3",
+      "type": "single_choice",
+      "text": "What colour does the textbook associate with chrome-tanned leather due to chromium compounds?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t15-q3-a",
+          "text": "Greenish-blue"
+        },
+        {
+          "id": "chemistry-g12-u3-t15-q3-b",
+          "text": "Bright scarlet"
+        },
+        {
+          "id": "chemistry-g12-u3-t15-q3-c",
+          "text": "Pure metallic silver"
+        },
+        {
+          "id": "chemistry-g12-u3-t15-q3-d",
+          "text": "Transparent colourless"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t15-q3-a",
+      "explanation": "The textbook notes that chrome-tanned leather has a greenish-blue appearance from chromium compounds.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

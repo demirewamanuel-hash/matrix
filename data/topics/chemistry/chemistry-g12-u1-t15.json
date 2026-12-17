@@ -20,32 +20,32 @@
       {
         "type": "definition",
         "id": "ab-u1-d22",
-        "term": "Acid–base titration",
-        "content": "A procedure for determining the amount of acid or base in a solution by measuring the volume of a solution of known concentration needed to react completely with it."
+        "content": "A procedure for determining the amount of acid or base in a solution by measuring the volume of a solution of known concentration needed to react completely with it.",
+        "title": "Acid–base titration"
       },
       {
         "type": "definition",
         "id": "ab-u1-d23",
-        "term": "Titrant",
-        "content": "The solution of known concentration delivered from a burette during a titration."
+        "content": "The solution of known concentration delivered from a burette during a titration.",
+        "title": "Titrant"
       },
       {
         "type": "definition",
         "id": "ab-u1-d24",
-        "term": "Titrand (analyte)",
-        "content": "The solution being analyzed or neutralized in the flask or beaker."
+        "content": "The solution being analyzed or neutralized in the flask or beaker.",
+        "title": "Titrand (analyte)"
       },
       {
         "type": "definition",
         "id": "ab-u1-d25",
-        "term": "Equivalence point",
-        "content": "The point at which the amount of titrant added is just sufficient to completely neutralize the analyte."
+        "content": "The point at which the amount of titrant added is just sufficient to completely neutralize the analyte.",
+        "title": "Equivalence point"
       },
       {
         "type": "definition",
         "id": "ab-u1-d26",
-        "term": "End point",
-        "content": "The point at which the indicator changes color during the titration."
+        "content": "The point at which the indicator changes color during the titration.",
+        "title": "End point"
       },
       {
         "type": "paragraph",

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import { RichText } from "@/components/math/rich-text";
 
 type AdjacentTopic = { id: string; title: string };
 
@@ -23,7 +24,9 @@ export function TopicLearningActions({ subjectId, previous, next }: TopicLearnin
             <ArrowLeft aria-hidden className="size-4" />
             Previous topic
           </span>
-          <span className="font-semibold text-foreground">{previous.title}</span>
+          <span className="font-semibold text-foreground">
+            <RichText text={previous.title} />
+          </span>
         </Link>
       ) : (
         <span aria-hidden className="hidden sm:block" />
@@ -35,7 +38,9 @@ export function TopicLearningActions({ subjectId, previous, next }: TopicLearnin
             <ArrowRight aria-hidden className="size-4" />
             Next topic
           </span>
-          <span className="font-semibold text-foreground">{next.title}</span>
+          <span className="font-semibold text-foreground">
+            <RichText text={next.title} />
+          </span>
         </Link>
       ) : null}
     </nav>

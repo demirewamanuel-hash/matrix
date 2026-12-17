@@ -24,8 +24,8 @@
       {
         "type": "definition",
         "id": "ab-u1-d18",
-        "term": "Salt hydrolysis",
-        "content": "The interaction of the anion and/or cation of a salt with water."
+        "content": "The interaction of the anion and/or cation of a salt with water.",
+        "title": "Salt hydrolysis"
       },
       {
         "type": "paragraph",

@@ -1,0 +1,344 @@
+{
+  "id": "chemistry-g12-u2-t4",
+  "unitId": "chemistry-g12-u2",
+  "title": "Industrial Applications of Electrolysis",
+  "description": "Grade 12 Chemistry, Unit 2, section 2.4. Covers metal extraction, electrolytic refining, copper purification, electroplating, and electro-synthesis of nonmetals and compounds. Textbook printed pages 86–91.",
+  "learningObjectives": [
+    "Describe industrial applications of electrolysis.",
+    "Distinguish mineral from ore.",
+    "Explain electrolytic extraction of metals using aluminum as the textbook example.",
+    "Describe electrolytic refining and copper refining.",
+    "Explain electroplating and identify the anode, cathode and electrolyte.",
+    "Write electrode reactions for the chlorine-alkali process."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "cc-t4-h1",
+        "level": 2,
+        "content": "Industrial applications of electrolysis"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t4-p1",
+        "content": "Section 2.4 describes how electrolysis is used to produce metals, refine metals, coat objects with metals, and synthesize nonmetals and compounds. Electro-synthesis means producing substances through electrolysis reactions. Textbook printed pages 86–91."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t4-h2",
+        "level": 2,
+        "content": "Extraction of metals"
+      },
+      {
+        "type": "definition",
+        "id": "cc-t4-d1",
+        "content": "A naturally occurring material in which a metal or its compound occurs.",
+        "title": "Mineral"
+      },
+      {
+        "type": "definition",
+        "id": "cc-t4-d2",
+        "content": "A mineral from which a metal can be extracted economically.",
+        "title": "Ore"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t4-p2",
+        "content": "The textbook explains that only a few metals, such as gold, silver and mercury, occur in the free state; most occur in combined forms. Metals less reactive than carbon can be extracted by reduction using carbon. Metals more reactive than carbon are extracted using electrolysis."
+      },
+      {
+        "type": "example",
+        "id": "cc-t4-ex1",
+        "title": "Electrolytic extraction of aluminum",
+        "content": "The textbook describes molten aluminum oxide with graphite electrodes. Aluminum ions migrate to the cathode and are reduced: $\\mathrm{4Al^{3+}+12e^- \\rightarrow 4Al}$. Oxide ions migrate to the anode and are oxidized: $\\mathrm{6O^{2-} \\rightarrow 3O_2+12e^-}$. Overall: $\\mathrm{4Al^{3+}+6O^{2-} \\rightarrow 4Al+3O_2}$. Aluminum collects as molten metal at the bottom of the cell."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t4-h3",
+        "level": 2,
+        "content": "Electrolytic refining of metals"
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-07-p89",
+        "content": "Figure 2.7 illustrates electrolytic purification of copper. Impure copper dissolves from the anode, while copper is deposited on the cathode. The textbook figure is from printed page 89.",
+        "figure": {
+          "src": "/figures/fig-2-07.png",
+          "alt": "Electrolytic refining of copper, showing impure copper anode and pure copper cathode.",
+          "caption": "Figure 2.7. Purification of copper by electrolysis."
+        }
+      },
+      {
+        "type": "definition",
+        "id": "cc-t4-d3",
+        "content": "Purification of a metal by electrolysis, with impure metal as the anode and a thin sheet of pure metal as the cathode.",
+        "title": "Electrorefining"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t4-p3",
+        "content": "The electrolyte is a solution of a salt of the metal being refined. When current passes, metal from the anode dissolves into the electrolyte and an equivalent amount of pure metal is deposited on the cathode. Insoluble impurities settle as anode mud; soluble impurities enter the solution."
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t4-p4",
+        "content": "For copper refining, the anode is impure copper and the cathode is a thin sheet of pure copper in an acidified copper-salt electrolyte. Copper dissolves at the anode and deposits at the cathode."
+      },
+      {
+        "type": "example",
+        "id": "cc-t4-ex2",
+        "title": "Copper refining electrode reactions",
+        "content": "Anode: $\\mathrm{Cu(s) \\rightarrow Cu^{2+}(aq)+2e^-}$. Cathode: $\\mathrm{Cu^{2+}(aq)+2e^- \\rightarrow Cu(s)}$. The copper deposited on the cathode is purified metal."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t4-h4",
+        "level": 2,
+        "content": "Electroplating of metals"
+      },
+      {
+        "type": "paragraph",
+        "id": "chem-g12-u2-fig-08-p90",
+        "content": "Figure 2.8 shows copper electroplating of an iron object. The object being plated is the cathode, the copper source is the anode, and the electrolyte contains copper ions. The textbook figure is from printed page 90.",
+        "figure": {
+          "src": "/figures/fig-2-08.png",
+          "alt": "Copper electroplating setup showing an iron object connected as the cathode in copper sulfate solution.",
+          "caption": "Figure 2.8. Electroplating of an iron object with copper."
+        }
+      },
+      {
+        "type": "definition",
+        "id": "cc-t4-d4",
+        "content": "The process of coating one metal with another by electrolysis, commonly to improve appearance or protect against corrosion.",
+        "title": "Electroplating"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t4-p5",
+        "content": "In electroplating, the object to be coated is the cathode (negative terminal). The metal that supplies the coating is the anode (positive terminal), and the electrolyte is a solution containing ions of the coating metal. The textbook notes that inexpensive metals can be used for the main body of a product while the outer layer supplies desired appearance or protection."
+      },
+      {
+        "type": "example",
+        "id": "cc-t4-ex3",
+        "title": "Copper-plating an iron key",
+        "content": "In Experiment 2.3, a cleaned copper plate is connected to the positive terminal and acts as the anode. A cleaned iron key is connected to the negative terminal and acts as the cathode. Both are placed in copper(II) sulfate solution, with a few drops of dilute sulfuric acid to improve conduction. When current passes, copper is deposited on the iron key."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t4-h5",
+        "level": 2,
+        "content": "Electrosynthesis of nonmetals and compounds"
+      },
+      {
+        "type": "paragraph",
+        "id": "cc-t4-p6",
+        "content": "The textbook gives the chlorine-alkali industry as an example. Chlorine and sodium hydroxide are produced by electrolysis of brine using graphite electrodes; hydrogen is also formed at the cathode."
+      },
+      {
+        "type": "example",
+        "id": "cc-t4-ex4",
+        "title": "Electrolysis of brine in the chlorine-alkali process",
+        "content": "Anode: $\\mathrm{2Cl^-(aq) \\rightarrow Cl_2(g)+2e^-}$. Cathode: $\\mathrm{2H_2O(l)+2e^- \\rightarrow H_2(g)+2OH^-(aq)}$. Overall as printed: $\\mathrm{2NaCl(aq)+2H_2O(l) \\rightarrow 2Na^+(aq)+2OH^-(aq)+Cl_2(g)+H_2(g)}$."
+      },
+      {
+        "type": "heading",
+        "id": "cc-t4-h6",
+        "level": 2,
+        "content": "Compare the industrial processes"
+      },
+      {
+        "type": "list",
+        "id": "cc-t4-l1",
+        "ordered": false,
+        "items": [
+          "Extraction: electrolysis separates a reactive metal from its compound.",
+          "Refining: electrolysis transfers metal from an impure anode to a pure cathode; impurities are separated.",
+          "Electroplating: electrolysis deposits a thin metal coating on an object.",
+          "Electrosynthesis: electrolysis produces nonmetals or compounds such as chlorine and sodium hydroxide."
+        ]
+      },
+      {
+        "type": "heading",
+        "id": "cc-t4-h7",
+        "level": 2,
+        "content": "Key learning points"
+      },
+      {
+        "type": "list",
+        "id": "cc-t4-l2",
+        "ordered": false,
+        "items": [
+          "Highly reactive metals such as aluminum are extracted by electrolysis rather than carbon reduction.",
+          "In refining, the impure metal is the anode and pure metal is deposited at the cathode.",
+          "In electroplating, the object to be coated is the cathode.",
+          "The electrolyte must contain ions of the metal to be deposited."
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u2-t4-q1",
+      "type": "single_choice",
+      "text": "What is an ore?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t4-q1-a",
+          "text": "Any metal found in pure form"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q1-b",
+          "text": "A mineral from which a metal can be extracted economically"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q1-c",
+          "text": "Any rock containing water"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q1-d",
+          "text": "A metal alloy used in industry"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t4-q1-b",
+      "explanation": "An ore is a mineral containing a metal in sufficient quantity for economic extraction.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t4-q2",
+      "type": "single_choice",
+      "text": "Why are highly reactive metals such as aluminum extracted by electrolysis?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t4-q2-a",
+          "text": "They are less reactive than carbon"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q2-b",
+          "text": "They are more reactive than carbon"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q2-c",
+          "text": "They occur only as free metals"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q2-d",
+          "text": "They cannot form ions"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t4-q2-b",
+      "explanation": "The textbook states that metals more reactive than carbon are extracted using electrolysis.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t4-q3",
+      "type": "single_choice",
+      "text": "During electrolytic refining of copper, which electrode is made from impure copper?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t4-q3-a",
+          "text": "Cathode"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q3-b",
+          "text": "Anode"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q3-c",
+          "text": "Salt bridge"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q3-d",
+          "text": "Neither electrode"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t4-q3-b",
+      "explanation": "The impure metal is the anode; pure copper is deposited on the cathode.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t4-q4",
+      "type": "single_choice",
+      "text": "In electroplating, the object receiving the coating is connected as the:",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t4-q4-a",
+          "text": "Positive anode"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q4-b",
+          "text": "Negative cathode"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q4-c",
+          "text": "Salt bridge"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q4-d",
+          "text": "Electrolyte"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t4-q4-b",
+      "explanation": "The object to be plated is made the cathode, where metal ions are reduced and deposited.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t4-q5",
+      "type": "single_choice",
+      "text": "What is anode mud in electrolytic refining?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t4-q5-a",
+          "text": "Pure metal deposited at the cathode"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q5-b",
+          "text": "Insoluble impurities that settle below the anode"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q5-c",
+          "text": "Gas produced at the cathode"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q5-d",
+          "text": "The electrolyte after heating"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t4-q5-b",
+      "explanation": "Insoluble impurities from the impure anode settle at the bottom as anode mud.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u2-t4-q6",
+      "type": "single_choice",
+      "text": "Which products are formed in the chlorine-alkali process described in the textbook?",
+      "options": [
+        {
+          "id": "chemistry-g12-u2-t4-q6-a",
+          "text": "Chlorine, hydrogen and sodium hydroxide"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q6-b",
+          "text": "Sodium metal and oxygen only"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q6-c",
+          "text": "Copper and sulfuric acid"
+        },
+        {
+          "id": "chemistry-g12-u2-t4-q6-d",
+          "text": "Aluminum and chlorine"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u2-t4-q6-a",
+      "explanation": "Electrolysis of brine produces chlorine at the anode, hydrogen and hydroxide ions at the cathode; sodium hydroxide is obtained in solution.",
+      "difficulty": "hard",
+      "marks": 1
+    }
+  ]
+}

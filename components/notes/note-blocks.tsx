@@ -38,7 +38,9 @@ export function DefinitionBlock({ block }: { block: BlockOfType<"definition"> })
   return (
     <section className="rounded-xl border border-accent/30 bg-accent/5 p-4 sm:p-5">
       <p className="text-sm font-semibold uppercase tracking-wide text-accent">Definition</p>
-      <h4 className="mt-1 font-semibold text-foreground">{block.title}</h4>
+      <h4 className="mt-1 font-semibold text-foreground">
+        <RichText text={block.title} />
+      </h4>
       <p className="mt-2 text-pretty leading-7">
         <RichText text={block.content} />
       </p>
@@ -58,7 +60,9 @@ export function ExampleBlock({ block }: { block: BlockOfType<"example"> }) {
   return (
     <section className="rounded-xl border border-border bg-background p-4 sm:p-5">
       <p className="text-sm font-semibold uppercase tracking-wide text-muted">Example</p>
-      <h4 className="mt-1 font-semibold text-foreground">{block.title}</h4>
+      <h4 className="mt-1 font-semibold text-foreground">
+        <RichText text={block.title} />
+      </h4>
       <p className="mt-2 text-pretty leading-7">
         <RichText text={block.content} />
       </p>
@@ -127,7 +131,9 @@ export function CalloutBlock({ block }: { block: BlockOfType<"callout"> }) {
   return (
     <aside className={cn("rounded-xl border p-4 sm:p-5", variant.container)} aria-label={`${variant.label}: ${block.title}`}>
       <p className="text-sm font-semibold uppercase tracking-wide">{variant.label}</p>
-      <h4 className="mt-1 font-semibold text-foreground">{block.title}</h4>
+      <h4 className="mt-1 font-semibold text-foreground">
+        <RichText text={block.title} />
+      </h4>
       <p className="mt-2 text-pretty leading-7">
         <RichText text={block.content} />
       </p>

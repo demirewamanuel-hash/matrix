@@ -36,8 +36,8 @@
       {
         "type": "definition",
         "id": "ab-u1-d10",
-        "term": "Ion-product constant for water, $K_{w}$",
-        "content": "The equilibrium product of hydronium-ion concentration and hydroxide-ion concentration: $K_{w} = [H_{3}O^{+}][OH^{-}]$. At $25 \\,^\\circ\\mathrm{C}$, $K_{w} = 1.0 \\times 10^{-14}$."
+        "content": "The equilibrium product of hydronium-ion concentration and hydroxide-ion concentration: $K_{w} = [H_{3}O^{+}][OH^{-}]$. At $25 \\,^\\circ\\mathrm{C}$, $K_{w} = 1.0 \\times 10^{-14}$.",
+        "title": "Ion-product constant for water, $K_{w}$"
       },
       {
         "type": "paragraph",
@@ -115,6 +115,33 @@
       "correctOptionId": "chemistry-g12-u1-t5-q2-a",
       "explanation": "Use $K_{w} = [H_{3}O^{+}][OH^{-}] = 1.0 \\times 10^{-14}$. Thus $[OH^{-}] = 1.0 \\times 10^{-14} / 2.0 \\times 10^{-5} = 5.0 \\times 10^{-10}\\,\\mathrm{M}$.",
       "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t5-q3",
+      "type": "single_choice",
+      "text": "What is the pH of pure water at $25 \\,^\\circ\\mathrm{C}$?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t5-q3-a",
+          "text": "0"
+        },
+        {
+          "id": "chemistry-g12-u1-t5-q3-b",
+          "text": "7"
+        },
+        {
+          "id": "chemistry-g12-u1-t5-q3-c",
+          "text": "14"
+        },
+        {
+          "id": "chemistry-g12-u1-t5-q3-d",
+          "text": "1"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t5-q3-b",
+      "explanation": "In pure water at $25 \\,^\\circ\\mathrm{C}$, $[H_{3}O^{+}] = [OH^{-}] = 1.0 \\times 10^{-7}\\,\\mathrm{M}$, so $\\mathrm{pH} = 7$.",
+      "difficulty": "easy",
       "marks": 1
     }
   ]

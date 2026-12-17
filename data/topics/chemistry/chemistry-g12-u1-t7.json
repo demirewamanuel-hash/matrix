@@ -30,8 +30,8 @@
       {
         "type": "definition",
         "id": "ab-u1-d13",
-        "term": "Percent ionization",
-        "content": "The proportion of the initial acid or base concentration that is ionized at equilibrium, expressed as a percentage."
+        "content": "The proportion of the initial acid or base concentration that is ionized at equilibrium, expressed as a percentage.",
+        "title": "Percent ionization"
       },
       {
         "type": "paragraph",
@@ -65,6 +65,60 @@
       ],
       "correctOptionId": "chemistry-g12-u1-t7-q1-b",
       "explanation": "$Percent ionization = (0.0020 / 0.100) \\times 100\\% = 2.0\\%$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t7-q2",
+      "type": "single_choice",
+      "text": "For solutions of equal concentration, a stronger acid:",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t7-q2-a",
+          "text": "Ionizes less and gives a lower $[H_{3}O^{+}]$."
+        },
+        {
+          "id": "chemistry-g12-u1-t7-q2-b",
+          "text": "Ionizes more and gives a higher $[H_{3}O^{+}]$."
+        },
+        {
+          "id": "chemistry-g12-u1-t7-q2-c",
+          "text": "Gives the same $[H_{3}O^{+}]$ as a weak acid."
+        },
+        {
+          "id": "chemistry-g12-u1-t7-q2-d",
+          "text": "Never produces $H_{3}O^{+}}$."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t7-q2-b",
+      "explanation": "A stronger acid ionizes to a greater extent, producing a higher hydronium concentration at the same initial concentration.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t7-q3",
+      "type": "single_choice",
+      "text": "A stronger acid at the same concentration has:",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t7-q3-a",
+          "text": "A higher $\\mathrm{pH}$."
+        },
+        {
+          "id": "chemistry-g12-u1-t7-q3-b",
+          "text": "A lower $\\mathrm{pH}$."
+        },
+        {
+          "id": "chemistry-g12-u1-t7-q3-c",
+          "text": "The same $\\mathrm{pH}$ as water."
+        },
+        {
+          "id": "chemistry-g12-u1-t7-q3-d",
+          "text": "No measurable $\\mathrm{pH}$."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t7-q3-b",
+      "explanation": "A stronger acid produces more $H_{3}O^{+}$, so its $\\mathrm{pH}$ is lower.",
       "difficulty": "medium",
       "marks": 1
     }

@@ -19,14 +19,14 @@
       {
         "type": "definition",
         "id": "ab-u1-d08",
-        "term": "Lewis acid",
-        "content": "A species that accepts an electron pair to form a bond."
+        "content": "A species that accepts an electron pair to form a bond.",
+        "title": "Lewis acid"
       },
       {
         "type": "definition",
         "id": "ab-u1-d09",
-        "term": "Lewis base",
-        "content": "A species that donates an electron pair to form a bond."
+        "content": "A species that donates an electron pair to form a bond.",
+        "title": "Lewis base"
       },
       {
         "type": "paragraph",
@@ -99,6 +99,60 @@
       "correctOptionId": "chemistry-g12-u1-t4-q1-b",
       "explanation": "Boron in $BF_{3}$ is electron-deficient and accepts the electron pair donated by $NH_{3}$.",
       "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t4-q2",
+      "type": "single_choice",
+      "text": "Which species is a Lewis base?",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t4-q2-a",
+          "text": "$BF_{3}$, because it accepts an electron pair."
+        },
+        {
+          "id": "chemistry-g12-u1-t4-q2-b",
+          "text": "$NH_{3}$, because it donates a lone pair."
+        },
+        {
+          "id": "chemistry-g12-u1-t4-q2-c",
+          "text": "$H^{+}$, because it donates an electron pair."
+        },
+        {
+          "id": "chemistry-g12-u1-t4-q2-d",
+          "text": "$BeCl_{2}$, because it donates an electron pair."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t4-q2-b",
+      "explanation": "A Lewis base donates an electron pair; the nitrogen lone pair in $NH_{3}$ does so, while $BF_{3}$, $H^{+}$ and $BeCl_{2}$ are acceptors (Lewis acids).",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t4-q3",
+      "type": "single_choice",
+      "text": "Under the Lewis definition, an acid–base reaction is best identified by tracking:",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t4-q3-a",
+          "text": "The ions produced in water."
+        },
+        {
+          "id": "chemistry-g12-u1-t4-q3-b",
+          "text": "The transfer of a proton."
+        },
+        {
+          "id": "chemistry-g12-u1-t4-q3-c",
+          "text": "The electron-pair donor and acceptor."
+        },
+        {
+          "id": "chemistry-g12-u1-t4-q3-d",
+          "text": "The color change of an indicator."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t4-q3-c",
+      "explanation": "Lewis theory defines an acid as an electron-pair acceptor and a base as an electron-pair donor.",
+      "difficulty": "medium",
       "marks": 1
     }
   ]

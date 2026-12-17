@@ -1,0 +1,185 @@
+{
+  "id": "chemistry-g12-u3-t7",
+  "unitId": "chemistry-g12-u3",
+  "title": "Common Pesticides and Herbicides",
+  "description": "Pesticide groups, botanical pesticides used locally, and selective and non-selective herbicides.",
+  "learningObjectives": [
+    "Define pesticides and explain their agricultural importance.",
+    "Identify major chemical groups of pesticides and their characteristics.",
+    "Describe botanical pesticides mentioned in the textbook.",
+    "Distinguish selective and non-selective herbicides."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t7-h1",
+        "level": 2,
+        "content": "Pesticides"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t7-p1",
+        "content": "Pesticides are chemicals used to prevent or control pests, diseases, weeds and other plant pathogens. They help reduce crop losses and maintain product quality."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t7-h2",
+        "level": 2,
+        "content": "Chemical groups"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t7-p2",
+        "content": "The textbook describes organochlorines, organophosphates, carbamates, pyrethroids and biological pesticides. They differ in chemical composition, persistence, solubility, toxicity and biological action."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t7-h3",
+        "level": 2,
+        "content": "Botanical pesticides"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t7-p3",
+        "content": "Botanical pesticides are obtained from plant parts such as stems, seeds, roots, leaves and flowers. Examples named in the textbook include neem leaf, salt spray, and onion-and-garlic spray. Neem oil may be mixed with a little liquid soap and warm water and applied as a pest repellent."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t7-h4",
+        "level": 2,
+        "content": "Herbicides"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t7-p4",
+        "content": "Herbicides are weed killers. Selective herbicides control particular weed species while leaving the crop relatively unharmed. Non-selective herbicides kill plant material they contact."
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Pesticides",
+        "body": "Pesticides are chemicals used to prevent or control pests, diseases, weeds and other plant pathogens. They help reduce crop losses and maintain product quality."
+      },
+      {
+        "heading": "Chemical groups",
+        "body": "The textbook describes organochlorines, organophosphates, carbamates, pyrethroids and biological pesticides. They differ in chemical composition, persistence, solubility, toxicity and biological action."
+      },
+      {
+        "heading": "Botanical pesticides",
+        "body": "Botanical pesticides are obtained from plant parts such as stems, seeds, roots, leaves and flowers. Examples named in the textbook include neem leaf, salt spray, and onion-and-garlic spray. Neem oil may be mixed with a little liquid soap and warm water and applied as a pest repellent."
+      },
+      {
+        "heading": "Herbicides",
+        "body": "Herbicides are weed killers. Selective herbicides control particular weed species while leaving the crop relatively unharmed. Non-selective herbicides kill plant material they contact."
+      },
+      {
+        "heading": "Herbicide groups",
+        "body": "Examples in the textbook include chlorophenoxy acids (2,4-D and 2,4,5-T), triazines (atrazine, hexazinone and simazine), organic phosphorus chemicals (glyphosate), amides, thiocarbamates, dinitroanilines, chloroaliphatics and inorganic chemicals."
+      }
+    ],
+    "figures": [
+      {
+        "src": "assets/figure-3.11-p33.png",
+        "alt": "Examples of chemical structures of pesticides.",
+        "caption": "Examples of chemical structures of pesticides.",
+        "figureNumber": "Figure 3.11",
+        "sourcePage": 33,
+        "source": "Grade 12 Chemistry, Unit 3"
+      },
+      {
+        "src": "assets/figure-3.12-p34.png",
+        "alt": "Neem leaf (Azadirachta indica).",
+        "caption": "Neem leaf (Azadirachta indica).",
+        "figureNumber": "Figure 3.12",
+        "sourcePage": 34,
+        "source": "Grade 12 Chemistry, Unit 3"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u3-t7-q1",
+      "type": "single_choice",
+      "text": "Which set of pesticide groups is listed in the textbook?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t7-q1-a",
+          "text": "Organochlorines, organophosphates, carbamates, pyrethroids, and biological pesticides"
+        },
+        {
+          "id": "chemistry-g12-u3-t7-q1-b",
+          "text": "Alkali metals, noble gases, halides, and lanthanides"
+        },
+        {
+          "id": "chemistry-g12-u3-t7-q1-c",
+          "text": "Ammonium carbamate, oleum, and soda ash"
+        },
+        {
+          "id": "chemistry-g12-u3-t7-q1-d",
+          "text": "Silicates, borates, and aluminates"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t7-q1-a",
+      "explanation": "The textbook covers organochlorines, organophosphates, carbamates, pyrethroids, and biological pesticides, which vary in persistence, solubility, toxicity, and action.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t7-q2",
+      "type": "single_choice",
+      "text": "What is the key difference between selective and non-selective herbicides?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t7-q2-a",
+          "text": "Selective herbicides target specific weeds while leaving crops relatively unharmed; non-selective herbicides kill plant material they contact"
+        },
+        {
+          "id": "chemistry-g12-u3-t7-q2-b",
+          "text": "Selective herbicides only kill insects; non-selective herbicides only kill fungi"
+        },
+        {
+          "id": "chemistry-g12-u3-t7-q2-c",
+          "text": "Selective herbicides are always inorganic salts; non-selective herbicides are always soil bacteria"
+        },
+        {
+          "id": "chemistry-g12-u3-t7-q2-d",
+          "text": "There is no difference in how they affect weeds and crops"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t7-q2-a",
+      "explanation": "Selective herbicides control particular weed species without severely harming the crop, whereas non-selective herbicides kill plant tissue upon contact.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t7-q3",
+      "type": "single_choice",
+      "text": "Which example is a botanical pesticide or pest repellent mentioned in the textbook?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t7-q3-a",
+          "text": "Neem leaf / neem oil mixed with liquid soap and warm water"
+        },
+        {
+          "id": "chemistry-g12-u3-t7-q3-b",
+          "text": "Concentrated oleum ($\\mathrm{H_2S_2O_7}$)"
+        },
+        {
+          "id": "chemistry-g12-u3-t7-q3-c",
+          "text": "Anhydrous ammonia injected into soil"
+        },
+        {
+          "id": "chemistry-g12-u3-t7-q3-d",
+          "text": "Potassium nitrate heated with sulphuric acid"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t7-q3-a",
+      "explanation": "Botanical pesticides come from plant parts; the textbook mentions neem leaf, salt spray, onion-and-garlic spray, and neem oil mixed with liquid soap and warm water.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

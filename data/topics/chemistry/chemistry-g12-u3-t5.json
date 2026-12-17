@@ -1,0 +1,172 @@
+{
+  "id": "chemistry-g12-u3-t5",
+  "unitId": "chemistry-g12-u3",
+  "title": "Nitrogen-Based Fertilizers",
+  "description": "Anhydrous ammonia, urea, urea-ammonium nitrate solutions and diammonium hydrogen phosphate (DAP).",
+  "learningObjectives": [
+    "Identify common nitrogen-based fertilizers.",
+    "Explain application and soil reactions of anhydrous ammonia.",
+    "Describe urea production and soil reactions.",
+    "Explain UAN and DAP composition, production and uses."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t5-h1",
+        "level": 2,
+        "content": "Common forms"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t5-p1",
+        "content": "The textbook discusses anhydrous ammonia, urea, urea-ammonium nitrate (UAN) solutions and diammonium monohydrogen phosphate (DAP), (NH4)2HPO4."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t5-h2",
+        "level": 2,
+        "content": "Anhydrous ammonia"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t5-p2",
+        "content": "Ammonia is compressed to a liquid for transport and injected about 6-8 inches below the soil surface to reduce loss to air. In soil it reacts with water to form ammonium ions, which can bind to negatively charged soil constituents."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t5-h3",
+        "level": 2,
+        "content": "Nitrification"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t5-p3",
+        "content": "Soil bacteria convert ammonium to nitrite and then nitrate. The textbook identifies Nitrosomonas in the conversion of NH4+ to NO2-, and Nitrobacter/Nitrosolobus in the conversion of NO2- to NO3-."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t5-h4",
+        "level": 2,
+        "content": "Urea"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t5-p4",
+        "content": "Urea is a solid fertilizer containing about 46% nitrogen. It is manufactured in two steps: 2NH3 + CO2 -> NH2COONH4, followed by NH2COONH4 -> (NH2)2CO + H2O. Surface-applied urea may hydrolyse and lose ammonia: (NH2)2CO + H2O -> CO2 + 2NH3."
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Common forms",
+        "body": "The textbook discusses anhydrous ammonia, urea, urea-ammonium nitrate (UAN) solutions and diammonium monohydrogen phosphate (DAP), $\\mathrm{(NH_4)_2HPO_4}$."
+      },
+      {
+        "heading": "Anhydrous ammonia",
+        "body": "Ammonia is compressed to a liquid for transport and injected about $6$–$8$ inches below the soil surface to reduce loss to air. In soil it reacts with water to form ammonium ions, which can bind to negatively charged soil constituents."
+      },
+      {
+        "heading": "Nitrification",
+        "body": "Soil bacteria convert ammonium to nitrite and then nitrate. The textbook identifies Nitrosomonas in the conversion of $\\mathrm{NH_4^+}$ to $\\mathrm{NO_2^-}$, and Nitrobacter/Nitrosolobus in the conversion of $\\mathrm{NO_2^-}$ to $\\mathrm{NO_3^-}$."
+      },
+      {
+        "heading": "Urea",
+        "body": "Urea is a solid fertilizer containing about $46\\%$ nitrogen. It is manufactured in two steps: $\\mathrm{2NH_3 + CO_2 \\rightarrow NH_2COONH_4}$, followed by $\\mathrm{NH_2COONH_4 \\rightarrow (NH_2)_2CO + H_2O}$. Surface-applied urea may hydrolyse and lose ammonia: $\\mathrm{(NH_2)_2CO + H_2O \\rightarrow CO_2 + 2NH_3}$."
+      },
+      {
+        "heading": "UAN solutions",
+        "body": "UAN solutions are made by mixing urea and ammonium nitrate in water. The textbook gives a typical composition of $35\\%$ urea, $45\\%$ ammonium nitrate and $20\\%$ water. Nitrogen is supplied in amide, ammonium and nitrate forms."
+      },
+      {
+        "heading": "DAP",
+        "body": "DAP is produced by reacting ammonia with phosphoric acid. The textbook gives: $\\mathrm{3NH_3(g) + 2H_3PO_4(l) \\rightarrow NH_4H_2PO_4(s) + (NH_4)_2HPO_4(s)}$ and $\\mathrm{NH_4H_2PO_4(s) + NH_3(g) \\rightarrow (NH_4)_2HPO_4(s)}$. DAP supplies nitrogen and phosphorus and is also used as a fire retardant and yeast nutrient."
+      }
+    ],
+    "figures": []
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u3-t5-q1",
+      "type": "single_choice",
+      "text": "Which soil bacteria convert ammonium ions ($\\mathrm{NH_4^+}$) to nitrite ions ($\\mathrm{NO_2^-}$) during nitrification?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t5-q1-a",
+          "text": "Nitrosomonas"
+        },
+        {
+          "id": "chemistry-g12-u3-t5-q1-b",
+          "text": "Rhizobium"
+        },
+        {
+          "id": "chemistry-g12-u3-t5-q1-c",
+          "text": "Lactobacillus"
+        },
+        {
+          "id": "chemistry-g12-u3-t5-q1-d",
+          "text": "Saccharomyces"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t5-q1-a",
+      "explanation": "Nitrosomonas bacteria oxidize $\\mathrm{NH_4^+}$ to $\\mathrm{NO_2^-}$, while Nitrobacter/Nitrosolobus convert $\\mathrm{NO_2^-}$ to $\\mathrm{NO_3^-}$.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t5-q2",
+      "type": "single_choice",
+      "text": "Approximately what percentage of nitrogen does solid urea contain, and what is its two-step synthesis starting from $\\mathrm{NH_3}$ and $\\mathrm{CO_2}$?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t5-q2-a",
+          "text": "About $46\\%$ nitrogen; via ammonium carbamate ($\\mathrm{NH_2COONH_4}$) to $\\mathrm{(NH_2)_2CO + H_2O}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t5-q2-b",
+          "text": "About $15\\%$ nitrogen; via oxidation over platinum at $850\\,\\mathrm{^\\circ C}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t5-q2-c",
+          "text": "About $82\\%$ nitrogen; via reaction with phosphoric acid"
+        },
+        {
+          "id": "chemistry-g12-u3-t5-q2-d",
+          "text": "About $21\\%$ nitrogen; via fractional distillation of air"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t5-q2-a",
+      "explanation": "Urea contains about $46\\%$ nitrogen and is formed by $\\mathrm{2NH_3 + CO_2 \\rightarrow NH_2COONH_4}$ followed by dehydration to $\\mathrm{(NH_2)_2CO + H_2O}$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t5-q3",
+      "type": "single_choice",
+      "text": "What is the typical textbook composition of a UAN solution, and which nutrients does DAP supply?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t5-q3-a",
+          "text": "UAN is $35\\%$ urea, $45\\%$ ammonium nitrate, and $20\\%$ water; DAP supplies nitrogen and phosphorus"
+        },
+        {
+          "id": "chemistry-g12-u3-t5-q3-b",
+          "text": "UAN is $100\\%$ liquid ammonia; DAP supplies only potassium"
+        },
+        {
+          "id": "chemistry-g12-u3-t5-q3-c",
+          "text": "UAN is $50\\%$ phosphoric acid and $50\\%$ water; DAP supplies only sulfur"
+        },
+        {
+          "id": "chemistry-g12-u3-t5-q3-d",
+          "text": "UAN is $20\\%$ urea and $80\\%$ nitric acid; DAP supplies only calcium"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t5-q3-a",
+      "explanation": "UAN solutions typically contain $35\\%$ urea, $45\\%$ ammonium nitrate, and $20\\%$ water, while DAP ($\\mathrm{(NH_4)_2HPO_4}$) supplies both nitrogen and phosphorus.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

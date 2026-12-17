@@ -1,0 +1,162 @@
+{
+  "id": "chemistry-g12-u3-t14",
+  "unitId": "chemistry-g12-u3",
+  "title": "Paper and Pulp Manufacturing",
+  "description": "Conversion of fibrous raw materials into pulp and processing of pulp into paper.",
+  "learningObjectives": [
+    "Identify the purpose of pulping in paper manufacture.",
+    "Outline the main stages in pulp and paper production."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t14-h1",
+        "level": 2,
+        "content": "Pulping"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t14-p1",
+        "content": "Fibrous raw materials, commonly wood and other plant fibres, are processed to separate fibres and form pulp. Mechanical or chemical treatments may be used."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t14-h2",
+        "level": 2,
+        "content": "Cleaning and preparation"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t14-p2",
+        "content": "Pulp is screened and cleaned to remove unwanted materials. Depending on the required product, it may be washed or bleached."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t14-h3",
+        "level": 2,
+        "content": "Paper formation"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t14-p3",
+        "content": "The pulp suspension is spread onto a moving screen, where water drains and fibres form a continuous sheet."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t14-h4",
+        "level": 2,
+        "content": "Finishing"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t14-p4",
+        "content": "The paper sheet is pressed, dried and finished to achieve the required thickness, surface and quality."
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Pulping",
+        "body": "Fibrous raw materials, commonly wood and other plant fibres, are processed to separate fibres and form pulp. Mechanical or chemical treatments may be used."
+      },
+      {
+        "heading": "Cleaning and preparation",
+        "body": "Pulp is screened and cleaned to remove unwanted materials. Depending on the required product, it may be washed or bleached."
+      },
+      {
+        "heading": "Paper formation",
+        "body": "The pulp suspension is spread onto a moving screen, where water drains and fibres form a continuous sheet."
+      },
+      {
+        "heading": "Finishing",
+        "body": "The paper sheet is pressed, dried and finished to achieve the required thickness, surface and quality."
+      }
+    ],
+    "figures": []
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u3-t14-q1",
+      "type": "single_choice",
+      "text": "What is the main purpose of pulping in paper manufacturing?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t14-q1-a",
+          "text": "To separate fibres from fibrous raw materials (such as wood or plant fibres) to form pulp"
+        },
+        {
+          "id": "chemistry-g12-u3-t14-q1-b",
+          "text": "To melt silica sand and limestone into glass"
+        },
+        {
+          "id": "chemistry-g12-u3-t14-q1-c",
+          "text": "To oxidize ammonia over platinum at $850\\,\\mathrm{^\\circ C}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t14-q1-d",
+          "text": "To crystallize sucrose from sugarcane syrup"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t14-q1-a",
+      "explanation": "Pulping uses mechanical or chemical treatments to separate fibres from wood or other plant materials and form pulp.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t14-q2",
+      "type": "single_choice",
+      "text": "How is a continuous paper sheet initially formed from the pulp suspension?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t14-q2-a",
+          "text": "The pulp suspension is spread onto a moving screen where water drains and fibres form a sheet"
+        },
+        {
+          "id": "chemistry-g12-u3-t14-q2-b",
+          "text": "The pulp is heated in a rotary cement kiln"
+        },
+        {
+          "id": "chemistry-g12-u3-t14-q2-c",
+          "text": "The pulp is reacted with concentrated sulphuric acid"
+        },
+        {
+          "id": "chemistry-g12-u3-t14-q2-d",
+          "text": "The pulp is electrolyzed in a mercury cell"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t14-q2-a",
+      "explanation": "Spreading the pulp suspension onto a moving screen lets water drain away so the fibres mat into a continuous sheet before pressing, drying, and finishing.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t14-q3",
+      "type": "single_choice",
+      "text": "What happens during pulp cleaning/preparation and final finishing?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t14-q3-a",
+          "text": "Pulp is screened, cleaned, and optionally washed/bleached; the formed sheet is pressed, dried, and finished for thickness, surface, and quality"
+        },
+        {
+          "id": "chemistry-g12-u3-t14-q3-b",
+          "text": "Pulp is injected six to eight inches underground as a fertilizer"
+        },
+        {
+          "id": "chemistry-g12-u3-t14-q3-c",
+          "text": "Pulp is burned with sulphur to make sulphur dioxide"
+        },
+        {
+          "id": "chemistry-g12-u3-t14-q3-d",
+          "text": "Pulp is converted into sodium carbonate by calcination"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t14-q3-a",
+      "explanation": "Screening, cleaning, washing, and bleaching prepare the pulp, while pressing, drying, and finishing give the paper its required thickness, surface, and quality.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

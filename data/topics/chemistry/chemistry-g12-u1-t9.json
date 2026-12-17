@@ -19,8 +19,8 @@
       {
         "type": "definition",
         "id": "ab-u1-d15",
-        "term": "Base-dissociation constant, $K_{b}$",
-        "content": "For $B(aq) + H_{2}O(l) \\rightleftharpoons HB^{+}(aq) + OH^{-}(aq)$, $K_{b} = \\frac{[HB^{+}][OH^{-}]}{[B]}$."
+        "content": "For $B(aq) + H_{2}O(l) \\rightleftharpoons HB^{+}(aq) + OH^{-}(aq)$, $K_{b} = \\frac{[HB^{+}][OH^{-}]}{[B]}$.",
+        "title": "Base-dissociation constant, $K_{b}$"
       },
       {
         "type": "paragraph",
@@ -93,6 +93,33 @@
       "correctOptionId": "chemistry-g12-u1-t9-q2-a",
       "explanation": "$x \\approx \\sqrt{K_{b}C} = \\sqrt{(1.8 \\times 10^{-5})(0.20)} = 1.897 \\times 10^{-3}\\,\\mathrm{M}$; x is $[OH^{-}]$.",
       "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u1-t9-q3",
+      "type": "single_choice",
+      "text": "A larger $K_{b}$ value indicates:",
+      "options": [
+        {
+          "id": "chemistry-g12-u1-t9-q3-a",
+          "text": "A weaker base."
+        },
+        {
+          "id": "chemistry-g12-u1-t9-q3-b",
+          "text": "A stronger base among bases being compared."
+        },
+        {
+          "id": "chemistry-g12-u1-t9-q3-c",
+          "text": "A neutral solution."
+        },
+        {
+          "id": "chemistry-g12-u1-t9-q3-d",
+          "text": "No hydroxide ions."
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u1-t9-q3-b",
+      "explanation": "The textbook lists larger $K_{b}$ values for stronger bases (ethylamine $4.7 \\times 10^{-4}$ vs pyridine $1.7 \\times 10^{-9}$).",
+      "difficulty": "medium",
       "marks": 1
     }
   ]

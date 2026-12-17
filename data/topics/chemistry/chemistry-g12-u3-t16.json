@@ -1,0 +1,163 @@
+{
+  "id": "chemistry-g12-u3-t16",
+  "unitId": "chemistry-g12-u3",
+  "title": "Food Processing and Preservation",
+  "description": "Food processing and traditional and modern methods used to reduce spoilage and preserve food.",
+  "learningObjectives": [
+    "Explain why food preservation is necessary.",
+    "Identify major causes of food spoilage.",
+    "Describe methods of food preservation discussed in the textbook."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t16-h1",
+        "level": 2,
+        "content": "Purpose of preservation"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t16-p1",
+        "content": "Food preservation extends storage life and helps maintain food quality by slowing or preventing spoilage."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t16-h2",
+        "level": 2,
+        "content": "Causes of spoilage"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t16-p2",
+        "content": "Preservation methods aim to prevent the growth of bacteria, fungi and other microorganisms and to reduce oxidation of fats that causes rancidity."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t16-h3",
+        "level": 2,
+        "content": "Preservation methods"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t16-p3",
+        "content": "The textbook discusses modern and local methods of food preservation. Methods work by controlling temperature, moisture, microorganisms or chemical changes; examples should be interpreted in the context of the textbook section."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t16-h4",
+        "level": 2,
+        "content": "Local knowledge"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t16-p4",
+        "content": "The unit encourages learners to investigate and apply local methods of food preservation."
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Purpose of preservation",
+        "body": "Food preservation extends storage life and helps maintain food quality by slowing or preventing spoilage."
+      },
+      {
+        "heading": "Causes of spoilage",
+        "body": "Preservation methods aim to prevent the growth of bacteria, fungi and other microorganisms and to reduce oxidation of fats that causes rancidity."
+      },
+      {
+        "heading": "Preservation methods",
+        "body": "The textbook discusses modern and local methods of food preservation. Methods work by controlling temperature, moisture, microorganisms or chemical changes; examples should be interpreted in the context of the textbook section."
+      },
+      {
+        "heading": "Local knowledge",
+        "body": "The unit encourages learners to investigate and apply local methods of food preservation."
+      }
+    ],
+    "figures": []
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u3-t16-q1",
+      "type": "single_choice",
+      "text": "What chemical change involving fats is a major cause of food spoilage that preservation aims to reduce?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t16-q1-a",
+          "text": "Oxidation of fats causing rancidity"
+        },
+        {
+          "id": "chemistry-g12-u3-t16-q1-b",
+          "text": "Polymerization of silica into glass"
+        },
+        {
+          "id": "chemistry-g12-u3-t16-q1-c",
+          "text": "Calcination of limestone into lime"
+        },
+        {
+          "id": "chemistry-g12-u3-t16-q1-d",
+          "text": "Electrolysis of sodium chloride brine"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t16-q1-a",
+      "explanation": "Alongside microbial growth from bacteria and fungi, oxidation of fats causes rancidity and food spoilage.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t16-q2",
+      "type": "single_choice",
+      "text": "How do food preservation methods slow or prevent food spoilage?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t16-q2-a",
+          "text": "By controlling factors such as temperature, moisture, microorganisms, or chemical changes"
+        },
+        {
+          "id": "chemistry-g12-u3-t16-q2-b",
+          "text": "By exposing food directly to strong acids and sunlight"
+        },
+        {
+          "id": "chemistry-g12-u3-t16-q2-c",
+          "text": "By adding excess moisture and heat during storage"
+        },
+        {
+          "id": "chemistry-g12-u3-t16-q2-d",
+          "text": "By converting food into ammonium nitrate"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t16-q2-a",
+      "explanation": "Preservation methods extend storage life and maintain quality by controlling temperature, moisture, microorganisms, or chemical changes.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t16-q3",
+      "type": "single_choice",
+      "text": "Which organisms are explicitly noted as causes of food spoilage that preservation methods work against?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t16-q3-a",
+          "text": "Bacteria, fungi, and other microorganisms"
+        },
+        {
+          "id": "chemistry-g12-u3-t16-q3-b",
+          "text": "Nitrosomonas and Nitrobacter inside a Haber reactor"
+        },
+        {
+          "id": "chemistry-g12-u3-t16-q3-c",
+          "text": "Platinum and vanadium(V) oxide catalysts"
+        },
+        {
+          "id": "chemistry-g12-u3-t16-q3-d",
+          "text": "Inert noble gases"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t16-q3-a",
+      "explanation": "Preservation aims to prevent the growth of bacteria, fungi, and other microorganisms while reducing fat oxidation.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

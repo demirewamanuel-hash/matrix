@@ -120,7 +120,7 @@
       "subjectId": "chemistry",
       "gradeNumber": 12,
       "title": "Grade 12",
-      "unitIds": ["chemistry-g12-u1"]
+      "unitIds": ["chemistry-g12-u1", "chemistry-g12-u2", "chemistry-g12-u3"]
     },
     {
       "id": "physics-g9",
@@ -371,6 +371,47 @@
         "chemistry-g12-u1-t15"
       ],
       "order": 1
+    },
+    {
+      "id": "chemistry-g12-u2",
+      "gradeId": "chemistry-g12",
+      "title": "Electrochemistry",
+      "description": "Oxidation–reduction reactions, electrolysis, quantitative electrolysis, industrial applications, voltaic cells, cell potential, batteries, and corrosion.",
+      "topicIds": [
+        "chemistry-g12-u2-t1",
+        "chemistry-g12-u2-t2",
+        "chemistry-g12-u2-t3",
+        "chemistry-g12-u2-t4",
+        "chemistry-g12-u2-t5"
+      ],
+      "order": 2
+    },
+    {
+      "id": "chemistry-g12-u3",
+      "gradeId": "chemistry-g12",
+      "title": "Industrial Chemistry",
+      "description": "Grade 12 Chemistry Unit 3: Industrial Chemistry. Topics are separated according to the textbook sections and major subtopics.",
+      "topicIds": [
+        "chemistry-g12-u3-t1",
+        "chemistry-g12-u3-t2",
+        "chemistry-g12-u3-t3",
+        "chemistry-g12-u3-t4",
+        "chemistry-g12-u3-t5",
+        "chemistry-g12-u3-t6",
+        "chemistry-g12-u3-t7",
+        "chemistry-g12-u3-t8",
+        "chemistry-g12-u3-t9",
+        "chemistry-g12-u3-t10",
+        "chemistry-g12-u3-t11",
+        "chemistry-g12-u3-t12",
+        "chemistry-g12-u3-t13",
+        "chemistry-g12-u3-t14",
+        "chemistry-g12-u3-t15",
+        "chemistry-g12-u3-t16",
+        "chemistry-g12-u3-t17",
+        "chemistry-g12-u3-t18"
+      ],
+      "order": 3
     },
     {
       "id": "physics-g9-u1",

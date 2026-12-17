@@ -1,0 +1,177 @@
+{
+  "id": "chemistry-g12-u3-t6",
+  "unitId": "chemistry-g12-u3",
+  "title": "Sulphuric Acid (H2SO4)",
+  "description": "Properties, uses and manufacture of sulphuric acid by the four-stage Contact Process.",
+  "learningObjectives": [
+    "Describe the physical and chemical properties of sulphuric acid.",
+    "Explain safe dilution of concentrated sulphuric acid.",
+    "List uses of sulphuric acid.",
+    "Describe the four stages of the Contact Process with equations and conditions."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t6-h1",
+        "level": 2,
+        "content": "Properties and safety"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t6-p1",
+        "content": "Pure sulphuric acid is a colourless, odourless, heavy, oily liquid. It is highly corrosive, strongly dehydrating and oxidizing. Dissolving it in water releases much heat; always add acid to water, never water to acid."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t6-h2",
+        "level": 2,
+        "content": "Chemical behaviour"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t6-p2",
+        "content": "Concentrated sulphuric acid can oxidize metals and non-metals. Examples from the textbook include Cu + 2H2SO4 -> CuSO4 + SO2 + 2H2O and 2H2SO4 + C -> 2SO2 + CO2 + 2H2O."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t6-h3",
+        "level": 2,
+        "content": "Contact Process: sulphur dioxide"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t6-p3",
+        "content": "Burn sulphur in air: S(s) + O2(g) -> SO2(g)."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t6-h4",
+        "level": 2,
+        "content": "Contact Process: sulphur trioxide"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t6-p4",
+        "content": "Oxidize sulphur dioxide using oxygen over a vanadium(V) oxide catalyst at about 400°C: 2SO2(g) + O2(g) <=> 2SO3(g)."
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Properties and safety",
+        "body": "Pure sulphuric acid is a colourless, odourless, heavy, oily liquid. It is highly corrosive, strongly dehydrating and oxidizing. Dissolving it in water releases much heat; always add acid to water, never water to acid."
+      },
+      {
+        "heading": "Chemical behaviour",
+        "body": "Concentrated sulphuric acid can oxidize metals and non-metals. Examples from the textbook include $\\mathrm{Cu + 2H_2SO_4 \\rightarrow CuSO_4 + SO_2 + 2H_2O}$ and $\\mathrm{2H_2SO_4 + C \\rightarrow 2SO_2 + CO_2 + 2H_2O}$."
+      },
+      {
+        "heading": "Contact Process: sulphur dioxide",
+        "body": "Burn sulphur in air: $\\mathrm{S(s) + O_2(g) \\rightarrow SO_2(g)}$."
+      },
+      {
+        "heading": "Contact Process: sulphur trioxide",
+        "body": "Oxidize sulphur dioxide using oxygen over a vanadium(V) oxide catalyst at about $400\\,\\mathrm{^\\circ C}$: $\\mathrm{2SO_2(g) + O_2(g) \\rightleftharpoons 2SO_3(g)}$."
+      },
+      {
+        "heading": "Oleum formation and dilution",
+        "body": "Absorb sulphur trioxide in concentrated sulphuric acid to form oleum: $\\mathrm{SO_3(g) + H_2SO_4(l) \\rightarrow H_2S_2O_7(l)}$. Dilute oleum carefully: $\\mathrm{H_2S_2O_7(l) + H_2O(l) \\rightarrow 2H_2SO_4(l)}$."
+      }
+    ],
+    "figures": [
+      {
+        "src": "assets/figure-3.10-p30.png",
+        "alt": "Production of sulphuric acid by the contact process.",
+        "caption": "Production of sulphuric acid by the contact process.",
+        "figureNumber": "Figure 3.10",
+        "sourcePage": 30,
+        "source": "Grade 12 Chemistry, Unit 3"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chemistry-g12-u3-t6-q1",
+      "type": "single_choice",
+      "text": "When diluting concentrated sulphuric acid, why must acid be added to water rather than water to acid?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t6-q1-a",
+          "text": "Dissolving releases much heat; adding acid to water reduces splashing and violent boiling"
+        },
+        {
+          "id": "chemistry-g12-u3-t6-q1-b",
+          "text": "Water reacts with sulphuric acid to form explosive hydrogen gas"
+        },
+        {
+          "id": "chemistry-g12-u3-t6-q1-c",
+          "text": "Sulphuric acid is lighter than water and floats on top"
+        },
+        {
+          "id": "chemistry-g12-u3-t6-q1-d",
+          "text": "Adding water to acid neutralizes the acid completely"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t6-q1-a",
+      "explanation": "Dissolving sulphuric acid in water is strongly exothermic; adding acid to water helps disperse heat safely and prevents dangerous boiling and splashing.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t6-q2",
+      "type": "single_choice",
+      "text": "Which catalyst and approximate temperature are used to oxidize $\\mathrm{SO_2}$ to $\\mathrm{SO_3}$ in the Contact Process?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t6-q2-a",
+          "text": "Vanadium(V) oxide ($\\mathrm{V_2O_5}$) catalyst at about $400\\,\\mathrm{^\\circ C}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t6-q2-b",
+          "text": "Iron catalyst at $15$–$25\\,\\mathrm{MPa}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t6-q2-c",
+          "text": "Platinum catalyst at $850\\,\\mathrm{^\\circ C}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t6-q2-d",
+          "text": "Copper(II) oxide at room temperature"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t6-q2-a",
+      "explanation": "In the Contact Process, $\\mathrm{2SO_2(g) + O_2(g) \\rightleftharpoons 2SO_3(g)}$ occurs over a vanadium(V) oxide catalyst at about $400\\,\\mathrm{^\\circ C}$.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "chemistry-g12-u3-t6-q3",
+      "type": "single_choice",
+      "text": "How is oleum ($\\mathrm{H_2S_2O_7}$) formed and converted into sulphuric acid in the Contact Process?",
+      "options": [
+        {
+          "id": "chemistry-g12-u3-t6-q3-a",
+          "text": "$\\mathrm{SO_3}$ is absorbed in concentrated $\\mathrm{H_2SO_4}$ to give $\\mathrm{H_2S_2O_7}$, which is then diluted with water to form $\\mathrm{H_2SO_4}$"
+        },
+        {
+          "id": "chemistry-g12-u3-t6-q3-b",
+          "text": "Solid sulphur is dissolved directly in cold water"
+        },
+        {
+          "id": "chemistry-g12-u3-t6-q3-c",
+          "text": "$\\mathrm{SO_2}$ is heated with ammonia and limestone"
+        },
+        {
+          "id": "chemistry-g12-u3-t6-q3-d",
+          "text": "Copper metal is oxidized by nitric acid"
+        }
+      ],
+      "correctOptionId": "chemistry-g12-u3-t6-q3-a",
+      "explanation": "Absorbing $\\mathrm{SO_3}$ in concentrated $\\mathrm{H_2SO_4}$ forms oleum ($\\mathrm{H_2S_2O_7}$), avoiding direct acid-mist formation; diluting oleum with water yields $\\mathrm{H_2SO_4}$.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

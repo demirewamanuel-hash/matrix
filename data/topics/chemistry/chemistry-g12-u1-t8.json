@@ -20,8 +20,8 @@
       {
         "type": "definition",
         "id": "ab-u1-d14",
-        "term": "Acid-dissociation constant, $K_{a}$",
-        "content": "For $HA(aq) + H_{2}O(l) \\rightleftharpoons H_{3}O^{+}(aq) + A^{-}(aq)$, $K_{a} = \\frac{[H_{3}O^{+}][A^{-}]}{[HA]}$. Water is omitted because its concentration is essentially constant."
+        "content": "For $HA(aq) + H_{2}O(l) \\rightleftharpoons H_{3}O^{+}(aq) + A^{-}(aq)$, $K_{a} = \\frac{[H_{3}O^{+}][A^{-}]}{[HA]}$. Water is omitted because its concentration is essentially constant.",
+        "title": "Acid-dissociation constant, $K_{a}$"
       },
       {
         "type": "paragraph",
