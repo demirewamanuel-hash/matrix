@@ -2,7 +2,7 @@
   "id": "biology-g12-u6-t7",
   "unitId": "biology-g12-u6",
   "title": "Climate Change, Natural Disasters, and Human Health",
-  "description": "Covers climate hazards, changing storm and rainfall patterns, melting ice and rising seas, and health risks associated with climate change. Based on section 6.2.4, printed pp. 343–345.",
+  "description": "Covers climate hazards, changing storm and rainfall patterns, melting ice and rising seas, and health risks associated with climate change. Based on section 6.2.4, printed pp. 343\u2013345.",
   "learningObjectives": [
     "Identify natural hazards discussed in the unit",
     "Explain how warming contributes to sea-level rise",
@@ -58,7 +58,7 @@
         "type": "callout",
         "id": "cc-t7-c1",
         "title": "Examples from Ethiopia",
-        "content": "Figures 6.9–6.11 show flooding at the Lietchuor camp in Gambella, dust storms in Eastern Ethiopia, and failed crops attributed to climate change.",
+        "content": "Figures 6.9\u20136.11 show flooding at the Lietchuor camp in Gambella, dust storms in Eastern Ethiopia, and failed crops attributed to climate change.",
         "variant": "info"
       },
       {
@@ -229,10 +229,5 @@
       "difficulty": "medium",
       "marks": 1
     }
-  ],
-  "figure": {
-    "src": "/figures/fig-6-9-flooding-gambella.png",
-    "alt": "Photograph showing heavy rain and storm damage with flooding at the Lietchuor camp in Gambella, Ethiopia.",
-    "caption": "Figure 6.9. Heavy rains and storms caused damage and flooding to the Lietchuor camp in Ethiopia, Gambella region (printed p. 344)."
-  }
+  ]
 }

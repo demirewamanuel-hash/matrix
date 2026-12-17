@@ -2,7 +2,7 @@
   "id": "biology-g12-u6-t4",
   "unitId": "biology-g12-u6",
   "title": "General Effects of Climate Change and Biodiversity",
-  "description": "Describes direct and indirect consequences of climate change and explains how changing habitats affect biodiversity and species survival. Based on section 6.2 and 6.2.1, printed pp. 339–340.",
+  "description": "Describes direct and indirect consequences of climate change and explains how changing habitats affect biodiversity and species survival. Based on section 6.2 and 6.2.1, printed pp. 339\u2013340.",
   "learningObjectives": [
     "Distinguish direct and indirect consequences of climate change",
     "Describe potential impacts on human and environmental systems",
@@ -239,14 +239,9 @@
         }
       ],
       "correctOptionId": "biology-g12-u6-t4-q5-a",
-      "explanation": "The textbook links projected climate changes, land-use change, and the spread of exotic or alien species with limits on some species’ ability to migrate.",
+      "explanation": "The textbook links projected climate changes, land-use change, and the spread of exotic or alien species with limits on some species\u2019 ability to migrate.",
       "difficulty": "medium",
       "marks": 1
     }
-  ],
-  "figure": {
-    "src": "/figures/fig-6-5-climate-change-impacts.png",
-    "alt": "Diagram connecting climate changes in temperature, precipitation, and sea-level rise with health, agriculture, forest, water, coastal, and species impacts.",
-    "caption": "Figure 6.5. Potential climate change impacts (printed p. 340)."
-  }
+  ]
 }

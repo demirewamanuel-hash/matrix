@@ -2,7 +2,7 @@
   "id": "biology-g12-u6-t6",
   "unitId": "biology-g12-u6",
   "title": "Effects of Climate Change on Forest Productivity",
-  "description": "Describes how climate change can alter forest disturbances, tree-species distribution, forest productivity, and wildfire risk. Based on section 6.2.3, printed pp. 342–343.",
+  "description": "Describes how climate change can alter forest disturbances, tree-species distribution, forest productivity, and wildfire risk. Based on section 6.2.3, printed pp. 342\u2013343.",
   "learningObjectives": [
     "Identify forest disturbances that may be affected by climate change",
     "Explain how disturbances affect forest productivity and tree distribution",
@@ -186,10 +186,5 @@
       "difficulty": "easy",
       "marks": 1
     }
-  ],
-  "figure": {
-    "src": "/figures/fig-6-8-galema-forest-fire.png",
-    "alt": "Photograph of a wildfire burning in Galema forest, Chilalo, Oromia State, Ethiopia.",
-    "caption": "Figure 6.8. Galema forest on fire, Chilalo, Oromia State, Ethiopia (printed p. 343)."
-  }
+  ]
 }

@@ -2,7 +2,7 @@
   "id": "biology-g12-u6-t8",
   "unitId": "biology-g12-u6",
   "title": "Disaster Risk Management and Safety Precautions",
-  "description": "Explains disaster risk management and the textbook's safety precautions for earthquakes, tsunamis, cyclones, and floods. Based on the safety rules section, printed pp. 345–348.",
+  "description": "Explains disaster risk management and the textbook's safety precautions for earthquakes, tsunamis, cyclones, and floods. Based on the safety rules section, printed pp. 345\u2013348.",
   "learningObjectives": [
     "Describe disaster risk management as presented in the textbook",
     "Identify elements of comprehensive risk management",
@@ -241,10 +241,5 @@
       "difficulty": "medium",
       "marks": 1
     }
-  ],
-  "figure": {
-    "src": "/figures/fig-6-12-disaster-risk-management.png",
-    "alt": "Diagram of comprehensive disaster risk management elements surrounding the central concept of disaster risk management.",
-    "caption": "Figure 6.12. Elements of comprehensive risk management (printed p. 346)."
-  }
+  ]
 }

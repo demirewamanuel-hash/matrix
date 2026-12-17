@@ -2,7 +2,7 @@
   "id": "biology-g12-u6-t9",
   "unitId": "biology-g12-u6",
   "title": "International Climate Change Conventions",
-  "description": "Introduces international conventions and explains the United Nations Framework Convention on Climate Change and the Kyoto Protocol, including the textbook's account of their objectives and commitments. Based on section 6.3 and subsections 6.3.1–6.3.2, printed pp. 348–351.",
+  "description": "Introduces international conventions and explains the United Nations Framework Convention on Climate Change and the Kyoto Protocol, including the textbook's account of their objectives and commitments. Based on section 6.3 and subsections 6.3.1\u20136.3.2, printed pp. 348\u2013351.",
   "learningObjectives": [
     "Explain why international conventions are used to address climate change",
     "Describe the objective of the UNFCCC",
@@ -52,7 +52,7 @@
       {
         "type": "paragraph",
         "id": "cc-t9-p3",
-        "content": "The textbook states that industrialized countries were legally obliged to cut greenhouse gas emissions by 5% from 1990 levels during 2008–2012. Developing countries—including China, India, Brazil, and South Africa—would face no restriction on their emissions under this arrangement but were encouraged to adopt policies promoting greener growth."
+        "content": "The textbook states that industrialized countries were legally obliged to cut greenhouse gas emissions by 5% from 1990 levels during 2008\u20132012. Developing countries\u2014including China, India, Brazil, and South Africa\u2014would face no restriction on their emissions under this arrangement but were encouraged to adopt policies promoting greener growth."
       },
       {
         "type": "paragraph",
@@ -68,7 +68,7 @@
       {
         "type": "paragraph",
         "id": "cc-t9-p5",
-        "content": "The textbook describes the 2009 Copenhagen meeting (COP15), where countries proposed national contributions (INDCs). It lists three key provisions: holding the increase in global average temperature to well below 2°C above pre-industrial levels while pursuing efforts to limit it to 1.5°C; increasing the ability to adapt to adverse impacts and foster climate resilience and low-greenhouse-gas development without threatening food production; and making finance flows consistent with low-emission and climate-resilient development."
+        "content": "The textbook describes the 2009 Copenhagen meeting (COP15), where countries proposed national contributions (INDCs). It lists three key provisions: holding the increase in global average temperature to well below 2\u00b0C above pre-industrial levels while pursuing efforts to limit it to 1.5\u00b0C; increasing the ability to adapt to adverse impacts and foster climate resilience and low-greenhouse-gas development without threatening food production; and making finance flows consistent with low-emission and climate-resilient development."
       },
       {
         "type": "paragraph",
@@ -154,23 +154,23 @@
       "options": [
         {
           "id": "biology-g12-u6-t9-q3-a",
-          "text": "Keep warming well below 2°C and pursue efforts to limit it to 1.5°C above pre-industrial levels"
+          "text": "Keep warming well below 2\u00b0C and pursue efforts to limit it to 1.5\u00b0C above pre-industrial levels"
         },
         {
           "id": "biology-g12-u6-t9-q3-b",
-          "text": "Increase global temperature by 3°C"
+          "text": "Increase global temperature by 3\u00b0C"
         },
         {
           "id": "biology-g12-u6-t9-q3-c",
-          "text": "Keep every country's temperature below 0°C"
+          "text": "Keep every country's temperature below 0\u00b0C"
         },
         {
           "id": "biology-g12-u6-t9-q3-d",
-          "text": "Limit ocean temperature to 1.5°C"
+          "text": "Limit ocean temperature to 1.5\u00b0C"
         }
       ],
       "correctOptionId": "biology-g12-u6-t9-q3-a",
-      "explanation": "The textbook lists holding global average temperature rise well below 2°C and pursuing efforts to limit it to 1.5°C above pre-industrial levels.",
+      "explanation": "The textbook lists holding global average temperature rise well below 2\u00b0C and pursuing efforts to limit it to 1.5\u00b0C above pre-industrial levels.",
       "difficulty": "medium",
       "marks": 1
     },
@@ -228,10 +228,5 @@
       "difficulty": "easy",
       "marks": 1
     }
-  ],
-  "figure": {
-    "src": "/figures/fig-6-13-climate-policy-timeline.png",
-    "alt": "Timeline showing milestones in international climate policy, including the UNFCCC, Kyoto Protocol, and later COP decisions.",
-    "caption": "Figure 6.13. Climate Policy Timeline (printed p. 349)."
-  }
+  ]
 }

@@ -2,7 +2,7 @@
   "id": "biology-g12-u6-t3",
   "unitId": "biology-g12-u6",
   "title": "Carbon Dioxide, the Carbon Cycle, and Atmospheric Trends",
-  "description": "Covers the importance and sources of carbon dioxide, natural carbon exchange, human disruption of the carbon cycle, and the increase in atmospheric CO2 shown in the textbook figures. Based on section 6.1.2, printed pp. 335–338.",
+  "description": "Covers the importance and sources of carbon dioxide, natural carbon exchange, human disruption of the carbon cycle, and the increase in atmospheric CO2 shown in the textbook figures. Based on section 6.1.2, printed pp. 335\u2013338.",
   "learningObjectives": [
     "Describe major sources of atmospheric carbon dioxide",
     "Explain how carbon dioxide is exchanged in nature",
@@ -19,7 +19,7 @@
       {
         "type": "paragraph",
         "id": "cc-t3-p1",
-        "content": "Carbon dioxide is the greenhouse gas responsible for the greatest amount of warming to date, according to the textbook. Most CO2 is released from incomplete combustion of fossil fuels—coal, oil, and gas—used for electricity production, transportation, and industrial processes."
+        "content": "Carbon dioxide is the greenhouse gas responsible for the greatest amount of warming to date, according to the textbook. Most CO2 is released from incomplete combustion of fossil fuels\u2014coal, oil, and gas\u2014used for electricity production, transportation, and industrial processes."
       },
       {
         "type": "paragraph",
@@ -45,7 +45,7 @@
       {
         "type": "paragraph",
         "id": "cc-t3-p5",
-        "content": "The textbook states that a very small amount of CO2—roughly 1% emitted from fossil-fuel combustion—is also from volcanic eruptions. This is balanced by an equivalent amount removed by chemical weathering of rocks."
+        "content": "The textbook states that a very small amount of CO2\u2014roughly 1% emitted from fossil-fuel combustion\u2014is also from volcanic eruptions. This is balanced by an equivalent amount removed by chemical weathering of rocks."
       },
       {
         "type": "heading",
@@ -232,10 +232,5 @@
       "difficulty": "medium",
       "marks": 1
     }
-  ],
-  "figure": {
-    "src": "/figures/fig-6-2-atmospheric-co2-increase.png",
-    "alt": "Graph showing atmospheric CO2 concentration and annual emissions from 1750 to 2019.",
-    "caption": "Figure 6.2. Progressive increase of atmospheric carbon dioxide concentrations since 1750 (printed p. 336)."
-  }
+  ]
 }

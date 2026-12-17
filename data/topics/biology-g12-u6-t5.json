@@ -2,7 +2,7 @@
   "id": "biology-g12-u6-t5",
   "unitId": "biology-g12-u6",
   "title": "Effects of Climate Change on Agriculture",
-  "description": "Explains agricultural biodiversity and the ways temperature, precipitation, extreme weather, and reduced water availability can affect food availability and agricultural productivity. Based on section 6.2.2, printed p. 341–342.",
+  "description": "Explains agricultural biodiversity and the ways temperature, precipitation, extreme weather, and reduced water availability can affect food availability and agricultural productivity. Based on section 6.2.2, printed p. 341\u2013342.",
   "learningObjectives": [
     "Define agricultural biodiversity",
     "Identify components of agricultural biodiversity",
@@ -196,10 +196,5 @@
       "difficulty": "easy",
       "marks": 1
     }
-  ],
-  "figure": {
-    "src": "/figures/fig-6-7-agriculture-impacts.png",
-    "alt": "Concept diagram showing potential effects of climate change and increased CO2 on soil fertility, desertification, crop water requirements, crop productivity, production, farm revenue, and sufficiency.",
-    "caption": "Figure 6.7. Climate change and its potential impacts on agriculture (printed p. 342)."
-  }
+  ]
 }
