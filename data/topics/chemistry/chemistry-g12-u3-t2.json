@@ -20,7 +20,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t2-p1",
-        "content": "The atmosphere supplies gases such as nitrogen, oxygen and carbon dioxide. The hydrosphere supplies sodium chloride, magnesium and bromine from seawater. The lithosphere supplies mineral ores, coal, natural gas and petroleum. The biosphere supplies oils, fats, waxes, resins, sugar, natural fibres and leather."
+        "content": "The atmosphere supplies gases such as nitrogen ($\\mathrm{N_2}$), oxygen ($\\mathrm{O_2}$), and carbon dioxide ($\\mathrm{CO_2}$). The hydrosphere supplies sodium chloride ($\\mathrm{NaCl}$), magnesium ($\\mathrm{Mg}$), and bromine ($\\mathrm{Br_2}$) from seawater. The lithosphere supplies mineral ores, coal, natural gas, and petroleum. The biosphere supplies oils, fats, waxes, resins, sugar, natural fibres, and leather."
       },
       {
         "type": "heading",
@@ -31,7 +31,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t2-p2",
-        "content": "Renewable resources can be replenished through natural cycles. Examples in the textbook include plants, crops, forests, animals, wood products, natural rubber, fibres, pulp products, leather, water, soil and solar energy."
+        "content": "Renewable resources can be replenished through natural cycles. Examples in the textbook include plants, crops, forests, animals, wood products, natural rubber, fibres, pulp products, leather, water ($\\mathrm{H_2O}$), soil, and solar energy."
       },
       {
         "type": "heading",
@@ -42,7 +42,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t2-p3",
-        "content": "Non-renewable resources cannot be regenerated through natural processes at a rate that replaces their use. They occur in limited amounts and include fossil fuels, metals, minerals and salts such as carbonates, phosphates and nitrates."
+        "content": "Non-renewable resources cannot be regenerated through natural processes at a rate that replaces their use. They occur in limited amounts and include fossil fuels, metals, minerals, and salts such as carbonates ($\\mathrm{CO_3^{2-}}$), phosphates ($\\mathrm{PO_4^{3-}}$), and nitrates ($\\mathrm{NO_3^-}$)."
       },
       {
         "type": "heading",
@@ -64,7 +64,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t2-p5",
-        "content": "By raw material, industries may use natural resources directly or use products processed by other industries. By product type, examples include food processing, beverages, textiles, wearing apparel, leather, paper and chemical industries."
+        "content": "By raw material, industries may use natural resources directly or use products processed by other industries. By product type, examples include food processing, beverages, textiles, wearing apparel, leather, paper, and chemical industries."
       }
     ]
   },
@@ -72,15 +72,15 @@
     "sections": [
       {
         "heading": "Sources of natural resources",
-        "body": "The atmosphere supplies gases such as nitrogen, oxygen and carbon dioxide. The hydrosphere supplies sodium chloride, magnesium and bromine from seawater. The lithosphere supplies mineral ores, coal, natural gas and petroleum. The biosphere supplies oils, fats, waxes, resins, sugar, natural fibres and leather."
+        "body": "The atmosphere supplies gases such as nitrogen ($\\mathrm{N_2}$), oxygen ($\\mathrm{O_2}$), and carbon dioxide ($\\mathrm{CO_2}$). The hydrosphere supplies sodium chloride ($\\mathrm{NaCl}$), magnesium ($\\mathrm{Mg}$), and bromine ($\\mathrm{Br_2}$) from seawater. The lithosphere supplies mineral ores, coal, natural gas, and petroleum. The biosphere supplies oils, fats, waxes, resins, sugar, natural fibres, and leather."
       },
       {
         "heading": "Renewable resources",
-        "body": "Renewable resources can be replenished through natural cycles. Examples in the textbook include plants, crops, forests, animals, wood products, natural rubber, fibres, pulp products, leather, water, soil and solar energy."
+        "body": "Renewable resources can be replenished through natural cycles. Examples in the textbook include plants, crops, forests, animals, wood products, natural rubber, fibres, pulp products, leather, water ($\\mathrm{H_2O}$), soil, and solar energy."
       },
       {
         "heading": "Non-renewable resources",
-        "body": "Non-renewable resources cannot be regenerated through natural processes at a rate that replaces their use. They occur in limited amounts and include fossil fuels, metals, minerals and salts such as carbonates, phosphates and nitrates."
+        "body": "Non-renewable resources cannot be regenerated through natural processes at a rate that replaces their use. They occur in limited amounts and include fossil fuels, metals, minerals, and salts such as carbonates ($\\mathrm{CO_3^{2-}}$), phosphates ($\\mathrm{PO_4^{3-}}$), and nitrates ($\\mathrm{NO_3^-}$)."
       },
       {
         "heading": "Industry and manufacturing",
@@ -88,7 +88,7 @@
       },
       {
         "heading": "Chemical-industry classification",
-        "body": "By raw material, industries may use natural resources directly or use products processed by other industries. By product type, examples include food processing, beverages, textiles, wearing apparel, leather, paper and chemical industries."
+        "body": "By raw material, industries may use natural resources directly or use products processed by other industries. By product type, examples include food processing, beverages, textiles, wearing apparel, leather, paper, and chemical industries."
       }
     ],
     "figures": []
@@ -101,7 +101,7 @@
       "options": [
         {
           "id": "chemistry-g12-u3-t2-q1-a",
-          "text": "Sodium chloride, magnesium, and bromine from seawater"
+          "text": "Sodium chloride ($\\mathrm{NaCl}$), magnesium ($\\mathrm{Mg}$), and bromine ($\\mathrm{Br_2}$) from seawater"
         },
         {
           "id": "chemistry-g12-u3-t2-q1-b",
@@ -113,11 +113,11 @@
         },
         {
           "id": "chemistry-g12-u3-t2-q1-d",
-          "text": "Nitrogen and oxygen gases"
+          "text": "Nitrogen ($\\mathrm{N_2}$) and oxygen ($\\mathrm{O_2}$) gases"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t2-q1-a",
-      "explanation": "The hydrosphere supplies seawater resources such as sodium chloride, magnesium, and bromine.",
+      "explanation": "The hydrosphere supplies seawater resources such as sodium chloride ($\\mathrm{NaCl}$), magnesium ($\\mathrm{Mg}$), and bromine ($\\mathrm{Br_2}$).",
       "difficulty": "easy",
       "marks": 1
     },
@@ -144,7 +144,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t2-q2-b",
-      "explanation": "Non-renewable resources—such as fossil fuels, metals, minerals, and salts like carbonates, phosphates, and nitrates—occur in limited amounts and do not replenish at a rate that replaces consumption.",
+      "explanation": "Non-renewable resources—such as fossil fuels, metals, minerals, and salts like carbonates ($\\mathrm{CO_3^{2-}}$), phosphates ($\\mathrm{PO_4^{3-}}$), and nitrates ($\\mathrm{NO_3^-}$)—occur in limited amounts and do not replenish at a rate that replaces consumption.",
       "difficulty": "medium",
       "marks": 1
     },
@@ -155,7 +155,7 @@
       "options": [
         {
           "id": "chemistry-g12-u3-t2-q3-a",
-          "text": "Carbonates, phosphates, and nitrates"
+          "text": "Carbonates ($\\mathrm{CO_3^{2-}}$), phosphates ($\\mathrm{PO_4^{3-}}$), and nitrates ($\\mathrm{NO_3^-}$)"
         },
         {
           "id": "chemistry-g12-u3-t2-q3-b",
@@ -163,7 +163,7 @@
         },
         {
           "id": "chemistry-g12-u3-t2-q3-c",
-          "text": "Soil, water, and solar energy"
+          "text": "Soil, water ($\\mathrm{H_2O}$), and solar energy"
         },
         {
           "id": "chemistry-g12-u3-t2-q3-d",
@@ -171,7 +171,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t2-q3-a",
-      "explanation": "Non-renewable resources include fossil fuels, metals, minerals, and salts such as carbonates, phosphates, and nitrates.",
+      "explanation": "Non-renewable resources include fossil fuels, metals, minerals, and salts such as carbonates ($\\mathrm{CO_3^{2-}}$), phosphates ($\\mathrm{PO_4^{3-}}$), and nitrates ($\\mathrm{NO_3^-}$).",
       "difficulty": "easy",
       "marks": 1
     }

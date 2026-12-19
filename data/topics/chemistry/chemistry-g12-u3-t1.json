@@ -19,7 +19,7 @@
       {
         "type": "paragraph",
         "id": "u3-t1-p1",
-        "content": "The industrial revolution accelerated the development of chemical industries and increased demand for manufactured goods. Chemical industries produce products such as synthetic fibres, plastics, rubber, fertilizers, dyes and drugs. Chemistry and chemical technology contribute to economic growth by transforming locally available raw materials into useful products."
+        "content": "The industrial revolution accelerated the development of chemical industries and increased demand for manufactured goods. Chemical industries produce products such as synthetic fibres, plastics, rubber, fertilizers, dyes, and drugs. Chemistry and chemical technology contribute to economic growth by transforming locally available raw materials into useful products."
       },
       {
         "type": "heading",
@@ -43,7 +43,7 @@
         "type": "definition",
         "id": "u3-t1-d2",
         "title": "Chemical industry",
-        "content": "A chemical industry manufactures chemical products such as food, medicine, building materials and plastics. It uses chemical reactions, extraction, separation, refining and purification to produce materials with desired properties and quality."
+        "content": "A chemical industry manufactures chemical products such as food, medicine, building materials, and plastics. It uses chemical reactions, extraction, separation, refining, and purification to produce materials with desired properties and quality."
       },
       {
         "type": "heading",
@@ -75,6 +75,31 @@
         "content": "A typical manufacturing workflow moves from raw material preparation and reaction/conversion to separation, purification, quality control, and distribution of finished goods."
       }
     ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Development and importance",
+        "body": "The industrial revolution accelerated the development of chemical industries and increased demand for manufactured goods. Chemical industries produce products such as synthetic fibres, plastics, rubber, fertilizers, dyes, and drugs. Chemistry and chemical technology contribute to economic growth by transforming locally available raw materials into useful products."
+      },
+      {
+        "heading": "Definition",
+        "body": "Industrial chemistry is the branch of chemistry that applies physical and chemical procedures to transform natural raw materials and their derivatives into products beneficial to humanity. It connects chemistry as taught in school with chemistry practiced commercially."
+      },
+      {
+        "heading": "Chemical industry",
+        "body": "A chemical industry manufactures chemical products such as food, medicine, building materials, and plastics. It uses chemical reactions, extraction, separation, refining, and purification to produce materials with desired properties and quality."
+      },
+      {
+        "heading": "General characteristics",
+        "body": "Chemical industries operate on a commercial scale using structured unit processes and strict safety and quality standards. Key traits include: using natural or artificial raw materials; transforming materials via chemical reactions and physical separation/purification; consuming substantial energy; applying safe operating methods; and testing products during and after manufacture in quality-control laboratories."
+      },
+      {
+        "heading": "Basic steps in a manufacturing process",
+        "body": "A typical manufacturing workflow moves from raw material preparation and reaction/conversion to separation, purification, quality control, and distribution of finished goods."
+      }
+    ],
+    "figures": []
   },
   "questions": [
     {

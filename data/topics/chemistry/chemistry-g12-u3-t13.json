@@ -51,7 +51,16 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t13-p4",
-        "content": "The concentrated syrup is processed to form sugar crystals. Crystals are separated from the remaining liquid, dried and prepared for storage or distribution."
+        "content": "The concentrated syrup (primarily sucrose, $\\mathrm{C_{12}H_{22}O_{11}}$) is processed to form sugar crystals. Crystals are separated from the remaining liquid, dried and prepared for storage or distribution.",
+        "figure": {
+          "id": "chemistry-g12-u3-t13-f1",
+          "src": "/figures/figure-3.15-p59.png",
+          "alt": "The fermentation of sugar.",
+          "caption": "Figure 3.15. The fermentation of sugar.",
+          "figureNumber": "Figure 3.15",
+          "sourcePage": 59,
+          "source": "Grade 12 Chemistry, Unit 3"
+        }
       }
     ]
   },
@@ -71,14 +80,16 @@
       },
       {
         "heading": "Crystallization and finishing",
-        "body": "The concentrated syrup is processed to form sugar crystals. Crystals are separated from the remaining liquid, dried and prepared for storage or distribution."
+        "body": "The concentrated syrup (primarily sucrose, $\\mathrm{C_{12}H_{22}O_{11}}$) is processed to form sugar crystals. Crystals are separated from the remaining liquid, dried and prepared for storage or distribution."
       }
     ],
     "figures": [
       {
-        "src": "assets/figure-3.15-p59.png",
+        "id": "chemistry-g12-u3-t13-f1",
+        "sectionId": "chemistry-g12-u3-t13-p4",
+        "src": "/figures/figure-3.15-p59.png",
         "alt": "The fermentation of sugar.",
-        "caption": "The fermentation of sugar.",
+        "caption": "Figure 3.15. The fermentation of sugar.",
         "figureNumber": "Figure 3.15",
         "sourcePage": 59,
         "source": "Grade 12 Chemistry, Unit 3"
@@ -101,7 +112,7 @@
         },
         {
           "id": "chemistry-g12-u3-t13-q1-c",
-          "text": "Raw cane is reacted with concentrated sulphuric acid"
+          "text": "Raw cane is reacted with concentrated sulphuric acid ($\\mathrm{H_2SO_4}$)"
         },
         {
           "id": "chemistry-g12-u3-t13-q1-d",
@@ -132,7 +143,7 @@
         },
         {
           "id": "chemistry-g12-u3-t13-q2-d",
-          "text": "By catalytic oxidation over vanadium(V) oxide"
+          "text": "By catalytic oxidation over vanadium(V) oxide ($\\mathrm{V_2O_5}$)"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t13-q2-a",
@@ -151,11 +162,11 @@
         },
         {
           "id": "chemistry-g12-u3-t13-q3-b",
-          "text": "Absorbing the crystals in concentrated oleum"
+          "text": "Absorbing the crystals in concentrated oleum ($\\mathrm{H_2S_2O_7}$)"
         },
         {
           "id": "chemistry-g12-u3-t13-q3-c",
-          "text": "Heating the crystals with limestone to form clinker"
+          "text": "Heating the crystals with limestone ($\\mathrm{CaCO_3}$) to form clinker"
         },
         {
           "id": "chemistry-g12-u3-t13-q3-d",

@@ -1,13 +1,13 @@
 {
   "id": "chemistry-g12-u1-t8",
   "unitId": "chemistry-g12-u1",
-  "title": "Weak Acid Equilibrium and Acid Dissociation Constant ($K_{a}$)",
+  "title": "Weak Acid Equilibrium and Acid Dissociation Constant ($K_a$)",
   "description": "Grade 12 Chemistry, Unit 1. Covers weak acid equilibrium and acid dissociation constant (ka). Based on the supplied Chemistry Grade 12 textbook, printed pp. 24–28.",
   "learningObjectives": [
-    "Write the ionization equilibrium and $K_{a}$ expression for a weak acid.",
+    "Write the ionization equilibrium and $K_a$ expression for a weak acid.",
     "Set up initial–change–equilibrium concentration relationships.",
-    "Calculate $K_{a}$ or $\\mathrm{pH}$ using the given equilibrium information.",
-    "Apply and check the small-x ($5\\%$) approximation described in the textbook."
+    "Calculate $K_a$ or $\\mathrm{pH}$ using the given equilibrium information.",
+    "Apply and check the small-$x$ ($5\\%$) approximation described in the textbook."
   ],
   "notes": {
     "sections": [
@@ -15,97 +15,114 @@
         "type": "heading",
         "id": "ab-u1-h17",
         "level": 3,
-        "content": "Acid-dissociation constant, $K_{a}$"
+        "content": "Acid-dissociation constant, $K_a$"
       },
       {
         "type": "definition",
         "id": "ab-u1-d14",
-        "content": "For $HA(aq) + H_{2}O(l) \\rightleftharpoons H_{3}O^{+}(aq) + A^{-}(aq)$, $K_{a} = \\frac{[H_{3}O^{+}][A^{-}]}{[HA]}$. Water is omitted because its concentration is essentially constant.",
-        "title": "Acid-dissociation constant, $K_{a}$"
+        "content": "For $$\\mathrm{HA(aq) + H_2O(l) \\rightleftharpoons H_3O^+(aq) + A^-(aq)}$$ $$\\mathrm{K_a = \\frac{[H_3O^+][A^-]}{[HA]}}$$ Water is omitted because its concentration is essentially constant.",
+        "title": "Acid-dissociation constant, $K_a$"
       },
       {
         "type": "paragraph",
         "id": "ab-u1-p024",
-        "content": "$K_{a}$ is a quantitative measure of acid strength. For acids compared under the same conditions, a larger $K_{a}$ indicates a stronger acid. Table 1.2 on printed p. 24 gives values at $25 \\,^\\circ\\mathrm{C}$; the textbook lists the following examples:"
+        "content": "$K_a$ is a quantitative measure of acid strength. For acids compared under the same conditions, a larger $K_a$ indicates a stronger acid. Table 1.2 on printed p. 24 gives values at $25\\,^\\circ\\mathrm{C}$; the textbook lists the following examples:"
       },
       {
         "type": "paragraph",
         "id": "ab-u1-p025",
-        "content": "The unit outcomes mention weak monoprotic and polyprotic acids. The body of the supplied unit gives several proton-bearing species and conjugate-pair examples, including sulfuric-acid and phosphate species (printed pp. 7–9), but it does not provide a separate stepwise polyprotic-acid equilibrium treatment or a series of polyprotic $K_{a}$ values. This note therefore preserves the coverage actually present in the supplied text rather than adding an unsupported calculation method."
+        "content": "The unit outcomes mention weak monoprotic and polyprotic acids. The body of the supplied unit gives several proton-bearing species and conjugate-pair examples, including sulfuric-acid and phosphate species (printed pp. 7–9), but it does not provide a separate stepwise polyprotic-acid equilibrium treatment or a series of polyprotic $K_a$ values. This note therefore preserves the coverage actually present in the supplied text rather than adding an unsupported calculation method."
       },
       {
         "type": "list",
         "id": "ab-u1-l05",
         "ordered": false,
         "items": [
-          "Acetic acid, $CH_{3}COOH$: $K_{a} = 1.8 \\times 10^{-5}$.",
-          "Ascorbic acid, $C_{6}H_{8}O_{6}$: $K_{a} = 8.0 \\times 10^{-5}$.",
-          "Benzoic acid, $C_{6}H_{5}COOH$: $K_{a} = 6.5 \\times 10^{-5}$.",
-          "Formic acid, $HCOOH$: $K_{a} = 1.7 \\times 10^{-4}$.",
-          "Hydrocyanic acid, $HCN$: $K_{a} = 4.9 \\times 10^{-10}$.",
-          "Hydrofluoric acid, $HF$: $K_{a} = 6.8 \\times 10^{-4}$.",
-          "Hypobromous acid, $HOBr$: $K_{a} = 2.5 \\times 10^{-9}$.",
-          "Hypochlorous acid, $HOCl$: $K_{a} = 3.0 \\times 10^{-8}$.",
-          "Nitrous acid, $HNO_{2}$: $K_{a} = 4.5 \\times 10^{-4}$."
+          "Acetic acid, $\\mathrm{CH_3COOH}$: $K_a = 1.8 \\times 10^{-5}$.",
+          "Ascorbic acid, $\\mathrm{C_6H_8O_6}$: $K_a = 8.0 \\times 10^{-5}$.",
+          "Benzoic acid, $\\mathrm{C_6H_5COOH}$: $K_a = 6.5 \\times 10^{-5}$.",
+          "Formic acid, $\\mathrm{HCOOH}$: $K_a = 1.7 \\times 10^{-4}$.",
+          "Hydrocyanic acid, $\\mathrm{HCN}$: $K_a = 4.9 \\times 10^{-10}$.",
+          "Hydrofluoric acid, $\\mathrm{HF}$: $K_a = 6.8 \\times 10^{-4}$.",
+          "Hypobromous acid, $\\mathrm{HOBr}$: $K_a = 2.5 \\times 10^{-9}$.",
+          "Hypochlorous acid, $\\mathrm{HOCl}$: $K_a = 3.0 \\times 10^{-8}$.",
+          "Nitrous acid, $\\mathrm{HNO_2}$: $K_a = 4.5 \\times 10^{-4}$."
         ]
       },
       {
         "type": "paragraph",
         "id": "ab-u1-p026",
-        "content": "To calculate equilibrium concentrations for a weak acid, the textbook uses an initial–change–equilibrium (ICE) arrangement. For $HA \\rightleftharpoons H_{3}O^{+} + A^{-}$, if the initial acid concentration is $C$ and no products are initially present, the equilibrium amounts are $C - x, x and x$. Substitution gives $K_{a} = \\frac{x^{2}}{(C - x)}$."
+        "content": "To calculate equilibrium concentrations for a weak acid, the textbook uses an initial–change–equilibrium (ICE) arrangement. For $$\\mathrm{HA \\rightleftharpoons H_3O^+ + A^-}$$ if the initial acid concentration is $C$ and no products are initially present, the equilibrium amounts are $C - x$, $x$, and $x$. Substitution gives $$\\mathrm{K_a = \\frac{x^2}{C - x}}$$"
       },
       {
         "type": "list",
         "id": "ab-u1-l06",
         "ordered": true,
         "items": [
-          "If x is small relative to the initial acid concentration, approximate $C - x \\approx C$.",
-          "Then $x \\approx \\sqrt{K_{a}C}$ for this simple monoprotic-acid setup.",
-          "Check the approximation by calculating percent ionization. The textbook says the approximation is valid when x is no more than $5\\%$ of the initial concentration.",
+          "If $x$ is small relative to the initial acid concentration, approximate $C - x \\approx C$.",
+          "Then $x \\approx \\sqrt{K_a C}$ for this simple monoprotic-acid setup.",
+          "Check the approximation by calculating percent ionization. The textbook says the approximation is valid when $x$ is no more than $5\\%$ of the initial concentration.",
           "If the approximation is not valid, solve the full quadratic equation."
         ]
       },
       {
         "type": "example",
         "id": "ab-u1-ex11",
-        "title": "Textbook Example 1.5: finding $K_{a}$ from $\\mathrm{pH}$",
-        "content": "A $0.250\\,\\mathrm{M}$ butyric-acid solution has $\\mathrm{pH} = 2.72$. First, $[H_{3}O^{+}] = 10^{-2.72} = 1.9 \\times 10^{-3}\\,\\mathrm{M}$. With $x = 1.9 \\times 10^{-3}\\,\\mathrm{M}$, $K_{a} = \\frac{x^{2}}{(0.250 - x)} = 1.5 \\times 10^{-5}$. (Printed p. 25.)"
+        "title": "Textbook Example 1.5: finding $K_a$ from $\\mathrm{pH}$",
+        "content": "A $0.250\\,\\mathrm{M}$ butyric-acid solution has $\\mathrm{pH} = 2.72$. First, $[\\mathrm{H_3O^+}] = 10^{-2.72} = 1.9 \\times 10^{-3}\\,\\mathrm{M}$. With $x = 1.9 \\times 10^{-3}\\,\\mathrm{M}$, $$\\mathrm{K_a = \\frac{x^2}{0.250 - x} = 1.5 \\times 10^{-5}}$$ (Printed p. 25.)"
       },
       {
         "type": "example",
         "id": "ab-u1-ex12",
-        "title": "Textbook Example 1.5: $\\mathrm{pH} = 0.50$ M $HF$",
-        "content": "The textbook uses $K_{a} = 6.8 \\times 10^{-4}$ and the equilibrium expression $\\frac{x^{2}}{(0.50 - x)}$. With the approximation 0.50 − $x \\approx 0.50$, $x \\approx \\sqrt{(0.50)(6.8 \\times 10^{-4})} = 1.8 \\times 10^{-2}\\,\\mathrm{M}$. Thus $[H_{3}O^{+}] = 0.018\\,\\mathrm{M}$, $\\mathrm{pH} = -\\log(0.018) = 1.74$, and $percent ionization = (0.018/0.50) \\times 100\\% = 3.6\\%$. Since $3.6\\%$ is below $5\\%$, the approximation is valid. (Printed pp. 26–27.)"
+        "title": "Textbook Example 1.5: $0.50\\,\\mathrm{M}$ $\\mathrm{HF}$",
+        "content": "The textbook uses $K_a = 6.8 \\times 10^{-4}$ and the equilibrium expression $$\\mathrm{K_a = \\frac{x^2}{0.50 - x}}$$ With the approximation $0.50 - x \\approx 0.50$, $x \\approx \\sqrt{(0.50)(6.8 \\times 10^{-4})} = 1.8 \\times 10^{-2}\\,\\mathrm{M}$. Thus $[\\mathrm{H_3O^+}] = 0.018\\,\\mathrm{M}$, $\\mathrm{pH} = -\\log(0.018) = 1.74$, and $$\\mathrm{Percent\\ ionization = \\frac{0.018}{0.50} \\times 100\\% = 3.6\\%}$$ Since $3.6\\%$ is below $5\\%$, the approximation is valid. (Printed pp. 26–27.)"
       },
       {
         "type": "example",
         "id": "ab-u1-ex13",
         "title": "Textbook Example 1.5: percent ionization of acetic acid",
-        "content": "For $0.100\\,\\mathrm{M}$ $CH_{3}COOH$ with $K_{a} = 1.8 \\times 10^{-5}$, the approximation gives $x \\approx \\sqrt{(0.100)(1.8 \\times 10^{-5})} = 1.342 \\times 10^{-3}\\,\\mathrm{M}$. $Percent ionization = (1.342 \\times 10^{-3} / 0.100) \\times 100\\% = 1.342\\%$. (Printed pp. 27–28.)"
+        "content": "For $0.100\\,\\mathrm{M}$ $\\mathrm{CH_3COOH}$ with $K_a = 1.8 \\times 10^{-5}$, the approximation gives $x \\approx \\sqrt{(0.100)(1.8 \\times 10^{-5})} = 1.342 \\times 10^{-3}\\,\\mathrm{M}$. $$\\mathrm{Percent\\ ionization = \\frac{1.342 \\times 10^{-3}}{0.100} \\times 100\\% = 1.342\\%}$$ (Printed pp. 27–28.)"
       }
     ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Acid-Dissociation Constant ($K_a$)",
+        "body": "For $$\\mathrm{HA(aq) + H_2O(l) \\rightleftharpoons H_3O^+(aq) + A^-(aq)}$$ $$\\mathrm{K_a = \\frac{[H_3O^+][A^-]}{[HA]}}$$ Larger $K_a$ values indicate stronger weak acids at the same temperature."
+      },
+      {
+        "heading": "ICE Setup and $5\\%$ Approximation",
+        "body": "With initial concentration $C$ and equilibrium concentrations $C - x$, $x$, and $x$, $$\\mathrm{K_a = \\frac{x^2}{C - x}}$$ When $x$ is at most $5\\%$ of $C$, $C - x \\approx C$ gives $x \\approx \\sqrt{K_a C}$; otherwise solve the quadratic."
+      },
+      {
+        "heading": "Worked Textbook Examples",
+        "body": "Butyric acid ($0.250\\,\\mathrm{M}$, $\\mathrm{pH} = 2.72$) gives $K_a = 1.5 \\times 10^{-5}$; $0.50\\,\\mathrm{M}$ $\\mathrm{HF}$ gives $\\mathrm{pH} = 1.74$ ($3.6\\%$ ionized); $0.100\\,\\mathrm{M}$ $\\mathrm{CH_3COOH}$ gives $1.342\\%$ ionization."
+      }
+    ],
+    "figures": []
   },
   "questions": [
     {
       "id": "chemistry-g12-u1-t8-q1",
       "type": "single_choice",
-      "text": "Which statement about $K_{a}$ is correct?",
+      "text": "Which statement about $K_a$ is correct?",
       "options": [
         {
           "id": "chemistry-g12-u1-t8-q1-a",
-          "text": "A smaller $K_{a}$ always means a stronger acid."
+          "text": "A smaller $K_a$ always means a stronger acid."
         },
         {
           "id": "chemistry-g12-u1-t8-q1-b",
-          "text": "$K_{a}$ is the equilibrium constant for ionization of a weak acid."
+          "text": "$K_a$ is the equilibrium constant for ionization of a weak acid."
         },
         {
           "id": "chemistry-g12-u1-t8-q1-c",
-          "text": "$K_{a}$ measures only the concentration of water."
+          "text": "$K_a$ measures only the concentration of water."
         },
         {
           "id": "chemistry-g12-u1-t8-q1-d",
-          "text": "$K_{a}$ is the same for every acid at a given temperature."
+          "text": "$K_a$ is the same for every acid at a given temperature."
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t8-q1-b",
@@ -116,34 +133,34 @@
     {
       "id": "chemistry-g12-u1-t8-q2",
       "type": "single_choice",
-      "text": "For $HA + H_{2}O \\rightleftharpoons H_{3}O^{+} + A^{-}$, which expression is $K_{a}$?",
+      "text": "For $$\\mathrm{HA + H_2O \\rightleftharpoons H_3O^+ + A^-}$$ which expression is $K_a$?",
       "options": [
         {
           "id": "chemistry-g12-u1-t8-q2-a",
-          "text": "$[HA]/([H_{3}O^{+}][A^{-}])$"
+          "text": "$\\mathrm{[HA]/([H_3O^+][A^-])}$"
         },
         {
           "id": "chemistry-g12-u1-t8-q2-b",
-          "text": "$\\frac{[H_{3}O^{+}][A^{-}]}{[HA]}$"
+          "text": "$$\\mathrm{\\frac{[H_3O^+][A^-]}{[HA]}}$$"
         },
         {
           "id": "chemistry-g12-u1-t8-q2-c",
-          "text": "$\\frac{[H_{3}O^{+}]}{[A^{-}]}$[$HA$]"
+          "text": "$\\mathrm{[H_3O^+][HA]/[A^-]}$"
         },
         {
           "id": "chemistry-g12-u1-t8-q2-d",
-          "text": "$\\frac{[A^{-}]}{[HA]}$²"
+          "text": "$\\mathrm{[A^-]/[HA]^2}$"
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t8-q2-b",
-      "explanation": "The liquid water concentration is treated as constant and omitted, leaving $K_{a} = \\frac{[H_{3}O^{+}][A^{-}]}{[HA]}$.",
+      "explanation": "The liquid water concentration is treated as constant and omitted, leaving $$\\mathrm{K_a = \\frac{[H_3O^+][A^-]}{[HA]}}$$",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "chemistry-g12-u1-t8-q3",
       "type": "single_choice",
-      "text": "In a weak-acid ICE table for $HA \\rightleftharpoons H_{3}O^{+} + A^{-}$, if the initial acid concentration is $C$ and products are initially absent, what are the equilibrium concentrations?",
+      "text": "In a weak-acid ICE table for $$\\mathrm{HA \\rightleftharpoons H_3O^+ + A^-}$$ if the initial acid concentration is $C$ and products are initially absent, what are the equilibrium concentrations?",
       "options": [
         {
           "id": "chemistry-g12-u1-t8-q3-a",
@@ -163,7 +180,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t8-q3-b",
-      "explanation": "The acid concentration decreases by x while each product concentration increases by x.",
+      "explanation": "The acid concentration decreases by $x$ while each product concentration increases by $x$.",
       "difficulty": "medium",
       "marks": 1
     },
@@ -174,15 +191,15 @@
       "options": [
         {
           "id": "chemistry-g12-u1-t8-q4-a",
-          "text": "x is at least $50\\%$ of C."
+          "text": "$x$ is at least $50\\%$ of $C$."
         },
         {
           "id": "chemistry-g12-u1-t8-q4-b",
-          "text": "x is no more than $5\\%$ of C."
+          "text": "$x$ is no more than $5\\%$ of $C$."
         },
         {
           "id": "chemistry-g12-u1-t8-q4-c",
-          "text": "$K_{a}$ is exactly 1."
+          "text": "$K_a$ is exactly $1$."
         },
         {
           "id": "chemistry-g12-u1-t8-q4-d",
@@ -190,7 +207,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t8-q4-b",
-      "explanation": "The worked $HF$ example checks percent ionization and accepts the approximation when x is at most $5\\%$ of the initial concentration.",
+      "explanation": "The worked $\\mathrm{HF}$ example checks percent ionization and accepts the approximation when $x$ is at most $5\\%$ of the initial concentration.",
       "difficulty": "medium",
       "marks": 1
     }

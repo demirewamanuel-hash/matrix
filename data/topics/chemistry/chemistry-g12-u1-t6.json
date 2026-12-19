@@ -7,7 +7,7 @@
     "Define $\\mathrm{pH}$ and $\\mathrm{pOH}$.",
     "Calculate $\\mathrm{pH}$ or $\\mathrm{pOH}$ from ion concentration.",
     "Calculate ion concentration from $\\mathrm{pH}$ or $\\mathrm{pOH}$.",
-    "Use $\\mathrm{pH}$ + $\\mathrm{pOH} = 14.00$ at $25 \\,^\\circ\\mathrm{C}$ to relate the two scales."
+    "Use $\\mathrm{pH} + \\mathrm{pOH} = 14.00$ at $25\\,^\\circ\\mathrm{C}$ to relate the two scales."
   ],
   "notes": {
     "sections": [
@@ -20,13 +20,13 @@
       {
         "type": "definition",
         "id": "ab-u1-d11",
-        "content": "The negative logarithm of the molar hydronium-ion concentration: $\\mathrm{pH} = -\\log[H_{3}O^{+}]$. The textbook also writes $[H^{+}]$ for $[H_{3}O^{+}]$ in this relationship.",
+        "content": "The negative logarithm of the molar hydronium-ion concentration: $$\\mathrm{pH = -\\log[H_3O^+]}$$ The textbook also writes $[\\mathrm{H^+}]$ for $[\\mathrm{H_3O^+}]$ in this relationship.",
         "title": "$\\mathrm{pH}$"
       },
       {
         "type": "definition",
         "id": "ab-u1-d12",
-        "content": "The negative logarithm of the molar hydroxide-ion concentration: $\\mathrm{pOH} = -\\log[OH^{-}]$. Its inverse relation is $[OH^{-}] = 10^{-\\mathrm{pOH}}$.",
+        "content": "The negative logarithm of the molar hydroxide-ion concentration: $$\\mathrm{pOH = -\\log[OH^-]}$$ Its inverse relation is $$\\mathrm{[OH^-] = 10^{-pOH}}$$",
         "title": "$\\mathrm{pOH}$"
       },
       {
@@ -39,9 +39,9 @@
         "id": "ab-u1-l04",
         "ordered": false,
         "items": [
-          "At $25 \\,^\\circ\\mathrm{C}$, neutral: $\\mathrm{pH} = 7$; acidic: $\\mathrm{pH} < 7$; basic: $\\mathrm{pH} > 7$.",
-          "At $25 \\,^\\circ\\mathrm{C}$, $\\mathrm{pH}$ + $\\mathrm{pOH} = pK_{w} = 14.00$.",
-          "For calculations at $25 \\,^\\circ\\mathrm{C}$: $[H_{3}O^{+}] = 10^{-\\mathrm{pH}}$ and $[OH^{-}] = 10^{-\\mathrm{pOH}}$."
+          "At $25\\,^\\circ\\mathrm{C}$, neutral: $\\mathrm{pH} = 7$; acidic: $\\mathrm{pH} < 7$; basic: $\\mathrm{pH} > 7$.",
+          "At $25\\,^\\circ\\mathrm{C}$, $$\\mathrm{pH + pOH = pK_w = 14.00}$$",
+          "For calculations at $25\\,^\\circ\\mathrm{C}$: $[\\mathrm{H_3O^+}] = 10^{-\\mathrm{pH}}$ and $[\\mathrm{OH^-}] = 10^{-\\mathrm{pOH}}$."
         ]
       },
       {
@@ -52,16 +52,29 @@
       {
         "type": "example",
         "id": "ab-u1-ex10",
-        "title": "Textbook Example 1.4: $\\mathrm{pH}$ and $\\mathrm{pOH}$ calculations",
-        "content": "(a) For a juice solution with $[H_{3}O^{+}] = 5.0 \\times 10^{-3}\\,\\mathrm{M}$, $\\mathrm{pH} = -\\log(5.0 \\times 10^{-3}) = 2.3$, and $\\mathrm{pOH} = 14 - 2.3 = 11.7$. (b) For blood at $\\mathrm{pH} = 7.40$, $\\mathrm{pOH} = 6.60$; $[H_{3}O^{+}] = 10^{-7.40} = 4.0 \\times 10^{-8}\\,\\mathrm{M}$ and $[OH^{-}] = 10^{-6.60} = 2.51 \\times 10^{-7}\\,\\mathrm{M}$. (Printed p. 21.)"
+        "title": "Textbook Example 1.4: $\\mathrm{pH}$, $\\mathrm{pOH}$, and ion-concentration calculations",
+        "content": "(a) Juice solution at $25\\,^\\circ\\mathrm{C}$ with $[\\mathrm{H_3O^+}] = 5.0 \\times 10^{-3}\\,\\mathrm{M}$: $$\\mathrm{pH = -\\log(5.0 \\times 10^{-3}) = 2.30}$$ $$\\mathrm{pOH = 14.00 - 2.30 = 11.70}$$ (b) Blood at $25\\,^\\circ\\mathrm{C}$ with $\\mathrm{pH} = 7.40$: $$\\mathrm{pOH = 14.00 - 7.40 = 6.60}$$ $$\\mathrm{[H_3O^+] = 10^{-7.40} = 4.0 \\times 10^{-8}\\,M}$$ $$\\mathrm{[OH^-] = 10^{-6.60} = 2.5 \\times 10^{-7}\\,M}$$ (Printed p. 21; textbook rounds $[\\mathrm{OH^-}]$ to $2.51 \\times 10^{-7}\\,\\mathrm{M}$.)"
       }
     ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "The $\\mathrm{pH}$ and $\\mathrm{pOH}$ scales",
+        "body": "$$\\mathrm{pH = -\\log[H_3O^+]}$$ and $$\\mathrm{pOH = -\\log[OH^-]}$$ with inverse relations $[\\mathrm{H_3O^+}] = 10^{-\\mathrm{pH}}$ and $[\\mathrm{OH^-}] = 10^{-\\mathrm{pOH}}$. At $25\\,^\\circ\\mathrm{C}$, $\\mathrm{pH} + \\mathrm{pOH} = 14.00$."
+      },
+      {
+        "heading": "Acidity classification and worked examples",
+        "body": "At $25\\,^\\circ\\mathrm{C}$, solutions with $\\mathrm{pH} < 7$ are acidic, $\\mathrm{pH} = 7$ are neutral, and $\\mathrm{pH} > 7$ are basic. For juice with $[\\mathrm{H_3O^+}] = 5.0 \\times 10^{-3}\\,\\mathrm{M}$, $\\mathrm{pH} = 2.30$ and $\\mathrm{pOH} = 11.70$. For blood at $\\mathrm{pH} = 7.40$, $\\mathrm{pOH} = 6.60$, $[\\mathrm{H_3O^+}] = 4.0 \\times 10^{-8}\\,\\mathrm{M}$, and $[\\mathrm{OH^-}] = 2.5 \\times 10^{-7}\\,\\mathrm{M}$ ($2.51 \\times 10^{-7}\\,\\mathrm{M}$ unrounded in text)."
+      }
+    ],
+    "figures": []
   },
   "questions": [
     {
       "id": "chemistry-g12-u1-t6-q1",
       "type": "single_choice",
-      "text": "What is the $\\mathrm{pH}$ of a solution with $[H_{3}O^{+}] = 5.0 \\times 10^{-3}\\,\\mathrm{M}$?",
+      "text": "What is the $\\mathrm{pH}$ of a solution with $[\\mathrm{H_3O^+}] = 5.0 \\times 10^{-3}\\,\\mathrm{M}$?",
       "options": [
         {
           "id": "chemistry-g12-u1-t6-q1-a",
@@ -81,14 +94,14 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t6-q1-a",
-      "explanation": "$\\mathrm{pH} = -\\log(5.0 \\times 10^{-3}) \\approx 2.30$.",
+      "explanation": "$$\\mathrm{pH = -\\log(5.0 \\times 10^{-3}) \\approx 2.30}$$",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "chemistry-g12-u1-t6-q2",
       "type": "single_choice",
-      "text": "A solution has $[OH^{-}] = 1.0 \\times 10^{-4}\\,\\mathrm{M}$ at $25 \\,^\\circ\\mathrm{C}$. What is its $\\mathrm{pOH}$?",
+      "text": "A solution has $[\\mathrm{OH^-}] = 1.0 \\times 10^{-4}\\,\\mathrm{M}$ at $25\\,^\\circ\\mathrm{C}$. What is its $\\mathrm{pOH}$?",
       "options": [
         {
           "id": "chemistry-g12-u1-t6-q2-a",
@@ -108,14 +121,14 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t6-q2-a",
-      "explanation": "$\\mathrm{pOH} = -\\log[OH^{-}] = -\\log(1.0 \\times 10^{-4}) = 4.00$.",
+      "explanation": "$$\\mathrm{pOH = -\\log[OH^-] = -\\log(1.0 \\times 10^{-4}) = 4.00}$$",
       "difficulty": "easy",
       "marks": 1
     },
     {
       "id": "chemistry-g12-u1-t6-q3",
       "type": "single_choice",
-      "text": "At $25 \\,^\\circ\\mathrm{C}$, a solution has $\\mathrm{pH} = 4.50$. Which expression gives its hydronium-ion concentration?",
+      "text": "At $25\\,^\\circ\\mathrm{C}$, a solution has $\\mathrm{pH} = 4.50$. Which expression gives its hydronium-ion concentration?",
       "options": [
         {
           "id": "chemistry-g12-u1-t6-q3-a",
@@ -135,7 +148,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t6-q3-b",
-      "explanation": "Rearranging $\\mathrm{pH} = -\\log[H_{3}O^{+}]$ gives $[H_{3}O^{+}] = 10^{-\\mathrm{pH}}$. Therefore, for $\\mathrm{pH} = 4.50$, the concentration is $10^{-4.50}\\,\\mathrm{M}$.",
+      "explanation": "Rearranging $\\mathrm{pH} = -\\log[\\mathrm{H_3O^+}]$ gives $[\\mathrm{H_3O^+}] = 10^{-\\mathrm{pH}}$. Therefore, for $\\mathrm{pH} = 4.50$, the concentration is $10^{-4.50}\\,\\mathrm{M}$.",
       "difficulty": "medium",
       "marks": 1
     }

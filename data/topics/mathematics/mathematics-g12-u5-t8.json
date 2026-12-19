@@ -33,13 +33,13 @@
       {
         "type": "formula",
         "id": "u5t8-4",
-        "content": "If the annual decline rate is d, the value after n years is V_n = P(1 − d)^n, where P is the initial value."
+        "content": "$$V_n = P(1 - d)^n$$ where $d$ is the annual decline rate, $P$ is the initial value, and $n$ is the number of years."
       },
       {
         "type": "example",
         "id": "u5t8-5",
         "title": "Car value after five years",
-        "content": "A car bought for Birr 725,000 declines at 15% per year. Its value after five years is 725,000(1 − 0.15)^5 ≈ Birr 321,686.35."
+        "content": "A car bought for Birr $725{,}000$ declines at $15\\%$ per year. Its value after five years is $725{,}000(1 - 0.15)^5 \\approx \\text{Birr } 321{,}686.35$."
       },
       {
         "type": "heading",
@@ -50,13 +50,13 @@
       {
         "type": "formula",
         "id": "u5t8-7",
-        "content": "Annual depreciation = (initial cost − residual value)/useful life in years."
+        "content": "$$\\text{Annual depreciation} = \\frac{\\text{initial cost} - \\text{residual value}}{\\text{useful life in years}}$$"
       },
       {
         "type": "example",
         "id": "u5t8-8",
         "title": "Cooler with partial-year use",
-        "content": "A cooler costs Birr 24,800, has a 12-year useful life, and a residual value of Birr 1,700. Annual depreciation is (24,800 − 1,700)/12 = Birr 1,925. If it is used for 5 months in the first year, first-year depreciation is 5/12 × 1,925 = Birr 802.08."
+        "content": "A cooler costs Birr $24{,}800$, has a $12$-year useful life, and a residual value of Birr $1{,}700$. Annual depreciation is $\\frac{24{,}800 - 1{,}700}{12} = \\text{Birr } 1{,}925$. If it is used for $5$ months in the first year, first-year depreciation is $\\frac{5}{12} \\times 1{,}925 = \\text{Birr } 802.08$."
       }
     ]
   },
@@ -64,81 +64,81 @@
     {
       "id": "mathematics-g12-u5-t8-q1",
       "type": "single_choice",
-      "text": "A car worth Birr 725,000 declines in value by 15% annually. Which expression gives its value after five years under the declining-balance method?",
+      "text": "A car worth Birr $725{,}000$ declines in value by $15\\%$ annually. Which expression gives its value after five years under the declining-balance method?",
       "options": [
         {
           "id": "mathematics-g12-u5-t8-q1-a",
-          "text": "725,000 × 0.15 × 5"
+          "text": "$725{,}000 \\times 0.15 \\times 5$"
         },
         {
           "id": "mathematics-g12-u5-t8-q1-b",
-          "text": "725,000 × (1 − 0.15)^5"
+          "text": "$725{,}000 \\times (1 - 0.15)^5$"
         },
         {
           "id": "mathematics-g12-u5-t8-q1-c",
-          "text": "725,000 − 15 × 5"
+          "text": "$725{,}000 - 15 \\times 5$"
         },
         {
           "id": "mathematics-g12-u5-t8-q1-d",
-          "text": "725,000 × (1 + 0.15)^5"
+          "text": "$725{,}000 \\times (1 + 0.15)^5$"
         }
       ],
       "correctOptionId": "mathematics-g12-u5-t8-q1-b",
-      "explanation": "The value is multiplied by 1 − 0.15 each year, so after five years it is 725,000(0.85)^5.",
+      "explanation": "The value is multiplied by $1 - 0.15$ each year, so after five years it is $725{,}000(0.85)^5$.",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u5-t8-q2",
       "type": "single_choice",
-      "text": "A machine costs Birr 16,000, has a salvage value of Birr 1,500, and a useful life of 9 years. What is its annual straight-line depreciation?",
+      "text": "A machine costs Birr $16{,}000$, has a salvage value of Birr $1{,}500$, and a useful life of $9$ years. What is its annual straight-line depreciation?",
       "options": [
         {
           "id": "mathematics-g12-u5-t8-q2-a",
-          "text": "Birr 1,500"
+          "text": "Birr $1{,}500$"
         },
         {
           "id": "mathematics-g12-u5-t8-q2-b",
-          "text": "Birr 1,611.11"
+          "text": "Birr $1{,}611.11$"
         },
         {
           "id": "mathematics-g12-u5-t8-q2-c",
-          "text": "Birr 1,777.78"
+          "text": "Birr $1{,}777.78$"
         },
         {
           "id": "mathematics-g12-u5-t8-q2-d",
-          "text": "Birr 16,000"
+          "text": "Birr $16{,}000$"
         }
       ],
       "correctOptionId": "mathematics-g12-u5-t8-q2-b",
-      "explanation": "Annual depreciation = (16,000 − 1,500)/9 = 14,500/9 ≈ Birr 1,611.11.",
+      "explanation": "$\\text{Annual depreciation} = \\frac{16{,}000 - 1{,}500}{9} = \\frac{14{,}500}{9} \\approx \\text{Birr } 1{,}611.11$.",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u5-t8-q3",
       "type": "single_choice",
-      "text": "A cooler has annual depreciation of Birr 1,925. If it is used for 5 months in its first year, what is the first-year depreciation?",
+      "text": "A cooler has annual depreciation of Birr $1{,}925$. If it is used for $5$ months in its first year, what is the first-year depreciation?",
       "options": [
         {
           "id": "mathematics-g12-u5-t8-q3-a",
-          "text": "Birr 802.08"
+          "text": "Birr $802.08$"
         },
         {
           "id": "mathematics-g12-u5-t8-q3-b",
-          "text": "Birr 1,000"
+          "text": "Birr $1{,}000$"
         },
         {
           "id": "mathematics-g12-u5-t8-q3-c",
-          "text": "Birr 1,604.17"
+          "text": "Birr $1{,}604.17$"
         },
         {
           "id": "mathematics-g12-u5-t8-q3-d",
-          "text": "Birr 1,925"
+          "text": "Birr $1{,}925$"
         }
       ],
       "correctOptionId": "mathematics-g12-u5-t8-q3-a",
-      "explanation": "The first year covers 5/12 of a full year: (5/12) × 1,925 = Birr 802.08.",
+      "explanation": "The first year covers $\\frac{5}{12}$ of a full year: $\\frac{5}{12} \\times 1{,}925 = \\text{Birr } 802.08$.",
       "difficulty": "medium",
       "marks": 1
     },

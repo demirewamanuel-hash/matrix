@@ -66,7 +66,7 @@
         "type": "example",
         "id": "cc-t1-ex1",
         "title": "Textbook reaction: magnesium and hydrochloric acid",
-        "content": "In $\\mathrm{Mg(s) + 2H^+(aq) \\rightarrow Mg^{2+}(aq) + H_2(g)}$, magnesium changes from oxidation number 0 to +2 and is oxidized. Hydrogen ions change from +1 to 0 and are reduced. Chloride ions are spectator ions in the molecular equation."
+        "content": "In $$\\mathrm{Mg(s) + 2H^+(aq) \\rightarrow Mg^{2+}(aq) + H_2(g)}$$ magnesium ($\\mathrm{Mg}$) changes from oxidation number 0 to $+2$ and is oxidized. Hydrogen ions ($\\mathrm{H^+}$) change from $+1$ to 0 and are reduced. Chloride ions ($\\mathrm{Cl^-}$) are spectator ions in the molecular equation."
       },
       {
         "type": "heading",
@@ -94,7 +94,7 @@
         "type": "example",
         "id": "cc-t1-ex2",
         "title": "Identifying oxidation and reduction",
-        "content": "For $\\mathrm{Mg(s) + Zn^{2+}(aq) \\rightarrow Zn(s) + Mg^{2+}(aq)}$, Mg is oxidized (0 to +2), while $\\mathrm{Zn^{2+}}$ is reduced (+2 to 0). Mg is the reducing agent and $\\mathrm{Zn^{2+}}$ is the oxidizing agent."
+        "content": "For $$\\mathrm{Mg(s) + Zn^{2+}(aq) \\rightarrow Zn(s) + Mg^{2+}(aq)}$$ $\\mathrm{Mg}$ is oxidized (0 to $+2$), while $\\mathrm{Zn^{2+}}$ is reduced ($+2$ to 0). $\\mathrm{Mg}$ is the reducing agent and $\\mathrm{Zn^{2+}}$ is the oxidizing agent."
       },
       {
         "type": "heading",
@@ -124,7 +124,7 @@
         "type": "example",
         "id": "cc-t1-ex3",
         "title": "Textbook Example 2.1: lead sulfide",
-        "content": "For $\\mathrm{PbS(s) + O_2(g) \\rightarrow PbO(s) + SO_2(g)}$, sulfur changes from −2 to +4 (loses 6 electrons per S), while oxygen changes from 0 to −2 (gains 2 electrons per O atom). The balanced equation is $\\mathrm{2PbS(s) + 3O_2(g) \\rightarrow 2PbO(s) + 2SO_2(g)}$. The electron loss and gain are equal."
+        "content": "For $$\\mathrm{PbS(s) + O_2(g) \\rightarrow PbO(s) + SO_2(g)}$$ sulfur ($\\mathrm{S}$) changes from $-2$ to $+4$ (loses 6 electrons per $\\mathrm{S}$), while oxygen ($\\mathrm{O}$) changes from 0 to $-2$ (gains 2 electrons per $\\mathrm{O}$ atom). The balanced equation is $$\\mathrm{2PbS(s) + 3O_2(g) \\rightarrow 2PbO(s) + 2SO_2(g)}$$ The electron loss and gain are equal."
       },
       {
         "type": "heading",
@@ -143,7 +143,7 @@
         "ordered": true,
         "items": [
           "Separate the oxidation and reduction half-reactions.",
-          "Balance atoms other than O and H first, then O, then H.",
+          "Balance atoms other than $\\mathrm{O}$ and $\\mathrm{H}$ first, then $\\mathrm{O}$, then $\\mathrm{H}$.",
           "In acidic medium, add $\\mathrm{H_2O}$ to balance oxygen and $\\mathrm{H^+}$ to balance hydrogen.",
           "Balance charge by adding electrons: electrons appear on the product side for oxidation and on the reactant side for reduction.",
           "Multiply half-reactions by integers so electrons lost equal electrons gained.",
@@ -153,13 +153,13 @@
       {
         "type": "paragraph",
         "id": "cc-t1-p6",
-        "content": "For a reaction in basic medium, first balance as if the medium were acidic. Then add an equal number of $\\mathrm{OH^-}$ ions to both sides for every $\\mathrm{H^+}$ ion. Combine $\\mathrm{H^+}$ and $\\mathrm{OH^-}$ on the same side to form water, cancel excess water, and verify the final equation."
+        "content": "For a reaction in basic medium, first balance as if the medium were acidic. Then add an equal number of $\\mathrm{OH^-}$ ions to both sides for every $\\mathrm{H^+}$ ion. Combine $\\mathrm{H^+}$ and $\\mathrm{OH^-}$ on the same side to form water ($\\mathrm{H_2O}$), cancel excess water, and verify the final equation."
       },
       {
         "type": "example",
         "id": "cc-t1-ex4",
         "title": "Textbook Example 2.2: dichromate and iron(II)",
-        "content": "The balanced net ionic equation in acidic solution is $\\mathrm{6Fe^{2+} + Cr_2O_7^{2-} + 14H^+ \\rightarrow 6Fe^{3+} + 2Cr^{3+} + 7H_2O}$. The oxidation half-reaction is $\\mathrm{Fe^{2+} \\rightarrow Fe^{3+} + e^-}$; the reduction half-reaction uses six electrons. Multiply the iron half-reaction by 6 before adding."
+        "content": "The balanced net ionic equation in acidic solution is $$\\mathrm{6Fe^{2+} + Cr_2O_7^{2-} + 14H^+ \\rightarrow 6Fe^{3+} + 2Cr^{3+} + 7H_2O}$$ The oxidation half-reaction is $$\\mathrm{Fe^{2+} \\rightarrow Fe^{3+} + e^-}$$ while the reduction half-reaction uses six electrons. Multiply the iron half-reaction by 6 before adding."
       },
       {
         "type": "heading",
@@ -180,6 +180,31 @@
         ]
       }
     ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Understanding oxidation and reduction",
+        "body": "An oxidation–reduction (redox) reaction involves electron transfer. Oxidation is the loss of electrons (increase in oxidation number) and reduction is the gain of electrons (decrease in oxidation number). The two processes always occur simultaneously."
+      },
+      {
+        "heading": "Oxidizing and reducing agents",
+        "body": "The species that is oxidized donates electrons and acts as the reducing agent. The species that is reduced accepts electrons and acts as the oxidizing agent. Example: in $$\\mathrm{Mg(s) + 2H^+(aq) \\rightarrow Mg^{2+}(aq) + H_2(g)}$$ $\\mathrm{Mg}$ is oxidized (0 to $+2$) and $\\mathrm{H^+}$ is reduced ($+1$ to 0)."
+      },
+      {
+        "heading": "Oxidation numbers",
+        "body": "Oxidation numbers track electron transfer: free elements have oxidation number 0; the sum in a neutral compound is 0; and the sum in a polyatomic ion equals the net ionic charge. In $$\\mathrm{Mg(s) + Zn^{2+}(aq) \\rightarrow Zn(s) + Mg^{2+}(aq)}$$ $\\mathrm{Mg}$ is the reducing agent and $\\mathrm{Zn^{2+}}$ is the oxidizing agent."
+      },
+      {
+        "heading": "Balancing redox equations by oxidation-number change",
+        "body": "Assign oxidation numbers, identify oxidized and reduced species, calculate electrons lost and gained, equalize electron transfer with coefficients, and balance remaining atoms and charge. Example: $$\\mathrm{PbS(s) + O_2(g) \\rightarrow PbO(s) + SO_2(g)}$$ balances to $$\\mathrm{2PbS(s) + 3O_2(g) \\rightarrow 2PbO(s) + 2SO_2(g)}$$"
+      },
+      {
+        "heading": "Balancing by the half-reaction method",
+        "body": "Separate into oxidation and reduction half-reactions, balance non-$\\mathrm{O/H}$ atoms, add $\\mathrm{H_2O}$ for $\\mathrm{O}$ and $\\mathrm{H^+}$ for $\\mathrm{H}$ (in acidic medium), balance charge with $\\mathrm{e^-}$, equalize electrons, and add. In basic medium, neutralize each $\\mathrm{H^+}$ with $\\mathrm{OH^-}$ on both sides. Example: $$\\mathrm{6Fe^{2+} + Cr_2O_7^{2-} + 14H^+ \\rightarrow 6Fe^{3+} + 2Cr^{3+} + 7H_2O}$$"
+      }
+    ],
+    "figures": []
   },
   "questions": [
     {
@@ -216,19 +241,19 @@
       "options": [
         {
           "id": "chemistry-g12-u2-t1-q2-a",
-          "text": "Mg"
+          "text": "$\\mathrm{Mg}$"
         },
         {
           "id": "chemistry-g12-u2-t1-q2-b",
-          "text": "Zn"
+          "text": "$\\mathrm{Zn}$"
         },
         {
           "id": "chemistry-g12-u2-t1-q2-c",
-          "text": " $\\mathrm{Zn^{2+}}$"
+          "text": "$\\mathrm{Zn^{2+}}$"
         },
         {
           "id": "chemistry-g12-u2-t1-q2-d",
-          "text": " $\\mathrm{Mg^{2+}}$"
+          "text": "$\\mathrm{Mg^{2+}}$"
         }
       ],
       "correctOptionId": "chemistry-g12-u2-t1-q2-c",
@@ -270,23 +295,23 @@
       "options": [
         {
           "id": "chemistry-g12-u2-t1-q4-a",
-          "text": " $\\mathrm{H^+}$"
+          "text": "$\\mathrm{H^+}$"
         },
         {
           "id": "chemistry-g12-u2-t1-q4-b",
-          "text": " $\\mathrm{OH^-}$"
+          "text": "$\\mathrm{OH^-}$"
         },
         {
           "id": "chemistry-g12-u2-t1-q4-c",
-          "text": " $\\mathrm{H_2O}$"
+          "text": "$\\mathrm{H_2O}$"
         },
         {
           "id": "chemistry-g12-u2-t1-q4-d",
-          "text": " $\\mathrm{e^-}$"
+          "text": "$\\mathrm{e^-}$"
         }
       ],
       "correctOptionId": "chemistry-g12-u2-t1-q4-c",
-      "explanation": "Water is added to balance oxygen atoms; hydrogen ions are then used to balance hydrogen atoms.",
+      "explanation": "Water ($\\mathrm{H_2O}$) is added to balance oxygen atoms; hydrogen ions ($\\mathrm{H^+}$) are then used to balance hydrogen atoms.",
       "difficulty": "medium",
       "marks": 1
     },
@@ -313,7 +338,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u2-t1-q5-b",
-      "explanation": "The iron ion loses an electron and its oxidation number increases from +2 to +3.",
+      "explanation": "The iron ion loses an electron and its oxidation number increases from $+2$ to $+3$.",
       "difficulty": "easy",
       "marks": 1
     },

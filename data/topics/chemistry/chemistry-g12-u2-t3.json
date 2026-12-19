@@ -43,7 +43,7 @@
         "type": "example",
         "id": "cc-t3-ex1",
         "title": "Equations used in Faraday’s first law",
-        "content": "$Q = It$; $m = zQ$; $m = \\frac{EIt}{F}$; and, using $E = \\frac{M}{n}$, $m = \\frac{MIt}{nF}$. Here $m$ is mass, $Q$ is charge, $I$ is current in amperes, $t$ is time in seconds, $E$ is equivalent weight, $M$ is molar mass, $n$ is valence/electron number in the electrode reaction, and $F$ is the Faraday constant, given in the textbook as $96,500\\,\\mathrm{C}$."
+        "content": "$$\\mathrm{Q = It}$$ $$\\mathrm{m = zQ}$$ $$\\mathrm{m = \\frac{EIt}{F}}$$ Using $\\mathrm{E = \\frac{M}{n}}$, $$\\mathrm{m = \\frac{MIt}{nF}}$$ Here $m$ is mass, $Q$ is charge, $I$ is current in amperes ($\\mathrm{A}$), $t$ is time in seconds ($\\mathrm{s}$), $E$ is equivalent weight, $M$ is molar mass, $n$ is valence/electron number in the electrode reaction, and $F$ is the Faraday constant, given in the textbook as $96,500\\,\\mathrm{C}$."
       },
       {
         "type": "heading",
@@ -61,16 +61,16 @@
         "id": "cc-t3-l1",
         "ordered": false,
         "items": [
-          "For chlorine: $\\mathrm{2Cl^- \\rightarrow Cl_2 + 2e^-}$, so 2 mol electrons correspond to 1 mol $\\mathrm{Cl_2}$.",
-          "For magnesium: $\\mathrm{Mg^{2+} + 2e^- \\rightarrow Mg}$, so 2 mol electrons correspond to 1 mol Mg.",
-          "For aluminum: $\\mathrm{Al^{3+} + 3e^- \\rightarrow Al}$, so 3 mol electrons correspond to 1 mol Al."
+          "For chlorine: $$\\mathrm{2Cl^- \\rightarrow Cl_2 + 2e^-}$$ so $2\\,\\mathrm{mol}$ electrons correspond to $1\\,\\mathrm{mol}$ $\\mathrm{Cl_2}$.",
+          "For magnesium: $$\\mathrm{Mg^{2+} + 2e^- \\rightarrow Mg}$$ so $2\\,\\mathrm{mol}$ electrons correspond to $1\\,\\mathrm{mol}$ $\\mathrm{Mg}$.",
+          "For aluminum: $$\\mathrm{Al^{3+} + 3e^- \\rightarrow Al}$$ so $3\\,\\mathrm{mol}$ electrons correspond to $1\\,\\mathrm{mol}$ $\\mathrm{Al}$."
         ]
       },
       {
         "type": "example",
         "id": "cc-t3-ex2",
-        "title": "Textbook Example 2.4: calcium and chlorine from molten CaCl2",
-        "content": "For molten calcium chloride, the half-reactions are $\\mathrm{2Cl^- \\rightarrow Cl_2 + 2e^-}$ and $\\mathrm{Ca^{2+} + 2e^- \\rightarrow Ca}$. With $I=0.452\\,\\mathrm{A}$ and $t=1.5\\,\\mathrm{h}=5400\\,\\mathrm{s}$, $Q=It=2.44\\times10^3\\,\\mathrm{C}$. The amount of electrons is $Q/F=0.0253\\,\\mathrm{mol}$. Using the 2:1 electron-to-product ratios, the textbook obtains approximately $0.507\\,\\mathrm{g}$ Ca and $0.898\\,\\mathrm{g}$ $\\mathrm{Cl_2}$."
+        "title": "Textbook Example 2.4: calcium and chlorine from molten $\\mathrm{CaCl_2}$",
+        "content": "For molten calcium chloride ($\\mathrm{CaCl_2}$), the half-reactions are $$\\mathrm{2Cl^- \\rightarrow Cl_2 + 2e^-}$$ and $$\\mathrm{Ca^{2+} + 2e^- \\rightarrow Ca}$$ With $I = 0.452\\,\\mathrm{A}$ and $t = 1.5\\,\\mathrm{h} = 5400\\,\\mathrm{s}$, $$\\mathrm{Q = It = 2.44 \\times 10^3\\,C}$$ The amount of electrons is $Q/F = 0.0253\\,\\mathrm{mol}$. Using the $2:1$ electron-to-product ratios, the textbook obtains approximately $0.507\\,\\mathrm{g}$ $\\mathrm{Ca}$ and $0.898\\,\\mathrm{g}$ $\\mathrm{Cl_2}$."
       },
       {
         "type": "heading",
@@ -87,13 +87,13 @@
       {
         "type": "paragraph",
         "id": "cc-t3-p4",
-        "content": "For substances 1, 2 and 3, the law can be expressed as $\\frac{m_1}{E_1}=\\frac{m_2}{E_2}=\\frac{m_3}{E_3}$, where $m$ is the mass deposited or dissolved and $E$ is equivalent mass. Equivalent mass is molar mass divided by the number of electrons involved per ion in the electrode reaction."
+        "content": "For substances 1, 2, and 3, the law can be expressed as $$\\mathrm{\\frac{m_1}{E_1} = \\frac{m_2}{E_2} = \\frac{m_3}{E_3}}$$ where $m$ is the mass deposited or dissolved and $E$ is equivalent mass. Equivalent mass is molar mass divided by the number of electrons involved per ion in the electrode reaction."
       },
       {
         "type": "example",
         "id": "cc-t3-ex3",
         "title": "Textbook Example 2.5: copper and silver",
-        "content": "When CuSO4 and AgNO3 solutions are connected in series, the same charge passes through both. For silver, $E_{Ag}=108\\,\\mathrm{g/eq}$; for copper, $E_{Cu}=63.5/2=31.75\\,\\mathrm{g/eq}$. If $0.108\\,\\mathrm{g}$ Ag is deposited, then $m_{Cu}=E_{Cu}m_{Ag}/E_{Ag}=0.032\\,\\mathrm{g}$ Cu."
+        "content": "When $\\mathrm{CuSO_4}$ and $\\mathrm{AgNO_3}$ solutions are connected in series, the same charge passes through both. For silver ($\\mathrm{Ag}$), $E_{\\mathrm{Ag}} = 108\\,\\mathrm{g/eq}$; for copper ($\\mathrm{Cu}$), $E_{\\mathrm{Cu}} = 63.5/2 = 31.75\\,\\mathrm{g/eq}$. If $0.108\\,\\mathrm{g}$ $\\mathrm{Ag}$ is deposited, then $$\\mathrm{m_{Cu} = \\frac{E_{Cu} m_{Ag}}{E_{Ag}} = 0.032\\,g\\,Cu}$$"
       },
       {
         "type": "heading",
@@ -108,8 +108,8 @@
         "items": [
           "Write the electrode half-reaction and identify the number of electrons per mole of product.",
           "Convert time to seconds.",
-          "Calculate charge using $Q=It$.",
-          "Convert charge to moles of electrons using $n(e^-)=Q/F$.",
+          "Calculate charge using $\\mathrm{Q = It}$.",
+          "Convert charge to moles of electrons using $\\mathrm{n(e^-) = Q/F}$.",
           "Use the half-reaction mole ratio to calculate moles of product.",
           "Convert moles to mass or gas volume using the data supplied in the problem.",
           "For cells in series, use Faraday’s second law and equivalent masses."
@@ -129,10 +129,35 @@
           "The first law relates mass to charge passed.",
           "The second law compares masses produced by the same charge in different electrolytes.",
           "Use the balanced electrode reaction to determine electron stoichiometry.",
-          "Use seconds for time when applying $Q=It$."
+          "Use seconds for time when applying $\\mathrm{Q = It}$."
         ]
       }
     ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Quantitative aspects of electrolysis",
+        "body": "Section 2.3 explains how the quantity of material deposited or liberated at electrodes depends on the electrical charge passed through an electrolyte. The quantitative treatment described in the textbook was developed primarily by Michael Faraday in 1834. Textbook printed pages 80–85."
+      },
+      {
+        "heading": "Faraday’s first law of electrolysis",
+        "body": "When an electrolyte in molten or solution state is electrolyzed, the mass of a substance deposited or dissolved at an electrode is directly proportional to the quantity of electricity passed through the electrolyte: $$\\mathrm{Q = It}$$, $$\\mathrm{m = zQ}$$, $$\\mathrm{m = \\frac{EIt}{F} = \\frac{MIt}{nF}$$ where $F = 96,500\\,\\mathrm{C}$, $I$ is current in $\\mathrm{A}$, and $t$ is time in $\\mathrm{s}$."
+      },
+      {
+        "heading": "Using electrode equations to count electrons",
+        "body": "Identify the electrode half-reaction to determine moles of electrons per mole of product: $$\\mathrm{2Cl^- \\rightarrow Cl_2 + 2e^-}$$, $$\\mathrm{Mg^{2+} + 2e^- \\rightarrow Mg}$$, and $$\\mathrm{Al^{3+} + 3e^- \\rightarrow Al}$$. In molten $\\mathrm{CaCl_2}$ with $I = 0.452\\,\\mathrm{A}$ and $t = 5400\\,\\mathrm{s}$, $Q = 2.44 \\times 10^3\\,\\mathrm{C}$ ($0.0253\\,\\mathrm{mol\\,e^-}$), giving approximately $0.507\\,\\mathrm{g}$ $\\mathrm{Ca}$ and $0.898\\,\\mathrm{g}$ $\\mathrm{Cl_2}$."
+      },
+      {
+        "heading": "Faraday’s second law of electrolysis",
+        "body": "When the same quantity of electricity passes through different electrolytic solutions connected in series, the masses liberated or dissolved are proportional to their equivalent masses: $$\\mathrm{\\frac{m_1}{E_1} = \\frac{m_2}{E_2} = \\frac{m_3}{E_3}}$$ For $\\mathrm{CuSO_4}$ and $\\mathrm{AgNO_3}$ in series, if $0.108\\,\\mathrm{g}$ $\\mathrm{Ag}$ ($E_{\\mathrm{Ag}} = 108\\,\\mathrm{g/eq}$) is deposited, then $$\\mathrm{m_{Cu} = \\frac{31.75 \\times 0.108}{108} = 0.032\\,g\\,Cu}$$"
+      },
+      {
+        "heading": "A reliable calculation procedure",
+        "body": "1. Write the electrode half-reaction and count electrons per mole of product. 2. Convert time to seconds. 3. Calculate $\\mathrm{Q = It}$. 4. Convert charge to moles of electrons ($\\mathrm{n(e^-) = Q/F}$). 5. Use the half-reaction mole ratio to find moles of product. 6. Convert moles to mass or gas volume. 7. For cells in series, apply Faraday’s second law."
+      }
+    ],
+    "figures": []
   },
   "questions": [
     {
@@ -169,23 +194,23 @@
       "options": [
         {
           "id": "chemistry-g12-u2-t3-q2-a",
-          "text": "$Q=I/t$"
+          "text": "$\\mathrm{Q = I/t}$"
         },
         {
           "id": "chemistry-g12-u2-t3-q2-b",
-          "text": "$Q=It$"
+          "text": "$\\mathrm{Q = It}$"
         },
         {
           "id": "chemistry-g12-u2-t3-q2-c",
-          "text": "$Q=t/I$"
+          "text": "$\\mathrm{Q = t/I}$"
         },
         {
           "id": "chemistry-g12-u2-t3-q2-d",
-          "text": "$Q=F/I$"
+          "text": "$\\mathrm{Q = F/I}$"
         }
       ],
       "correctOptionId": "chemistry-g12-u2-t3-q2-b",
-      "explanation": "Electric charge is current multiplied by time: $Q=It$.",
+      "explanation": "Electric charge is current multiplied by time: $\\mathrm{Q = It}$.",
       "difficulty": "easy",
       "marks": 1
     },
@@ -208,18 +233,18 @@
         },
         {
           "id": "chemistry-g12-u2-t3-q3-d",
-          "text": "$6.02\\times10^{23}\\,\\mathrm{C}$"
+          "text": "$6.02 \\times 10^{23}\\,\\mathrm{C}$"
         }
       ],
       "correctOptionId": "chemistry-g12-u2-t3-q3-b",
-      "explanation": "The textbook gives the Faraday constant as 96,500 coulombs.",
+      "explanation": "The textbook gives the Faraday constant as $96,500\\,\\mathrm{C}$.",
       "difficulty": "easy",
       "marks": 1
     },
     {
       "id": "chemistry-g12-u2-t3-q4",
       "type": "single_choice",
-      "text": "For $\\mathrm{Al^{3+}+3e^-\\rightarrow Al}$, how many moles of electrons are needed to deposit one mole of aluminum?",
+      "text": "For $\\mathrm{Al^{3+} + 3e^- \\rightarrow Al}$, how many moles of electrons are needed to deposit one mole of aluminum ($\\mathrm{Al}$)?",
       "options": [
         {
           "id": "chemistry-g12-u2-t3-q4-a",
@@ -239,7 +264,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u2-t3-q4-c",
-      "explanation": "The half-reaction shows that three electrons are required for each aluminum ion reduced.",
+      "explanation": "The half-reaction shows that three electrons are required for each aluminum ($\\mathrm{Al}$) ion reduced.",
       "difficulty": "medium",
       "marks": 1
     },
@@ -273,23 +298,23 @@
     {
       "id": "chemistry-g12-u2-t3-q6",
       "type": "single_choice",
-      "text": "Two cells in series deposit silver and copper. If equal charge passes through them, which relation is correct?",
+      "text": "Two cells in series deposit silver ($\\mathrm{Ag}$) and copper ($\\mathrm{Cu}$). If equal charge passes through them, which relation is correct?",
       "options": [
         {
           "id": "chemistry-g12-u2-t3-q6-a",
-          "text": "$m_{Ag}=m_{Cu}$"
+          "text": "$\\mathrm{m_{Ag} = m_{Cu}}$"
         },
         {
           "id": "chemistry-g12-u2-t3-q6-b",
-          "text": "$m_{Ag}/E_{Ag}=m_{Cu}/E_{Cu}$"
+          "text": "$\\mathrm{m_{Ag}/E_{Ag} = m_{Cu}/E_{Cu}}$"
         },
         {
           "id": "chemistry-g12-u2-t3-q6-c",
-          "text": "$m_{Ag}E_{Ag}=m_{Cu}E_{Cu}$"
+          "text": "$\\mathrm{m_{Ag}E_{Ag} = m_{Cu}E_{Cu}}$"
         },
         {
           "id": "chemistry-g12-u2-t3-q6-d",
-          "text": "$m_{Ag}/m_{Cu}=E_{Cu}/E_{Ag}$"
+          "text": "$\\mathrm{m_{Ag}/m_{Cu} = E_{Cu}/E_{Ag}}$"
         }
       ],
       "correctOptionId": "chemistry-g12-u2-t3-q6-b",

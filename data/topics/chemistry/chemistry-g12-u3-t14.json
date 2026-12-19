@@ -51,7 +51,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t14-p4",
-        "content": "The paper sheet is pressed, dried and finished to achieve the required thickness, surface and quality."
+        "content": "The paper sheet is pressed, dried, and finished to achieve the required thickness, surface, and quality."
       }
     ]
   },
@@ -71,7 +71,7 @@
       },
       {
         "heading": "Finishing",
-        "body": "The paper sheet is pressed, dried and finished to achieve the required thickness, surface and quality."
+        "body": "The paper sheet is pressed, dried, and finished to achieve the required thickness, surface, and quality."
       }
     ],
     "figures": []
@@ -88,15 +88,15 @@
         },
         {
           "id": "chemistry-g12-u3-t14-q1-b",
-          "text": "To melt silica sand and limestone into glass"
+          "text": "To melt silica sand ($\\mathrm{SiO_2}$) and limestone ($\\mathrm{CaCO_3}$) into glass"
         },
         {
           "id": "chemistry-g12-u3-t14-q1-c",
-          "text": "To oxidize ammonia over platinum at $850\\,\\mathrm{^\\circ C}$"
+          "text": "To oxidize ammonia ($\\mathrm{NH_3}$) over platinum ($\\mathrm{Pt}$) at $850\\,^{\\circ}\\mathrm{C}$"
         },
         {
           "id": "chemistry-g12-u3-t14-q1-d",
-          "text": "To crystallize sucrose from sugarcane syrup"
+          "text": "To crystallize sucrose ($\\mathrm{C_{12}H_{22}O_{11}}$) from sugarcane syrup"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t14-q1-a",
@@ -119,7 +119,7 @@
         },
         {
           "id": "chemistry-g12-u3-t14-q2-c",
-          "text": "The pulp is reacted with concentrated sulphuric acid"
+          "text": "The pulp is reacted with concentrated sulphuric acid ($\\mathrm{H_2SO_4}$)"
         },
         {
           "id": "chemistry-g12-u3-t14-q2-d",
@@ -146,11 +146,11 @@
         },
         {
           "id": "chemistry-g12-u3-t14-q3-c",
-          "text": "Pulp is burned with sulphur to make sulphur dioxide"
+          "text": "Pulp is burned with sulphur ($\\mathrm{S}$) to make sulphur dioxide ($\\mathrm{SO_2}$)"
         },
         {
           "id": "chemistry-g12-u3-t14-q3-d",
-          "text": "Pulp is converted into sodium carbonate by calcination"
+          "text": "Pulp is converted into sodium carbonate ($\\mathrm{Na_2CO_3}$) by calcination"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t14-q3-a",

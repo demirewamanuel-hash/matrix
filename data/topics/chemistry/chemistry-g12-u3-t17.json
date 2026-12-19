@@ -19,7 +19,16 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t17-p1",
-        "content": "Ethanol can be manufactured by fermentation of sugar-containing materials using microorganisms. The fermented liquid is subsequently distilled to separate and concentrate ethanol."
+        "content": "Ethanol ($\\mathrm{C_2H_5OH}$) can be manufactured by fermentation of sugar-containing materials using microorganisms. The fermented liquid is subsequently distilled to separate and concentrate ethanol.",
+        "figure": {
+          "id": "chemistry-g12-u3-t17-f1",
+          "src": "/figures/figure-3.16-p60.png",
+          "alt": "Separation of ethanol by distillation.",
+          "caption": "Figure 3.16. Separation of ethanol by distillation.",
+          "figureNumber": "Figure 3.16",
+          "sourcePage": 60,
+          "source": "Grade 12 Chemistry, Unit 3"
+        }
       },
       {
         "type": "heading",
@@ -30,7 +39,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t17-p2",
-        "content": "Sugar is converted into ethanol and carbon dioxide by yeast under suitable conditions: C6H12O6 -> 2C2H5OH + 2CO2. The textbook includes a laboratory experiment for preparing ethanol from sugar."
+        "content": "Sugar ($\\mathrm{C_6H_{12}O_6}$) is converted into ethanol ($\\mathrm{C_2H_5OH}$) and carbon dioxide ($\\mathrm{CO_2}$) by yeast under suitable conditions: $$\\mathrm{C_6H_{12}O_6 \\rightarrow 2C_2H_5OH + 2CO_2}$$ The textbook includes a laboratory experiment for preparing ethanol from sugar."
       },
       {
         "type": "heading",
@@ -41,7 +50,16 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t17-p3",
-        "content": "The textbook describes barley and hops as raw materials for beer. Wine production involves crushing fruit; the liquid obtained is called must and is fermented."
+        "content": "The textbook describes barley and hops as raw materials for beer. Wine production involves crushing fruit; the liquid obtained is called must and is fermented.",
+        "figure": {
+          "id": "chemistry-g12-u3-t17-f2",
+          "src": "/figures/figure-3.17-p62.png",
+          "alt": "Schematic diagram showing major steps of wine beverage production.",
+          "caption": "Figure 3.17. Schematic diagram showing major steps of wine beverage production.",
+          "figureNumber": "Figure 3.17",
+          "sourcePage": 62,
+          "source": "Grade 12 Chemistry, Unit 3"
+        }
       },
       {
         "type": "heading",
@@ -52,7 +70,16 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t17-p4",
-        "content": "Liquor contains a higher percentage of pure alcohol than beer and wine. Araki is described as a locally prepared Ethiopian alcoholic beverage produced in many areas."
+        "content": "Liquor contains a higher percentage of pure alcohol than beer and wine. Araki is described as a locally prepared Ethiopian alcoholic beverage produced in many areas.",
+        "figure": {
+          "id": "chemistry-g12-u3-t17-f3",
+          "src": "/figures/figure-3.18-p63.png",
+          "alt": "Preparation of local Araki.",
+          "caption": "Figure 3.18. Preparation of local Araki.",
+          "figureNumber": "Figure 3.18",
+          "sourcePage": 63,
+          "source": "Grade 12 Chemistry, Unit 3"
+        }
       }
     ]
   },
@@ -60,11 +87,11 @@
     "sections": [
       {
         "heading": "Industrial ethanol",
-        "body": "Ethanol can be manufactured by fermentation of sugar-containing materials using microorganisms. The fermented liquid is subsequently distilled to separate and concentrate ethanol."
+        "body": "Ethanol ($\\mathrm{C_2H_5OH}$) can be manufactured by fermentation of sugar-containing materials using microorganisms. The fermented liquid is subsequently distilled to separate and concentrate ethanol."
       },
       {
         "heading": "Fermentation",
-        "body": "Sugar is converted into ethanol and carbon dioxide by yeast under suitable conditions: $\\mathrm{C_6H_{12}O_6 \\rightarrow 2C_2H_5OH + 2CO_2}$. The textbook includes a laboratory experiment for preparing ethanol from sugar."
+        "body": "Sugar ($\\mathrm{C_6H_{12}O_6}$) is converted into ethanol ($\\mathrm{C_2H_5OH}$) and carbon dioxide ($\\mathrm{CO_2}$) by yeast under suitable conditions: $$\\mathrm{C_6H_{12}O_6 \\rightarrow 2C_2H_5OH + 2CO_2}$$ The textbook includes a laboratory experiment for preparing ethanol from sugar."
       },
       {
         "heading": "Beer and wine",
@@ -77,25 +104,31 @@
     ],
     "figures": [
       {
-        "src": "assets/figure-3.16-p60.png",
+        "id": "chemistry-g12-u3-t17-f1",
+        "sectionId": "chemistry-g12-u3-t17-p1",
+        "src": "/figures/figure-3.16-p60.png",
         "alt": "Separation of ethanol by distillation.",
-        "caption": "Separation of ethanol by distillation.",
+        "caption": "Figure 3.16. Separation of ethanol by distillation.",
         "figureNumber": "Figure 3.16",
         "sourcePage": 60,
         "source": "Grade 12 Chemistry, Unit 3"
       },
       {
-        "src": "assets/figure-3.17-p62.png",
+        "id": "chemistry-g12-u3-t17-f2",
+        "sectionId": "chemistry-g12-u3-t17-p3",
+        "src": "/figures/figure-3.17-p62.png",
         "alt": "Schematic diagram showing major steps of wine beverage production.",
-        "caption": "Schematic diagram showing major steps of wine beverage production.",
+        "caption": "Figure 3.17. Schematic diagram showing major steps of wine beverage production.",
         "figureNumber": "Figure 3.17",
         "sourcePage": 62,
         "source": "Grade 12 Chemistry, Unit 3"
       },
       {
-        "src": "assets/figure-3.18-p63.png",
+        "id": "chemistry-g12-u3-t17-f3",
+        "sectionId": "chemistry-g12-u3-t17-p4",
+        "src": "/figures/figure-3.18-p63.png",
         "alt": "Preparation of local Araki.",
-        "caption": "Preparation of local Araki.",
+        "caption": "Figure 3.18. Preparation of local Araki.",
         "figureNumber": "Figure 3.18",
         "sourcePage": 63,
         "source": "Grade 12 Chemistry, Unit 3"
@@ -106,7 +139,7 @@
     {
       "id": "chemistry-g12-u3-t17-q1",
       "type": "single_choice",
-      "text": "Which chemical equation represents the conversion of simple sugar into ethanol and carbon dioxide by yeast during fermentation?",
+      "text": "Which chemical equation represents the conversion of simple sugar into ethanol ($\\mathrm{C_2H_5OH}$) and carbon dioxide ($\\mathrm{CO_2}$) by yeast during fermentation?",
       "options": [
         {
           "id": "chemistry-g12-u3-t17-q1-a",

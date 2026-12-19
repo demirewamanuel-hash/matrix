@@ -19,7 +19,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t12-p1",
-        "content": "The principal raw materials include limestone, clay and silica sand. These provide calcium, silica, aluminium and iron-containing compounds."
+        "content": "The principal raw materials include limestone ($\\mathrm{CaCO_3}$), clay, and silica sand ($\\mathrm{SiO_2}$). These provide calcium ($\\mathrm{Ca}$), silica ($\\mathrm{Si}$), aluminium ($\\mathrm{Al}$), and iron-containing compounds."
       },
       {
         "type": "heading",
@@ -30,7 +30,16 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t12-p2",
-        "content": "Raw materials are crushed, proportioned, mixed and heated in a kiln. High-temperature reactions produce a mixture of calcium silicates and aluminates."
+        "content": "Raw materials are crushed, proportioned, mixed, and heated in a kiln. High-temperature reactions produce a mixture of calcium silicates and aluminates.",
+        "figure": {
+          "id": "chemistry-g12-u3-t12-f1",
+          "src": "/figures/figure-3.14-p47.png",
+          "alt": "Cement manufacturing process.",
+          "caption": "Figure 3.14. Cement manufacturing process.",
+          "figureNumber": "Figure 3.14",
+          "sourcePage": 47,
+          "source": "Grade 12 Chemistry, Unit 3"
+        }
       },
       {
         "type": "heading",
@@ -52,7 +61,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t12-p4",
-        "content": "Cement is a mixture of compounds formed from lime and materials containing silica, alumina and iron oxides. The textbook contrasts cement with glass in terms of composition and manufacture."
+        "content": "Cement is a mixture of compounds formed from lime ($\\mathrm{CaO}$) and materials containing silica ($\\mathrm{SiO_2}$), alumina ($\\mathrm{Al_2O_3}$), and iron oxides ($\\mathrm{Fe_2O_3}$). The textbook contrasts cement with glass in terms of composition and manufacture."
       }
     ]
   },
@@ -60,11 +69,11 @@
     "sections": [
       {
         "heading": "Raw materials",
-        "body": "The principal raw materials include limestone, clay and silica sand. These provide calcium, silica, aluminium and iron-containing compounds."
+        "body": "The principal raw materials include limestone ($\\mathrm{CaCO_3}$), clay, and silica sand ($\\mathrm{SiO_2}$). These provide calcium ($\\mathrm{Ca}$), silica ($\\mathrm{Si}$), aluminium ($\\mathrm{Al}$), and iron-containing compounds."
       },
       {
         "heading": "Preparation and heating",
-        "body": "Raw materials are crushed, proportioned, mixed and heated in a kiln. High-temperature reactions produce a mixture of calcium silicates and aluminates."
+        "body": "Raw materials are crushed, proportioned, mixed, and heated in a kiln. High-temperature reactions produce a mixture of calcium silicates and aluminates."
       },
       {
         "heading": "Clinker and finishing",
@@ -72,14 +81,16 @@
       },
       {
         "heading": "Composition",
-        "body": "Cement is a mixture of compounds formed from lime and materials containing silica, alumina and iron oxides. The textbook contrasts cement with glass in terms of composition and manufacture."
+        "body": "Cement is a mixture of compounds formed from lime ($\\mathrm{CaO}$) and materials containing silica ($\\mathrm{SiO_2}$), alumina ($\\mathrm{Al_2O_3}$), and iron oxides ($\\mathrm{Fe_2O_3}$). The textbook contrasts cement with glass in terms of composition and manufacture."
       }
     ],
     "figures": [
       {
-        "src": "assets/figure-3.14-p47.png",
+        "id": "chemistry-g12-u3-t12-f1",
+        "sectionId": "chemistry-g12-u3-t12-p2",
+        "src": "/figures/figure-3.14-p47.png",
         "alt": "Cement manufacturing process.",
-        "caption": "Cement manufacturing process.",
+        "caption": "Figure 3.14. Cement manufacturing process.",
         "figureNumber": "Figure 3.14",
         "sourcePage": 47,
         "source": "Grade 12 Chemistry, Unit 3"
@@ -90,19 +101,19 @@
     {
       "id": "chemistry-g12-u3-t12-q1",
       "type": "single_choice",
-      "text": "Which principal raw materials are used to manufacture cement and supply calcium, silica, aluminium, and iron compounds?",
+      "text": "Which principal raw materials are used to manufacture cement and supply calcium ($\\mathrm{Ca}$), silica ($\\mathrm{Si}$), aluminium ($\\mathrm{Al}$), and iron ($\\mathrm{Fe}$) compounds?",
       "options": [
         {
           "id": "chemistry-g12-u3-t12-q1-a",
-          "text": "Limestone, clay, and silica sand"
+          "text": "Limestone ($\\mathrm{CaCO_3}$), clay, and silica sand ($\\mathrm{SiO_2}$)"
         },
         {
           "id": "chemistry-g12-u3-t12-q1-b",
-          "text": "Ammonia, nitric acid, and phosphoric acid"
+          "text": "Ammonia ($\\mathrm{NH_3}$), nitric acid ($\\mathrm{HNO_3}$), and phosphoric acid ($\\mathrm{H_3PO_4}$)"
         },
         {
           "id": "chemistry-g12-u3-t12-q1-c",
-          "text": "Brine, sulphur, and vanadium(V) oxide"
+          "text": "Brine ($\\mathrm{NaCl(aq)}$), sulphur ($\\mathrm{S}$), and vanadium(V) oxide ($\\mathrm{V_2O_5}$)"
         },
         {
           "id": "chemistry-g12-u3-t12-q1-d",
@@ -110,7 +121,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t12-q1-a",
-      "explanation": "Cement manufacture relies on raw materials such as limestone, clay, and silica sand to provide calcium, silica, aluminium, and iron-containing compounds.",
+      "explanation": "Cement manufacture relies on raw materials such as limestone ($\\mathrm{CaCO_3}$), clay, and silica sand ($\\mathrm{SiO_2}$) to provide calcium, silica, aluminium, and iron-containing compounds.",
       "difficulty": "easy",
       "marks": 1
     },
@@ -125,11 +136,11 @@
         },
         {
           "id": "chemistry-g12-u3-t12-q2-b",
-          "text": "Pure liquid ammonia"
+          "text": "Pure liquid ammonia ($\\mathrm{NH_3}$)"
         },
         {
           "id": "chemistry-g12-u3-t12-q2-c",
-          "text": "Solid sodium bicarbonate"
+          "text": "Solid sodium bicarbonate ($\\mathrm{NaHCO_3}$)"
         },
         {
           "id": "chemistry-g12-u3-t12-q2-d",

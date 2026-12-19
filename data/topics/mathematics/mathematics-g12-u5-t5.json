@@ -22,7 +22,7 @@
         "type": "definition",
         "id": "u5t5-2",
         "title": "Principal",
-        "content": "The principal is the capital originally invested or the amount borrowed."
+        "content": "The principal ($P$) is the capital originally invested or the amount borrowed."
       },
       {
         "type": "definition",
@@ -34,7 +34,7 @@
         "type": "definition",
         "id": "u5t5-4",
         "title": "Term of loan",
-        "content": "The term of a loan is the length of time for which the loan is made."
+        "content": "The term of a loan ($t$) is the length of time for which the loan is made."
       },
       {
         "type": "heading",
@@ -45,24 +45,24 @@
       {
         "type": "formula",
         "id": "u5t5-6",
-        "content": "I = Prt, where I is simple interest, P is principal, r is the annual interest rate expressed as a decimal, and t is time in years."
+        "content": "$$I = Prt$$ where $I$ is simple interest, $P$ is principal, $r$ is the annual interest rate expressed as a decimal, and $t$ is time in years."
       },
       {
         "type": "formula",
         "id": "u5t5-7",
-        "content": "A = P + I = P(1 + rt), where A is the accumulated or future value."
+        "content": "$$A = P + I = P(1 + rt)$$ where $A$ is the accumulated or future value."
       },
       {
         "type": "example",
         "id": "u5t5-8",
         "title": "Simple-interest loan",
-        "content": "Ashamo borrows Birr 18,500 at 9.5% simple interest for 2 years. I = 18,500 × 0.095 × 2 = Birr 3,515. The future value is 18,500 + 3,515 = Birr 22,015."
+        "content": "Ashamo borrows Birr $18{,}500$ at $9.5\\%$ simple interest for $2$ years. $I = 18{,}500 \\times 0.095 \\times 2 = \\text{Birr } 3{,}515$. The future value is $A = 18{,}500 + 3{,}515 = \\text{Birr } 22{,}015$."
       },
       {
         "type": "example",
         "id": "u5t5-9",
         "title": "Finding the loan term",
-        "content": "For a principal of Birr 20,000, annual rate 8%, and interest Birr 320, t = I/(Pr) = 320/(20,000 × 0.08) = 0.2 year."
+        "content": "For a principal of Birr $20{,}000$, annual rate $8\\%$, and interest Birr $320$, $t = \\frac{I}{Pr} = \\frac{320}{20{,}000 \\times 0.08} = 0.2\\text{ year}$."
       }
     ]
   },
@@ -70,81 +70,81 @@
     {
       "id": "mathematics-g12-u5-t5-q1",
       "type": "single_choice",
-      "text": "Ashamo borrows Birr 18,500 at 9.5% simple interest for 2 years. How much interest does he pay?",
+      "text": "Ashamo borrows Birr $18{,}500$ at $9.5\\%$ simple interest for $2$ years. How much interest does he pay?",
       "options": [
         {
           "id": "mathematics-g12-u5-t5-q1-a",
-          "text": "Birr 1,757.50"
+          "text": "Birr $1{,}757.50$"
         },
         {
           "id": "mathematics-g12-u5-t5-q1-b",
-          "text": "Birr 3,515"
+          "text": "Birr $3{,}515$"
         },
         {
           "id": "mathematics-g12-u5-t5-q1-c",
-          "text": "Birr 18,500"
+          "text": "Birr $18{,}500$"
         },
         {
           "id": "mathematics-g12-u5-t5-q1-d",
-          "text": "Birr 22,015"
+          "text": "Birr $22{,}015$"
         }
       ],
       "correctOptionId": "mathematics-g12-u5-t5-q1-b",
-      "explanation": "Using I = Prt: 18,500 × 0.095 × 2 = Birr 3,515.",
+      "explanation": "Using $I = Prt$: $18{,}500 \\times 0.095 \\times 2 = \\text{Birr } 3{,}515$.",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u5-t5-q2",
       "type": "single_choice",
-      "text": "What is the future value of a Birr 18,500 loan after 2 years at 9.5% simple interest?",
+      "text": "What is the future value of a Birr $18{,}500$ loan after $2$ years at $9.5\\%$ simple interest?",
       "options": [
         {
           "id": "mathematics-g12-u5-t5-q2-a",
-          "text": "Birr 18,500"
+          "text": "Birr $18{,}500$"
         },
         {
           "id": "mathematics-g12-u5-t5-q2-b",
-          "text": "Birr 20,257.50"
+          "text": "Birr $20{,}257.50$"
         },
         {
           "id": "mathematics-g12-u5-t5-q2-c",
-          "text": "Birr 22,015"
+          "text": "Birr $22{,}015$"
         },
         {
           "id": "mathematics-g12-u5-t5-q2-d",
-          "text": "Birr 25,515"
+          "text": "Birr $25{,}515$"
         }
       ],
       "correctOptionId": "mathematics-g12-u5-t5-q2-c",
-      "explanation": "The interest is Birr 3,515. Therefore A = P + I = 18,500 + 3,515 = Birr 22,015.",
+      "explanation": "The interest is Birr $3{,}515$. Therefore $A = P + I = 18{,}500 + 3{,}515 = \\text{Birr } 22{,}015$.",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u5-t5-q3",
       "type": "single_choice",
-      "text": "A principal of Birr 20,000 earns Birr 320 simple interest at 8% per year. What is the loan term?",
+      "text": "A principal of Birr $20{,}000$ earns Birr $320$ simple interest at $8\\%$ per year. What is the loan term?",
       "options": [
         {
           "id": "mathematics-g12-u5-t5-q3-a",
-          "text": "0.1 year"
+          "text": "$0.1\\text{ year}$"
         },
         {
           "id": "mathematics-g12-u5-t5-q3-b",
-          "text": "0.2 year"
+          "text": "$0.2\\text{ year}$"
         },
         {
           "id": "mathematics-g12-u5-t5-q3-c",
-          "text": "0.4 year"
+          "text": "$0.4\\text{ year}$"
         },
         {
           "id": "mathematics-g12-u5-t5-q3-d",
-          "text": "2 years"
+          "text": "$2\\text{ years}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u5-t5-q3-b",
-      "explanation": "t = I/(Pr) = 320/(20,000 × 0.08) = 0.2 year.",
+      "explanation": "$t = \\frac{I}{Pr} = \\frac{320}{20{,}000 \\times 0.08} = 0.2\\text{ year}$.",
       "difficulty": "medium",
       "marks": 1
     },

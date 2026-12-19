@@ -2,30 +2,121 @@
   "id": "mathematics-g9-u1-t1",
   "unitId": "mathematics-g9-u1",
   "title": "Introduction to Number Systems",
-  "description": "Explore the main sets of numbers and how each set extends the one before it. This demonstration topic introduces the vocabulary used throughout the number systems unit.",
+  "description": "Explore the main sets of numbers and how each set extends the one before it. This introductory topic establishes the vocabulary used throughout the number systems unit.",
   "learningObjectives": [
-    "Identify natural numbers, whole numbers, integers, and rational numbers",
-    "Describe how each number set extends the previous one",
-    "Place integers on a number line"
+    "Identify natural numbers ($\\mathbb{N}$), whole numbers ($\\mathbb{W}$), integers ($\\mathbb{Z}$), and rational numbers ($\\mathbb{Q}$).",
+    "Describe how each number set extends the previous one.",
+    "Place integers on a number line."
   ],
   "notes": {
     "sections": [
-      { "type": "heading", "id": "ns-h1", "level": 2, "content": "Sets of numbers" },
-      { "type": "paragraph", "id": "ns-p1", "content": "Numbers are grouped into sets. Each set contains the one before it, so every natural number is a whole number, every whole number is an integer, and every integer is a rational number." },
-      { "type": "definition", "id": "ns-d1", "title": "Natural numbers", "content": "The counting numbers 1, 2, 3, 4, and so on. Zero and negative numbers are not natural numbers." },
-      { "type": "definition", "id": "ns-d2", "title": "Whole numbers", "content": "The natural numbers together with zero: 0, 1, 2, 3, and so on." },
-      { "type": "definition", "id": "ns-d3", "title": "Integers", "content": "The whole numbers and their negatives: ..., -2, -1, 0, 1, 2, and so on." },
-      { "type": "heading", "id": "ns-h2", "level": 3, "content": "How the sets relate" },
-      { "type": "formula", "id": "ns-f1", "content": "\\mathbb{N} \\subset \\mathbb{W} \\subset \\mathbb{Z} \\subset \\mathbb{Q}" },
-      { "type": "list", "id": "ns-l1", "ordered": false, "items": [
-        "$\\mathbb{N}$: natural numbers",
-        "$\\mathbb{W}$: whole numbers",
-        "$\\mathbb{Z}$: integers",
-        "$\\mathbb{Q}$: rational numbers"
-      ] },
-      { "type": "example", "id": "ns-e1", "title": "Classifying 7", "content": "The number 7 is a natural number, a whole number, an integer, and a rational number, because $7 = \\frac{7}{1}$." },
-      { "type": "callout", "id": "ns-c1", "title": "Zero is not natural", "content": "Zero belongs to the whole numbers and the integers, but it is not a natural number in this course.", "variant": "important" }
+      {
+        "type": "heading",
+        "id": "ns-h1",
+        "level": 2,
+        "content": "Sets of Numbers"
+      },
+      {
+        "type": "paragraph",
+        "id": "ns-p1",
+        "content": "Numbers are grouped into sets. Each set contains the one before it. Therefore, every natural number is a whole number, every whole number is an integer, and every integer is a rational number."
+      },
+      {
+        "type": "definition",
+        "id": "ns-d1",
+        "title": "Natural Numbers ($\\mathbb{N}$)",
+        "content": "Natural numbers are the counting numbers: $1, 2, 3, 4, \\ldots$. Zero and negative numbers are not included in the natural numbers in this course."
+      },
+      {
+        "type": "definition",
+        "id": "ns-d2",
+        "title": "Whole Numbers ($\\mathbb{W}$)",
+        "content": "Whole numbers consist of the natural numbers together with zero: $0, 1, 2, 3, 4, \\ldots$."
+      },
+      {
+        "type": "definition",
+        "id": "ns-d3",
+        "title": "Integers ($\\mathbb{Z}$)",
+        "content": "Integers include all whole numbers and their negative counterparts: $\\ldots, -3, -2, -1, 0, 1, 2, 3, \\ldots$."
+      },
+      {
+        "type": "definition",
+        "id": "ns-d4",
+        "title": "Sequence Term ($a_{n}$)",
+        "content": "In an indexed sequence $(a_{n})_{n \\ge 1}$, the symbol $a_{n}$ represents the term at position $n$. For example, an arithmetic sequence uses $a_{n} = a_{1} + (n - 1)d$, while a geometric sequence uses $a_{n} = a_{1}r^{n - 1}$."
+      },
+      {
+        "type": "paragraph",
+        "id": "ns-p2",
+        "content": "The notation $a_{n}$ does not represent a particular number set. Its meaning depends on the mathematical context: a sequence term, a decimal digit position such as $0.a_{1}a_{2}a_{3}\\ldots$, or a polynomial coefficient such as $a_{n}x^{n}$."
+      },
+      {
+        "type": "heading",
+        "id": "ns-h2",
+        "level": 3,
+        "content": "How the Number Sets Relate"
+      },
+      {
+        "type": "formula",
+        "id": "ns-f1",
+        "content": "$$\\mathbb{N} \\subset \\mathbb{W} \\subset \\mathbb{Z} \\subset \\mathbb{Q}$$"
+      },
+      {
+        "type": "list",
+        "id": "ns-l1",
+        "ordered": false,
+        "items": [
+          "$\\mathbb{N}$: Natural numbers.",
+          "$\\mathbb{W}$: Whole numbers.",
+          "$\\mathbb{Z}$: Integers.",
+          "$\\mathbb{Q}$: Rational numbers."
+        ]
+      },
+      {
+        "type": "list",
+        "id": "ns-l2",
+        "ordered": false,
+        "items": [
+          "Sequence term ($a_{n}$): The term at position $n$ in a sequence.",
+          "Decimal digit position: A digit after the decimal point, as in $0.a_{1}a_{2}a_{3}\\ldots$.",
+          "Polynomial coefficient ($a_{n}$): The coefficient of $x^{n}$ in the expression $a_{n}x^{n}$."
+        ]
+      },
+      {
+        "type": "example",
+        "id": "ns-e1",
+        "title": "Example: Classifying the Number $7$",
+        "content": "The number $7$ belongs to all four number sets because it is a natural number, a whole number, an integer, and a rational number. Its rational representation is $$7 = \\frac{7}{1}$$ Therefore, $7 \\in \\mathbb{N}$, $7 \\in \\mathbb{W}$, $7 \\in \\mathbb{Z}$, and $7 \\in \\mathbb{Q}$."
+      },
+      {
+        "type": "callout",
+        "id": "ns-c1",
+        "title": "Important: Zero Is Not a Natural Number",
+        "content": "In this course, zero belongs to the whole numbers and integers, but it is not considered a natural number. Therefore, $0 \\in \\mathbb{W}$, $0 \\in \\mathbb{Z}$, and $0 \\notin \\mathbb{N}$.",
+        "variant": "important"
+      }
     ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Sets of Numbers and Their Extensions",
+        "body": "Number sets extend one another. Natural numbers are extended by adding zero to form whole numbers. Adding negative numbers gives integers, and expressing integers as fractions allows them to belong to the rational numbers."
+      },
+      {
+        "heading": "Sequence and Subscript Notation",
+        "body": "An indexed sequence can be represented as $(a_{n})_{n \\ge 1}$, where $a_{n}$ represents the term at position $n$. The same subscript notation can also represent decimal digit positions or polynomial coefficients, depending on the context."
+      },
+      {
+        "heading": "Subset Hierarchy",
+        "body": "The relationship between the four number sets is $$\\mathbb{N} \\subset \\mathbb{W} \\subset \\mathbb{Z} \\subset \\mathbb{Q}$$ For example, the number $7$ belongs to all four sets because it can be expressed as the fraction $\\frac{7}{1}$."
+      },
+      {
+        "heading": "The Special Case of Zero",
+        "body": "In this course, zero is included in the whole numbers and integers but excluded from the natural numbers: $0 \\in \\mathbb{W}$, $0 \\in \\mathbb{Z}$, and $0 \\notin \\mathbb{N}$."
+      }
+    ],
+    "figures": []
   },
   "questions": [
     {
@@ -33,13 +124,25 @@
       "type": "single_choice",
       "text": "Which set of numbers contains zero?",
       "options": [
-        { "id": "mathematics-g9-u1-t1-q1-a", "text": "Natural numbers" },
-        { "id": "mathematics-g9-u1-t1-q1-b", "text": "Positive integers" },
-        { "id": "mathematics-g9-u1-t1-q1-c", "text": "Whole numbers" },
-        { "id": "mathematics-g9-u1-t1-q1-d", "text": "Prime numbers" }
+        {
+          "id": "mathematics-g9-u1-t1-q1-a",
+          "text": "Natural numbers ($\\mathbb{N}$)"
+        },
+        {
+          "id": "mathematics-g9-u1-t1-q1-b",
+          "text": "Positive integers ($\\mathbb{Z}^+$)"
+        },
+        {
+          "id": "mathematics-g9-u1-t1-q1-c",
+          "text": "Whole numbers ($\\mathbb{W}$)"
+        },
+        {
+          "id": "mathematics-g9-u1-t1-q1-d",
+          "text": "Prime numbers ($\\mathbb{P}$)"
+        }
       ],
       "correctOptionId": "mathematics-g9-u1-t1-q1-c",
-      "explanation": "Whole numbers are the natural numbers together with zero. Natural numbers and positive integers start at 1, and prime numbers are greater than 1.",
+      "explanation": "Whole numbers consist of the natural numbers together with zero. Natural numbers and positive integers start at $1$, while prime numbers are integers greater than $1$.",
       "difficulty": "easy",
       "marks": 1
     },
@@ -48,28 +151,52 @@
       "type": "single_choice",
       "text": "Which of the following is an integer but not a natural number?",
       "options": [
-        { "id": "mathematics-g9-u1-t1-q2-a", "text": "$\\frac{3}{4}$" },
-        { "id": "mathematics-g9-u1-t1-q2-b", "text": "$-5$" },
-        { "id": "mathematics-g9-u1-t1-q2-c", "text": "$2.5$" },
-        { "id": "mathematics-g9-u1-t1-q2-d", "text": "$\\pi$" }
+        {
+          "id": "mathematics-g9-u1-t1-q2-a",
+          "text": "$\\frac{3}{4}$"
+        },
+        {
+          "id": "mathematics-g9-u1-t1-q2-b",
+          "text": "$-5$"
+        },
+        {
+          "id": "mathematics-g9-u1-t1-q2-c",
+          "text": "$2.5$"
+        },
+        {
+          "id": "mathematics-g9-u1-t1-q2-d",
+          "text": "$\\pi$"
+        }
       ],
       "correctOptionId": "mathematics-g9-u1-t1-q2-b",
-      "explanation": "$-5$ is a whole number with a negative sign, so it is an integer. It is not a natural number because natural numbers are positive counting numbers.",
+      "explanation": "$-5$ is an integer because it is a negative whole number. However, it is not a natural number because natural numbers are positive counting numbers in this course.",
       "difficulty": "easy",
       "marks": 1
     },
     {
       "id": "mathematics-g9-u1-t1-q3",
       "type": "single_choice",
-      "text": "Which statement is true?",
+      "text": "Which of the following statements is true?",
       "options": [
-        { "id": "mathematics-g9-u1-t1-q3-a", "text": "Every integer is a natural number." },
-        { "id": "mathematics-g9-u1-t1-q3-b", "text": "Every natural number is a whole number." },
-        { "id": "mathematics-g9-u1-t1-q3-c", "text": "Zero is a natural number." },
-        { "id": "mathematics-g9-u1-t1-q3-d", "text": "Negative numbers are whole numbers." }
+        {
+          "id": "mathematics-g9-u1-t1-q3-a",
+          "text": "Every integer is a natural number ($\\mathbb{Z} \\subset \\mathbb{N}$)."
+        },
+        {
+          "id": "mathematics-g9-u1-t1-q3-b",
+          "text": "Every natural number is a whole number ($\\mathbb{N} \\subset \\mathbb{W}$)."
+        },
+        {
+          "id": "mathematics-g9-u1-t1-q3-c",
+          "text": "Zero is a natural number ($0 \\in \\mathbb{N}$)."
+        },
+        {
+          "id": "mathematics-g9-u1-t1-q3-d",
+          "text": "Negative numbers belong to the whole numbers."
+        }
       ],
       "correctOptionId": "mathematics-g9-u1-t1-q3-b",
-      "explanation": "The natural numbers are contained in the whole numbers. Integers include negatives and zero, and negative numbers are not whole numbers.",
+      "explanation": "Every natural number is a whole number, so $\\mathbb{N} \\subset \\mathbb{W}$. Integers also include negative numbers and zero, which are not natural numbers. Negative numbers do not belong to the whole numbers.",
       "difficulty": "medium",
       "marks": 1
     }

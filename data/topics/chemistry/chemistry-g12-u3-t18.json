@@ -20,7 +20,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t18-p1",
-        "content": "Soap is produced from vegetable oils or animal fats and an alkali. Sodium hydroxide is used for hard soap, while potassium hydroxide can be used for soft soap."
+        "content": "Soap is produced from vegetable oils or animal fats and an alkali. Sodium hydroxide ($\\mathrm{NaOH}$) is used for hard soap, while potassium hydroxide ($\\mathrm{KOH}$) can be used for soft soap."
       },
       {
         "type": "heading",
@@ -31,7 +31,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t18-p2",
-        "content": "Fats or oils react with a strong alkali to produce glycerol and salts of fatty acids (soap). A simplified representation is fat + 3NaOH -> glycerol + 3RCOONa, where R represents a hydrocarbon chain."
+        "content": "Fats or oils react with a strong alkali to produce glycerol and salts of fatty acids (soap). A simplified representation is $$\\mathrm{fat + 3NaOH \\rightarrow glycerol + 3RCOONa}$$ where $\\mathrm{R}$ represents a hydrocarbon chain."
       },
       {
         "type": "heading",
@@ -42,7 +42,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t18-p3",
-        "content": "Soap molecules have a water-attracting ionic end and an oil-attracting hydrocarbon end. They help disperse grease in water by forming aggregates that can be rinsed away. Detergents also contain molecules with hydrophilic and hydrophobic regions and can clean under conditions where soap is less effective."
+        "content": "Soap molecules have a water-attracting (hydrophilic) ionic end and an oil-attracting (hydrophobic) hydrocarbon chain. They help disperse grease in water by forming aggregates (micelles) that can be rinsed away. Detergents also contain molecules with hydrophilic and hydrophobic regions and can clean under conditions where soap is less effective."
       },
       {
         "type": "heading",
@@ -53,7 +53,13 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t18-p4",
-        "content": "The unit includes preparation of soap using available resources. Strong alkalis are corrosive; careful handling and appropriate protection are necessary."
+        "content": "The unit includes preparation of soap using available resources. Strong alkalis such as $\\mathrm{NaOH}$ and $\\mathrm{KOH}$ are corrosive; careful handling and appropriate protection are necessary.",
+        "figure": {
+          "id": "chemistry-g12-u3-t18-f1",
+          "src": "/figures/figure-3.19-p66.png",
+          "alt": "Flow chart showing the soap-making process.",
+          "caption": "Figure 3.19. Flow chart showing the soap-making process."
+        }
       }
     ]
   },
@@ -61,29 +67,28 @@
     "sections": [
       {
         "heading": "Soap raw materials",
-        "body": "Soap is produced from vegetable oils or animal fats and an alkali. Sodium hydroxide is used for hard soap, while potassium hydroxide can be used for soft soap."
+        "body": "Soap is produced from vegetable oils or animal fats and an alkali. Sodium hydroxide ($\\mathrm{NaOH}$) is used for hard soap, while potassium hydroxide ($\\mathrm{KOH}$) can be used for soft soap."
       },
       {
         "heading": "Saponification",
-        "body": "Fats or oils react with a strong alkali to produce glycerol and salts of fatty acids (soap). A simplified representation is $\\mathrm{fat + 3NaOH \\rightarrow glycerol + 3RCOONa}$, where $R$ represents a hydrocarbon chain."
+        "body": "Fats or oils react with a strong alkali to produce glycerol and salts of fatty acids (soap). A simplified representation is $$\\mathrm{fat + 3NaOH \\rightarrow glycerol + 3RCOONa}$$ where $\\mathrm{R}$ represents a hydrocarbon chain."
       },
       {
         "heading": "Cleaning action",
-        "body": "Soap molecules have a water-attracting ionic end and an oil-attracting hydrocarbon end. They help disperse grease in water by forming aggregates that can be rinsed away. Detergents also contain molecules with hydrophilic and hydrophobic regions and can clean under conditions where soap is less effective."
+        "body": "Soap molecules have a water-attracting (hydrophilic) ionic end and an oil-attracting (hydrophobic) hydrocarbon chain. They help disperse grease in water by forming aggregates (micelles) that can be rinsed away. Detergents also contain molecules with hydrophilic and hydrophobic regions and can clean under conditions where soap is less effective."
       },
       {
         "heading": "Small-scale preparation and safety",
-        "body": "The unit includes preparation of soap using available resources. Strong alkalis are corrosive; careful handling and appropriate protection are necessary."
+        "body": "The unit includes preparation of soap using available resources. Strong alkalis such as $\\mathrm{NaOH}$ and $\\mathrm{KOH}$ are corrosive; careful handling and appropriate protection are necessary."
       }
     ],
     "figures": [
       {
-        "src": "assets/figure-3.19-p66.png",
+        "id": "chemistry-g12-u3-t18-f1",
+        "sectionId": "chemistry-g12-u3-t18-p4",
+        "src": "/figures/figure-3.19-p66.png",
         "alt": "Flow chart showing the soap-making process.",
-        "caption": "Flow chart showing the soap-making process.",
-        "figureNumber": "Figure 3.19",
-        "sourcePage": 66,
-        "source": "Grade 12 Chemistry, Unit 3"
+        "caption": "Figure 3.19. Flow chart showing the soap-making process."
       }
     ]
   },
@@ -91,19 +96,19 @@
     {
       "id": "chemistry-g12-u3-t18-q1",
       "type": "single_choice",
-      "text": "What products are formed when fats or oils undergo saponification with sodium hydroxide?",
+      "text": "What products are formed when fats or oils undergo saponification with sodium hydroxide ($\\mathrm{NaOH}$)?",
       "options": [
         {
           "id": "chemistry-g12-u3-t18-q1-a",
-          "text": "Glycerol and salts of fatty acids (soap)"
+          "text": "Glycerol and salts of fatty acids (soap, $\\mathrm{RCOO^-Na^+}$)"
         },
         {
           "id": "chemistry-g12-u3-t18-q1-b",
-          "text": "Ethanol and carbon dioxide"
+          "text": "Ethanol ($\\mathrm{C_2H_5OH}$) and carbon dioxide ($\\mathrm{CO_2}$)"
         },
         {
           "id": "chemistry-g12-u3-t18-q1-c",
-          "text": "Oleum and sulphur dioxide"
+          "text": "Oleum ($\\mathrm{H_2S_2O_7}$) and sulphur dioxide ($\\mathrm{SO_2}$)"
         },
         {
           "id": "chemistry-g12-u3-t18-q1-d",
@@ -130,15 +135,15 @@
         },
         {
           "id": "chemistry-g12-u3-t18-q2-c",
-          "text": "Concentrated sulphuric acid for both hard and soft soap"
+          "text": "Concentrated sulphuric acid ($\\mathrm{H_2SO_4}$) for both hard and soft soap"
         },
         {
           "id": "chemistry-g12-u3-t18-q2-d",
-          "text": "Limestone for both hard and soft soap"
+          "text": "Limestone ($\\mathrm{CaCO_3}$) for both hard and soft soap"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t18-q2-a",
-      "explanation": "Sodium hydroxide is used for hard soap, whereas potassium hydroxide can be used for soft soap.",
+      "explanation": "Sodium hydroxide ($\\mathrm{NaOH}$) is used for hard soap, whereas potassium hydroxide ($\\mathrm{KOH}$) can be used for soft soap.",
       "difficulty": "medium",
       "marks": 1
     },
@@ -149,7 +154,7 @@
       "options": [
         {
           "id": "chemistry-g12-u3-t18-q3-a",
-          "text": "They have a water-attracting (hydrophilic) end and an oil-attracting (hydrophobic) hydrocarbon end that help disperse grease so it can be rinsed away"
+          "text": "They have a water-attracting (hydrophilic) end and an oil-attracting (hydrophobic) hydrocarbon chain ($\\mathrm{R}$) that help disperse grease so it can be rinsed away"
         },
         {
           "id": "chemistry-g12-u3-t18-q3-b",
@@ -157,7 +162,7 @@
         },
         {
           "id": "chemistry-g12-u3-t18-q3-c",
-          "text": "They convert grease into solid limestone"
+          "text": "They convert grease into solid limestone ($\\mathrm{CaCO_3}$)"
         },
         {
           "id": "chemistry-g12-u3-t18-q3-d",

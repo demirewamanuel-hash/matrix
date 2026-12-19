@@ -36,38 +36,55 @@
       {
         "type": "paragraph",
         "id": "ab-u1-p030",
-        "content": "For acetic acid, $CH_{3}COOH(aq) + H_{2}O(l) \\rightleftharpoons CH_{3}COO^{-}(aq) + H_{3}O^{+}(aq)$. Adding $HCl$ supplies $H_{3}O^{+}$, which is already a product in the acetic-acid equilibrium. By Le Châtelier’s principle, the equilibrium shifts to the left and the degree of ionization of acetic acid decreases. (Printed pp. 32–33.)"
+        "content": "For acetic acid: $$\\mathrm{CH_3COOH(aq) + H_2O(l) \\rightleftharpoons CH_3COO^-(aq) + H_3O^+(aq)}$$ Adding $\\mathrm{HCl}$ supplies $\\mathrm{H_3O^+}$, which is already a product in the acetic-acid equilibrium. By Le Châtelier’s principle, the equilibrium shifts to the left and the degree of ionization of acetic acid decreases. (Printed pp. 32–33.)"
       },
       {
         "type": "paragraph",
         "id": "ab-u1-p031",
-        "content": "A second example is mixing acetic acid with sodium acetate. Both provide $CH_{3}COO^{-}$ ions in solution. The added common acetate ion suppresses the ionization of acetic acid. (Printed p. 33.)"
+        "content": "A second example is mixing acetic acid ($\\mathrm{CH_3COOH}$) with sodium acetate ($\\mathrm{CH_3COONa}$). Both provide $\\mathrm{CH_3COO^-}$ ions in solution. The added common acetate ion suppresses the ionization of acetic acid. (Printed p. 33.)"
       },
       {
         "type": "example",
         "id": "ab-u1-ex15",
         "title": "Textbook Example 1.7: common-ion calculation",
-        "content": "A solution is $0.10\\,\\mathrm{M}$ in both $CH_{3}COOH$ and $HCl$. $HCl$ ionizes completely, giving $0.10\\,\\mathrm{M}$ $H_{3}O^{+}$ and $0.10\\,\\mathrm{M}$ $Cl^{-}$. Chloride is a spectator ion. Applying $K_{a}$ for acetic acid with the initial common-ion concentration gives $x = [CH_{3}COO^{-}] \\approx 1.8 \\times 10^{-5}\\,\\mathrm{M}$ and $[H_{3}O^{+}] \\approx 0.100018\\,\\mathrm{M}$. (Printed pp. 33–34.)"
+        "content": "A solution is $0.10\\,\\mathrm{M}$ in both $\\mathrm{CH_3COOH}$ and $\\mathrm{HCl}$. $\\mathrm{HCl}$ ionizes completely, giving $0.10\\,\\mathrm{M}$ $\\mathrm{H_3O^+}$ and $0.10\\,\\mathrm{M}$ $\\mathrm{Cl^-}$ (a spectator ion). With $K_a = 1.8 \\times 10^{-5}$ and letting $x = [\\mathrm{CH_3COO^-}]$: $$\\mathrm{K_a = \\frac{(0.10 + x)(x)}{0.10 - x} \\approx \\frac{0.10 x}{0.10} = 1.8 \\times 10^{-5}}$$ $$\\mathrm{x = [CH_3COO^-] \\approx 1.8 \\times 10^{-5}\\,M}$$ $$\\mathrm{[H_3O^+] \\approx 0.10 + 1.8 \\times 10^{-5} = 0.100018\\,M}$$ (Printed pp. 33–34.)"
       }
     ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Common Ion Effect and Buffer Solution",
+        "body": "Le Châtelier’s principle governs shifts in ionic equilibria and underlies buffer action and the Henderson–Hasselbalch equations."
+      },
+      {
+        "heading": "The Common-Ion Effect",
+        "body": "Adding a common ion such as $\\mathrm{H_3O^+}$ (from $\\mathrm{HCl}$) or $\\mathrm{CH_3COO^-}$ (from sodium acetate) shifts $$\\mathrm{CH_3COOH(aq) + H_2O(l) \\rightleftharpoons CH_3COO^-(aq) + H_3O^+(aq)}$$ to the left, suppressing weak-acid ionization."
+      },
+      {
+        "heading": "Worked Common-Ion Example",
+        "body": "In $0.10\\,\\mathrm{M}$ $\\mathrm{CH_3COOH}$ with $0.10\\,\\mathrm{M}$ $\\mathrm{HCl}$ ($K_a = 1.8 \\times 10^{-5}$), $$\\mathrm{K_a = \\frac{(0.10 + x)(x)}{0.10 - x} \\approx 1.8 \\times 10^{-5}}$$ yields $[\\mathrm{CH_3COO^-}] \\approx 1.8 \\times 10^{-5}\\,\\mathrm{M}$ and $[\\mathrm{H_3O^+}] \\approx 0.100018\\,\\mathrm{M}$."
+      }
+    ],
+    "figures": []
   },
   "questions": [
     {
       "id": "chemistry-g12-u1-t10-q1",
       "type": "single_choice",
-      "text": "Adding $HCl$ to an acetic-acid equilibrium mixture decreases acetic-acid ionization because:",
+      "text": "Adding $\\mathrm{HCl}$ to an acetic-acid equilibrium mixture decreases acetic-acid ionization because:",
       "options": [
         {
           "id": "chemistry-g12-u1-t10-q1-a",
-          "text": "$HCl$ removes acetate ions."
+          "text": "$\\mathrm{HCl}$ removes acetate ions."
         },
         {
           "id": "chemistry-g12-u1-t10-q1-b",
-          "text": "$HCl$ supplies the common ion $H_{3}O^{+}$ and shifts equilibrium left."
+          "text": "$\\mathrm{HCl}$ supplies the common ion $\\mathrm{H_3O^+}$ and shifts equilibrium left."
         },
         {
           "id": "chemistry-g12-u1-t10-q1-c",
-          "text": "$HCl$ is a weak base."
+          "text": "$\\mathrm{HCl}$ is a weak base."
         },
         {
           "id": "chemistry-g12-u1-t10-q1-d",
@@ -75,7 +92,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t10-q1-b",
-      "explanation": "$HCl$ ionizes to give $H_{3}O^{+}$, a product in the acetic-acid ionization equation; the common-ion effect shifts the equilibrium left.",
+      "explanation": "$\\mathrm{HCl}$ ionizes to give $\\mathrm{H_3O^+}$, a product in the acetic-acid ionization equation; the common-ion effect shifts the equilibrium left.",
       "difficulty": "medium",
       "marks": 1
     },
@@ -86,23 +103,23 @@
       "options": [
         {
           "id": "chemistry-g12-u1-t10-q2-a",
-          "text": "Acetate is the common ion and shifts the equilibrium left."
+          "text": "Acetate ($\\mathrm{CH_3COO^-}$) is the common ion and shifts the equilibrium left."
         },
         {
           "id": "chemistry-g12-u1-t10-q2-b",
-          "text": "Acetate reacts with water to form $H_{3}O^{+}$."
+          "text": "Acetate reacts with water to form $\\mathrm{H_3O^+}$."
         },
         {
           "id": "chemistry-g12-u1-t10-q2-c",
-          "text": "It increases $K_{a}$."
+          "text": "It increases $K_a$."
         },
         {
           "id": "chemistry-g12-u1-t10-q2-d",
-          "text": "It removes $H_{3}O^{+}$."
+          "text": "It removes $\\mathrm{H_3O^+}$."
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t10-q2-a",
-      "explanation": "Sodium acetate supplies acetate, already a product in the acetic-acid equilibrium, shifting it left by the common-ion effect.",
+      "explanation": "Sodium acetate supplies acetate ($\\mathrm{CH_3COO^-}$), already a product in the acetic-acid equilibrium, shifting it left by the common-ion effect.",
       "difficulty": "medium",
       "marks": 1
     },

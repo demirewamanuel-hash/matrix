@@ -30,13 +30,13 @@
       {
         "type": "definition",
         "id": "ab-u1-d19",
-        "content": "A weak organic acid (represented as $HIn$) or weak organic base (represented as $In^{-}$) whose color depends on the $\\mathrm{pH}$ of the solution.",
+        "content": "A weak organic acid (represented as $\\mathrm{HIn}$) or weak organic base (represented as $\\mathrm{In^-}$) whose color depends on the $\\mathrm{pH}$ of the solution.",
         "title": "Acid–base indicator"
       },
       {
         "type": "paragraph",
         "id": "ab-u1-p047",
-        "content": "For the indicator equilibrium $HIn + H_{2}O \\rightleftharpoons H_{3}O^{+} + In^{-}$, the non-ionized form $HIn$ has the acid color and the ionized form $In^{-}$ has the base color. In an acidic solution, the higher hydronium concentration shifts the equilibrium to the left, so the acid color predominates. In a basic solution, the equilibrium shifts to the right, so the base color predominates. (Printed pp. 42–43.)"
+        "content": "For the indicator equilibrium $$\\mathrm{HIn + H_2O \\rightleftharpoons H_3O^+ + In^-}$$ the non-ionized form $\\mathrm{HIn}$ has the acid color and the ionized form $\\mathrm{In^-}$ has the base color. In an acidic solution, the higher hydronium concentration shifts the equilibrium to the left, so the acid color predominates. In a basic solution, the equilibrium shifts to the right, so the base color predominates. (Printed pp. 42–43.)"
       },
       {
         "type": "paragraph",
@@ -44,21 +44,52 @@
         "content": "Indicators are commonly supplied as solutions; a few drops are added during titration. Indicator solution can also be used to impregnate porous paper, which becomes $\\mathrm{pH}$ test paper when dried and later moistened by a test solution. (Printed p. 43.)"
       },
       {
-        "type": "paragraph",
-        "id": "ab-u1-p049",
-        "content": "Table 1.5 on printed p. 43 lists common indicators and their color-transition ranges:"
-      },
-      {
-        "type": "list",
-        "id": "ab-u1-l07",
-        "ordered": false,
-        "items": [
-          "Methyl violet: yellow in acid, violet in base; $\\mathrm{pH}$ range 0.0–1.6.",
-          "Methyl orange: red in acid, yellow in base; $\\mathrm{pH}$ range 3.2–4.4.",
-          "Bromcresol green: yellow in acid, blue in base; $\\mathrm{pH}$ range 3.8–5.4.",
-          "Methyl red: red in acid, yellow in base; $\\mathrm{pH}$ range 4.8–6.0.",
-          "Litmus: red in acid, blue in base; $\\mathrm{pH}$ range 5.0–8.0.",
-          "Phenolphthalein: colorless in acid, pink in base; $\\mathrm{pH}$ range 8.2–10.0."
+        "type": "table",
+        "id": "ab-u1-t02",
+        "title": "Table 1.5: Common acid–base indicators and transition ranges (printed p. 43)",
+        "headers": [
+          "Indicator",
+          "Acid Color",
+          "Base Color",
+          "$\\mathrm{pH}$ Transition Range"
+        ],
+        "rows": [
+          [
+            "Methyl violet",
+            "Yellow",
+            "Violet",
+            "0.0–1.6"
+          ],
+          [
+            "Methyl orange",
+            "Red",
+            "Yellow",
+            "3.2–4.4"
+          ],
+          [
+            "Bromcresol green",
+            "Yellow",
+            "Blue",
+            "3.8–5.4"
+          ],
+          [
+            "Methyl red",
+            "Red",
+            "Yellow",
+            "4.8–6.0"
+          ],
+          [
+            "Litmus",
+            "Red",
+            "Blue",
+            "5.0–8.0"
+          ],
+          [
+            "Phenolphthalein",
+            "Colorless",
+            "Pink",
+            "8.2–10.0"
+          ]
         ]
       },
       {
@@ -66,16 +97,95 @@
         "id": "ab-u1-p050",
         "content": "The transition ranges are also shown in Figure 1.5, reproducing the ranges and color descriptions listed in Table 1.5.",
         "figure": {
+          "id": "chemistry-g12-u1-t13-f1",
           "src": "/figures/fig-1-6-indicator-transition-ranges.png",
           "alt": "Horizontal range chart for methyl violet, methyl orange, bromcresol green, methyl red, litmus and phenolphthalein showing their textbook $\\mathrm{pH}$ transition intervals and color changes.",
-          "caption": "Figure 1.5. Indicator color-transition intervals from Table 1.5."
+          "caption": "Figure 1.5. Indicator color-transition intervals from Table 1.5.",
+          "figureNumber": "Figure 1.5",
+          "sourcePage": 43,
+          "source": "Grade 12 Chemistry, Unit 1"
         }
       },
       {
         "type": "example",
         "id": "ab-u1-ex19",
         "title": "Textbook Example 1.10: $\\mathrm{pH}$ of an acetic-acid/acetate buffer",
-        "content": "For a buffer containing $0.40\\,\\mathrm{M}$ $CH_{3}COOH$ and $0.20\\,\\mathrm{M}$ $CH_{3}COO^{-}$, with $K_{a} = 1.8 \\times 10^{-5}$, the textbook calculates $[H_{3}O^{+}] = K_{a} \\times \\frac{[CH_{3}COOH]}{[CH_{3}COO^{-}]} = 3.6 \\times 10^{-5}\\,\\mathrm{M}$. Therefore $\\mathrm{pH} = -\\log(3.6 \\times 10^{-5}) = 4.44$, so the solution is acidic. (Printed p. 43.)"
+        "content": "For a buffer containing $0.40\\,\\mathrm{M}$ $\\mathrm{CH_3COOH}$ and $0.20\\,\\mathrm{M}$ $\\mathrm{CH_3COO^-}$, with $K_a = 1.8 \\times 10^{-5}$: $$\\mathrm{[H_3O^+] = K_a \\times \\frac{[CH_3COOH]}{[CH_3COO^-]} = (1.8 \\times 10^{-5}) \\times \\frac{0.40}{0.20} = 3.6 \\times 10^{-5}\\,M}$$ $$\\mathrm{pH = -\\log(3.6 \\times 10^{-5}) = 4.44}$$ so the solution is acidic. (Printed p. 43.)"
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Indicator Equilibrium and Color Shifts",
+        "body": "For $$\\mathrm{HIn + H_2O \\rightleftharpoons H_3O^+ + In^-}$$ higher $[\\mathrm{H_3O^+}]$ shifts equilibrium left (acid color $\\mathrm{HIn}$), whereas lower $[\\mathrm{H_3O^+}]$ shifts equilibrium right (base color $\\mathrm{In^-}$)."
+      },
+      {
+        "heading": "Common Indicators and Transition Ranges",
+        "table": {
+          "id": "ab-u1-t02-content",
+          "title": "Table 1.5: Common acid–base indicators and transition ranges",
+          "headers": [
+            "Indicator",
+            "Acid Color",
+            "Base Color",
+            "$\\mathrm{pH}$ Transition Range"
+          ],
+          "rows": [
+            [
+              "Methyl violet",
+              "Yellow",
+              "Violet",
+              "0.0–1.6"
+            ],
+            [
+              "Methyl orange",
+              "Red",
+              "Yellow",
+              "3.2–4.4"
+            ],
+            [
+              "Bromcresol green",
+              "Yellow",
+              "Blue",
+              "3.8–5.4"
+            ],
+            [
+              "Methyl red",
+              "Red",
+              "Yellow",
+              "4.8–6.0"
+            ],
+            [
+              "Litmus",
+              "Red",
+              "Blue",
+              "5.0–8.0"
+            ],
+            [
+              "Phenolphthalein",
+              "Colorless",
+              "Pink",
+              "8.2–10.0"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Worked Buffer $\\mathrm{pH}$ Example",
+        "body": "For $0.40\\,\\mathrm{M}$ $\\mathrm{CH_3COOH}$ and $0.20\\,\\mathrm{M}$ $\\mathrm{CH_3COO^-}$ ($K_a = 1.8 \\times 10^{-5}$), $[\\mathrm{H_3O^+}] = 3.6 \\times 10^{-5}\\,\\mathrm{M}$ and $\\mathrm{pH} = 4.44$."
+      }
+    ],
+    "figures": [
+      {
+        "id": "chemistry-g12-u1-t13-f1",
+        "sectionId": "ab-u1-p050",
+        "src": "/figures/fig-1-6-indicator-transition-ranges.png",
+        "alt": "Horizontal range chart for methyl violet, methyl orange, bromcresol green, methyl red, litmus and phenolphthalein showing their textbook $\\mathrm{pH}$ transition intervals and color changes.",
+        "caption": "Figure 1.5. Indicator color-transition intervals from Table 1.5.",
+        "figureNumber": "Figure 1.5",
+        "sourcePage": 43,
+        "source": "Grade 12 Chemistry, Unit 1"
       }
     ]
   },
@@ -137,7 +247,7 @@
     {
       "id": "chemistry-g12-u1-t13-q3",
       "type": "single_choice",
-      "text": "For the indicator equilibrium $HIn + H_{2}O \\rightleftharpoons H_{3}O^{+} + In^{-}$, the non-ionized form $HIn$ has the:",
+      "text": "For the indicator equilibrium $$\\mathrm{HIn + H_2O \\rightleftharpoons H_3O^+ + In^-}$$ the non-ionized form $\\mathrm{HIn}$ has the:",
       "options": [
         {
           "id": "chemistry-g12-u1-t13-q3-a",
@@ -157,7 +267,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t13-q3-b",
-      "explanation": "The non-ionized form $HIn$ has the acid color; in acid the equilibrium shifts left so the acid color predominates.",
+      "explanation": "The non-ionized form $\\mathrm{HIn}$ has the acid color; in acid the equilibrium shifts left so the acid color predominates.",
       "difficulty": "easy",
       "marks": 1
     }

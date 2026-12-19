@@ -20,25 +20,156 @@
       {
         "type": "paragraph",
         "id": "lp-t8-p1",
-        "content": "In manufacturing problems, the decision is how many units of different products should be produced and sold. Each product may require labor, machine hours, finishing time, or warehouse space. The goal in the textbook examples is to maximize profit while respecting the available resources."
+        "content": "In **manufacturing problems**, the decision is how many units of different products should be produced and sold. Each product may require labor, machine hours, finishing time, or warehouse space. The goal in the textbook examples is to maximize profit while respecting the available resources."
       },
       {
         "type": "example",
         "id": "lp-t8-e1",
         "title": "Office furniture models A and B",
-        "content": "A furniture company produces models A and B. Model A requires 9 labor hours for fabrication and 1 hour for finishing. Model B requires 12 hours for fabrication and 3 hours for finishing. Available time is 180 fabrication hours and 30 finishing hours. Profit is Birr 8,000 per A and Birr 12,000 per B. Let $x$ and $y$ be weekly quantities. The model is to maximize $Z=8000x+12000y$ subject to $9x+12y\\leq180$, $x+3y\\leq30$, and $x,y\\geq0$. The feasible region has vertices $(0,0)$, $(0,10)$, $(12,6)$, and $(20,0)$. Evaluating the objective at these points gives 0, 120,000, 168,000, and 160,000. The maximum profit is Birr 168,000 when 12 units of A and 6 units of B are produced (Figure 4.18)."
+        "content": "A furniture company produces models A and B. Let $x$ and $y$ be the weekly quantities of models A and B, respectively.\n- **Objective function:** Maximize $Z = 8000x + 12000y$\n- **Fabrication constraint:** $9x + 12y \\leq 180$\n- **Finishing constraint:** $x + 3y \\leq 30$\n- **Non-negativity:** $x \\geq 0$, $y \\geq 0$\n\nThe maximum weekly profit is **Birr $168{,}000$** when $12$ units of Model A and $6$ units of Model B are produced (Figure 4.18)."
+      },
+      {
+        "type": "table",
+        "id": "lp-t8-t1",
+        "headers": [
+          "Product / Capacity",
+          "Fabrication (hr)",
+          "Finishing (hr)",
+          "Unit Profit (Birr)"
+        ],
+        "rows": [
+          [
+            "Model A ($x$)",
+            "$9$",
+            "$1$",
+            "$8{,}000$"
+          ],
+          [
+            "Model B ($y$)",
+            "$12$",
+            "$3$",
+            "$12{,}000$"
+          ],
+          [
+            "Available Capacity",
+            "$\\leq 180$",
+            "$\\leq 30$",
+            "Maximize $Z = 8000x + 12000y$"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "id": "lp-t8-t2",
+        "headers": [
+          "Vertex $(x, y)$",
+          "Profit Calculation ($Z = 8000x + 12000y$)",
+          "Weekly Profit (Birr)"
+        ],
+        "rows": [
+          [
+            "$(0, 0)$",
+            "$8000(0) + 12000(0)$",
+            "$0$"
+          ],
+          [
+            "$(0, 10)$",
+            "$8000(0) + 12000(10)$",
+            "$120{,}000$"
+          ],
+          [
+            "$(12, 6)$",
+            "$8000(12) + 12000(6)$",
+            "$168{,}000$ (max)"
+          ],
+          [
+            "$(20, 0)$",
+            "$8000(20) + 12000(0)$",
+            "$160{,}000$"
+          ]
+        ]
       },
       {
         "type": "example",
         "id": "lp-t8-e2",
         "title": "M13 and M14 car models",
-        "content": "An XY car manufacturer makes M13 and M14 models. Profit is Birr 20,000 per M13 and Birr 10,000 per M14. Assembly requirements are 150 and 60 hours; painting and finishing requirements are 50 and 40 hours; checking and testing requirements are 10 and 20 hours. The monthly capacities are 30,000 assembly hours, 13,000 painting/finishing hours, and 5,000 checking/testing hours. Let $x$ and $y$ be monthly quantities. The constraints are $150x+60y\\leq30000$, $50x+40y\\leq13000$, $10x+20y\\leq5000$, and $x,y\\geq0$. The objective is to maximize $Z=20000x+10000y$. The feasible-region vertices are $O(0,0)$, $A(0,250)$, $B(100,200)$, $C(140,150)$, and $D(200,0)$. The profit values are 0, 2,500,000, 4,000,000, 4,300,000, and 4,000,000. The maximum is Birr 4,300,000 at point C, producing 140 M13 cars and 150 M14 cars (Figure 4.19)."
+        "content": "An XY car manufacturer produces M13 ($x$) and M14 ($y$) models each month.\n- **Objective function:** Maximize $Z = 20000x + 10000y$\n- **Assembly constraint:** $150x + 60y \\leq 30000$\n- **Painting/finishing constraint:** $50x + 40y \\leq 13000$\n- **Checking/testing constraint:** $10x + 20y \\leq 5000$\n- **Non-negativity:** $x \\geq 0$, $y \\geq 0$\n\nThe maximum monthly profit is **Birr $4{,}300{,}000$** at point $C(140, 150)$, producing $140$ M13 cars and $150$ M14 cars (Figure 4.19)."
+      },
+      {
+        "type": "table",
+        "id": "lp-t8-t3",
+        "headers": [
+          "Model / Capacity",
+          "Assembly (hr)",
+          "Painting/Finishing (hr)",
+          "Checking/Testing (hr)",
+          "Unit Profit (Birr)"
+        ],
+        "rows": [
+          [
+            "M13 ($x$)",
+            "$150$",
+            "$50$",
+            "$10$",
+            "$20{,}000$"
+          ],
+          [
+            "M14 ($y$)",
+            "$60$",
+            "$40$",
+            "$20$",
+            "$10{,}000$"
+          ],
+          [
+            "Monthly Capacity",
+            "$\\leq 30{,}000$",
+            "$\\leq 13{,}000$",
+            "$\\leq 5{,}000$",
+            "Maximize $Z$"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "id": "lp-t8-t4",
+        "headers": [
+          "Vertex",
+          "Coordinates $(x, y)$",
+          "Monthly Profit ($Z = 20000x + 10000y$)"
+        ],
+        "rows": [
+          [
+            "$O$",
+            "$(0, 0)$",
+            "Birr $0$"
+          ],
+          [
+            "$A$",
+            "$(0, 250)$",
+            "Birr $2{,}500{,}000$"
+          ],
+          [
+            "$B$",
+            "$(100, 200)$",
+            "Birr $4{,}000{,}000$"
+          ],
+          [
+            "$C$",
+            "$(140, 150)$",
+            "Birr $4{,}300{,}000$ (max)"
+          ],
+          [
+            "$D$",
+            "$(200, 0)$",
+            "Birr $4{,}000{,}000$"
+          ]
+        ]
       },
       {
         "type": "callout",
         "id": "lp-t8-c1",
         "title": "Production graphs",
-        "content": "Figure 4.18 (textbook p.278; visual asset `figure_4_18.jpg`) shows the furniture production feasible region and its vertices. Figure 4.19 (p.280; `figure_4_19.jpg`) shows the three-resource car production model and feasible region.",
+        "content": "Figure 4.18 (textbook p. 278; visual asset `figure_4_18.jpg`) shows the furniture production feasible region and its vertices. Figure 4.19 (p. 280; `figure_4_19.jpg`) shows the three-resource car production model and feasible region.",
         "variant": "important"
       },
       {
@@ -52,9 +183,9 @@
         "id": "lp-t8-l1",
         "ordered": false,
         "items": [
-          "Exercise 4.10(1): Two products P1 and P2 use three machines M1, M2, and M3. Selling prices are Birr 12 and Birr 27; machine capacities are 15, 14, and 12 hours per day. Processing times for P1 are 9, 6, and 10 minutes; processing times for P2 are 12, 14, and 18 minutes. At least 70 units must be made and sold. Formulate the production model and determine its optimal solution.",
-          "Exercise 4.10(2): A wood-products firm makes chopping boards and knife holders. Unit profits are Birr 20 and Birr 60. Cutting, gluing, and finishing times per chopping board are 1.4, 5, and 12 minutes; per knife holder they are 0.8, 13, and 3 minutes. Weekly capacities are 56 cutting minutes, 650 gluing minutes, and 360 finishing minutes. Formulate and maximize the profit model.",
-          "Exercise 4.10(3): Products A and B cost Birr 60 and Birr 80 per unit. At least 200 units of B must be supplied monthly. Product A requires one machine hour; product B has machine hours available abundantly. Total machine hours are 400. Each unit of A and B requires one labor hour, with 500 labor hours available. Formulate the cost-minimization model and find the minimum cost.",
+          "Exercise 4.10(1): Two products P1 and P2 use three machines M1, M2, and M3. Selling prices are Birr $12$ and Birr $27$; machine capacities are $15$, $14$, and $12$ hours per day. Processing times for P1 are $9$, $6$, and $10$ minutes; processing times for P2 are $12$, $14$, and $18$ minutes. At least $70$ units must be made and sold. Formulate the production model and determine its optimal solution.",
+          "Exercise 4.10(2): A wood-products firm makes chopping boards and knife holders. Unit profits are Birr $20$ and Birr $60$. Cutting, gluing, and finishing times per chopping board are $1.4$, $5$, and $12$ minutes; per knife holder they are $0.8$, $13$, and $3$ minutes. Weekly capacities are $56$ cutting minutes, $650$ gluing minutes, and $360$ finishing minutes. Formulate and maximize the profit model.",
+          "Exercise 4.10(3): Products A and B cost Birr $60$ and Birr $80$ per unit. At least $200$ units of B must be supplied monthly. Product A requires $1$ machine hour; product B has machine hours available abundantly. Total machine hours are $400$. Each unit of A and B requires $1$ labor hour, with $500$ labor hours available. Formulate the cost-minimization model and find the minimum cost.",
           "Review Exercise 15: Formulate the income-maximizing video and printed-book production/sales model described in Topic 5, then determine the maximum income.",
           "Review Exercise 16: Formulate the three-size housing production model described in Topic 5. The textbook marks this as a challenge extending spreadsheet knowledge to three variables."
         ]
@@ -92,81 +223,81 @@
     {
       "id": "mathematics-g12-u4-t8-q02",
       "type": "single_choice",
-      "text": "Model A requires 9 fabrication hours and Model B requires 12. If 180 fabrication hours are available, which constraint applies?",
+      "text": "Model A requires $9$ fabrication hours and Model B requires $12$. If $180$ fabrication hours are available, which constraint applies?",
       "options": [
         {
           "id": "mathematics-g12-u4-t8-q02-a",
-          "text": "$9x+12y\\leq180$"
+          "text": "$9x + 12y \\leq 180$"
         },
         {
           "id": "mathematics-g12-u4-t8-q02-b",
-          "text": "$9x+12y\\geq180$"
+          "text": "$9x + 12y \\geq 180$"
         },
         {
           "id": "mathematics-g12-u4-t8-q02-c",
-          "text": "$12x+9y\\leq180$"
+          "text": "$12x + 9y \\leq 180$"
         },
         {
           "id": "mathematics-g12-u4-t8-q02-d",
-          "text": "$x+y\\leq180$"
+          "text": "$x + y \\leq 180$"
         }
       ],
       "correctOptionId": "mathematics-g12-u4-t8-q02-a",
-      "explanation": "Source: Unit 4 textbook, Section 4.3.1 B (Manufacturing problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. Total fabrication time is $9x+12y$, and it cannot exceed the 180 hours available.",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.1 B (Manufacturing problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. Total fabrication time is $9x + 12y$, and it cannot exceed the $180$ hours available.",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u4-t8-q03",
       "type": "single_choice",
-      "text": "If Model A requires 1 finishing hour and Model B requires 3, with at most 30 finishing hours, which constraint is correct?",
+      "text": "If Model A requires $1$ finishing hour and Model B requires $3$, with at most $30$ finishing hours, which constraint is correct?",
       "options": [
         {
           "id": "mathematics-g12-u4-t8-q03-a",
-          "text": "$3x+y\\leq30$"
+          "text": "$3x + y \\leq 30$"
         },
         {
           "id": "mathematics-g12-u4-t8-q03-b",
-          "text": "$x+3y\\leq30$"
+          "text": "$x + 3y \\leq 30$"
         },
         {
           "id": "mathematics-g12-u4-t8-q03-c",
-          "text": "$x+3y\\geq30$"
+          "text": "$x + 3y \\geq 30$"
         },
         {
           "id": "mathematics-g12-u4-t8-q03-d",
-          "text": "$x+y\\geq30$"
+          "text": "$x + y \\geq 30$"
         }
       ],
       "correctOptionId": "mathematics-g12-u4-t8-q03-b",
-      "explanation": "Source: Unit 4 textbook, Section 4.3.1 B (Manufacturing problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. Total finishing time is $x+3y$, and the available finishing time is at most 30 hours.",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.1 B (Manufacturing problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. Total finishing time is $x + 3y$, and the available finishing time is at most $30$ hours.",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u4-t8-q04",
       "type": "single_choice",
-      "text": "What is the profit objective function if Model A earns Birr 8,000 and Model B earns Birr 12,000?",
+      "text": "What is the profit objective function if Model A earns Birr $8{,}000$ and Model B earns Birr $12{,}000$?",
       "options": [
         {
           "id": "mathematics-g12-u4-t8-q04-a",
-          "text": "Minimize $Z=8000x+12000y$"
+          "text": "Minimize $Z = 8000x + 12000y$"
         },
         {
           "id": "mathematics-g12-u4-t8-q04-b",
-          "text": "Maximize $Z=8000x+12000y$"
+          "text": "Maximize $Z = 8000x + 12000y$"
         },
         {
           "id": "mathematics-g12-u4-t8-q04-c",
-          "text": "Maximize $Z=12000x+8000y$"
+          "text": "Maximize $Z = 12000x + 8000y$"
         },
         {
           "id": "mathematics-g12-u4-t8-q04-d",
-          "text": "Maximize $Z=9x+12y$"
+          "text": "Maximize $Z = 9x + 12y$"
         }
       ],
       "correctOptionId": "mathematics-g12-u4-t8-q04-b",
-      "explanation": "Source: Unit 4 textbook, Section 4.3.1 B (Manufacturing problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. The profit per Model A piece is Birr 8,000 and per Model B piece is Birr 12,000, so total profit is $Z=8000x+12000y$ and is maximized.",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.1 B (Manufacturing problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. Profit per Model A piece is Birr $8{,}000$ and per Model B piece is Birr $12{,}000$, so total profit is $Z = 8000x + 12000y$ and is maximized.",
       "difficulty": "easy",
       "marks": 1
     },
@@ -177,23 +308,23 @@
       "options": [
         {
           "id": "mathematics-g12-u4-t8-q05-a",
-          "text": "20 of A and 0 of B"
+          "text": "$20$ of A and $0$ of B"
         },
         {
           "id": "mathematics-g12-u4-t8-q05-b",
-          "text": "0 of A and 10 of B"
+          "text": "$0$ of A and $10$ of B"
         },
         {
           "id": "mathematics-g12-u4-t8-q05-c",
-          "text": "12 of A and 6 of B"
+          "text": "$12$ of A and $6$ of B"
         },
         {
           "id": "mathematics-g12-u4-t8-q05-d",
-          "text": "6 of A and 12 of B"
+          "text": "$6$ of A and $12$ of B"
         }
       ],
       "correctOptionId": "mathematics-g12-u4-t8-q05-c",
-      "explanation": "Source: Unit 4 textbook, Section 4.3.1 B (Manufacturing problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. The textbook evaluates the corner points and obtains the maximum at $(x,y)=(12,6)$.",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.1 B (Manufacturing problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. Evaluating the corner points gives the maximum profit at $(x, y) = (12, 6)$.",
       "difficulty": "medium",
       "marks": 1
     },
@@ -204,23 +335,23 @@
       "options": [
         {
           "id": "mathematics-g12-u4-t8-q06-a",
-          "text": "Birr 120,000"
+          "text": "Birr $120{,}000$"
         },
         {
           "id": "mathematics-g12-u4-t8-q06-b",
-          "text": "Birr 160,000"
+          "text": "Birr $160{,}000$"
         },
         {
           "id": "mathematics-g12-u4-t8-q06-c",
-          "text": "Birr 168,000"
+          "text": "Birr $168{,}000$"
         },
         {
           "id": "mathematics-g12-u4-t8-q06-d",
-          "text": "Birr 180,000"
+          "text": "Birr $180{,}000$"
         }
       ],
       "correctOptionId": "mathematics-g12-u4-t8-q06-c",
-      "explanation": "Source: Unit 4 textbook, Section 4.3.1 B (Manufacturing problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. At $(12,6)$, profit is $8000(12)+12000(6)=96,000+72,000=168,000$ Birr.",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.1 B (Manufacturing problems). This is a textbook-based assessment question, not a verbatim textbook MCQ. At $(12, 6)$, profit is $8000(12) + 12000(6) = 96{,}000 + 72{,}000 = \\text{Birr } 168{,}000$.",
       "difficulty": "medium",
       "marks": 1
     }

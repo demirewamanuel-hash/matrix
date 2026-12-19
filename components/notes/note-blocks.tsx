@@ -48,10 +48,28 @@ export function DefinitionBlock({ block }: { block: BlockOfType<"definition"> })
   );
 }
 
+/*
+ * Splitting on a capturing group places math segments at odd indexes:
+ * $$display$$ for block formulas and $inline$ for in-line expressions.
+ */
+const FORMULA_MATH_SEGMENT = /(\$\$[\s\S]+?\$\$|\$[^\$\n]+?\$)/;
+
 export function FormulaBlock({ block }: { block: BlockOfType<"formula"> }) {
+  const segments = block.content.split(FORMULA_MATH_SEGMENT);
+
   return (
     <div className="my-2 overflow-x-auto rounded-xl border border-border bg-surface px-4 py-3">
-      <MathText tex={block.content} display />
+      <span className="text-pretty leading-7 text-foreground">
+        {segments.map((segment, index) => {
+          if (index % 2 === 0) return segment;
+
+          const isDisplay = segment.startsWith("$$");
+          const tex = isDisplay ? segment.slice(2, -2) : segment.slice(1, -1);
+          return (
+            <MathText key={index} tex={tex.trim()} display={isDisplay} />
+          );
+        })}
+      </span>
     </div>
   );
 }

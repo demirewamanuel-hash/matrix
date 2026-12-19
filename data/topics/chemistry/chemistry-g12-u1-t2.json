@@ -19,25 +19,25 @@
       {
         "type": "definition",
         "id": "ab-u1-d03",
-        "content": "A proton ($H^{+}$) donor.",
+        "content": "A proton ($\\mathrm{H^+}$) donor.",
         "title": "Brønsted–Lowry acid"
       },
       {
         "type": "definition",
         "id": "ab-u1-d04",
-        "content": "A proton ($H^{+}$) acceptor.",
+        "content": "A proton ($\\mathrm{H^+}$) acceptor.",
         "title": "Brønsted–Lowry base"
       },
       {
         "type": "paragraph",
         "id": "ab-u1-p006",
-        "content": "J. N. Brønsted and T. M. Lowry independently proposed this theory in 1923. It treats an acid–base reaction as a proton-transfer reaction. Unlike the Arrhenius definition, it does not require the base to contain $OH^{-}$ in its formula and it is not restricted to aqueous solutions. (Printed p. 5 and Unit Summary, pp. 49–50.)"
+        "content": "J. N. Brønsted and T. M. Lowry independently proposed this theory in 1923. It treats an acid–base reaction as a proton-transfer reaction. Unlike the Arrhenius definition, it does not require the base to contain $\\mathrm{OH^-}$ in its formula and it is not restricted to aqueous solutions. (Printed p. 5 and Unit Summary, pp. 49–50.)"
       },
       {
         "type": "example",
         "id": "ab-u1-ex03",
         "title": "Ammonia reacting with water",
-        "content": "$NH_{3}(aq) + H_{2}O(l) \\rightleftharpoons NH_{4}^{+}(aq) + OH^{-}(aq)$. $NH_{3}$ accepts $H^{+}$ and is the base; $H_{2}O$ donates $H^{+}$ and is the acid. The products are $NH_{4}^{+}$ and $OH^{-}$. (Printed p. 5.)"
+        "content": "$$\\mathrm{NH_3(aq) + H_2O(l) \\rightleftharpoons NH_4^+(aq) + OH^-(aq)}$$ $\\mathrm{NH_3}$ accepts $\\mathrm{H^+}$ and is the base; $\\mathrm{H_2O}$ donates $\\mathrm{H^+}$ and is the acid. The products are $\\mathrm{NH_4^+}$ and $\\mathrm{OH^-}$. (Printed p. 5.)"
       },
       {
         "type": "heading",
@@ -61,31 +61,35 @@
         "id": "ab-u1-l01",
         "ordered": false,
         "items": [
-          "The conjugate base has one fewer H and one more negative charge than its acid.",
-          "The conjugate acid has one more H and one fewer negative charge than its base.",
-          "Members of a conjugate pair differ by exactly one $H^{+}$."
+          "The conjugate base has one fewer $\\mathrm{H}$ and one more negative charge than its acid.",
+          "The conjugate acid has one more $\\mathrm{H}$ and one fewer negative charge than its base.",
+          "Members of a conjugate pair differ by exactly one $\\mathrm{H^+}$."
         ]
       },
       {
         "type": "paragraph",
         "id": "ab-u1-p008",
-        "content": "In the acetic-acid reaction, $CH_{3}COOH$ donates $H^{+}$ to $H_{2}O$. The conjugate pairs are $CH_{3}COOH$ / $CH_{3}COO^{-}$ and $H_{2}O$ / $H_{3}O^{+}$. The reverse reaction can also be described: $H_{3}O^{+}$ acts as an acid and $CH_{3}COO^{-}$ acts as a base. The diagram follows the conjugate-pair arrangement shown in the textbook on printed p. 6.",
+        "content": "In the acetic-acid reaction, $\\mathrm{CH_3COOH}$ donates $\\mathrm{H^+}$ to $\\mathrm{H_2O}$. The conjugate pairs are $\\mathrm{CH_3COOH}$ / $\\mathrm{CH_3COO^-}$ and $\\mathrm{H_2O}$ / $\\mathrm{H_3O^+}$. The reverse reaction can also be described: $\\mathrm{H_3O^+}$ acts as an acid and $\\mathrm{CH_3COO^-}$ acts as a base. The diagram follows the conjugate-pair arrangement shown in the textbook on printed p. 6.",
         "figure": {
+          "id": "chemistry-g12-u1-t2-f1",
           "src": "/figures/fig-1-1-conjugate-acid-base-pairs.png",
           "alt": "Acetic acid transfers a proton to water, producing acetate and hydronium; acid, base and both conjugate partners are labeled.",
-          "caption": "Figure 1.1. Proton transfer and conjugate acid–base pairs in the acetic-acid reaction."
+          "caption": "Figure 1.1. Proton transfer and conjugate acid–base pairs in the acetic-acid reaction.",
+          "figureNumber": "Figure 1.1",
+          "sourcePage": 6,
+          "source": "Grade 12 Chemistry, Unit 1"
         }
       },
       {
         "type": "paragraph",
         "id": "ab-u1-p009",
-        "content": "Table 1.1 on printed p. 7 gives further conjugate-pair examples, including $HF$ / $F^{-}$, $H_{2}O$ / $H_{3}O^{+}$, $HCOOH$ / $HCOO^{-}$, $CN^{-}$ / $HCN$, $NH_{4}^{+}$ / $NH_{3}$, $CO_{3}^{2-}$ / $HCO_{3}^{-}$, $H_{2}PO_{4}^{-}$ / $HPO_{4}^{2-}$, and $HPO_{4}^{2-}$ / $PO_{4}^{3-}$. These pairs can be identified by checking which reactant loses $H^{+}$ and which one gains it."
+        "content": "Table 1.1 on printed p. 7 gives further conjugate-pair examples, including $\\mathrm{HF}$ / $\\mathrm{F^-}$, $\\mathrm{H_2O}$ / $\\mathrm{H_3O^+}$, $\\mathrm{HCOOH}$ / $\\mathrm{HCOO^-}$, $\\mathrm{CN^-}$ / $\\mathrm{HCN}$, $\\mathrm{NH_4^+}$ / $\\mathrm{NH_3}$, $\\mathrm{CO_3^{2-}}$ / $\\mathrm{HCO_3^-}$, $\\mathrm{H_2PO_4^-}$ / $\\mathrm{HPO_4^{2-}}$, and $\\mathrm{HPO_4^{2-}}$ / $\\mathrm{PO_4^{3-}}$. These pairs can be identified by checking which reactant loses $\\mathrm{H^+}$ and which one gains it."
       },
       {
         "type": "example",
         "id": "ab-u1-ex04",
         "title": "Textbook Example 1.1: identifying proton donors and acceptors",
-        "content": "(a) $NH_{3} + H_{2}PO_{4}^{-} \\rightleftharpoons NH_{4}^{+} + HPO_{4}^{2-}$. $H_{2}PO_{4}^{-}$ donates $H^{+}$ and is the acid; $HPO_{4}^{2-}$ is its conjugate base. $NH_{3}$ accepts $H^{+}$ and is the base; $NH_{4}^{+}$ is its conjugate acid. (b) $HCl + H_{2}PO_{4}^{-} \\rightleftharpoons Cl^{-} + H_{3}PO_{4}$. $HCl$ is the acid and $Cl^{-}$ its conjugate base; $H_{2}PO_{4}^{-}$ is the base and $H_{3}PO_{4}$ its conjugate acid. (Printed p. 7.)"
+        "content": "(a) $$\\mathrm{NH_3 + H_2PO_4^- \\rightleftharpoons NH_4^+ + HPO_4^{2-}}$$ $\\mathrm{H_2PO_4^-}$ donates $\\mathrm{H^+}$ and is the acid; $\\mathrm{HPO_4^{2-}}$ is its conjugate base. $\\mathrm{NH_3}$ accepts $\\mathrm{H^+}$ and is the base; $\\mathrm{NH_4^+}$ is its conjugate acid. (b) $$\\mathrm{HCl + H_2PO_4^- \\rightleftharpoons Cl^- + H_3PO_4}$$ $\\mathrm{HCl}$ is the acid and $\\mathrm{Cl^-}$ its conjugate base; $\\mathrm{H_2PO_4^-}$ is the base and $\\mathrm{H_3PO_4}$ its conjugate acid. (Printed p. 7.)"
       },
       {
         "type": "heading",
@@ -102,7 +106,35 @@
         "type": "example",
         "id": "ab-u1-ex05",
         "title": "Textbook comparison",
-        "content": "$HCl$ is a strong acid and $Cl^{-}$ is a weak base. Acetic acid, $CH_{3}COOH$, is a weak acid and its conjugate base $CH_{3}COO^{-}$ is stronger than $Cl^{-}$. Chart 1.1 on printed p. 9 arranges several acid–base conjugate pairs from strong to weak; acid strength increases upward in the chart while base strength increases downward."
+        "content": "$\\mathrm{HCl}$ is a strong acid and $\\mathrm{Cl^-}$ is a weak base. Acetic acid, $\\mathrm{CH_3COOH}$, is a weak acid and its conjugate base $\\mathrm{CH_3COO^-}$ is stronger than $\\mathrm{Cl^-}$. Chart 1.1 on printed p. 9 arranges several acid–base conjugate pairs from strong to weak; acid strength increases upward in the chart while base strength increases downward."
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Brønsted–Lowry Concept of Acids and Bases",
+        "body": "Brønsted–Lowry theory defines acids as proton ($\\mathrm{H^+}$) donors and bases as proton ($\\mathrm{H^+}$) acceptors. It applies beyond aqueous solutions and does not require a base to contain $\\mathrm{OH^-}$: $$\\mathrm{NH_3(aq) + H_2O(l) \\rightleftharpoons NH_4^+(aq) + OH^-(aq)}$$"
+      },
+      {
+        "heading": "Conjugate Acid–Base Pairs",
+        "body": "Conjugate acid–base pairs differ by one proton ($\\mathrm{H^+}$), such as $\\mathrm{CH_3COOH}$ / $\\mathrm{CH_3COO^-}$ and $\\mathrm{H_2O}$ / $\\mathrm{H_3O^+}$. In proton-transfer equilibria: $$\\mathrm{NH_3 + H_2PO_4^- \\rightleftharpoons NH_4^+ + HPO_4^{2-}}$$ and $$\\mathrm{HCl + H_2PO_4^- \\rightleftharpoons Cl^- + H_3PO_4}$$"
+      },
+      {
+        "heading": "Relative strengths of conjugate acid–base pairs",
+        "body": "Reactions favor formation of the weaker acid and weaker base. A stronger acid has a weaker conjugate base (e.g., $\\mathrm{HCl}$ vs. $\\mathrm{Cl^-}$), whereas a weaker acid like $\\mathrm{CH_3COOH}$ has a stronger conjugate base ($\\mathrm{CH_3COO^-}$)."
+      }
+    ],
+    "figures": [
+      {
+        "id": "chemistry-g12-u1-t2-f1",
+        "sectionId": "ab-u1-p008",
+        "src": "/figures/fig-1-1-conjugate-acid-base-pairs.png",
+        "alt": "Acetic acid transfers a proton to water, producing acetate and hydronium; acid, base and both conjugate partners are labeled.",
+        "caption": "Figure 1.1. Proton transfer and conjugate acid–base pairs in the acetic-acid reaction.",
+        "figureNumber": "Figure 1.1",
+        "sourcePage": 6,
+        "source": "Grade 12 Chemistry, Unit 1"
       }
     ]
   },
@@ -110,54 +142,54 @@
     {
       "id": "chemistry-g12-u1-t2-q1",
       "type": "single_choice",
-      "text": "In $NH_{3} + H_{2}O \\rightleftharpoons NH_{4}^{+} + OH^{-}$, which reactant is the Brønsted–Lowry acid?",
+      "text": "In $\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-}$, which reactant is the Brønsted–Lowry acid?",
       "options": [
         {
           "id": "chemistry-g12-u1-t2-q1-a",
-          "text": "$NH_{3}$"
+          "text": "$\\mathrm{NH_3}$"
         },
         {
           "id": "chemistry-g12-u1-t2-q1-b",
-          "text": "$H_{2}O$"
+          "text": "$\\mathrm{H_2O}$"
         },
         {
           "id": "chemistry-g12-u1-t2-q1-c",
-          "text": "$NH_{4}^{+}$"
+          "text": "$\\mathrm{NH_4^+}$"
         },
         {
           "id": "chemistry-g12-u1-t2-q1-d",
-          "text": "$OH^{-}$"
+          "text": "$\\mathrm{OH^-}$"
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t2-q1-b",
-      "explanation": "Water donates $H^{+}$ to $NH_{3}$, so water is the Brønsted–Lowry acid and ammonia is the base.",
+      "explanation": "Water ($\\mathrm{H_2O}$) donates $\\mathrm{H^+}$ to $\\mathrm{NH_3}$, so water is the Brønsted–Lowry acid and ammonia is the base.",
       "difficulty": "easy",
       "marks": 1
     },
     {
       "id": "chemistry-g12-u1-t2-q2",
       "type": "single_choice",
-      "text": "For $CH_{3}COOH + H_{2}O \\rightleftharpoons CH_{3}COO^{-} + H_{3}O^{+}$, what is the conjugate base of $CH_{3}COOH$?",
+      "text": "For $\\mathrm{CH_3COOH + H_2O \\rightleftharpoons CH_3COO^- + H_3O^+}$, what is the conjugate base of $\\mathrm{CH_3COOH}$?",
       "options": [
         {
           "id": "chemistry-g12-u1-t2-q2-a",
-          "text": "$H_{2}O$"
+          "text": "$\\mathrm{H_2O}$"
         },
         {
           "id": "chemistry-g12-u1-t2-q2-b",
-          "text": "$H_{3}O^{+}$"
+          "text": "$\\mathrm{H_3O^+}$"
         },
         {
           "id": "chemistry-g12-u1-t2-q2-c",
-          "text": "$CH_{3}COO^{-}$"
+          "text": "$\\mathrm{CH_3COO^-}$"
         },
         {
           "id": "chemistry-g12-u1-t2-q2-d",
-          "text": "$CH_{3}COOH_{2}^{+}$"
+          "text": "$\\mathrm{CH_3COOH_2^+}$"
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t2-q2-c",
-      "explanation": "Acetic acid loses one proton to become acetate, $CH_{3}COO^{-}$.",
+      "explanation": "Acetic acid loses one proton to become acetate, $\\mathrm{CH_3COO^-}$.",
       "difficulty": "easy",
       "marks": 1
     },
@@ -172,7 +204,7 @@
         },
         {
           "id": "chemistry-g12-u1-t2-q3-b",
-          "text": "Its members differ by one $H^{+}$."
+          "text": "Its members differ by one $\\mathrm{H^+}$."
         },
         {
           "id": "chemistry-g12-u1-t2-q3-c",

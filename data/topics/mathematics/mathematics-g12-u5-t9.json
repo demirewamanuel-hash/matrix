@@ -28,16 +28,16 @@
         "type": "list",
         "id": "u5t9-3",
         "ordered": false,
+        "content": "Reasons for saving",
         "items": [
           "Emergency funds",
-          "major purchases and vacations",
-          "earning interest",
-          "retirement",
-          "sinking funds",
-          "a house down payment",
-          "and education."
-        ],
-        "content": "Reasons for saving"
+          "Major purchases and vacations",
+          "Earning interest",
+          "Retirement",
+          "Sinking funds",
+          "A house down payment",
+          "Education"
+        ]
       },
       {
         "type": "heading",
@@ -48,11 +48,18 @@
       {
         "type": "list",
         "id": "u5t9-5",
-        "ordered": false,
+        "ordered": true,
+        "content": "Steps in a savings plan",
         "items": [
-          "1. Record expenses. 2. Budget for saving. 3. Find ways to reduce spending. 4. Set savings goals. 5. Decide priorities. 6. Pick the right tools. 7. Make saving automatic. 8. Watch savings grow."
-        ],
-        "content": "Steps in a savings plan"
+          "Record expenses.",
+          "Budget for saving.",
+          "Find ways to reduce spending.",
+          "Set savings goals.",
+          "Decide priorities.",
+          "Pick the right tools.",
+          "Make saving automatic.",
+          "Watch savings grow."
+        ]
       },
       {
         "type": "heading",
@@ -65,7 +72,7 @@
         "id": "u5t9-7",
         "title": "Risk and access",
         "variant": "info",
-        "content": "The textbook distinguishes savings products, which generally allow access to money, from investments, which may expose the investor to loss of principal."
+        "content": "The textbook distinguishes savings products, which generally allow access to money with lower risk, from investments, which offer higher return potential but may expose the investor to loss of principal."
       }
     ]
   },
@@ -147,7 +154,7 @@
         }
       ],
       "correctOptionId": "mathematics-g12-u5-t9-q3-b",
-      "explanation": "The investor owns 200/1,000,000 of the shares. Dividend = 450,000 × 200/1,000,000 = Birr 90.",
+      "explanation": "Savings accounts, checking accounts, and certificates of deposit are standard deposit/savings products rather than market investments.",
       "difficulty": "easy",
       "marks": 1
     },
@@ -174,7 +181,7 @@
         }
       ],
       "correctOptionId": "mathematics-g12-u5-t9-q4-c",
-      "explanation": "The textbook explains that investments have a greater chance of loss than savings products, but also offer the opportunity to earn more.",
+      "explanation": "The textbook explains that investments have a greater chance of loss than savings products, while also offering the opportunity to earn higher returns.",
       "difficulty": "medium",
       "marks": 1
     }

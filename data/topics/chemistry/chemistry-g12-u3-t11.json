@@ -30,7 +30,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t11-p2",
-        "content": "The general process includes preparing and mixing the raw materials, shaping the body, drying it and heating or firing it. Firing develops strength and other useful properties."
+        "content": "The general process includes preparing and mixing the raw materials, shaping the body, drying it, and heating or firing it. Firing develops strength and other useful properties."
       },
       {
         "type": "heading",
@@ -41,7 +41,16 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t11-p3",
-        "content": "Ceramics are used in art objects and sculptures. Other applications include electrical insulators and specialized materials; the textbook also discusses possible future uses in environmental applications."
+        "content": "Ceramics are used in art objects and sculptures. Other applications include electrical insulators and specialized materials; the textbook also discusses possible future uses in environmental applications.",
+        "figure": {
+          "id": "chemistry-g12-u3-t11-f1",
+          "src": "/figures/figure-3.13-p45.png",
+          "alt": "Some ceramics and pottery products in Ethiopia.",
+          "caption": "Figure 3.13. Some ceramics and pottery products in Ethiopia.",
+          "figureNumber": "Figure 3.13",
+          "sourcePage": 45,
+          "source": "Grade 12 Chemistry, Unit 3"
+        }
       }
     ]
   },
@@ -53,7 +62,7 @@
       },
       {
         "heading": "Manufacturing stages",
-        "body": "The general process includes preparing and mixing the raw materials, shaping the body, drying it and heating or firing it. Firing develops strength and other useful properties."
+        "body": "The general process includes preparing and mixing the raw materials, shaping the body, drying it, and heating or firing it. Firing develops strength and other useful properties."
       },
       {
         "heading": "Applications",
@@ -62,9 +71,11 @@
     ],
     "figures": [
       {
-        "src": "assets/figure-3.13-p45.png",
+        "id": "chemistry-g12-u3-t11-f1",
+        "sectionId": "chemistry-g12-u3-t11-p3",
+        "src": "/figures/figure-3.13-p45.png",
         "alt": "Some ceramics and pottery products in Ethiopia.",
-        "caption": "Some ceramics and pottery products in Ethiopia.",
+        "caption": "Figure 3.13. Some ceramics and pottery products in Ethiopia.",
         "figureNumber": "Figure 3.13",
         "sourcePage": 45,
         "source": "Grade 12 Chemistry, Unit 3"
@@ -110,7 +121,7 @@
         },
         {
           "id": "chemistry-g12-u3-t11-q2-b",
-          "text": "The amount of ammonia recycled during synthesis"
+          "text": "The amount of ammonia ($\\mathrm{NH_3}$) recycled during synthesis"
         },
         {
           "id": "chemistry-g12-u3-t11-q2-c",
@@ -118,7 +129,7 @@
         },
         {
           "id": "chemistry-g12-u3-t11-q2-d",
-          "text": "Using only liquid hydrogen as a raw material"
+          "text": "Using only liquid hydrogen ($\\mathrm{H_2}$) as a raw material"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t11-q2-a",
@@ -141,11 +152,11 @@
         },
         {
           "id": "chemistry-g12-u3-t11-q3-c",
-          "text": "Ammonium nitrate and urea fertilizers only"
+          "text": "Ammonium nitrate ($\\mathrm{NH_4NO_3}$) and urea ($\\mathrm{CO(NH_2)_2}$) fertilizers only"
         },
         {
           "id": "chemistry-g12-u3-t11-q3-d",
-          "text": "Concentrated oleum and soda ash only"
+          "text": "Concentrated oleum ($\\mathrm{H_2S_2O_7}$) and soda ash ($\\mathrm{Na_2CO_3}$) only"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t11-q3-a",

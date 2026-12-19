@@ -34,10 +34,12 @@
         "type": "list",
         "id": "u5t12-4",
         "ordered": false,
+        "content": "Three government functions",
         "items": [
-          "Allocation: providing public services and allocating resources to them. Distribution: redistributing income through welfare programs and progressive tax structures. Stabilization and growth: supporting economic stability and influencing economic growth."
-        ],
-        "content": "Three government functions"
+          "Allocation: providing public services and allocating resources to them.",
+          "Distribution: redistributing income through welfare programs and progressive tax structures.",
+          "Stabilization and growth: supporting economic stability and influencing economic growth."
+        ]
       },
       {
         "type": "heading",
@@ -54,19 +56,19 @@
       {
         "type": "formula",
         "id": "u5t12-7",
-        "content": "The textbook's worked examples use: tax liability = taxable income × applicable tax rate − deduction. The applicable rate and deduction must be selected from the tax-bracket table supplied in the textbook."
+        "content": "$$\\text{Tax liability} = \\text{taxable income} \\times \\text{applicable tax rate} - \\text{deduction}$$ The applicable rate and deduction must be selected from the tax-bracket table supplied in the textbook."
       },
       {
         "type": "example",
         "id": "u5t12-8",
         "title": "Business income tax example",
-        "content": "The textbook gives taxable income of Birr 80,000 in a bracket with a 25% rate and Birr 6,780 deduction. Tax payable = 80,000 × 0.25 − 6,780 = Birr 13,220."
+        "content": "The textbook gives taxable income of Birr $80{,}000$ in a bracket with a $25\\%$ rate and Birr $6{,}780$ deduction. $\\text{Tax payable} = 80{,}000 \\times 0.25 - 6{,}780 = \\text{Birr } 13{,}220$."
       },
       {
         "type": "example",
         "id": "u5t12-9",
         "title": "Dividend tax example",
-        "content": "The textbook example calculates dividend income as Birr 310 × 8,312 shares = Birr 2,576,720, then applies the 10% dividend tax rate stated in that example to obtain Birr 257,672 tax."
+        "content": "The textbook example calculates dividend income as Birr $310 \\times 8{,}312\\text{ shares} = \\text{Birr } 2{,}576{,}720$, then applies the $10\\%$ dividend tax rate stated in that example to obtain Birr $257{,}672$ tax."
       }
     ]
   },
@@ -128,27 +130,27 @@
     {
       "id": "mathematics-g12-u5-t12-q3",
       "type": "single_choice",
-      "text": "Using the textbook's example, what is the tax payable on taxable income of Birr 80,000 at 25% with a deduction of Birr 6,780?",
+      "text": "Using the textbook's example, what is the tax payable on taxable income of Birr $80{,}000$ at $25\\%$ with a deduction of Birr $6{,}780$?",
       "options": [
         {
           "id": "mathematics-g12-u5-t12-q3-a",
-          "text": "Birr 6,780"
+          "text": "Birr $6{,}780$"
         },
         {
           "id": "mathematics-g12-u5-t12-q3-b",
-          "text": "Birr 13,220"
+          "text": "Birr $13{,}220$"
         },
         {
           "id": "mathematics-g12-u5-t12-q3-c",
-          "text": "Birr 20,000"
+          "text": "Birr $20{,}000$"
         },
         {
           "id": "mathematics-g12-u5-t12-q3-d",
-          "text": "Birr 26,780"
+          "text": "Birr $26{,}780$"
         }
       ],
       "correctOptionId": "mathematics-g12-u5-t12-q3-b",
-      "explanation": "Tax = 80,000 × 0.25 − 6,780 = 20,000 − 6,780 = Birr 13,220.",
+      "explanation": "$\\text{Tax} = 80{,}000 \\times 0.25 - 6{,}780 = 20{,}000 - 6{,}780 = \\text{Birr } 13{,}220$.",
       "difficulty": "medium",
       "marks": 1
     },

@@ -20,51 +20,51 @@
       {
         "type": "paragraph",
         "id": "t3-p1",
-        "content": "Choose a point P(a,f(a)) on a curve and a second point Q(a+h,f(a+h)). As h becomes smaller and approaches zero, Q approaches P and the secant line through P and Q approaches the tangent line at P."
+        "content": "Choose a point $\\mathrm{P(a, f(a))}$ on a curve and a second point $\\mathrm{Q(a + h, f(a + h))}$. As $\\mathrm{h}$ approaches $\\mathrm{0}$, $\\mathrm{Q}$ approaches $\\mathrm{P}$ and the secant line through $\\mathrm{P}$ and $\\mathrm{Q}$ approaches the tangent line at $\\mathrm{P}$."
       },
       {
         "type": "formula",
         "id": "t3-f1",
-        "content": "m_{PQ}=\\frac{f(a+h)-f(a)}{h}"
+        "content": "$$\\mathrm{m_{PQ} = \\frac{f(a + h) - f(a)}{h}}$$"
       },
       {
         "type": "definition",
         "id": "t3-d1",
         "title": "Gradient at a point",
-        "content": "When h gets closer and closer to zero, the slope of the tangent line to y=f(x) at P(a,f(a)) is given by the limiting value of [f(a+h)-f(a)]/h, when that limit exists."
+        "content": "When $\\mathrm{h}$ approaches $\\mathrm{0}$, the slope of the tangent line to $\\mathrm{y = f(x)}$ at $\\mathrm{P(a, f(a))}$ is the limiting value of $\\mathrm{\\frac{f(a + h) - f(a)}{h}}$, when that limit exists."
       },
       {
         "type": "formula",
         "id": "t3-f2",
-        "content": "m_{\\mathrm{tan}}=\\lim_{h\\to 0}\\frac{f(a+h)-f(a)}{h}"
+        "content": "$$\\mathrm{m_{\\text{tan}} = \\lim_{h \\to 0} \\frac{f(a + h) - f(a)}{h}}$$"
       },
       {
         "type": "list",
         "id": "t3-l1",
         "ordered": true,
         "items": [
-          "Write the difference quotient [f(x)-f(a)]/(x-a), with f evaluated at x=a.",
+          "Write the difference quotient $\\mathrm{\\frac{f(x) - f(a)}{x - a}}$, with $\\mathrm{f}$ evaluated at $\\mathrm{x = a}$.",
           "Compute and simplify the algebraic expression.",
-          "Find the value as x approaches a. The result is the gradient of the tangent line at x=a."
+          "Find the value as $\\mathrm{x \\to a}$; the result is the gradient of the tangent line at $\\mathrm{x = a}$."
         ]
       },
       {
         "type": "example",
         "id": "t3-e1",
-        "title": "Gradient of f(x)=x^2 at x=2",
-        "content": "The difference quotient is (x^2-4)/(x-2)=(x-2)(x+2)/(x-2)=x+2. As x approaches 2, the gradient is 4."
+        "title": "Gradient of f(x) = x^2 at x = 2",
+        "content": "$$\\mathrm{\\frac{f(x) - f(2)}{x - 2} = \\frac{x^2 - 4}{x - 2} = \\frac{(x - 2)(x + 2)}{x - 2} = x + 2}$$\n$$\\mathrm{\\lim_{x \\to 2} (x + 2) = 4}$$ Factor and cancel $\\mathrm{(x - 2)}$ before taking the limit."
       },
       {
         "type": "example",
         "id": "t3-e2",
-        "title": "Gradient of f(x)=x^2 at a general point",
-        "content": "At P(a,a^2), the quotient simplifies to x+a. As x approaches a, the tangent gradient is 2a."
+        "title": "Gradient of f(x) = x^2 at a general point",
+        "content": "$$\\mathrm{\\frac{f(x) - f(a)}{x - a} = \\frac{x^2 - a^2}{x - a} = x + a}$$\n$$\\mathrm{m_{\\text{tan}} = \\lim_{x \\to a} (x + a) = 2a}$$ At $\\mathrm{P(a, a^2)}$, the tangent gradient is $\\mathrm{2a}$."
       },
       {
         "type": "callout",
         "id": "t3-c1",
         "title": "Visual and tabular reference",
-        "content": "Figure 2.9 plots y=x^2 with tangent gradients at selected points and a table relating x, f(x)=x^2 and gradient m. See PDF page 19 (printed page 79).",
+        "content": "Figure 2.9 plots $\\mathrm{y = x^2}$ with tangent gradients at selected points and a table relating $\\mathrm{x}$, $\\mathrm{f(x) = x^2}$, and gradient $\\mathrm{m}$. See PDF page $\\mathrm{19}$ (printed page $\\mathrm{79}$).",
         "variant": "important"
       }
     ]
@@ -73,162 +73,162 @@
     {
       "id": "mathematics-g12-u2-t3-q1",
       "type": "single_choice",
-      "text": "Exercise 2.5, Question 1(a): For f(x)=x^2, what are the tangent gradients at x=-1 and x=4?",
+      "text": "Exercise 2.5, Question 1(a): For $\\mathrm{f(x) = x^2}$, what are the tangent gradients at $\\mathrm{x = -1}$ and $\\mathrm{x = 4}$?",
       "options": [
         {
           "id": "mathematics-g12-u2-t3-q1-a",
-          "text": "-2 and 8"
+          "text": "$\\mathrm{-2}$ and $\\mathrm{8}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q1-b",
-          "text": "2 and 8"
+          "text": "$\\mathrm{2}$ and $\\mathrm{8}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q1-c",
-          "text": "-2 and 4"
+          "text": "$\\mathrm{-2}$ and $\\mathrm{4}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q1-d",
-          "text": "-1 and 4"
+          "text": "$\\mathrm{-1}$ and $\\mathrm{4}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t3-q1-a",
-      "explanation": "The derivative is f'(x)=2x. Thus f'(-1)=-2 and f'(4)=8.",
+      "explanation": "$$\\mathrm{f'(x) = 2x}$$\n$$\\mathrm{f'(-1) = -2, \\quad f'(4) = 8}$$ Evaluate the derivative at each $\\mathrm{x}$-value.",
       "difficulty": "easy",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u2-t3-q2",
       "type": "single_choice",
-      "text": "Exercise 2.5, Question 2: If f(x)=x^3, what is the gradient of the tangent at P(a,a^3)?",
+      "text": "Exercise 2.5, Question 2: If $\\mathrm{f(x) = x^3}$, what is the gradient of the tangent at $\\mathrm{P(a, a^3)}$?",
       "options": [
         {
           "id": "mathematics-g12-u2-t3-q2-a",
-          "text": "a^2"
+          "text": "$\\mathrm{a^2}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q2-b",
-          "text": "2a"
+          "text": "$\\mathrm{2a}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q2-c",
-          "text": "3a^2"
+          "text": "$\\mathrm{3a^2}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q2-d",
-          "text": "3a^3"
+          "text": "$\\mathrm{3a^3}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t3-q2-c",
-      "explanation": "Differentiating f(x)=x^3 gives f'(x)=3x^2. At x=a, the tangent gradient is 3a^2.",
+      "explanation": "$$\\mathrm{\\lim_{h \\to 0} \\frac{(a + h)^3 - a^3}{h} = 3a^2}$$ Differentiating $\\mathrm{f(x) = x^3}$ gives $\\mathrm{f'(x) = 3x^2}$, so the gradient at $\\mathrm{x = a}$ is $\\mathrm{3a^2}$.",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u2-t3-q3",
       "type": "single_choice",
-      "text": "Review Exercise, Question 2(ii)-(iii): For y=x^3, what is the secant slope from x=3 to x=3+Δx, and what limit does it approach?",
+      "text": "Review Exercise, Question 2(ii)\u2013(iii): For $\\mathrm{y = x^3}$, what is the secant slope from $\\mathrm{x = 3}$ to $\\mathrm{x = 3 + \\Delta x}$, and what limit does it approach?",
       "options": [
         {
           "id": "mathematics-g12-u2-t3-q3-a",
-          "text": "27+9Δx+(Δx)^2; it approaches 27"
+          "text": "$\\mathrm{27 + 9\\Delta x + (\\Delta x)^2}$; approaches $\\mathrm{27}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q3-b",
-          "text": "9+6Δx; it approaches 9"
+          "text": "$\\mathrm{9 + 6\\Delta x}$; approaches $\\mathrm{9}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q3-c",
-          "text": "27+3Δx; it approaches 27"
+          "text": "$\\mathrm{27 + 3\\Delta x}$; approaches $\\mathrm{27}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q3-d",
-          "text": "27+(Δx)^2; it approaches 0"
+          "text": "$\\mathrm{27 + (\\Delta x)^2}$; approaches $\\mathrm{0}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t3-q3-a",
-      "explanation": "The quotient [(3+Δx)^3-27]/Δx simplifies to 27+9Δx+(Δx)^2. As Δx approaches zero, the slope approaches 27.",
+      "explanation": "$$\\mathrm{\\frac{(3 + \\Delta x)^3 - 27}{\\Delta x} = 27 + 9\\Delta x + (\\Delta x)^2}$$\n$$\\mathrm{\\lim_{\\Delta x \\to 0} \\left[27 + 9\\Delta x + (\\Delta x)^2\\right] = 27}$$ Expand, cancel $\\mathrm{\\Delta x}$, and take the limit as $\\mathrm{\\Delta x \\to 0}$.",
       "difficulty": "hard",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u2-t3-q4",
       "type": "single_choice",
-      "text": "Review Exercise, Question 3(ii)-(iii): For f(t)=80-4.9t^2, what is the average velocity from t=1 to t=1+Δt and its limit?",
+      "text": "Review Exercise, Question 3(ii)\u2013(iii): For $\\mathrm{f(t) = 80 - 4.9t^2}$, what is the average velocity from $\\mathrm{t = 1}$ to $\\mathrm{t = 1 + \\Delta t}$ and its limit?",
       "options": [
         {
           "id": "mathematics-g12-u2-t3-q4-a",
-          "text": "-9.8-4.9Δt; limit -9.8 m/s"
+          "text": "$\\mathrm{-9.8 - 4.9\\Delta t}$; limit $\\mathrm{-9.8\\text{ m/s}}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q4-b",
-          "text": "9.8+4.9Δt; limit 9.8 m/s"
+          "text": "$\\mathrm{9.8 + 4.9\\Delta t}$; limit $\\mathrm{9.8\\text{ m/s}}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q4-c",
-          "text": "-4.9-9.8Δt; limit -4.9 m/s"
+          "text": "$\\mathrm{-4.9 - 9.8\\Delta t}$; limit $\\mathrm{-4.9\\text{ m/s}}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q4-d",
-          "text": "-9.8+4.9Δt; limit 0 m/s"
+          "text": "$\\mathrm{-9.8 + 4.9\\Delta t}$; limit $\\mathrm{0\\text{ m/s}}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t3-q4-a",
-      "explanation": "The difference quotient [f(1+Δt)-f(1)]/Δt simplifies to -9.8-4.9Δt. Its limit as Δt approaches zero is -9.8 m/s.",
+      "explanation": "$$\\mathrm{\\frac{f(1 + \\Delta t) - f(1)}{\\Delta t} = -9.8 - 4.9\\Delta t}$$\n$$\\mathrm{\\lim_{\\Delta t \\to 0} (-9.8 - 4.9\\Delta t) = -9.8\\text{ m/s}}$$ The limiting average velocity is the instantaneous velocity at $\\mathrm{t = 1}$.",
       "difficulty": "hard",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u2-t3-q5",
       "type": "single_choice",
-      "text": "Review Exercise, Question 4: For y=t^2, which set gives the average speeds from t=2 to 3, 2.1 and 2.01, the instantaneous speed at t=2, and the tangent line?",
+      "text": "Review Exercise, Question 4: For $\\mathrm{y = t^2}$, which set gives the average speeds from $\\mathrm{t = 2}$ to $\\mathrm{3}$, $\\mathrm{2.1}$, and $\\mathrm{2.01}$, the instantaneous speed at $\\mathrm{t = 2}$, and the tangent line?",
       "options": [
         {
           "id": "mathematics-g12-u2-t3-q5-a",
-          "text": "5, 4.1, 4.01; 4; y=4t-4"
+          "text": "$\\mathrm{5, 4.1, 4.01}$; $\\mathrm{4}$; $\\mathrm{y = 4t - 4}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q5-b",
-          "text": "5, 4.1, 4.01; 4; y=4t+4"
+          "text": "$\\mathrm{5, 4.1, 4.01}$; $\\mathrm{4}$; $\\mathrm{y = 4t + 4}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q5-c",
-          "text": "4, 4.1, 5; 2; y=2t"
+          "text": "$\\mathrm{4, 4.1, 5}$; $\\mathrm{2}$; $\\mathrm{y = 2t}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q5-d",
-          "text": "5, 4.01, 4.1; 4; y=4t"
+          "text": "$\\mathrm{5, 4.01, 4.1}$; $\\mathrm{4}$; $\\mathrm{y = 4t}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t3-q5-a",
-      "explanation": "The secant slope from 2 to 2+h is 4+h. The listed averages are 5, 4.1 and 4.01, so the limit is 4. The tangent through (2,4) is y-4=4(t-2), or y=4t-4.",
+      "explanation": "$$\\mathrm{\\frac{(2 + h)^2 - 4}{h} = 4 + h \\to 4}$$\n$$\\mathrm{y - 4 = 4(t - 2) \\implies y = 4t - 4}$$ The average speeds are $\\mathrm{5, 4.1, 4.01}$, the limit is $\\mathrm{4}$, and the tangent line is $\\mathrm{y = 4t - 4}$.",
       "difficulty": "hard",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u2-t3-q6",
       "type": "single_choice",
-      "text": "Practice check: For f(x)=x^2, what is the gradient of the tangent at x=a?",
+      "text": "Practice check: For $\\mathrm{f(x) = x^2}$, what is the gradient of the tangent at $\\mathrm{x = a}$?",
       "options": [
         {
           "id": "mathematics-g12-u2-t3-q6-a",
-          "text": "a"
+          "text": "$\\mathrm{a}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q6-b",
-          "text": "2a"
+          "text": "$\\mathrm{2a}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q6-c",
-          "text": "a^2"
+          "text": "$\\mathrm{a^2}$"
         },
         {
           "id": "mathematics-g12-u2-t3-q6-d",
-          "text": "2a^2"
+          "text": "$\\mathrm{2a^2}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t3-q6-b",
-      "explanation": "The textbook derives the tangent gradient m=2a for y=x^2 at P(a,a^2).",
+      "explanation": "$$\\mathrm{m_{\\text{tan}} = \\lim_{x \\to a} \\frac{x^2 - a^2}{x - a} = 2a}$$ The tangent gradient of $\\mathrm{y = x^2}$ at $\\mathrm{P(a, a^2)}$ is $\\mathrm{2a}$.",
       "difficulty": "medium",
       "marks": 1
     }

@@ -20,7 +20,7 @@
       {
         "type": "paragraph",
         "id": "lp-t11-p1",
-        "content": "A mathematical model implemented in a spreadsheet is called a spreadsheet model. Major spreadsheet packages provide an optimization tool called Solver. The graphical method is useful when a model has two variables; many real-world problems involve more variables and require more complex calculations. The spreadsheet Solver approach supports these optimization problems."
+        "content": "A mathematical model implemented in a spreadsheet is called a **spreadsheet model**. Major spreadsheet packages provide an optimization tool called **Solver**. While the graphical method works well for two-variable models, many real-world problems involve more variables and more complex calculations, making spreadsheet Solver practical."
       },
       {
         "type": "callout",
@@ -38,7 +38,7 @@
       {
         "type": "paragraph",
         "id": "lp-t11-p2",
-        "content": "The textbook’s Excel instructions are to choose File, then Excel Options, then Add-Ins. At the bottom of the window, choose Manage: Excel Add-Ins and click Go. Select Solver Add-In and click OK. The Solver command then appears in the Analysis subsection of the Data toolbar."
+        "content": "The textbook's Excel instructions are to choose **File**, then **Excel Options**, then **Add-Ins**. At the bottom of the window, choose **Manage: Excel Add-Ins** and click **Go**. Select **Solver Add-In** and click **OK**. The **Solver** command then appears in the **Analysis** subsection of the **Data** toolbar."
       },
       {
         "type": "callout",
@@ -77,29 +77,55 @@
         "ordered": true,
         "items": [
           "Step 1: Enter the model data in Excel. Put objective-function coefficients in a row and constraint coefficients below; label the rows and columns. Include the right-hand side of each constraint.",
-          "Step 2: Add a row called “Variable values to manipulate” and enter initial values (the example begins with 0). These are the cells Solver will change.",
+          "Step 2: Add a row called \"Variable values to manipulate\" and enter initial values (the example begins with $0$). These are the cells Solver will change.",
           "Step 3: Create the spreadsheet formulas that calculate the objective function and each constraint left-hand side.",
           "Step 4: Activate Solver from the toolbar.",
-          "Step 5: Define the objective-function cell as the Set Target Cell.",
+          "Step 5: Define the objective-function cell as the **Set Target Cell**.",
           "Step 6: Choose whether the target is to be maximized or minimized.",
-          "Step 7: Enter the decision-variable cell range in the By Changing Cells box.",
-          "Step 8: Add the constraint equations using the Add button and the appropriate relation.",
-          "Step 9: Review the model and click Solve.",
+          "Step 7: Enter the decision-variable cell range in the **By Changing Cells** box.",
+          "Step 8: Add the constraint equations using the **Add** button and the appropriate relation.",
+          "Step 9: Review the model and click **Solve**.",
           "Step 10: Excel searches for an optimal solution based on the formulas and constraints.",
-          "Step 11: Choose the desired reports, such as Answer Report and Sensitivity Report; keep the Solver solution and confirm."
+          "Step 11: Choose the desired reports, such as **Answer Report** and **Sensitivity Report**; keep the Solver solution and confirm."
         ]
       },
       {
         "type": "example",
         "id": "lp-t11-e1",
         "title": "Textile PLC bedsheet production",
-        "content": "A textile PLC produces bedsheets of types S and L. The wholesale prices are Birr 360 for S and Birr 800 for L. Machine M1 requires 2 minutes for S and 8 for L; machine M2 requires 5 minutes for S and 2 for L. Each machine has 60 minutes available. Let $x$ and $y$ be the number of S and L bedsheets produced per hour. Maximize $Z=360x+800y$, subject to $2x+8y\\leq60$, $5x+2y\\leq60$, and $x,y\\geq0$. The spreadsheet example uses Solver and obtains $x=10$, $y=5$, and objective value $Z=7600$. Both machine constraints are binding at 60 minutes."
+        "content": "A textile PLC produces bedsheets of types S ($x$) and L ($y$) per hour. Wholesale prices are Birr $360$ for S and Birr $800$ for L.\n- **Objective function:** Maximize $Z = 360x + 800y$\n- **Machine M1 constraint:** $2x + 8y \\leq 60$\n- **Machine M2 constraint:** $5x + 2y \\leq 60$\n- **Non-negativity:** $x \\geq 0$, $y \\geq 0$\n\nSolver yields $x = 10$, $y = 5$, and $Z = \\text{Birr } 7{,}600$. Both machine constraints are binding at $60$ minutes."
+      },
+      {
+        "type": "table",
+        "id": "lp-t11-t1",
+        "headers": [
+          "Model Element",
+          "Specification",
+          "Optimal Value"
+        ],
+        "rows": [
+          [
+            "Bedsheet S ($x$)",
+            "$2\\text{ min}$ (M1), $5\\text{ min}$ (M2), Birr $360$",
+            "$10$ units/hr"
+          ],
+          [
+            "Bedsheet L ($y$)",
+            "$8\\text{ min}$ (M1), $2\\text{ min}$ (M2), Birr $800$",
+            "$5$ units/hr"
+          ],
+          [
+            "Objective ($Z$)",
+            "Maximize $360x + 800y$",
+            "Birr $7{,}600$/hr"
+          ]
+        ]
       },
       {
         "type": "callout",
         "id": "lp-t11-c2",
         "title": "Spreadsheet assets",
-        "content": "The Solver Parameters dialog, Add Constraint dialog, Solver Results dialog, and spreadsheet/report screenshots are extracted as `solver_parameters.jpg`, `solver_constraint_dialog.jpg`, `solver_results.jpg`, `solver_answer_sheet.jpg`, and `solver_report_cells.jpg`. They come from textbook pages 293–296. The spreadsheet model table and its variable labels are also transcribed in the worked example.",
+        "content": "The Solver Parameters dialog, Add Constraint dialog, Solver Results dialog, and spreadsheet/report screenshots are extracted as `solver_parameters.jpg`, `solver_constraint_dialog.jpg`, `solver_results.jpg`, `solver_answer_sheet.jpg`, and `solver_report_cells.jpg` (textbook pp. 293–296). The spreadsheet model table and its variable labels are also transcribed in the worked example.",
         "variant": "important"
       },
       {
@@ -113,9 +139,9 @@
         "id": "lp-t11-l3",
         "ordered": false,
         "items": [
-          "Exercise 4.13(a): Maximize $z=4x_1+5x_2$ subject to $2x_1+x_2\\leq10$, $x_1\\leq4$, and $x_1,x_2\\geq0$.",
-          "Exercise 4.13(b): Maximize $z=5x_1+6x_2$ subject to $3x_1+4x_2\\leq18$, $2x_1+x_2\\leq7$, and $x_1,x_2\\geq0$.",
-          "Exercise 4.13(c): Minimize $z=2x_1+3x_2$ subject to $4x_1+2x_2\\geq12$, $x_1+4x_2\\geq6$, and $x_1,x_2\\geq0$.",
+          "Exercise 4.13(a): Maximize $z = 4x_1 + 5x_2$ subject to $2x_1 + x_2 \\leq 10$, $x_1 \\leq 4$, and $x_1, x_2 \\geq 0$.",
+          "Exercise 4.13(b): Maximize $z = 5x_1 + 6x_2$ subject to $3x_1 + 4x_2 \\leq 18$, $2x_1 + x_2 \\leq 7$, and $x_1, x_2 \\geq 0$.",
+          "Exercise 4.13(c): Minimize $z = 2x_1 + 3x_2$ subject to $4x_1 + 2x_2 \\geq 12$, $x_1 + 4x_2 \\geq 6$, and $x_1, x_2 \\geq 0$.",
           "The unit summary reiterates the definitions of half-plane, system of linear inequalities, vertex, maximum, minimum, optimum, linear programming problem, decision variables, feasible region, infeasible solution, and optimal solution.",
           "The summary names four common linear programming application types: diet problems, manufacturing problems, transportation problems, and allocation problems."
         ]
@@ -146,7 +172,7 @@
         }
       ],
       "correctOptionId": "mathematics-g12-u4-t11-q01-a",
-      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. The textbook says to define the Set Target Cell as the cell where the objective function has been calculated.",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. Define Set Target Cell as the cell where the objective function is calculated.",
       "difficulty": "easy",
       "marks": 1
     },
@@ -173,7 +199,7 @@
         }
       ],
       "correctOptionId": "mathematics-g12-u4-t11-q02-a",
-      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. The changing cells are the variable-value cells that Solver adjusts to find the optimum solution.",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. The changing cells are the variable-value cells that Solver adjusts to find the optimal solution.",
       "difficulty": "easy",
       "marks": 1
     },
@@ -200,7 +226,7 @@
         }
       ],
       "correctOptionId": "mathematics-g12-u4-t11-q03-a",
-      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. The textbook instructs students to use separate cells for decision variables, a formula for the objective function, and formulas for the left-hand side of each constraint.",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. Use separate cells for decision variables, a formula for the objective function, and formulas for each constraint's left-hand side.",
       "difficulty": "medium",
       "marks": 1
     },
@@ -211,23 +237,23 @@
       "options": [
         {
           "id": "mathematics-g12-u4-t11-q04-a",
-          "text": "$Z=360x+800y$"
+          "text": "$Z = 360x + 800y$"
         },
         {
           "id": "mathematics-g12-u4-t11-q04-b",
-          "text": "$Z=800x+360y$"
+          "text": "$Z = 800x + 360y$"
         },
         {
           "id": "mathematics-g12-u4-t11-q04-c",
-          "text": "$Z=2x+8y$"
+          "text": "$Z = 2x + 8y$"
         },
         {
           "id": "mathematics-g12-u4-t11-q04-d",
-          "text": "$Z=5x+2y$"
+          "text": "$Z = 5x + 2y$"
         }
       ],
       "correctOptionId": "mathematics-g12-u4-t11-q04-a",
-      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. Bedsheet S earns Birr 360 and bedsheet L earns Birr 800, so hourly revenue is $Z=360x+800y$.",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. Bedsheet S earns Birr $360$ and bedsheet L earns Birr $800$, so hourly revenue is $Z = 360x + 800y$.",
       "difficulty": "easy",
       "marks": 1
     },
@@ -238,23 +264,23 @@
       "options": [
         {
           "id": "mathematics-g12-u4-t11-q05-a",
-          "text": "$2x+8y\\leq60$ and $5x+2y\\leq60$"
+          "text": "$2x + 8y \\leq 60$ and $5x + 2y \\leq 60$"
         },
         {
           "id": "mathematics-g12-u4-t11-q05-b",
-          "text": "$2x+8y\\geq60$ and $5x+2y\\geq60$"
+          "text": "$2x + 8y \\geq 60$ and $5x + 2y \\geq 60$"
         },
         {
           "id": "mathematics-g12-u4-t11-q05-c",
-          "text": "$8x+2y\\leq60$ and $2x+5y\\leq60$"
+          "text": "$8x + 2y \\leq 60$ and $2x + 5y \\leq 60$"
         },
         {
           "id": "mathematics-g12-u4-t11-q05-d",
-          "text": "$x+y\\leq60$ and $x-y\\leq60$"
+          "text": "$x + y \\leq 60$ and $x - y \\leq 60$"
         }
       ],
       "correctOptionId": "mathematics-g12-u4-t11-q05-a",
-      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. Machine M1 requires 2 minutes for S and 8 for L; M2 requires 5 minutes for S and 2 for L. Each machine has 60 available minutes.",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. Machine M1 requires $2$ minutes for S and $8$ for L; M2 requires $5$ minutes for S and $2$ for L, with $60$ available minutes each.",
       "difficulty": "medium",
       "marks": 1
     },
@@ -265,23 +291,23 @@
       "options": [
         {
           "id": "mathematics-g12-u4-t11-q06-a",
-          "text": "$x=5$, $y=10$, with $Z=7,600$"
+          "text": "$x = 5$, $y = 10$, with $Z = 7{,}600$"
         },
         {
           "id": "mathematics-g12-u4-t11-q06-b",
-          "text": "$x=10$, $y=5$, with $Z=7,600$"
+          "text": "$x = 10$, $y = 5$, with $Z = 7{,}600$"
         },
         {
           "id": "mathematics-g12-u4-t11-q06-c",
-          "text": "$x=10$, $y=10$, with $Z=11,600$"
+          "text": "$x = 10$, $y = 10$, with $Z = 11{,}600$"
         },
         {
           "id": "mathematics-g12-u4-t11-q06-d",
-          "text": "$x=0$, $y=60$, with $Z=48,000$"
+          "text": "$x = 0$, $y = 60$, with $Z = 48{,}000$"
         }
       ],
       "correctOptionId": "mathematics-g12-u4-t11-q06-b",
-      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. The spreadsheet result sets $x=10$ and $y=5$. The objective value is $360(10)+800(5)=3,600+4,000=7,600$ Birr.",
+      "explanation": "Source: Unit 4 textbook, Section 4.3.2 (Solving linear programming problems using spreadsheet Solver). This is a textbook-based assessment question, not a verbatim textbook MCQ. The spreadsheet result sets $x = 10$ and $y = 5$, giving $Z = 360(10) + 800(5) = 3{,}600 + 4{,}000 = \\text{Birr } 7{,}600$.",
       "difficulty": "medium",
       "marks": 1
     }

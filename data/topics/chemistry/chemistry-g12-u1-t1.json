@@ -24,7 +24,7 @@
       {
         "type": "paragraph",
         "id": "ab-u1-p002",
-        "content": "The unit outcomes include describing the drawbacks of the Arrhenius concept; defining Brønsted–Lowry and Lewis acids and bases; describing the dissociation of water, weak monoprotic and polyprotic acids, and weak bases; solving equilibrium problems involving concentrations, $K_{a}$, $K_{b}$, $\\mathrm{pH}$ and $\\mathrm{pOH}$; discussing common-ion effect, buffers, salt hydrolysis, indicators and titrations; applying equivalents to neutralization; and predicting the acidic, basic or neutral nature of salt solutions. (Printed p. 1.)"
+        "content": "The unit outcomes include describing the drawbacks of the Arrhenius concept; defining Brønsted–Lowry and Lewis acids and bases; describing the dissociation of water, weak monoprotic and polyprotic acids, and weak bases; solving equilibrium problems involving concentrations, $K_a$, $K_b$, $\\mathrm{pH}$ and $\\mathrm{pOH}$; discussing common-ion effect, buffers, salt hydrolysis, indicators and titrations; applying equivalents to neutralization; and predicting the acidic, basic or neutral nature of salt solutions. (Printed p. 1.)"
       },
       {
         "type": "heading",
@@ -46,31 +46,31 @@
       {
         "type": "definition",
         "id": "ab-u1-d01",
-        "content": "A substance that increases the concentration of $H^{+}$ ions in aqueous solution. The textbook often represents the aqueous proton as $H_{3}O^{+}$.",
+        "content": "A substance that increases the concentration of $\\mathrm{H^+}$ ions in aqueous solution. The textbook often represents the aqueous proton as $\\mathrm{H_3O^+}$.",
         "title": "Arrhenius acid"
       },
       {
         "type": "definition",
         "id": "ab-u1-d02",
-        "content": "A substance that increases the concentration of $OH^{-}$ ions in aqueous solution.",
+        "content": "A substance that increases the concentration of $\\mathrm{OH^-}$ ions in aqueous solution.",
         "title": "Arrhenius base"
       },
       {
         "type": "paragraph",
         "id": "ab-u1-p004",
-        "content": "The Swedish chemist Svante Arrhenius framed the first successful concept of acids and bases in terms of their effects on water. A strong acid completely ionizes in aqueous solution to form $H_{3}O^{+}$ and an anion. A strong base completely ionizes in aqueous solution to form $OH^{-}$ and a cation. (Printed p. 4.)"
+        "content": "The Swedish chemist Svante Arrhenius framed the first successful concept of acids and bases in terms of their effects on water. A strong acid completely ionizes in aqueous solution to form $\\mathrm{H_3O^+}$ and an anion. A strong base completely ionizes in aqueous solution to form $\\mathrm{OH^-}$ and a cation. (Printed p. 4.)"
       },
       {
         "type": "example",
         "id": "ab-u1-ex01",
         "title": "Arrhenius strong-acid example",
-        "content": "Perchloric acid ionizes in water: $HClO_{4}(aq) + H_{2}O(l) \\rightarrow H_{3}O^{+}(aq) + ClO_{4}^{-}(aq)$. The textbook also lists $H_{2}SO_{4}$, $HI$, $HBr$, $HCl$ and $HNO_{3}$ as other strong acids."
+        "content": "Perchloric acid ionizes in water: $$\\mathrm{HClO_4(aq) + H_2O(l) \\rightarrow H_3O^+(aq) + ClO_4^-(aq)}$$ The textbook also lists $\\mathrm{H_2SO_4}$, $\\mathrm{HI}$, $\\mathrm{HBr}$, $\\mathrm{HCl}$ and $\\mathrm{HNO_3}$ as other strong acids."
       },
       {
         "type": "example",
         "id": "ab-u1-ex02",
         "title": "Arrhenius strong-base example",
-        "content": "Sodium hydroxide dissociates in water: $NaOH(s) \\rightarrow Na^{+}(aq) + OH^{-}(aq)$. The textbook identifies the principal strong bases as hydroxides of Group IA and Group IIA elements, except Be. (Printed p. 4.)"
+        "content": "Sodium hydroxide dissociates in water: $$\\mathrm{NaOH(s) \\rightarrow Na^+(aq) + OH^-(aq)}$$ The textbook identifies the principal strong bases as hydroxides of Group IA and Group IIA elements, except $\\mathrm{Be}$. (Printed p. 4.)"
       },
       {
         "type": "heading",
@@ -81,9 +81,26 @@
       {
         "type": "paragraph",
         "id": "ab-u1-p005",
-        "content": "The textbook states that the Arrhenius theory has limitations and then develops the Brønsted–Lowry definition, which is not limited to aqueous solutions. It also shows that $NH_{3}$ accepts a proton from water and produces $OH^{-}$ through reaction with water; $NH_{3}$ itself is not classified as an Arrhenius base in the discussion because it does not dissociate to form $OH^{-}$. From this comparison, the key limitation emphasized in the unit is the Arrhenius definition’s restriction to substances that increase $H^{+}$ or $OH^{-}$ in aqueous solution. The textbook does not provide a separate exhaustive list of limitations. (Printed pp. 4–5, 49.)"
+        "content": "The textbook states that the Arrhenius theory has limitations and then develops the Brønsted–Lowry definition, which is not limited to aqueous solutions. It also shows that $\\mathrm{NH_3}$ accepts a proton from water and produces $\\mathrm{OH^-}$ through reaction with water; $\\mathrm{NH_3}$ itself is not classified as an Arrhenius base in the discussion because it does not dissociate to form $\\mathrm{OH^-}$. From this comparison, the key limitation emphasized in the unit is the Arrhenius definition’s restriction to substances that increase $\\mathrm{H^+}$ or $\\mathrm{OH^-}$ in aqueous solution. The textbook does not provide a separate exhaustive list of limitations. (Printed pp. 4–5, 49.)"
       }
     ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Unit introduction: Acid–Base Equilibria",
+        "body": "This unit develops Arrhenius, Brønsted–Lowry, and Lewis acid–base definitions before covering water dissociation, weak acids and bases, equilibrium constants ($K_a$, $K_b$, $\\mathrm{pH}$, $\\mathrm{pOH}$), buffers, hydrolysis, indicators, equivalents, and titrations."
+      },
+      {
+        "heading": "Arrhenius Concept of Acids and Bases",
+        "body": "An Arrhenius acid increases $\\mathrm{H^+}$ ($\\mathrm{H_3O^+}$) in aqueous solution, and an Arrhenius base increases $\\mathrm{OH^-}$ in aqueous solution. Strong acids such as $\\mathrm{HClO_4}$, $\\mathrm{H_2SO_4}$, $\\mathrm{HI}$, $\\mathrm{HBr}$, $\\mathrm{HCl}$, and $\\mathrm{HNO_3}$ ionize completely: $$\\mathrm{HClO_4(aq) + H_2O(l) \\rightarrow H_3O^+(aq) + ClO_4^-(aq)}$$ Strong bases (Group IA and Group IIA hydroxides except $\\mathrm{Be}$) dissociate completely: $$\\mathrm{NaOH(s) \\rightarrow Na^+(aq) + OH^-(aq)}$$"
+      },
+      {
+        "heading": "Scope and limitation of the Arrhenius definition",
+        "body": "The Arrhenius theory is restricted to aqueous solutions that increase $\\mathrm{H^+}$ or $\\mathrm{OH^-}$. For example, $\\mathrm{NH_3}$ is not classified as an Arrhenius base in the textbook discussion because it does not dissociate directly to release $\\mathrm{OH^-}$."
+      }
+    ],
+    "figures": []
   },
   "questions": [
     {
@@ -93,7 +110,7 @@
       "options": [
         {
           "id": "chemistry-g12-u1-t1-q1-a",
-          "text": "It increases $[OH^{-}]$."
+          "text": "It increases $[\\mathrm{OH^-}]$."
         },
         {
           "id": "chemistry-g12-u1-t1-q1-b",
@@ -105,11 +122,11 @@
         },
         {
           "id": "chemistry-g12-u1-t1-q1-d",
-          "text": "It decreases $[H_{3}O^{+}]$ by dilution only."
+          "text": "It decreases $[\\mathrm{H_3O^+}]$ by dilution only."
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t1-q1-a",
-      "explanation": "An Arrhenius base is defined as a substance that increases hydroxide-ion concentration in aqueous solution.",
+      "explanation": "An Arrhenius base is defined as a substance that increases hydroxide-ion ($\\mathrm{OH^-}$) concentration in aqueous solution.",
       "difficulty": "easy",
       "marks": 1
     },
@@ -120,7 +137,7 @@
       "options": [
         {
           "id": "chemistry-g12-u1-t1-q2-a",
-          "text": "It applies only to aqueous solutions and describes acids/bases through $H^{+}$ or $OH^{-}$ production."
+          "text": "It applies only to aqueous solutions and describes acids/bases through $\\mathrm{H^+}$ or $\\mathrm{OH^-}$ production."
         },
         {
           "id": "chemistry-g12-u1-t1-q2-b",
@@ -136,7 +153,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t1-q2-a",
-      "explanation": "The unit explains that Brønsted–Lowry theory is not limited to aqueous solutions and does not require a base to contain $OH^{-}$ in its formula.",
+      "explanation": "The unit explains that Brønsted–Lowry theory is not limited to aqueous solutions and does not require a base to contain $\\mathrm{OH^-}$ in its formula.",
       "difficulty": "medium",
       "marks": 1
     },
@@ -145,13 +162,13 @@
       "type": "single_choice",
       "text": "According to the textbook, which of the following is a strong Arrhenius acid?",
       "options": [
-        { "id": "chemistry-g12-u1-t1-q3-a", "text": "$HCl$" },
-        { "id": "chemistry-g12-u1-t1-q3-b", "text": "$CH_{3}COOH$" },
-        { "id": "chemistry-g12-u1-t1-q3-c", "text": "$NH_{3}$" },
-        { "id": "chemistry-g12-u1-t1-q3-d", "text": "$H_{2}O$" }
+        { "id": "chemistry-g12-u1-t1-q3-a", "text": "$\\mathrm{HCl}$" },
+        { "id": "chemistry-g12-u1-t1-q3-b", "text": "$\\mathrm{CH_3COOH}$" },
+        { "id": "chemistry-g12-u1-t1-q3-c", "text": "$\\mathrm{NH_3}$" },
+        { "id": "chemistry-g12-u1-t1-q3-d", "text": "$\\mathrm{H_2O}$" }
       ],
       "correctOptionId": "chemistry-g12-u1-t1-q3-a",
-      "explanation": "The textbook lists $HCl$ among the strong acids that completely ionize in aqueous solution; acetic acid is weak, and ammonia and water are not strong Arrhenius acids.",
+      "explanation": "The textbook lists $\\mathrm{HCl}$ among the strong acids that completely ionize in aqueous solution; acetic acid ($\\mathrm{CH_3COOH}$) is weak, and ammonia ($\\mathrm{NH_3}$) and water ($\\mathrm{H_2O}$) are not strong Arrhenius acids.",
       "difficulty": "easy",
       "marks": 1
     }

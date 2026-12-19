@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { RichText } from "@/components/math/rich-text";
 
 type NoteImageProps = {
   src: string;
@@ -22,7 +23,11 @@ export function NoteImage({ src, alt, caption }: NoteImageProps) {
         // eslint-disable-next-line @next/next/no-img-element
         <img src={src} alt={alt} onError={() => setFailed(true)} className="mx-auto max-h-96 w-auto max-w-full rounded-xl" />
       )}
-      {caption ? <figcaption className="text-center text-sm text-muted">{caption}</figcaption> : null}
+      {caption ? (
+        <figcaption className="text-center text-sm text-muted">
+          <RichText text={caption} />
+        </figcaption>
+      ) : null}
     </figure>
   );
 }

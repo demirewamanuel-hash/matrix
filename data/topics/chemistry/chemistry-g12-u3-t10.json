@@ -18,7 +18,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t10-p1",
-        "content": "Glass manufacture uses silica-rich material, commonly sand, together with substances such as soda ash and limestone. Recycled glass may also be included in the batch."
+        "content": "Glass manufacture uses silica-rich material, commonly sand ($\\mathrm{SiO_2}$), together with substances such as soda ash ($\\mathrm{Na_2CO_3}$) and limestone ($\\mathrm{CaCO_3}$). Recycled glass (cullet) may also be included in the batch."
       },
       {
         "type": "heading",
@@ -59,7 +59,7 @@
     "sections": [
       {
         "heading": "Raw materials",
-        "body": "Glass manufacture uses silica-rich material, commonly sand, together with substances such as soda ash and limestone. Recycled glass may also be included in the batch."
+        "body": "Glass manufacture uses silica-rich material, commonly sand ($\\mathrm{SiO_2}$), together with substances such as soda ash ($\\mathrm{Na_2CO_3}$) and limestone ($\\mathrm{CaCO_3}$). Recycled glass (cullet) may also be included in the batch."
       },
       {
         "heading": "Batch preparation and melting",
@@ -80,19 +80,19 @@
     {
       "id": "chemistry-g12-u3-t10-q1",
       "type": "single_choice",
-      "text": "Which raw materials are commonly combined in glass manufacture alongside silica-rich sand?",
+      "text": "Which raw materials are commonly combined in glass manufacture alongside silica-rich sand ($\\mathrm{SiO_2}$)?",
       "options": [
         {
           "id": "chemistry-g12-u3-t10-q1-a",
-          "text": "Soda ash and limestone (plus optional recycled glass)"
+          "text": "Soda ash ($\\mathrm{Na_2CO_3}$) and limestone ($\\mathrm{CaCO_3}$) (plus optional recycled glass)"
         },
         {
           "id": "chemistry-g12-u3-t10-q1-b",
-          "text": "Ammonium nitrate and phosphoric acid"
+          "text": "Ammonium nitrate ($\\mathrm{NH_4NO_3}$) and phosphoric acid ($\\mathrm{H_3PO_4}$)"
         },
         {
           "id": "chemistry-g12-u3-t10-q1-c",
-          "text": "Vanadium(V) oxide and oleum"
+          "text": "Vanadium(V) oxide ($\\mathrm{V_2O_5}$) and oleum ($\\mathrm{H_2S_2O_7}$)"
         },
         {
           "id": "chemistry-g12-u3-t10-q1-d",
@@ -100,7 +100,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t10-q1-a",
-      "explanation": "Glass batches typically combine silica-rich sand with soda ash and limestone, and may also include recycled glass.",
+      "explanation": "Glass batches typically combine silica-rich sand ($\\mathrm{SiO_2}$) with soda ash ($\\mathrm{Na_2CO_3}$) and limestone ($\\mathrm{CaCO_3}$), and may also include recycled glass.",
       "difficulty": "easy",
       "marks": 1
     },
@@ -115,15 +115,15 @@
         },
         {
           "id": "chemistry-g12-u3-t10-q2-b",
-          "text": "To separate sodium chloride from seawater"
+          "text": "To separate sodium chloride ($\\mathrm{NaCl}$) from seawater"
         },
         {
           "id": "chemistry-g12-u3-t10-q2-c",
-          "text": "To oxidize sulphur dioxide to sulphur trioxide"
+          "text": "To oxidize sulphur dioxide ($\\mathrm{SO_2}$) to sulphur trioxide ($\\mathrm{SO_3}$)"
         },
         {
           "id": "chemistry-g12-u3-t10-q2-d",
-          "text": "To convert limestone into ammonium chloride"
+          "text": "To convert limestone ($\\mathrm{CaCO_3}$) into ammonium chloride ($\\mathrm{NH_4Cl}$)"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t10-q2-a",
@@ -138,19 +138,19 @@
       "options": [
         {
           "id": "chemistry-g12-u3-t10-q3-a",
-          "text": "Measure/mix batch -> melt in furnace -> shape molten glass -> anneal and inspect"
+          "text": "Measure/mix batch $$\\rightarrow$$ melt in furnace $$\\rightarrow$$ shape molten glass $$\\rightarrow$$ anneal and inspect"
         },
         {
           "id": "chemistry-g12-u3-t10-q3-b",
-          "text": "Anneal -> melt -> mix batch -> inspect"
+          "text": "Anneal $$\\rightarrow$$ melt $$\\rightarrow$$ mix batch $$\\rightarrow$$ inspect"
         },
         {
           "id": "chemistry-g12-u3-t10-q3-c",
-          "text": "Inspect -> shape solid glass -> melt -> mix batch"
+          "text": "Inspect $$\\rightarrow$$ shape solid glass $$\\rightarrow$$ melt $$\\rightarrow$$ mix batch"
         },
         {
           "id": "chemistry-g12-u3-t10-q3-d",
-          "text": "Shape molten glass -> mix batch -> melt -> anneal"
+          "text": "Shape molten glass $$\\rightarrow$$ mix batch $$\\rightarrow$$ melt $$\\rightarrow$$ anneal"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t10-q3-a",

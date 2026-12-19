@@ -5,7 +5,7 @@
   "description": "Apply derivatives to related-rate problems in geometry and motion, linking the rates of changing quantities through equations.",
   "learningObjectives": [
     "Differentiate relationships between quantities with respect to time.",
-    "Solve related-rate problems involving areas, volumes, lengths and motion.",
+    "Solve related-rate problems involving areas, volumes, lengths, and motion.",
     "Use displacement derivatives to determine velocity and acceleration.",
     "Interpret the units and signs of rates in context."
   ],
@@ -20,64 +20,64 @@
       {
         "type": "paragraph",
         "id": "t7-p1",
-        "content": "When two or more quantities are related by an equation and change with time, differentiating the equation with respect to time relates their rates of change."
+        "content": "When two or more quantities are related by an equation and vary with time, differentiating both sides with respect to $\\mathrm{t}$ links their rates of change."
       },
       {
         "type": "list",
         "id": "t7-l1",
         "ordered": true,
         "items": [
-          "Define the variables and identify the rate that is known and the rate to be found.",
+          "Define the variables and identify the given rate and the target rate.",
           "Write an equation relating the changing quantities.",
-          "Differentiate both sides with respect to time.",
-          "Substitute the known values at the specified instant and solve for the required rate."
+          "Differentiate both sides with respect to time $\\mathrm{t}$.",
+          "Substitute the known values at the specified instant and solve for the unknown rate."
         ]
       },
       {
         "type": "formula",
         "id": "t7-f1",
-        "content": "\\frac{d}{dt}[A=\\pi r^2]\\;\\Rightarrow\\;\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}"
+        "content": "$$\\mathrm{\\frac{d}{dt}[A = \\pi r^2] \\implies \\frac{dA}{dt} = 2\\pi r \\frac{dr}{dt}}$$"
       },
       {
         "type": "formula",
         "id": "t7-f2",
-        "content": "V=\\frac{4}{3}\\pi r^3\\;\\Rightarrow\\;\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}"
+        "content": "$$\\mathrm{V = \\frac{4}{3}\\pi r^3 \\implies \\frac{dV}{dt} = 4\\pi r^2 \\frac{dr}{dt}}$$"
       },
       {
         "type": "heading",
         "id": "t7-h2",
         "level": 3,
-        "content": "Motion: displacement, velocity and acceleration"
+        "content": "Motion: displacement, velocity, and acceleration"
       },
       {
         "type": "formula",
         "id": "t7-f3",
-        "content": "v=\\frac{dS}{dt},\\qquad a=\\frac{dv}{dt}=\\frac{d^2S}{dt^2}"
+        "content": "$$\\mathrm{v = \\frac{dS}{dt}, \\qquad a = \\frac{dv}{dt} = \\frac{d^2 S}{dt^2}}$$"
       },
       {
         "type": "example",
         "id": "t7-e1",
         "title": "Displacement example",
-        "content": "The textbook gives S=t^3-3t^2+5t+7 km. Therefore v=3t^2-6t+5 and a=6t-6. At t=2 hours, v=5 km/hr and a=6 km/hr^2."
+        "content": "$$\\mathrm{S = t^3 - 3t^2 + 5t + 7 \\implies v = 3t^2 - 6t + 5, \\quad a = 6t - 6}$$ At $\\mathrm{t = 2\\text{ hr}}$, $\\mathrm{v = 5\\text{ km/hr}}$ and $\\mathrm{a = 6\\text{ km/hr}^2}$."
       },
       {
         "type": "example",
         "id": "t7-e2",
         "title": "Expanding circular plate",
-        "content": "For A=πr^2, dA/dt=2πr(dr/dt). The rate of area increase is found by substituting the given radius and dr/dt."
+        "content": "$$\\mathrm{\\frac{dA}{dt} = 2\\pi r \\frac{dr}{dt}}$$ Substitute the instant's radius and $\\mathrm{\\frac{dr}{dt}}$ to find the area growth rate."
       },
       {
         "type": "callout",
         "id": "t7-c1",
         "title": "Units and interpretation",
-        "content": "A related rate must retain the correct time unit, such as cm/s, cm^2/s, m/min or km/hr^2.",
+        "content": "Include time-rate units such as $\\mathrm{cm/s}$, $\\mathrm{cm^2/s}$, $\\mathrm{m/min}$, or $\\mathrm{km/hr^2}$, and interpret signs (positive for growth, negative for decrease).",
         "variant": "important"
       },
       {
         "type": "callout",
         "id": "t7-c2",
         "title": "Visual references",
-        "content": "The applications section includes illustrations and graphs associated with changing dimensions and motion (PDF pages 53-56; printed pages 113-116).",
+        "content": "Illustrations and graphs for changing dimensions and motion appear on PDF pages $\\mathrm{53\text{--}56}$ (printed pages $\\mathrm{113\text{--}116}$).",
         "variant": "important"
       }
     ]
@@ -86,243 +86,243 @@
     {
       "id": "mathematics-g12-u2-t7-q1",
       "type": "single_choice",
-      "text": "Exercise 2.18, Question 1: A circular plate has dr/dt=0.3 cm/s. What is dA/dt when r=15 cm?",
+      "text": "Exercise 2.18, Question 1: A circular plate has $\\mathrm{\\frac{dr}{dt} = 0.3\\text{ cm/s}}$. What is $\\mathrm{\\frac{dA}{dt}}$ when $\\mathrm{r = 15\\text{ cm}}$?",
       "options": [
         {
           "id": "mathematics-g12-u2-t7-q1-a",
-          "text": "9π cm²/s"
+          "text": "$\\mathrm{9\\pi\\text{ cm}^2/\\text{s}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q1-b",
-          "text": "4.5π cm²/s"
+          "text": "$\\mathrm{4.5\\pi\\text{ cm}^2/\\text{s}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q1-c",
-          "text": "18π cm²/s"
+          "text": "$\\mathrm{18\\pi\\text{ cm}^2/\\text{s}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q1-d",
-          "text": "0.3π cm²/s"
+          "text": "$\\mathrm{0.3\\pi\\text{ cm}^2/\\text{s}}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t7-q1-a",
-      "explanation": "A=πr², so dA/dt=2πr(dr/dt)=2π(15)(0.3)=9π cm²/s.",
+      "explanation": "$$\\mathrm{\\frac{dA}{dt} = 2\\pi r \\frac{dr}{dt} = 2\\pi(15)(0.3) = 9\\pi\\text{ cm}^2/\\text{s}}$$ Differentiate $\\mathrm{A = \\pi r^2}$ with respect to $\\mathrm{t}$ and substitute.",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u2-t7-q2",
       "type": "single_choice",
-      "text": "Exercise 2.18, Question 2: A sphere has dV/dt=0.2π cm³/s when r=10 cm. What is dr/dt?",
+      "text": "Exercise 2.18, Question 2: A sphere has $\\mathrm{\\frac{dV}{dt} = 0.2\\pi\\text{ cm}^3/\\text{s}}$ when $\\mathrm{r = 10\\text{ cm}}$. What is $\\mathrm{\\frac{dr}{dt}}$?",
       "options": [
         {
           "id": "mathematics-g12-u2-t7-q2-a",
-          "text": "0.0005 cm/s"
+          "text": "$\\mathrm{0.0005\\text{ cm/s}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q2-b",
-          "text": "0.005 cm/s"
+          "text": "$\\mathrm{0.005\\text{ cm/s}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q2-c",
-          "text": "0.02 cm/s"
+          "text": "$\\mathrm{0.02\\text{ cm/s}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q2-d",
-          "text": "0.2 cm/s"
+          "text": "$\\mathrm{0.2\\text{ cm/s}}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t7-q2-a",
-      "explanation": "V=(4/3)πr³, so dV/dt=4πr²(dr/dt). Thus dr/dt=0.2π/[4π(10²)]=0.0005 cm/s.",
+      "explanation": "$$\\mathrm{\\frac{dV}{dt} = 4\\pi r^2 \\frac{dr}{dt} \\implies \\frac{dr}{dt} = \\frac{0.2\\pi}{4\\pi(10^2)} = 0.0005\\text{ cm/s}}$$ Solve for $\\mathrm{\\frac{dr}{dt}}$ using the sphere volume rate equation.",
       "difficulty": "hard",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u2-t7-q3",
       "type": "single_choice",
-      "text": "Exercise 2.18, Question 3: A square side increases at 0.2 cm/s. At side length 20 cm, what is the rate of increase of area?",
+      "text": "Exercise 2.18, Question 3: A square side increases at $\\mathrm{0.2\\text{ cm/s}}$. At side length $\\mathrm{20\\text{ cm}}$, what is the rate of increase of area?",
       "options": [
         {
           "id": "mathematics-g12-u2-t7-q3-a",
-          "text": "8 cm²/s"
+          "text": "$\\mathrm{8\\text{ cm}^2/\\text{s}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q3-b",
-          "text": "4 cm²/s"
+          "text": "$\\mathrm{4\\text{ cm}^2/\\text{s}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q3-c",
-          "text": "40 cm²/s"
+          "text": "$\\mathrm{40\\text{ cm}^2/\\text{s}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q3-d",
-          "text": "0.4 cm²/s"
+          "text": "$\\mathrm{0.4\\text{ cm}^2/\\text{s}}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t7-q3-a",
-      "explanation": "A=s², so dA/dt=2s(ds/dt)=2(20)(0.2)=8 cm²/s.",
+      "explanation": "$$\\mathrm{A = s^2 \\implies \\frac{dA}{dt} = 2s\\frac{ds}{dt} = 2(20)(0.2) = 8\\text{ cm}^2/\\text{s}}$$ Differentiate the square area formula with respect to time.",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u2-t7-q4",
       "type": "single_choice",
-      "text": "Exercise 2.18, Question 4: A 2 m man walks away from a 6 m lamp post at 8 m/min. How fast does the length of his shadow increase?",
+      "text": "Exercise 2.18, Question 4: A $\\mathrm{2\\text{ m}}$ man walks away from a $\\mathrm{6\\text{ m}}$ lamp post at $\\mathrm{8\\text{ m/min}}$. How fast does the length of his shadow increase?",
       "options": [
         {
           "id": "mathematics-g12-u2-t7-q4-a",
-          "text": "4 m/min"
+          "text": "$\\mathrm{4\\text{ m/min}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q4-b",
-          "text": "8 m/min"
+          "text": "$\\mathrm{8\\text{ m/min}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q4-c",
-          "text": "6 m/min"
+          "text": "$\\mathrm{6\\text{ m/min}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q4-d",
-          "text": "2 m/min"
+          "text": "$\\mathrm{2\\text{ m/min}}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t7-q4-a",
-      "explanation": "Similar triangles give shadow length y=x/2, where x is the man's distance from the post. Therefore dy/dt=(1/2)(8)=4 m/min.",
+      "explanation": "$$\\mathrm{\\frac{y}{x + y} = \\frac{2}{6} \\implies y = \\frac{x}{2} \\implies \\frac{dy}{dt} = \\frac{1}{2}(8) = 4\\text{ m/min}}$$ Similar triangles relate shadow length $\\mathrm{y}$ to distance $\\mathrm{x}$ from the lamp post.",
       "difficulty": "hard",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u2-t7-q5",
       "type": "single_choice",
-      "text": "Exercise 2.18, Question 5: For a body of unit mass, if force increases at 2 N/s, how fast does acceleration change?",
+      "text": "Exercise 2.18, Question 5: For a body of unit mass, if force increases at $\\mathrm{2\\text{ N/s}}$, how fast does acceleration change?",
       "options": [
         {
           "id": "mathematics-g12-u2-t7-q5-a",
-          "text": "2 m/s³"
+          "text": "$\\mathrm{2\\text{ m/s}^3}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q5-b",
-          "text": "1 m/s²"
+          "text": "$\\mathrm{1\\text{ m/s}^2}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q5-c",
-          "text": "2 N"
+          "text": "$\\mathrm{2\\text{ N}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q5-d",
-          "text": "0.5 m/s³"
+          "text": "$\\mathrm{0.5\\text{ m/s}^3}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t7-q5-a",
-      "explanation": "Newton's law gives a=F/m. With unit mass, da/dt=(1/m)(dF/dt)=2 m/s³.",
+      "explanation": "$$\\mathrm{F = ma \\implies \\frac{da}{dt} = \\frac{1}{m}\\frac{dF}{dt} = 2\\text{ m/s}^3}$$ With $\\mathrm{m = 1\\text{ kg}}$, the rate of change of acceleration equals $\\mathrm{\\frac{dF}{dt}}$.",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u2-t7-q6",
       "type": "single_choice",
-      "text": "Review Exercise, Question 8: A particle moves along 2y=x²+4. Where does y change four times as fast as x?",
+      "text": "Review Exercise, Question 8: A particle moves along $\\mathrm{2y = x^2 + 4}$. Where does $\\mathrm{y}$ change four times as fast as $\\mathrm{x}$?",
       "options": [
         {
           "id": "mathematics-g12-u2-t7-q6-a",
-          "text": "(4,10)"
+          "text": "$\\mathrm{(4, 10)}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q6-b",
-          "text": "(2,4)"
+          "text": "$\\mathrm{(2, 4)}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q6-c",
-          "text": "(4,6)"
+          "text": "$\\mathrm{(4, 6)}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q6-d",
-          "text": "(10,4)"
+          "text": "$\\mathrm{(10, 4)}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t7-q6-a",
-      "explanation": "Differentiate with respect to time: 2dy/dt=2x dx/dt, so dy/dt=x dx/dt. Setting dy/dt=4 dx/dt gives x=4; then y=(16+4)/2=10.",
+      "explanation": "$$\\mathrm{2\\frac{dy}{dt} = 2x\\frac{dx}{dt} \\implies \\frac{dy}{dt} = 4\\frac{dx}{dt} \\implies x = 4, \\; y = 10}$$ Differentiate implicitly with respect to $\\mathrm{t}$ and solve for $\\mathrm{(x, y)}$.",
       "difficulty": "hard",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u2-t7-q7",
       "type": "single_choice",
-      "text": "Review Exercise, Question 12: A 5 ft board has its bottom 4 ft from a wall and its top moving down at 2 ft/s. Which pair gives the bottom speed and the rate of change of the triangular area?",
+      "text": "Review Exercise, Question 12: A $\\mathrm{5\\text{ ft}}$ board has its bottom $\\mathrm{4\\text{ ft}}$ from a wall and its top moving down at $\\mathrm{2\\text{ ft/s}}$. Which pair gives the bottom speed and the rate of change of the triangular area?",
       "options": [
         {
           "id": "mathematics-g12-u2-t7-q7-a",
-          "text": "1.5 ft/s and -1.75 ft²/s"
+          "text": "$\\mathrm{1.5\\text{ ft/s}}$ and $\\mathrm{-1.75\\text{ ft}^2/\\text{s}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q7-b",
-          "text": "2 ft/s and -1 ft²/s"
+          "text": "$\\mathrm{2\\text{ ft/s}}$ and $\\mathrm{-1\\text{ ft}^2/\\text{s}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q7-c",
-          "text": "1.5 ft/s and 1.75 ft²/s"
+          "text": "$\\mathrm{1.5\\text{ ft/s}}$ and $\\mathrm{1.75\\text{ ft}^2/\\text{s}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q7-d",
-          "text": "2.5 ft/s and -2 ft²/s"
+          "text": "$\\mathrm{2.5\\text{ ft/s}}$ and $\\mathrm{-2\\text{ ft}^2/\\text{s}}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t7-q7-a",
-      "explanation": "At that instant the top is 3 ft high. From x²+y²=25, dx/dt=-(y/x)dy/dt=1.5 ft/s. For A=xy/2, dA/dt=(x dy/dt+y dx/dt)/2=(-8+4.5)/2=-1.75 ft²/s.",
+      "explanation": "$$\\mathrm{x^2 + y^2 = 25 \\implies \\frac{dx}{dt} = -\\frac{y}{x}\\frac{dy}{dt} = 1.5\\text{ ft/s}}$$\n$$\\mathrm{A = \\frac{1}{2}xy \\implies \\frac{dA}{dt} = \\frac{1}{2}\\left(x\\frac{dy}{dt} + y\\frac{dx}{dt}\\right) = -1.75\\text{ ft}^2/\\text{s}}$$ Use $\\mathrm{y = 3}$, $\\mathrm{x = 4}$, and $\\mathrm{\\frac{dy}{dt} = -2}$.",
       "difficulty": "hard",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u2-t7-q8",
       "type": "single_choice",
-      "text": "Review Exercise, Question 14: A balloon radius increases at 0.5 cm/s. What is the surface-area growth rate when r=4 cm?",
+      "text": "Review Exercise, Question 14: A balloon radius increases at $\\mathrm{0.5\\text{ cm/s}}$. What is the surface-area growth rate when $\\mathrm{r = 4\\text{ cm}}$?",
       "options": [
         {
           "id": "mathematics-g12-u2-t7-q8-a",
-          "text": "16π cm²/s"
+          "text": "$\\mathrm{16\\pi\\text{ cm}^2/\\text{s}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q8-b",
-          "text": "8π cm²/s"
+          "text": "$\\mathrm{8\\pi\\text{ cm}^2/\\text{s}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q8-c",
-          "text": "4π cm²/s"
+          "text": "$\\mathrm{4\\pi\\text{ cm}^2/\\text{s}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q8-d",
-          "text": "32π cm²/s"
+          "text": "$\\mathrm{32\\pi\\text{ cm}^2/\\text{s}}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t7-q8-a",
-      "explanation": "The surface area is S=4πr², so dS/dt=8πr(dr/dt)=8π(4)(0.5)=16π cm²/s.",
+      "explanation": "$$\\mathrm{S = 4\\pi r^2 \\implies \\frac{dS}{dt} = 8\\pi r\\frac{dr}{dt} = 8\\pi(4)(0.5) = 16\\pi\\text{ cm}^2/\\text{s}}$$ Differentiate the surface-area formula with respect to $\\mathrm{t}$.",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u2-t7-q9",
       "type": "single_choice",
-      "text": "Practice check: If a sphere has V=(4/3)πr^3, which equation relates dV/dt and dr/dt?",
+      "text": "Practice check: If a sphere has $\\mathrm{V = \\frac{4}{3}\\pi r^3}$, which equation relates $\\mathrm{\\frac{dV}{dt}}$ and $\\mathrm{\\frac{dr}{dt}}$?",
       "options": [
         {
           "id": "mathematics-g12-u2-t7-q9-a",
-          "text": "dV/dt=4πr dr/dt"
+          "text": "$\\mathrm{\\frac{dV}{dt} = 4\\pi r \\frac{dr}{dt}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q9-b",
-          "text": "dV/dt=4πr^2 dr/dt"
+          "text": "$\\mathrm{\\frac{dV}{dt} = 4\\pi r^2 \\frac{dr}{dt}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q9-c",
-          "text": "dV/dt=(4/3)πr^2 dr/dt"
+          "text": "$\\mathrm{\\frac{dV}{dt} = \\frac{4}{3}\\pi r^2 \\frac{dr}{dt}}$"
         },
         {
           "id": "mathematics-g12-u2-t7-q9-d",
-          "text": "dV/dt=πr^3 dr/dt"
+          "text": "$\\mathrm{\\frac{dV}{dt} = \\pi r^3 \\frac{dr}{dt}}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t7-q9-b",
-      "explanation": "Differentiating V=(4/3)πr^3 with respect to time gives dV/dt=4πr^2 dr/dt.",
+      "explanation": "$$\\mathrm{\\frac{d}{dt}\\left(\\frac{4}{3}\\pi r^3\\right) = 4\\pi r^2 \\frac{dr}{dt}}$$ Apply the chain rule to the volume formula.",
       "difficulty": "medium",
       "marks": 1
     }

@@ -30,7 +30,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t16-p2",
-        "content": "Preservation methods aim to prevent the growth of bacteria, fungi and other microorganisms and to reduce oxidation of fats that causes rancidity."
+        "content": "Preservation methods aim to prevent the growth of bacteria, fungi, and other microorganisms and to reduce oxidation of fats that causes rancidity."
       },
       {
         "type": "heading",
@@ -41,7 +41,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t16-p3",
-        "content": "The textbook discusses modern and local methods of food preservation. Methods work by controlling temperature, moisture, microorganisms or chemical changes; examples should be interpreted in the context of the textbook section."
+        "content": "The textbook discusses modern and local methods of food preservation. Methods work by controlling temperature, moisture, microorganisms, or chemical changes; examples should be interpreted in the context of the textbook section."
       },
       {
         "type": "heading",
@@ -64,11 +64,11 @@
       },
       {
         "heading": "Causes of spoilage",
-        "body": "Preservation methods aim to prevent the growth of bacteria, fungi and other microorganisms and to reduce oxidation of fats that causes rancidity."
+        "body": "Preservation methods aim to prevent the growth of bacteria, fungi, and other microorganisms and to reduce oxidation of fats that causes rancidity."
       },
       {
         "heading": "Preservation methods",
-        "body": "The textbook discusses modern and local methods of food preservation. Methods work by controlling temperature, moisture, microorganisms or chemical changes; examples should be interpreted in the context of the textbook section."
+        "body": "The textbook discusses modern and local methods of food preservation. Methods work by controlling temperature, moisture, microorganisms, or chemical changes; examples should be interpreted in the context of the textbook section."
       },
       {
         "heading": "Local knowledge",
@@ -97,7 +97,7 @@
         },
         {
           "id": "chemistry-g12-u3-t16-q1-d",
-          "text": "Electrolysis of sodium chloride brine"
+          "text": "Electrolysis of sodium chloride ($\\mathrm{NaCl}$) brine"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t16-q1-a",
@@ -124,7 +124,7 @@
         },
         {
           "id": "chemistry-g12-u3-t16-q2-d",
-          "text": "By converting food into ammonium nitrate"
+          "text": "By converting food into ammonium nitrate ($\\mathrm{NH_4NO_3}$)"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t16-q2-a",
@@ -147,7 +147,7 @@
         },
         {
           "id": "chemistry-g12-u3-t16-q3-c",
-          "text": "Platinum and vanadium(V) oxide catalysts"
+          "text": "Platinum ($\\mathrm{Pt}$) and vanadium(V) oxide ($\\mathrm{V_2O_5}$) catalysts"
         },
         {
           "id": "chemistry-g12-u3-t16-q3-d",

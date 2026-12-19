@@ -21,19 +21,19 @@
         "type": "definition",
         "id": "lp-t6-d1",
         "title": "Corner point",
-        "content": "A point in the region which is the intersection of two boundary lines."
+        "content": "A point in the feasible region formed by the intersection of two boundary lines."
       },
       {
         "type": "definition",
         "id": "lp-t6-d2",
         "title": "Bounded feasible region",
-        "content": "A feasible region of a system of linear inequalities that can be enclosed within a line."
+        "content": "A feasible region of a system of linear inequalities that can be enclosed within a circle (or bounded by lines on all sides)."
       },
       {
         "type": "definition",
         "id": "lp-t6-d3",
         "title": "Unbounded feasible region",
-        "content": "A feasible region that is not enclosed within a line and extends indefinitely in at least one direction."
+        "content": "A feasible region that cannot be enclosed within a circle and extends indefinitely in at least one direction."
       },
       {
         "type": "paragraph",
@@ -44,21 +44,21 @@
         "type": "callout",
         "id": "lp-t6-c1",
         "title": "Theorem 4.1",
-        "content": "If a linear objective function $Z=ax+by$ has an optimal value on a feasible region, that optimal value must occur at a corner point (vertex) of the feasible region.",
+        "content": "If a linear objective function $Z = ax + by$ has an optimal value on a feasible region, that optimal value must occur at a corner point (vertex) of the feasible region.",
         "variant": "important"
       },
       {
         "type": "callout",
         "id": "lp-t6-c2",
         "title": "Theorem 4.2",
-        "content": "If the feasible region is bounded, the objective function has both a maximum and a minimum value on the region, and each occurs at a corner point (vertex).",
+        "content": "If the feasible region is **bounded**, the objective function has both a maximum and a minimum value on the region, and each occurs at a corner point (vertex).",
         "variant": "important"
       },
       {
         "type": "callout",
         "id": "lp-t6-c3",
         "title": "Remark for an unbounded region",
-        "content": "If the feasible region is unbounded, a maximum or minimum value may not exist. If an optimum does exist, Theorem 4.1 says it must occur at a corner point.",
+        "content": "If the feasible region is **unbounded**, a maximum or minimum value may not exist. If an optimum does exist, Theorem 4.1 states that it must occur at a corner point.",
         "variant": "important"
       },
       {
@@ -73,47 +73,78 @@
         "ordered": true,
         "items": [
           "Step 1: Draw the graph of the feasible region.",
-          "Step 2: Determine the coordinates of the corner points, by inspection or by solving the equations of the two boundary lines that meet at each point.",
-          "Step 3: Evaluate the objective function at each corner point. Let $M$ and $m$ be the largest and smallest values, respectively.",
-          "Step 4: If the feasible region is bounded, $M$ and $m$ are the maximum and minimum values of $Z$. If it is unbounded, determine whether the objective function can continue to increase or decrease without bound."
+          "Step 2: Determine the coordinates of all corner points, by inspection or by solving the equations of the two boundary lines intersecting at each vertex.",
+          "Step 3: Evaluate the objective function $Z = ax + by$ at each corner point. Let $M$ and $m$ be the largest and smallest values, respectively.",
+          "Step 4: If the feasible region is bounded, $M$ and $m$ are the maximum and minimum values of $Z$. If it is unbounded, verify whether the objective function can continue to increase or decrease without bound."
         ]
       },
       {
         "type": "example",
         "id": "lp-t6-e1",
-        "title": "Maximize $Z=x+y$",
-        "content": "Maximize $Z=x+y$ subject to $x+2y\\leq4$, $x-y\\leq1$, $x\\geq0$, and $y\\geq0$. Rewrite the constraints as $y\\leq-\\frac12x+2$ and $y\\geq x-1$, and graph the feasible region. Its corner points are $(0,0)$, $(1,0)$, $(0,2)$, and $(2,1)$. The corresponding objective values are 0, 1, 2, and 3. The maximum is 3 at $(2,1)$ (Figure 4.14)."
+        "title": "Maximize $Z = x + y$",
+        "content": "Maximize $Z = x + y$ subject to $x + 2y \\leq 4$, $x - y \\leq 1$, $x \\geq 0$, and $y \\geq 0$. Rewrite the constraints as $y \\leq -\\frac{1}{2}x + 2$ and $y \\geq x - 1$, and graph the feasible region. Its corner points are $(0, 0)$, $(1, 0)$, $(0, 2)$, and $(2, 1)$. The corresponding objective values are $0$, $1$, $2$, and $3$. The maximum is $3$ at $(2, 1)$ (Figure 4.14)."
       },
       {
         "type": "example",
         "id": "lp-t6-e2",
-        "title": "Maximize $Z=3x+2y$ on the same region",
-        "content": "Using the same feasible region as Example 1, evaluate $Z=3x+2y$ at $(0,0)$, $(1,0)$, $(2,1)$, and $(0,2)$. The values are 0, 3, 8, and 4, respectively. Therefore, the maximum value is 8 at $(2,1)$. The textbook includes the corner-point evaluation table on p.269."
+        "title": "Maximize $Z = 3x + 2y$ on the same region",
+        "content": "Using the same feasible region as the previous example, evaluate $Z = 3x + 2y$ at each corner point. The maximum value is $8$ at $(2, 1)$."
+      },
+      {
+        "type": "table",
+        "id": "lp-t6-t1",
+        "headers": [
+          "Corner Point $(x, y)$",
+          "$Z = x + y$",
+          "$Z = 3x + 2y$"
+        ],
+        "rows": [
+          [
+            "$(0, 0)$",
+            "$0$",
+            "$0$"
+          ],
+          [
+            "$(1, 0)$",
+            "$1$",
+            "$3$"
+          ],
+          [
+            "$(0, 2)$",
+            "$2$",
+            "$4$"
+          ],
+          [
+            "$(2, 1)$",
+            "$3$ (max)",
+            "$8$ (max)"
+          ]
+        ]
       },
       {
         "type": "example",
         "id": "lp-t6-e3",
-        "title": "Maximize $Z=4x+6y$",
-        "content": "The constraints are $y\\leq x+1$, $y\\leq-x+27$, $y\\leq-\\frac25x+18$, and $x,y\\geq0$. The textbook lists the feasible-region vertices as $(0,0)$, $(27,0)$, $(15,12)$, $(\\frac{85}{7},\\frac{92}{7})$, and $(0,1)$. Evaluating $Z=4x+6y$ gives 0, 108, 132, approximately 127.43, and 6. The maximum is 132 at $(15,12)$ (Figure 4.15)."
+        "title": "Maximize $Z = 4x + 6y$",
+        "content": "The constraints are $y \\leq x + 1$, $y \\leq -x + 27$, $y \\leq -\\frac{2}{5}x + 18$, and $x, y \\geq 0$. The feasible-region vertices are $(0, 0)$, $(27, 0)$, $(15, 12)$, $\\left(\\frac{85}{7}, \\frac{92}{7}\\right)$, and $(0, 1)$. Evaluating $Z = 4x + 6y$ yields $0$, $108$, $132$, approximately $127.43$, and $6$. The maximum is $132$ at $(15, 12)$ (Figure 4.15)."
       },
       {
         "type": "example",
         "id": "lp-t6-e4",
-        "title": "Minimize $Z=2x+4y$ in an unbounded region",
-        "content": "The constraints are $y\\geq-\\frac12x+5$, $y\\geq-3x+10$, $x\\geq0$, and $y\\geq0$. The feasible region is unbounded, so the problem has no maximum value. The corner points shown are $(0,10)$, $(2,4)$, and $(10,0)$, where the objective values are 40, 20, and 20. The minimum is 20. Every point on the line segment joining $(2,4)$ and $(10,0)$ gives the same minimum, so the solution is not unique (Figure 4.16)."
+        "title": "Minimize $Z = 2x + 4y$ in an unbounded region",
+        "content": "The constraints are $y \\geq -\\frac{1}{2}x + 5$, $y \\geq -3x + 10$, $x \\geq 0$, and $y \\geq 0$. Because the feasible region is unbounded, no maximum value exists. The corner points are $(0, 10)$, $(2, 4)$, and $(10, 0)$, giving objective values of $40$, $20$, and $20$, respectively. The minimum is $20$, attained at every point along the line segment joining $(2, 4)$ and $(10, 0)$ (Figure 4.16)."
       },
       {
         "type": "callout",
         "id": "lp-t6-c4",
         "title": "Observations from the unbounded example",
-        "content": "An optimization problem can have infinitely many optimal solutions. In the example above, every point on the indicated line segment gives the same minimum value. The text also notes that not every optimization problem has a unique pair $(x,y)$ corresponding to the optimum.",
+        "content": "An optimization problem can have infinitely many optimal solutions. In the example above, every point on the indicated line segment gives the same minimum value ($20$), showing that an optimal pair $(x, y)$ is not always unique.",
         "variant": "important"
       },
       {
         "type": "callout",
         "id": "lp-t6-c5",
         "title": "Graph references",
-        "content": "Figure 4.13(a) (p.263; `figure_4_13a.jpg`) shows the furniture dealer’s feasible region; Figure 4.13(b) (p.265; `figure_4_13b.jpg`) shows the objective line moved through that region. Figures 4.14, 4.15, and 4.16 (pp.269, 271, and 272) show the corner-point method examples.",
+        "content": "Figure 4.13(a) (p. 263; `figure_4_13a.jpg`) shows the furniture dealer's feasible region; Figure 4.13(b) (p. 265; `figure_4_13b.jpg`) shows the objective line moved through that region. Figures 4.14, 4.15, and 4.16 (pp. 269, 271, and 272) illustrate the corner-point method examples.",
         "variant": "important"
       },
       {
@@ -126,7 +157,7 @@
         "type": "callout",
         "id": "lp-t6-c6",
         "title": "Activity 4.5: Identify feasible regions and vertices",
-        "content": "Draw the regions enclosed by (a) $2x+5y\\leq10$, $x\\geq0$, $y\\geq0$; and (b) $x+y\\leq40$, $2x+3y\\leq72$, $x\\geq0$, $y\\geq0$. Identify the vertices.",
+        "content": "Draw the regions enclosed by (a) $2x + 5y \\leq 10$, $x \\geq 0$, $y \\geq 0$; and (b) $x + y \\leq 40$, $2x + 3y \\leq 72$, $x \\geq 0$, $y \\geq 0$. Identify the vertices.",
         "variant": "important"
       },
       {
@@ -140,25 +171,25 @@
         "id": "lp-t6-l2",
         "ordered": false,
         "items": [
-          "Exercise 4.6(1): A furniture dealer has Birr 50,000, storage for at most 60 pieces, table cost Birr 2,500, chair cost Birr 500, and profits Birr 200 per table and Birr 50 per chair. Find the objective function and maximum profit.",
-          "Exercise 4.6(2): An ice-cream company makes products A and B. A requires 1 unit of milk and 3 units of cream; B requires 1 unit of milk and 2 units of cream. There are 5 milk units and 12 cream units. Profits are Birr 6 for A and Birr 5 for B. Determine the production mix that maximizes profit.",
-          "Exercise 4.7(a): Maximize $Z=x+y$ subject to $2x+3y\\leq12$, $2x+y<8$, and $x,y\\geq0$.",
-          "Exercise 4.7(b): Find the values of $x$ and $y$ that maximize $Z=x+3y$ subject to $2x+3y\\leq24$, $x-y<7$, $y\\leq6$, and $x,y\\geq0$.",
-          "Exercise 4.7(c): Minimize $Z=-40x+20y$ subject to $2x-y\\geq-5$, $3x+y\\geq3$, $2x-3y\\leq12$, and $x,y\\geq0$.",
-          "Exercise 4.8(a): Maximize $Z=3x+4y$ subject to $x+y\\leq4$, $x,y\\geq0$.",
-          "Exercise 4.8(b): Maximize or minimize $Z=5x+6y$ subject to $2x+y\\leq16$, $x-y\\leq10$, and $x,y\\geq0$.",
-          "Exercise 4.8(c): Maximize or minimize $Z=2x+3y$ subject to $3x+7y\\leq42$, $x+5y\\leq42$, and $x,y\\geq0$.",
+          "Exercise 4.6(1): A furniture dealer has Birr $50{,}000$, storage for at most $60$ pieces, table cost Birr $2{,}500$, chair cost Birr $500$, and profits Birr $200$ per table and Birr $50$ per chair. Find the objective function and maximum profit.",
+          "Exercise 4.6(2): An ice-cream company makes products A and B. A requires $1$ unit of milk and $3$ units of cream; B requires $1$ unit of milk and $2$ units of cream. There are $5$ milk units and $12$ cream units. Profits are Birr $6$ for A and Birr $5$ for B. Determine the production mix that maximizes profit.",
+          "Exercise 4.7(a): Maximize $Z = x + y$ subject to $2x + 3y \\leq 12$, $2x + y < 8$, and $x, y \\geq 0$.",
+          "Exercise 4.7(b): Find the values of $x$ and $y$ that maximize $Z = x + 3y$ subject to $2x + 3y \\leq 24$, $x - y < 7$, $y \\leq 6$, and $x, y \\geq 0$.",
+          "Exercise 4.7(c): Minimize $Z = -40x + 20y$ subject to $2x - y \\geq -5$, $3x + y \\geq 3$, $2x - 3y \\leq 12$, and $x, y \\geq 0$.",
+          "Exercise 4.8(a): Maximize $Z = 3x + 4y$ subject to $x + y \\leq 4$, $x, y \\geq 0$.",
+          "Exercise 4.8(b): Maximize or minimize $Z = 5x + 6y$ subject to $2x + y \\leq 16$, $x - y \\leq 10$, and $x, y \\geq 0$.",
+          "Exercise 4.8(c): Maximize or minimize $Z = 2x + 3y$ subject to $3x + 7y \\leq 42$, $x + 5y \\leq 42$, and $x, y \\geq 0$.",
           "Review Exercise 5: Discuss the steps for solving linear programming problems.",
-          "Review Exercise 8(i): Find the maximum and minimum values of $Z=6x+4y$ subject to $x+y\\leq5$, $y\\geq2$, and $x,y\\geq0$.",
-          "Review Exercise 8(ii): Find the maximum and minimum values of $Z=3x+5y$ subject to $x-2y\\leq6$, $x\\leq10$, $y\\geq1$, and $x,y\\geq0$.",
-          "Review Exercise 8(iii): Find the maximum and minimum values of $Z=6x+4y$ subject to $2x+3y\\leq30$, $3x+2y\\leq24$, $x+y\\geq3$, and $x,y\\geq0$.",
-          "Review Exercise 8(iv): Find the maximum and minimum values of $Z=3x+9y$ subject to $x+4y\\leq8$, $x+2y\\leq4$, and $x,y\\geq0$.",
-          "Review Exercise 9: Maximize or minimize $Z=3x+4y$ subject to $x+2y\\leq14$, $3x-y\\geq0$, $x-y\\leq2$, and $x,y\\geq0$.",
-          "Review Exercise 10: Minimize and maximize $Z=5x+10y$ subject to $x+2y\\leq120$, $x+y\\geq60$, $x-2y\\leq0$, and $x,y\\geq0$.",
-          "Review Exercise 11: Minimize and maximize $Z=x+2y$ subject to $x+2y\\leq100$, $2x-y\\leq0$, $2x+y\\leq200$, and $x,y\\geq0$.",
-          "Review Exercise 12: Maximize $Z=-x+2y$ subject to $x\\geq3$, $x+y\\geq5$, $x+2y\\leq6$, and $y\\geq0$.",
-          "Review Exercise 13: Maximize $Z=x+y$ subject to $x-y\\leq-1$, $-x+y\\leq0$, and $x,y\\geq0$.",
-          "Review Exercise 14: Find the maximum and minimum values for (a) $Z=6x+10y$ subject to $2x+5y\\leq10$, $x,y\\geq0$; and (b) $Z=4x+y$ subject to $x-y\\leq40$, $2x+3y\\leq72$, $x,y\\geq0$."
+          "Review Exercise 8(i): Find the maximum and minimum values of $Z = 6x + 4y$ subject to $x + y \\leq 5$, $y \\geq 2$, and $x, y \\geq 0$.",
+          "Review Exercise 8(ii): Find the maximum and minimum values of $Z = 3x + 5y$ subject to $x - 2y \\leq 6$, $x \\leq 10$, $y \\geq 1$, and $x, y \\geq 0$.",
+          "Review Exercise 8(iii): Find the maximum and minimum values of $Z = 6x + 4y$ subject to $2x + 3y \\leq 30$, $3x + 2y \\leq 24$, $x + y \\geq 3$, and $x, y \\geq 0$.",
+          "Review Exercise 8(iv): Find the maximum and minimum values of $Z = 3x + 9y$ subject to $x + 4y \\leq 8$, $x + 2y \\leq 4$, and $x, y \\geq 0$.",
+          "Review Exercise 9: Maximize or minimize $Z = 3x + 4y$ subject to $x + 2y \\leq 14$, $3x - y \\geq 0$, $x - y \\leq 2$, and $x, y \\geq 0$.",
+          "Review Exercise 10: Minimize and maximize $Z = 5x + 10y$ subject to $x + 2y \\leq 120$, $x + y \\geq 60$, $x - 2y \\leq 0$, and $x, y \\geq 0$.",
+          "Review Exercise 11: Minimize and maximize $Z = x + 2y$ subject to $x + 2y \\leq 100$, $2x - y \\leq 0$, $2x + y \\leq 200$, and $x, y \\geq 0$.",
+          "Review Exercise 12: Maximize $Z = -x + 2y$ subject to $x \\geq 3$, $x + y \\geq 5$, $x + 2y \\leq 6$, and $y \\geq 0$.",
+          "Review Exercise 13: Maximize $Z = x + y$ subject to $x - y \\leq -1$, $-x + y \\leq 0$, and $x, y \\geq 0$.",
+          "Review Exercise 14: Find the maximum and minimum values for (a) $Z = 6x + 10y$ subject to $2x + 5y \\leq 10$, $x, y \\geq 0$; and (b) $Z = 4x + y$ subject to $x - y \\leq 40$, $2x + 3y \\leq 72$, $x, y \\geq 0$."
         ]
       }
     ]
@@ -221,54 +252,54 @@
     {
       "id": "mathematics-g12-u4-t6-q03",
       "type": "single_choice",
-      "text": "For $Z=x+y$, what is the value of the objective function at the point $(2,1)$?",
+      "text": "For $Z = x + y$, what is the value of the objective function at the point $(2, 1)$?",
       "options": [
         {
           "id": "mathematics-g12-u4-t6-q03-a",
-          "text": "1"
+          "text": "$1$"
         },
         {
           "id": "mathematics-g12-u4-t6-q03-b",
-          "text": "2"
+          "text": "$2$"
         },
         {
           "id": "mathematics-g12-u4-t6-q03-c",
-          "text": "3"
+          "text": "$3$"
         },
         {
           "id": "mathematics-g12-u4-t6-q03-d",
-          "text": "4"
+          "text": "$4$"
         }
       ],
       "correctOptionId": "mathematics-g12-u4-t6-q03-c",
-      "explanation": "Source: Unit 4 textbook, Section 4.2.1 (Steps to solve a linear programming problem). This is a textbook-based assessment question, not a verbatim textbook MCQ. Substitute $x=2$ and $y=1$: $Z=2+1=3$.",
+      "explanation": "Source: Unit 4 textbook, Section 4.2.1 (Steps to solve a linear programming problem). This is a textbook-based assessment question, not a verbatim textbook MCQ. Substituting $x = 2$ and $y = 1$ gives $Z = 2 + 1 = 3$.",
       "difficulty": "easy",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u4-t6-q04",
       "type": "single_choice",
-      "text": "For $Z=3x+2y$, which value is obtained at the vertex $(2,1)$?",
+      "text": "For $Z = 3x + 2y$, which value is obtained at the vertex $(2, 1)$?",
       "options": [
         {
           "id": "mathematics-g12-u4-t6-q04-a",
-          "text": "5"
+          "text": "$5$"
         },
         {
           "id": "mathematics-g12-u4-t6-q04-b",
-          "text": "7"
+          "text": "$7$"
         },
         {
           "id": "mathematics-g12-u4-t6-q04-c",
-          "text": "8"
+          "text": "$8$"
         },
         {
           "id": "mathematics-g12-u4-t6-q04-d",
-          "text": "10"
+          "text": "$10$"
         }
       ],
       "correctOptionId": "mathematics-g12-u4-t6-q04-c",
-      "explanation": "Source: Unit 4 textbook, Section 4.2.1 (Steps to solve a linear programming problem). This is a textbook-based assessment question, not a verbatim textbook MCQ. Substitute $(2,1)$: $Z=3(2)+2(1)=6+2=8$.",
+      "explanation": "Source: Unit 4 textbook, Section 4.2.1 (Steps to solve a linear programming problem). This is a textbook-based assessment question, not a verbatim textbook MCQ. Substituting $(2, 1)$ gives $Z = 3(2) + 2(1) = 6 + 2 = 8$.",
       "difficulty": "medium",
       "marks": 1
     },

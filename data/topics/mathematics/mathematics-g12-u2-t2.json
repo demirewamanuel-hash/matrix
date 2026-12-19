@@ -4,7 +4,7 @@
   "title": "2.1.2 Gradient of Curves and Rates of Change",
   "description": "Connect the gradient of a line to average rate of change and use secant lines to estimate the gradient of a curve over an interval.",
   "learningObjectives": [
-    "Define gradient (slope), tangent line and secant line.",
+    "Define gradient (slope), tangent line, and secant line.",
     "Calculate the slope of a line through two points.",
     "Find the slope of a secant line to a function over a stated interval.",
     "Explain why the secant-line slope equals average rate of change."
@@ -15,13 +15,13 @@
         "type": "heading",
         "id": "t2-h1",
         "level": 2,
-        "content": "Tangent lines, secant lines and gradient"
+        "content": "Tangent lines, secant lines, and gradient"
       },
       {
         "type": "definition",
         "id": "t2-d1",
         "title": "Tangent line",
-        "content": "A tangent line to the graph y=f(x) touches the curve at exactly one point and does not cross the curve at that point. The touching point is the point of tangency."
+        "content": "A tangent line to the graph $\\mathrm{y = f(x)}$ touches the curve at exactly one point and does not cross the curve at that point. The touching point is the point of tangency."
       },
       {
         "type": "definition",
@@ -32,12 +32,12 @@
       {
         "type": "formula",
         "id": "t2-f1",
-        "content": "\\text{Slope}=\\frac{\\text{vertical change}}{\\text{horizontal change}}=\\frac{y_1-y_0}{x_1-x_0}=\\frac{\\Delta y}{\\Delta x}"
+        "content": "$$\\mathrm{\\text{Slope} = \\frac{\\text{vertical change}}{\\text{horizontal change}} = \\frac{y_1 - y_0}{x_1 - x_0} = \\frac{\\Delta y}{\\Delta x}}$$"
       },
       {
         "type": "paragraph",
         "id": "t2-p1",
-        "content": "For two points on the graph of y=f(x), the line through the points is a secant line. Its slope is the average rate of change of the function over the corresponding interval."
+        "content": "For two points on the graph of $\\mathrm{y = f(x)}$, the line through the points is a secant line. Its slope equals the average rate of change of the function over the corresponding interval."
       },
       {
         "type": "callout",
@@ -50,19 +50,19 @@
         "type": "example",
         "id": "t2-e1",
         "title": "Slope through two points",
-        "content": "For (-5,7) and (0,0), the slope is (0-7)/(0-(-5))=-7/5. For (3,-5) and (-2,9), the slope is (9-(-5))/(-2-3)=14/(-5)=-14/5."
+        "content": "$$\\mathrm{m_1 = \\frac{0 - 7}{0 - (-5)} = -\\frac{7}{5}}$$\n$$\\mathrm{m_2 = \\frac{9 - (-5)}{-2 - 3} = -\\frac{14}{5}}$$ For $\\mathrm{(-5, 7)}$ and $\\mathrm{(0, 0)}$, the slope is $\\mathrm{-\\frac{7}{5}}$; for $\\mathrm{(3, -5)}$ and $\\mathrm{(-2, 9)}$, the slope is $\\mathrm{-\\frac{14}{5}}$."
       },
       {
         "type": "example",
         "id": "t2-e2",
         "title": "Secant slope for a function",
-        "content": "For f(x)=2x^3+3x-5 on [1,3], f(3)=58 and f(1)=0. The secant slope is (58-0)/(3-1)=29."
+        "content": "$$\\mathrm{f(3) = 2(3)^3 + 3(3) - 5 = 58, \\quad f(1) = 2(1)^3 + 3(1) - 5 = 0}$$\n$$\\mathrm{m_{\\text{sec}} = \\frac{58 - 0}{3 - 1} = 29}$$ For $\\mathrm{f(x) = 2x^3 + 3x - 5}$ on $\\mathrm{[1, 3]}$, the secant slope is $\\mathrm{29}$."
       },
       {
         "type": "callout",
         "id": "t2-c2",
         "title": "Visual references",
-        "content": "Figure 2.6 compares a tangent line and a secant line. Figures 2.7a-2.7b and 2.8a-2.8b show secant points approaching the point of tangency. See PDF pages 13-18 (printed pages 73-78).",
+        "content": "Figure 2.6 compares a tangent line and a secant line. Figures 2.7a\u20132.7b and 2.8a\u20132.8b show secant points approaching the point of tangency. See PDF pages $\\mathrm{13\text{--}18}$ (printed pages $\\mathrm{73\text{--}78}$).",
         "variant": "important"
       }
     ]
@@ -71,108 +71,108 @@
     {
       "id": "mathematics-g12-u2-t2-q1",
       "type": "single_choice",
-      "text": "Exercise 2.4, Question 1: What are the slopes of the lines through (a) (-3,-5) and (3,11), and (b) (4,-9) and (5,-7)?",
+      "text": "Exercise 2.4, Question 1: What are the slopes of the lines through (a) $\\mathrm{(-3, -5)}$ and $\\mathrm{(3, 11)}$, and (b) $\\mathrm{(4, -9)}$ and $\\mathrm{(5, -7)}$?",
       "options": [
         {
           "id": "mathematics-g12-u2-t2-q1-a",
-          "text": "8/3 and 2"
+          "text": "$\\mathrm{\\frac{8}{3}}$ and $\\mathrm{2}$"
         },
         {
           "id": "mathematics-g12-u2-t2-q1-b",
-          "text": "3/8 and 2"
+          "text": "$\\mathrm{\\frac{3}{8}}$ and $\\mathrm{2}$"
         },
         {
           "id": "mathematics-g12-u2-t2-q1-c",
-          "text": "8/3 and -2"
+          "text": "$\\mathrm{\\frac{8}{3}}$ and $\\mathrm{-2}$"
         },
         {
           "id": "mathematics-g12-u2-t2-q1-d",
-          "text": "-8/3 and 2"
+          "text": "$\\mathrm{-\\frac{8}{3}}$ and $\\mathrm{2}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t2-q1-a",
-      "explanation": "The slopes are (11+5)/(3+3)=16/6=8/3 and (-7+9)/(5-4)=2.",
+      "explanation": "$$\\mathrm{m_a = \\frac{11 - (-5)}{3 - (-3)} = \\frac{16}{6} = \\frac{8}{3}}$$\n$$\\mathrm{m_b = \\frac{-7 - (-9)}{5 - 4} = 2}$$ Apply the two-point slope formula to each pair.",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u2-t2-q2",
       "type": "single_choice",
-      "text": "Exercise 2.4, Question 2: What are the secant-line slopes for (a) f(x)=x^2+1 on [-1,3] and (b) g(x)=x^3-4x+6 on [1,2]?",
+      "text": "Exercise 2.4, Question 2: What are the secant-line slopes for (a) $\\mathrm{f(x) = x^2 + 1}$ on $\\mathrm{[-1, 3]}$ and (b) $\\mathrm{g(x) = x^3 - 4x + 6}$ on $\\mathrm{[1, 2]}$?",
       "options": [
         {
           "id": "mathematics-g12-u2-t2-q2-a",
-          "text": "2 and 3"
+          "text": "$\\mathrm{2}$ and $\\mathrm{3}$"
         },
         {
           "id": "mathematics-g12-u2-t2-q2-b",
-          "text": "4 and 3"
+          "text": "$\\mathrm{4}$ and $\\mathrm{3}$"
         },
         {
           "id": "mathematics-g12-u2-t2-q2-c",
-          "text": "2 and 6"
+          "text": "$\\mathrm{2}$ and $\\mathrm{6}$"
         },
         {
           "id": "mathematics-g12-u2-t2-q2-d",
-          "text": "-2 and 3"
+          "text": "$\\mathrm{-2}$ and $\\mathrm{3}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t2-q2-a",
-      "explanation": "For (a), [f(3)-f(-1)]/[3-(-1)]=(10-2)/4=2. For (b), [g(2)-g(1)]/(2-1)=(6-3)=3.",
+      "explanation": "$$\\mathrm{\\frac{f(3) - f(-1)}{3 - (-1)} = \\frac{10 - 2}{4} = 2}$$\n$$\\mathrm{\\frac{g(2) - g(1)}{2 - 1} = \\frac{6 - 3}{1} = 3}$$ Evaluate each function at the interval endpoints and divide by the interval width.",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u2-t2-q3",
       "type": "single_choice",
-      "text": "Review Exercise, Question 2(i): For y=1/x, which sequence gives the secant slopes from x=3 to 3.1, 3.01 and 3.001?",
+      "text": "Review Exercise, Question 2(i): For $\\mathrm{y = \\frac{1}{x}}$, which sequence gives the secant slopes from $\\mathrm{x = 3}$ to $\\mathrm{3.1}$, $\\mathrm{3.01}$, and $\\mathrm{3.001}$?",
       "options": [
         {
           "id": "mathematics-g12-u2-t2-q3-a",
-          "text": "-10/93, -100/903, -1000/9003"
+          "text": "$\\mathrm{-\\frac{10}{93}, -\\frac{100}{903}, -\\frac{1000}{9003}}$"
         },
         {
           "id": "mathematics-g12-u2-t2-q3-b",
-          "text": "10/93, 100/903, 1000/9003"
+          "text": "$\\mathrm{\\frac{10}{93}, \\frac{100}{903}, \\frac{1000}{9003}}$"
         },
         {
           "id": "mathematics-g12-u2-t2-q3-c",
-          "text": "-1/9, -1/9, -1/9"
+          "text": "$\\mathrm{-\\frac{1}{9}, -\\frac{1}{9}, -\\frac{1}{9}}$"
         },
         {
           "id": "mathematics-g12-u2-t2-q3-d",
-          "text": "-93/10, -903/100, -9003/1000"
+          "text": "$\\mathrm{-\\frac{93}{10}, -\\frac{903}{100}, -\\frac{9003}{1000}}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t2-q3-a",
-      "explanation": "The secant slope from 3 to 3+h is [(1/(3+h))-(1/3)]/h=-1/[3(3+h)]. Substitution gives the three fractions shown; they approach -1/9.",
+      "explanation": "$$\\mathrm{\\frac{\\frac{1}{3 + h} - \\frac{1}{3}}{h} = -\\frac{1}{3(3 + h)}}$$ Substituting $\\mathrm{h = 0.1, 0.01, 0.001}$ gives $\\mathrm{-\\frac{10}{93}, -\\frac{100}{903}, -\\frac{1000}{9003}}$, approaching $\\mathrm{-\\frac{1}{9}}$.",
       "difficulty": "hard",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u2-t2-q4",
       "type": "single_choice",
-      "text": "Practice check: What does the slope of a secant line to y=f(x) over [a,b] represent?",
+      "text": "Practice check: What does the slope of a secant line to $\\mathrm{y = f(x)}$ over $\\mathrm{[a, b]}$ represent?",
       "options": [
         {
           "id": "mathematics-g12-u2-t2-q4-a",
-          "text": "The maximum value of f"
+          "text": "The maximum value of $\\mathrm{f}$"
         },
         {
           "id": "mathematics-g12-u2-t2-q4-b",
-          "text": "The average rate of change of f on [a,b]"
+          "text": "The average rate of change of $\\mathrm{f}$ on $\\mathrm{[a, b]}$"
         },
         {
           "id": "mathematics-g12-u2-t2-q4-c",
-          "text": "The y-intercept of f"
+          "text": "The $\\mathrm{y}$-intercept of $\\mathrm{f}$"
         },
         {
           "id": "mathematics-g12-u2-t2-q4-d",
-          "text": "The area under f"
+          "text": "The area under $\\mathrm{f}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u2-t2-q4-b",
-      "explanation": "The secant slope is [f(b)-f(a)]/(b-a), which is the average rate of change on the interval.",
+      "explanation": "$$\\mathrm{m_{\\text{sec}} = \\frac{f(b) - f(a)}{b - a}}$$ The secant slope equals the average rate of change over $\\mathrm{[a, b]}$.",
       "difficulty": "easy",
       "marks": 1
     }

@@ -68,6 +68,12 @@
         ]
       },
       {
+        "type": "example",
+        "id": "lp-t1-e-rules",
+        "title": "Applying the inequality manipulation rules",
+        "content": "$$x - 4 < 6 \\implies x < 10 \\quad (\\text{add } 4)$$\n$$3x \\geq 12 \\implies x \\geq 4 \\quad (\\text{divide by } +3)$$\n$$-2x > 8 \\implies x < -4 \\quad (\\text{divide by } -2, \\text{ flip sign})$$"
+      },
+      {
         "type": "callout",
         "id": "lp-t1-c1",
         "title": "Important: reverse the sign for a negative multiplier",
@@ -124,7 +130,7 @@
         "type": "example",
         "id": "lp-t1-e5",
         "title": "Exercise books and pens",
-        "content": "A student has Birr 120. An exercise book costs Birr 20 and a pen costs Birr 10. If $x$ is the number of exercise books and $y$ is the number of pens, the total cost is $20x+10y$, and the budget condition is $20x+10y\\leq120$."
+        "content": "A student has Birr 120. An exercise book costs Birr 20 and a pen costs Birr 10. If $x$ is the number of exercise books and $y$ is the number of pens, the total cost is $20x+10y$, and the budget condition is $20x+10y\\leq120$. For example, $x=4, y=4$ gives $20(4)+10(4)=120\\leq120$ (valid)."
       },
       {
         "type": "example",

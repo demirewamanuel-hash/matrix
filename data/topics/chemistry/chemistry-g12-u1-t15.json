@@ -55,16 +55,20 @@
       {
         "type": "paragraph",
         "id": "ab-u1-p054",
-        "content": "For the 1:1 concentration relationship given in the textbook, $\\text{volume of base}\\times\\text{concentration of base}=\\text{volume of acid}\\times\\text{unknown concentration of acid}$. Rearranging: $\\text{unknown acid concentration}=\\frac{\\text{volume of base}\\times\\text{concentration of base}}{\\text{volume of acid}}$. For normality calculations, the unit also gives $N_{1}V_{1} = N_{2}V_{2}$. (Printed pp. 45–46.)"
+        "content": "For the 1:1 concentration relationship given in the textbook: $$\\mathrm{V_{base} \\times C_{base} = V_{acid} \\times C_{acid,unknown}}$$ Rearranging: $$\\mathrm{C_{acid,unknown} = \\frac{V_{base} \\times C_{base}}{V_{acid}}}$$ For normality calculations, the unit also gives: $$\\mathrm{N_1 V_1 = N_2 V_2}$$ (Printed pp. 45–46.)"
       },
       {
         "type": "paragraph",
         "id": "ab-u1-p055",
         "content": "Figure 1.6 shows a labeled titration arrangement: a burette containing the titrant is held by a clamp on a stand; a stopcock controls delivery into an Erlenmeyer flask containing the analyte and indicator. The textbook photograph on printed p. 48 labels the clamp, burette, stand, stopcock and Erlenmeyer flask.",
         "figure": {
+          "id": "chemistry-g12-u1-t15-f1",
           "src": "/figures/fig-1-5-acid-base-titration-apparatus.png",
           "alt": "Labeled diagram of a titration stand, clamp, burette, stopcock and Erlenmeyer flask containing analyte and indicator.",
-          "caption": "Figure 1.6. Basic acid–base titration apparatus."
+          "caption": "Figure 1.6. Basic acid–base titration apparatus.",
+          "figureNumber": "Figure 1.6",
+          "sourcePage": 48,
+          "source": "Grade 12 Chemistry, Unit 1"
         }
       },
       {
@@ -81,25 +85,53 @@
       {
         "type": "paragraph",
         "id": "ab-u1-p057",
-        "content": "Objective: determine the normality of a given hydrochloric acid solution by titrating it against standard $0.1\\,\\mathrm{N}$ sodium hydroxide. Apparatus: $10\\,\\mathrm{mL}$ pipette, burette, $150\\,\\mathrm{mL}$ Erlenmeyer flask, beaker, funnel, burette clamp and metal stand. (Printed p. 47.)"
+        "content": "Objective: determine the normality of a given hydrochloric acid ($\\mathrm{HCl}$) solution by titrating it against standard $0.1\\,\\mathrm{N}$ sodium hydroxide ($\\mathrm{NaOH}$). Apparatus: $10\\,\\mathrm{mL}$ pipette, burette, $150\\,\\mathrm{mL}$ Erlenmeyer flask, beaker, funnel, burette clamp and metal stand. (Printed p. 47.)"
       },
       {
         "type": "list",
         "id": "ab-u1-l08",
         "ordered": true,
         "items": [
-          "Clean the burette with distilled water, then rinse it with the $0.1\\,\\mathrm{N}$ $NaOH$ solution and mount it vertically.",
-          "Fill the burette with $NaOH$; allow some solution to flow out and ensure there are no air bubbles.",
+          "Clean the burette with distilled water, then rinse it with the $0.1\\,\\mathrm{N}$ $\\mathrm{NaOH}$ solution and mount it vertically.",
+          "Fill the burette with $\\mathrm{NaOH}$; allow some solution to flow out and ensure there are no air bubbles.",
           "Record the initial level at the bottom of the meniscus to the nearest $0.1\\,\\mathrm{mL}$.",
-          "Pipette exactly $10\\,\\mathrm{mL}$ of the given $HCl$ into a clean Erlenmeyer flask and add two or three drops of phenolphthalein.",
-          "Add $NaOH$ while gently and continuously swirling the flask. Approach the endpoint slowly, then add $NaOH$ dropwise until a faint pink color persists for a few seconds.",
-          "Record the final burette reading and subtract the initial reading to find the volume of $NaOH$ delivered."
+          "Pipette exactly $10\\,\\mathrm{mL}$ of the given $\\mathrm{HCl}$ into a clean Erlenmeyer flask and add two or three drops of phenolphthalein.",
+          "Add $\\mathrm{NaOH}$ while gently and continuously swirling the flask. Approach the endpoint slowly, then add $\\mathrm{NaOH}$ dropwise until a faint pink color persists for a few seconds.",
+          "Record the final burette reading and subtract the initial reading to find the volume of $\\mathrm{NaOH}$ delivered."
         ]
       },
       {
         "type": "paragraph",
         "id": "ab-u1-p058",
-        "content": "The textbook cautions students not to suck hydrochloric acid or any reagent solution into the mouth when using a pipette. The experiment asks students to record the endpoint color change, the $NaOH$ volume, the $HCl$ normality, and the similarity and difference between endpoint and equivalence point. (Printed pp. 47–48.)"
+        "content": "The textbook cautions students not to suck hydrochloric acid ($\\mathrm{HCl}$) or any reagent solution into the mouth when using a pipette. The experiment asks students to record the endpoint color change, the $\\mathrm{NaOH}$ volume, the $\\mathrm{HCl}$ normality, and the similarity and difference between endpoint and equivalence point. (Printed pp. 47–48.)"
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Acid–Base Titrations",
+        "body": "Acid–base titration determines the amount of acid or base in a solution using a known-concentration titrant from a burette to neutralize the analyte in a flask. The equivalence point is the stoichiometric neutralization point, whereas the endpoint is the indicator color change."
+      },
+      {
+        "heading": "Titration relationships and calculations",
+        "body": "For a 1:1 relationship: $$\\mathrm{V_{base} \\times C_{base} = V_{acid} \\times C_{acid,unknown}}$$ For normality calculations: $$\\mathrm{N_1 V_1 = N_2 V_2}$$ A titration curve plots solution $\\mathrm{pH}$ against the volume of added acid or base."
+      },
+      {
+        "heading": "Apparatus and Experiment 1.1",
+        "body": "A burette on a clamp and stand delivers titrant through a stopcock into an Erlenmeyer flask containing analyte and indicator (such as phenolphthalein). In Experiment 1.1, $10\\,\\mathrm{mL}$ of $\\mathrm{HCl}$ is titrated against $0.1\\,\\mathrm{N}$ $\\mathrm{NaOH}$ to a faint persistent pink endpoint, observing pipette safety precautions."
+      }
+    ],
+    "figures": [
+      {
+        "id": "chemistry-g12-u1-t15-f1",
+        "sectionId": "ab-u1-p055",
+        "src": "/figures/fig-1-5-acid-base-titration-apparatus.png",
+        "alt": "Labeled diagram of a titration stand, clamp, burette, stopcock and Erlenmeyer flask containing analyte and indicator.",
+        "caption": "Figure 1.6. Basic acid–base titration apparatus.",
+        "figureNumber": "Figure 1.6",
+        "sourcePage": 48,
+        "source": "Grade 12 Chemistry, Unit 1"
       }
     ]
   },
@@ -188,7 +220,7 @@
     {
       "id": "chemistry-g12-u1-t15-q4",
       "type": "single_choice",
-      "text": "What volume of $2.0\\,\\mathrm{N}$ $NaOH$ neutralizes $25.0\\,\\mathrm{mL}$ of $2.70\\,\\mathrm{N}$ $H_{2}SO_{4}$ using $N_{1}V_{1} = N_{2}V_{2}?$",
+      "text": "What volume of $2.0\\,\\mathrm{N}$ $\\mathrm{NaOH}$ neutralizes $25.0\\,\\mathrm{mL}$ of $2.70\\,\\mathrm{N}$ $\\mathrm{H_2SO_4}$ using $$\\mathrm{N_1 V_1 = N_2 V_2}$$?",
       "options": [
         {
           "id": "chemistry-g12-u1-t15-q4-a",
@@ -208,7 +240,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t15-q4-c",
-      "explanation": "$V_{2} = (2.70 \\times 25.0) / 2.0 = 33.75\\,\\mathrm{mL}$, which rounds to $33.8\\,\\mathrm{mL}$.",
+      "explanation": "$$\\mathrm{V_2 = \\frac{(2.70)(25.0)}{2.0} = 33.75\\,\\mathrm{mL}}$$ which rounds to $33.8\\,\\mathrm{mL}$.",
       "difficulty": "hard",
       "marks": 1
     }

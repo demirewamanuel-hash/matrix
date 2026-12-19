@@ -19,7 +19,7 @@
       {
         "type": "paragraph",
         "id": "ab-u1-p022",
-        "content": "The textbook compares acid and base strength using hydronium or hydroxide concentration, $\\mathrm{pH}$ or $\\mathrm{pOH}$, percent ionization, and the dissociation constants $K_{a}$ or $K_{b}$. For solutions of equal concentration, a stronger acid ionizes to a greater extent and produces a higher hydronium concentration. A stronger base accepts protons more readily and produces a larger hydroxide concentration. (Printed pp. 22–23.)"
+        "content": "The textbook compares acid and base strength using hydronium or hydroxide concentration, $\\mathrm{pH}$ or $\\mathrm{pOH}$, percent ionization, and the dissociation constants $K_a$ or $K_b$. For solutions of equal concentration, a stronger acid ionizes to a greater extent and produces a higher hydronium concentration ($[\\mathrm{H_3O^+}]$). A stronger base accepts protons more readily and produces a larger hydroxide concentration ($[\\mathrm{OH^-}]$). (Printed pp. 22–23.)"
       },
       {
         "type": "heading",
@@ -36,9 +36,22 @@
       {
         "type": "paragraph",
         "id": "ab-u1-p023",
-        "content": "$Percent ionization = (equilibrium concentration of ionized acid / initial acid concentration) \\times 100\\%$. For a base, use equilibrium concentration of ionized base divided by initial base concentration, then multiply by $100\\%$. Strong acids and strong bases ionize nearly completely; weak acids and weak bases ionize only partially, so their percent ionization is smaller. (Printed p. 23.)"
+        "content": "$$\\mathrm{Percent\\ ionization = \\frac{[ionized\\ acid]_{eq}}{[acid]_{initial}} \\times 100\\%}$$ For a base, use the equilibrium concentration of ionized base divided by the initial base concentration, then multiply by $100\\%$. Strong acids and strong bases ionize nearly completely; weak acids and weak bases ionize only partially, so their percent ionization is smaller. (Printed p. 23.)"
       }
     ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Measures of Acid and Base Strength",
+        "body": "At equal concentrations, stronger acids ionize more extensively to give higher $[\\mathrm{H_3O^+}]$ and lower $\\mathrm{pH}$; stronger bases produce higher $[\\mathrm{OH^-}]$ and lower $\\mathrm{pOH}$. Strength is also compared via $K_a$, $K_b$, and percent ionization."
+      },
+      {
+        "heading": "Percent Ionization",
+        "body": "$$\\mathrm{Percent\\ ionization = \\frac{[ionized\\ acid]_{eq}}{[acid]_{initial}} \\times 100\\%}$$ Strong electrolytes ionize nearly completely, whereas weak acids and bases have much smaller percent ionization."
+      }
+    ],
+    "figures": []
   },
   "questions": [
     {
@@ -64,7 +77,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t7-q1-b",
-      "explanation": "$Percent ionization = (0.0020 / 0.100) \\times 100\\% = 2.0\\%$.",
+      "explanation": "$$\\mathrm{Percent\\ ionization = \\frac{0.0020}{0.100} \\times 100\\% = 2.0\\%}$$",
       "difficulty": "medium",
       "marks": 1
     },
@@ -75,23 +88,23 @@
       "options": [
         {
           "id": "chemistry-g12-u1-t7-q2-a",
-          "text": "Ionizes less and gives a lower $[H_{3}O^{+}]$."
+          "text": "Ionizes less and gives a lower $[\\mathrm{H_3O^+}]$."
         },
         {
           "id": "chemistry-g12-u1-t7-q2-b",
-          "text": "Ionizes more and gives a higher $[H_{3}O^{+}]$."
+          "text": "Ionizes more and gives a higher $[\\mathrm{H_3O^+}]$."
         },
         {
           "id": "chemistry-g12-u1-t7-q2-c",
-          "text": "Gives the same $[H_{3}O^{+}]$ as a weak acid."
+          "text": "Gives the same $[\\mathrm{H_3O^+}]$ as a weak acid."
         },
         {
           "id": "chemistry-g12-u1-t7-q2-d",
-          "text": "Never produces $H_{3}O^{+}}$."
+          "text": "Never produces $\\mathrm{H_3O^+}$."
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t7-q2-b",
-      "explanation": "A stronger acid ionizes to a greater extent, producing a higher hydronium concentration at the same initial concentration.",
+      "explanation": "A stronger acid ionizes to a greater extent, producing a higher hydronium concentration ($[\\mathrm{H_3O^+}]$) at the same initial concentration.",
       "difficulty": "easy",
       "marks": 1
     },
@@ -118,7 +131,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t7-q3-b",
-      "explanation": "A stronger acid produces more $H_{3}O^{+}$, so its $\\mathrm{pH}$ is lower.",
+      "explanation": "A stronger acid produces more $\\mathrm{H_3O^+}$, so its $\\mathrm{pH}$ is lower.",
       "difficulty": "medium",
       "marks": 1
     }

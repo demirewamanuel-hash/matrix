@@ -46,6 +46,8 @@ import mathematicsG12U3T1 from "@/data/topics/mathematics/mathematics-g12-u3-t1.
 import mathematicsG12U3T2 from "@/data/topics/mathematics/mathematics-g12-u3-t2.json";
 import mathematicsG12U3T3 from "@/data/topics/mathematics/mathematics-g12-u3-t3.json";
 import mathematicsG12U3T4 from "@/data/topics/mathematics/mathematics-g12-u3-t4.json";
+import mathematicsG12U3T5 from "@/data/topics/mathematics/mathematics-g12-u3-t5.json";
+import mathematicsG12U3T6 from "@/data/topics/mathematics/mathematics-g12-u3-t6.json";
 
 import mathematicsG12U4T1 from "@/data/topics/mathematics/mathematics-g12-u4-t1.json";
 import mathematicsG12U4T2 from "@/data/topics/mathematics/mathematics-g12-u4-t2.json";
@@ -320,6 +322,8 @@ const topicSources: unknown[] = [
   mathematicsG12U3T2,
   mathematicsG12U3T3,
   mathematicsG12U3T4,
+  mathematicsG12U3T5,
+  mathematicsG12U3T6,
 
   // Mathematics Grade 12 - Unit 4
   mathematicsG12U4T1,
@@ -333,6 +337,7 @@ const topicSources: unknown[] = [
   mathematicsG12U4T9,
   mathematicsG12U4T10,
   mathematicsG12U4T11,
+  
 
 // Mathematics Grade 12 - Unit 5
   mathematicsG12U5T1,

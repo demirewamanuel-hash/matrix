@@ -22,18 +22,18 @@
         "type": "definition",
         "id": "u5t3-2",
         "title": "Proportion",
-        "content": "A proportion is an equation between two ratios, such as a/b = c/d, where the denominators are nonzero."
+        "content": "A proportion is an equation between two ratios, such as $\\frac{a}{b} = \\frac{c}{d}$ (or $a:b = c:d$), where $b \\neq 0$ and $d \\neq 0$."
       },
       {
         "type": "formula",
         "id": "u5t3-3",
-        "content": "If a/b = c/d, then a × d = b × c. The product of the extremes equals the product of the means."
+        "content": "$$\\frac{a}{b} = \\frac{c}{d} \\implies a \\times d = b \\times c$$ The product of the extremes equals the product of the means."
       },
       {
         "type": "example",
         "id": "u5t3-4",
         "title": "Scale drawing",
-        "content": "A construction plan uses a scale of 1 cm to 25 m. A distance of 3.20 cm on the plan represents 3.20 × 2,500 cm = 8,000 cm = 80 m on the ground."
+        "content": "A construction plan uses a scale of $1\\text{ cm}$ to $25\\text{ m}$. A distance of $3.20\\text{ cm}$ on the plan represents $3.20 \\times 2{,}500\\text{ cm} = 8{,}000\\text{ cm} = 80\\text{ m}$ on the ground."
       },
       {
         "type": "heading",
@@ -45,7 +45,7 @@
         "type": "definition",
         "id": "u5t3-6",
         "title": "Constant of variation",
-        "content": "For direct proportion, y/x = k and y = kx. For inverse proportion, xy = k, where k is a positive constant."
+        "content": "For direct proportion, $\\frac{y}{x} = k$ and $y = kx$. For inverse proportion, $xy = k$, where $k$ is a positive constant."
       },
       {
         "type": "heading",
@@ -57,7 +57,7 @@
         "type": "example",
         "id": "u5t3-8",
         "title": "Boyle's law example",
-        "content": "At constant temperature, pressure and volume are inversely proportional. If a gas has volume 4 m³ at pressure 1 kilopascal, then at volume 3 m³ the pressure is found from P₁V₁ = P₂V₂: 1 × 4 = P₂ × 3, so P₂ = 4/3 kilopascals."
+        "content": "At constant temperature, pressure and volume are inversely proportional. If a gas has volume $4\\text{ m}^3$ at pressure $1\\text{ kPa}$, then at volume $3\\text{ m}^3$ the pressure is found from $P_1 V_1 = P_2 V_2$: $1 \\times 4 = P_2 \\times 3$, so $P_2 = \\frac{4}{3}\\text{ kPa}$."
       }
     ]
   },
@@ -65,108 +65,108 @@
     {
       "id": "mathematics-g12-u5-t3-q1",
       "type": "single_choice",
-      "text": "If 5:30 = 1:6, which statement expresses the proportion property correctly?",
+      "text": "If $5:30 = 1:6$, which statement expresses the proportion property correctly?",
       "options": [
         {
           "id": "mathematics-g12-u5-t3-q1-a",
-          "text": "5 × 6 = 30 × 1"
+          "text": "$5 \\times 6 = 30 \\times 1$"
         },
         {
           "id": "mathematics-g12-u5-t3-q1-b",
-          "text": "5 × 30 = 1 × 6"
+          "text": "$5 \\times 30 = 1 \\times 6$"
         },
         {
           "id": "mathematics-g12-u5-t3-q1-c",
-          "text": "5 + 6 = 30 + 1"
+          "text": "$5 + 6 = 30 + 1$"
         },
         {
           "id": "mathematics-g12-u5-t3-q1-d",
-          "text": "5/30 = 6/1"
+          "text": "$\\frac{5}{30} = \\frac{6}{1}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u5-t3-q1-a",
-      "explanation": "The product of the extremes equals the product of the means: 5 × 6 = 30 × 1.",
+      "explanation": "The product of the extremes equals the product of the means: $5 \\times 6 = 30 \\times 1$.",
       "difficulty": "easy",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u5-t3-q2",
       "type": "single_choice",
-      "text": "If y varies directly with x and y = 9 when x = 1, what is the equation relating y and x?",
+      "text": "If $y$ varies directly with $x$ and $y = 9$ when $x = 1$, what is the equation relating $y$ and $x$?",
       "options": [
         {
           "id": "mathematics-g12-u5-t3-q2-a",
-          "text": "y = x/9"
+          "text": "$y = \\frac{x}{9}$"
         },
         {
           "id": "mathematics-g12-u5-t3-q2-b",
-          "text": "y = 9x"
+          "text": "$y = 9x$"
         },
         {
           "id": "mathematics-g12-u5-t3-q2-c",
-          "text": "y = 9 + x"
+          "text": "$y = 9 + x$"
         },
         {
           "id": "mathematics-g12-u5-t3-q2-d",
-          "text": "y = 9/x"
+          "text": "$y = \\frac{9}{x}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u5-t3-q2-b",
-      "explanation": "For direct proportion y = kx. Since y/x = 9/1 = 9, the equation is y = 9x.",
+      "explanation": "For direct proportion $y = kx$. Since $\\frac{y}{x} = \\frac{9}{1} = 9$, the equation is $y = 9x$.",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u5-t3-q3",
       "type": "single_choice",
-      "text": "If x and y vary inversely, which quantity remains constant?",
+      "text": "If $x$ and $y$ vary inversely, which quantity remains constant?",
       "options": [
         {
           "id": "mathematics-g12-u5-t3-q3-a",
-          "text": "x + y"
+          "text": "$x + y$"
         },
         {
           "id": "mathematics-g12-u5-t3-q3-b",
-          "text": "x − y"
+          "text": "$x - y$"
         },
         {
           "id": "mathematics-g12-u5-t3-q3-c",
-          "text": "xy"
+          "text": "$xy$"
         },
         {
           "id": "mathematics-g12-u5-t3-q3-d",
-          "text": "x/y"
+          "text": "$\\frac{x}{y}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u5-t3-q3-c",
-      "explanation": "For inverse proportion, the product xy remains constant.",
+      "explanation": "For inverse proportion, the product $xy$ remains constant.",
       "difficulty": "easy",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u5-t3-q4",
       "type": "single_choice",
-      "text": "A gas has volume 4 m³ at pressure 1 kPa. At constant temperature, what is the pressure when the volume is 3 m³?",
+      "text": "A gas has volume $4\\text{ m}^3$ at pressure $1\\text{ kPa}$. At constant temperature, what is the pressure when the volume is $3\\text{ m}^3$?",
       "options": [
         {
           "id": "mathematics-g12-u5-t3-q4-a",
-          "text": "0.75 kPa"
+          "text": "$0.75\\text{ kPa}$"
         },
         {
           "id": "mathematics-g12-u5-t3-q4-b",
-          "text": "1.00 kPa"
+          "text": "$1.00\\text{ kPa}$"
         },
         {
           "id": "mathematics-g12-u5-t3-q4-c",
-          "text": "1.33 kPa"
+          "text": "$1.33\\text{ kPa}$"
         },
         {
           "id": "mathematics-g12-u5-t3-q4-d",
-          "text": "4.00 kPa"
+          "text": "$4.00\\text{ kPa}$"
         }
       ],
       "correctOptionId": "mathematics-g12-u5-t3-q4-c",
-      "explanation": "Using P₁V₁ = P₂V₂ gives 1 × 4 = P₂ × 3, so P₂ = 4/3 ≈ 1.33 kPa.",
+      "explanation": "Using $P_1 V_1 = P_2 V_2$ gives $1 \\times 4 = P_2 \\times 3$, so $P_2 = \\frac{4}{3} \\approx 1.33\\text{ kPa}$.",
       "difficulty": "medium",
       "marks": 1
     }

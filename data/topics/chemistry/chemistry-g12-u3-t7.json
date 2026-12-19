@@ -20,7 +20,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t7-p1",
-        "content": "Pesticides are chemicals used to prevent or control pests, diseases, weeds and other plant pathogens. They help reduce crop losses and maintain product quality."
+        "content": "Pesticides are chemicals used to prevent or control pests, diseases, weeds, and other plant pathogens. They help reduce crop losses and maintain product quality."
       },
       {
         "type": "heading",
@@ -31,7 +31,16 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t7-p2",
-        "content": "The textbook describes organochlorines, organophosphates, carbamates, pyrethroids and biological pesticides. They differ in chemical composition, persistence, solubility, toxicity and biological action."
+        "content": "The textbook describes organochlorines, organophosphates, carbamates, pyrethroids, and biological pesticides. They differ in chemical composition, persistence, solubility, toxicity, and biological action.",
+        "figure": {
+          "id": "chemistry-g12-u3-t7-f1",
+          "src": "/figures/figure-3.11-p33.png",
+          "alt": "Examples of chemical structures of pesticides.",
+          "caption": "Figure 3.11. Examples of chemical structures of pesticides.",
+          "figureNumber": "Figure 3.11",
+          "sourcePage": 33,
+          "source": "Grade 12 Chemistry, Unit 3"
+        }
       },
       {
         "type": "heading",
@@ -42,7 +51,16 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t7-p3",
-        "content": "Botanical pesticides are obtained from plant parts such as stems, seeds, roots, leaves and flowers. Examples named in the textbook include neem leaf, salt spray, and onion-and-garlic spray. Neem oil may be mixed with a little liquid soap and warm water and applied as a pest repellent."
+        "content": "Botanical pesticides are obtained from plant parts such as stems, seeds, roots, leaves, and flowers. Examples named in the textbook include neem leaf ($\\mathit{Azadirachta\\ indica}$), salt spray, and onion-and-garlic spray. Neem oil may be mixed with a little liquid soap and warm water and applied as a pest repellent.",
+        "figure": {
+          "id": "chemistry-g12-u3-t7-f2",
+          "src": "/figures/figure-3.12-p34.png",
+          "alt": "Neem leaf (Azadirachta indica).",
+          "caption": "Figure 3.12. Neem leaf ($\\mathit{Azadirachta\\ indica}$).",
+          "figureNumber": "Figure 3.12",
+          "sourcePage": 34,
+          "source": "Grade 12 Chemistry, Unit 3"
+        }
       },
       {
         "type": "heading",
@@ -54,6 +72,17 @@
         "type": "paragraph",
         "id": "chemistry-g12-u3-t7-p4",
         "content": "Herbicides are weed killers. Selective herbicides control particular weed species while leaving the crop relatively unharmed. Non-selective herbicides kill plant material they contact."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t7-h5",
+        "level": 2,
+        "content": "Herbicide groups"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t7-p5",
+        "content": "Examples in the textbook include chlorophenoxy acids (2,4-D and 2,4,5-T), triazines (atrazine, hexazinone, and simazine), organic phosphorus chemicals (glyphosate), amides, thiocarbamates, dinitroanilines, chloroaliphatics, and inorganic chemicals."
       }
     ]
   },
@@ -61,15 +90,15 @@
     "sections": [
       {
         "heading": "Pesticides",
-        "body": "Pesticides are chemicals used to prevent or control pests, diseases, weeds and other plant pathogens. They help reduce crop losses and maintain product quality."
+        "body": "Pesticides are chemicals used to prevent or control pests, diseases, weeds, and other plant pathogens. They help reduce crop losses and maintain product quality."
       },
       {
         "heading": "Chemical groups",
-        "body": "The textbook describes organochlorines, organophosphates, carbamates, pyrethroids and biological pesticides. They differ in chemical composition, persistence, solubility, toxicity and biological action."
+        "body": "The textbook describes organochlorines, organophosphates, carbamates, pyrethroids, and biological pesticides. They differ in chemical composition, persistence, solubility, toxicity, and biological action."
       },
       {
         "heading": "Botanical pesticides",
-        "body": "Botanical pesticides are obtained from plant parts such as stems, seeds, roots, leaves and flowers. Examples named in the textbook include neem leaf, salt spray, and onion-and-garlic spray. Neem oil may be mixed with a little liquid soap and warm water and applied as a pest repellent."
+        "body": "Botanical pesticides are obtained from plant parts such as stems, seeds, roots, leaves, and flowers. Examples named in the textbook include neem leaf ($\\mathit{Azadirachta\\ indica}$), salt spray, and onion-and-garlic spray. Neem oil may be mixed with a little liquid soap and warm water and applied as a pest repellent."
       },
       {
         "heading": "Herbicides",
@@ -77,22 +106,26 @@
       },
       {
         "heading": "Herbicide groups",
-        "body": "Examples in the textbook include chlorophenoxy acids (2,4-D and 2,4,5-T), triazines (atrazine, hexazinone and simazine), organic phosphorus chemicals (glyphosate), amides, thiocarbamates, dinitroanilines, chloroaliphatics and inorganic chemicals."
+        "body": "Examples in the textbook include chlorophenoxy acids (2,4-D and 2,4,5-T), triazines (atrazine, hexazinone, and simazine), organic phosphorus chemicals (glyphosate), amides, thiocarbamates, dinitroanilines, chloroaliphatics, and inorganic chemicals."
       }
     ],
     "figures": [
       {
-        "src": "assets/figure-3.11-p33.png",
+        "id": "chemistry-g12-u3-t7-f1",
+        "sectionId": "chemistry-g12-u3-t7-p2",
+        "src": "/figures/figure-3.11-p33.png",
         "alt": "Examples of chemical structures of pesticides.",
-        "caption": "Examples of chemical structures of pesticides.",
+        "caption": "Figure 3.11. Examples of chemical structures of pesticides.",
         "figureNumber": "Figure 3.11",
         "sourcePage": 33,
         "source": "Grade 12 Chemistry, Unit 3"
       },
       {
-        "src": "assets/figure-3.12-p34.png",
+        "id": "chemistry-g12-u3-t7-f2",
+        "sectionId": "chemistry-g12-u3-t7-p3",
+        "src": "/figures/figure-3.12-p34.png",
         "alt": "Neem leaf (Azadirachta indica).",
-        "caption": "Neem leaf (Azadirachta indica).",
+        "caption": "Figure 3.12. Neem leaf ($\\mathit{Azadirachta\\ indica}$).",
         "figureNumber": "Figure 3.12",
         "sourcePage": 34,
         "source": "Grade 12 Chemistry, Unit 3"
@@ -115,7 +148,7 @@
         },
         {
           "id": "chemistry-g12-u3-t7-q1-c",
-          "text": "Ammonium carbamate, oleum, and soda ash"
+          "text": "Ammonium carbamate ($\\mathrm{NH_2COONH_4}$), oleum ($\\mathrm{H_2S_2O_7}$), and soda ash ($\\mathrm{Na_2CO_3}$)"
         },
         {
           "id": "chemistry-g12-u3-t7-q1-d",
@@ -161,7 +194,7 @@
       "options": [
         {
           "id": "chemistry-g12-u3-t7-q3-a",
-          "text": "Neem leaf / neem oil mixed with liquid soap and warm water"
+          "text": "Neem leaf ($\\mathit{Azadirachta\\ indica}$) / neem oil mixed with liquid soap and warm water"
         },
         {
           "id": "chemistry-g12-u3-t7-q3-b",
@@ -169,11 +202,11 @@
         },
         {
           "id": "chemistry-g12-u3-t7-q3-c",
-          "text": "Anhydrous ammonia injected into soil"
+          "text": "Anhydrous ammonia ($\\mathrm{NH_3}$) injected into soil"
         },
         {
           "id": "chemistry-g12-u3-t7-q3-d",
-          "text": "Potassium nitrate heated with sulphuric acid"
+          "text": "Potassium nitrate ($\\mathrm{KNO_3}$) heated with sulphuric acid ($\\mathrm{H_2SO_4}$)"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t7-q3-a",

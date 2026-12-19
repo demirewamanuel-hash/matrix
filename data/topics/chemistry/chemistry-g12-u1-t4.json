@@ -37,18 +37,18 @@
         "type": "example",
         "id": "ab-u1-ex07",
         "title": "Boron trifluoride and ammonia",
-        "content": "$BF_{3}$ + $NH_{3}$ forms an adduct. Boron in $BF_{3}$ has only six electrons in its valence shell and can accept a pair of electrons. Therefore $BF_{3}$ is the Lewis acid and $NH_{3}$, whose nitrogen atom donates a lone pair, is the Lewis base. (Printed p. 12.)"
+        "content": "$$\\mathrm{BF_3 + NH_3 \\rightarrow F_3B\\!\\leftarrow\\!NH_3}$$ forms an adduct. Boron in $\\mathrm{BF_3}$ has only six electrons in its valence shell and can accept a pair of electrons. Therefore $\\mathrm{BF_3}$ is the Lewis acid and $\\mathrm{NH_3}$, whose nitrogen atom donates a lone pair, is the Lewis base. (Printed p. 12.)"
       },
       {
         "type": "paragraph",
         "id": "ab-u1-p015",
-        "content": "The textbook also identifies $OH^{-}$, $NH_{3}$ and $H_{2}O$ as Lewis bases because they have electron pairs available to donate. It states that electron-rich molecules or negatively charged species can be Lewis bases, while electron-deficient molecules or positively charged species can be Lewis acids. (Printed p. 12.)"
+        "content": "The textbook also identifies $\\mathrm{OH^-}$, $\\mathrm{NH_3}$, and $\\mathrm{H_2O}$ as Lewis bases because they have electron pairs available to donate. It states that electron-rich molecules or negatively charged species can be Lewis bases, while electron-deficient molecules or positively charged species can be Lewis acids. (Printed p. 12.)"
       },
       {
         "type": "example",
         "id": "ab-u1-ex08",
         "title": "Textbook Example 1.2: Lewis acid–base identification",
-        "content": "(a) $BH_{3} + (CH_{3})_{2}S \\rightarrow H_{3}BS(CH_{3})_{2}$: $BH_{3}$ accepts a lone pair and is the Lewis acid; $(CH_{3})_{2}S$ donates a lone pair and is the Lewis base. (b) $CaO + CO_{2} \\rightarrow CaCO_{3}$: the $O^{2-}$ supplied by $CaO$ donates an electron pair, so $CaO$ is the Lewis base; $CO_{2}$ is the Lewis acid. (c) $BeCl_{2} + 2Cl^{-} \\rightarrow BeCl_{4}^{2-}$: $BeCl_{2}$ accepts electron pairs and is the Lewis acid; $Cl^{-}$ is the Lewis base. The textbook also gives $(CH_{3})_{2}O$ + $BF_{3}$ and $H_{2}O$ + $SO_{3}$ as examples. (Printed p. 13.)"
+        "content": "(a) $$\\mathrm{BH_3 + (CH_3)_2S \\rightarrow H_3BS(CH_3)_2}$$ $\\mathrm{BH_3}$ accepts a lone pair and is the Lewis acid; $\\mathrm{(CH_3)_2S}$ donates a lone pair and is the Lewis base. (b) $$\\mathrm{CaO + CO_2 \\rightarrow CaCO_3}$$ the $\\mathrm{O^{2-}}$ supplied by $\\mathrm{CaO}$ donates an electron pair, so $\\mathrm{CaO}$ is the Lewis base; $\\mathrm{CO_2}$ is the Lewis acid. (c) $$\\mathrm{BeCl_2 + 2Cl^- \\rightarrow BeCl_4^{2-}}$$ $\\mathrm{BeCl_2}$ accepts electron pairs and is the Lewis acid; $\\mathrm{Cl^-}$ is the Lewis base. The textbook also gives $\\mathrm{(CH_3)_2O + BF_3}$ and $\\mathrm{H_2O + SO_3}$ as examples. (Printed p. 13.)"
       },
       {
         "type": "heading",
@@ -61,8 +61,8 @@
         "id": "ab-u1-l02",
         "ordered": false,
         "items": [
-          "Arrhenius: acid increases $H^{+}$ (or $H_{3}O^{+}$) in water; base increases $OH^{-}$ in water.",
-          "Brønsted–Lowry: acid donates $H^{+}$; base accepts $H^{+}$. The reaction is proton transfer.",
+          "Arrhenius: acid increases $\\mathrm{H^+}$ (or $\\mathrm{H_3O^+}$) in water; base increases $\\mathrm{OH^-}$ in water.",
+          "Brønsted–Lowry: acid donates $\\mathrm{H^+}$; base accepts $\\mathrm{H^+}$. The reaction is proton transfer.",
           "Lewis: acid accepts an electron pair; base donates an electron pair to form a bond."
         ]
       },
@@ -73,19 +73,36 @@
       }
     ]
   },
+  "content": {
+    "sections": [
+      {
+        "heading": "Lewis Concept of Acids and Bases",
+        "body": "A Lewis acid accepts an electron pair to form a bond, and a Lewis base donates an electron pair. In $\\mathrm{BF_3}$ + $\\mathrm{NH_3}$, $\\mathrm{BF_3}$ is the Lewis acid and $\\mathrm{NH_3}$ is the Lewis base."
+      },
+      {
+        "heading": "Textbook Lewis acid–base examples",
+        "body": "$$\\mathrm{BH_3 + (CH_3)_2S \\rightarrow H_3BS(CH_3)_2}$$ $$\\mathrm{CaO + CO_2 \\rightarrow CaCO_3}$$ $$\\mathrm{BeCl_2 + 2Cl^- \\rightarrow BeCl_4^{2-}}$$ Additional textbook pairs include $\\mathrm{(CH_3)_2O + BF_3}$ and $\\mathrm{H_2O + SO_3}$."
+      },
+      {
+        "heading": "Comparing the three definitions",
+        "body": "Arrhenius tracks $\\mathrm{H^+}$/$\\mathrm{H_3O^+}$ and $\\mathrm{OH^-}$ in water; Brønsted–Lowry tracks proton ($\\mathrm{H^+}$) transfer; Lewis tracks electron-pair donation and acceptance."
+      }
+    ],
+    "figures": []
+  },
   "questions": [
     {
       "id": "chemistry-g12-u1-t4-q1",
       "type": "single_choice",
-      "text": "In $BF_{3}$ + $NH_{3}$, which species is the Lewis acid?",
+      "text": "In $\\mathrm{BF_3}$ + $\\mathrm{NH_3}$, which species is the Lewis acid?",
       "options": [
         {
           "id": "chemistry-g12-u1-t4-q1-a",
-          "text": "$NH_{3}$, because it donates a lone pair."
+          "text": "$\\mathrm{NH_3}$, because it donates a lone pair."
         },
         {
           "id": "chemistry-g12-u1-t4-q1-b",
-          "text": "$BF_{3}$, because boron accepts an electron pair."
+          "text": "$\\mathrm{BF_3}$, because boron accepts an electron pair."
         },
         {
           "id": "chemistry-g12-u1-t4-q1-c",
@@ -97,7 +114,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t4-q1-b",
-      "explanation": "Boron in $BF_{3}$ is electron-deficient and accepts the electron pair donated by $NH_{3}$.",
+      "explanation": "Boron in $\\mathrm{BF_3}$ is electron-deficient and accepts the electron pair donated by $\\mathrm{NH_3}$.",
       "difficulty": "easy",
       "marks": 1
     },
@@ -108,23 +125,23 @@
       "options": [
         {
           "id": "chemistry-g12-u1-t4-q2-a",
-          "text": "$BF_{3}$, because it accepts an electron pair."
+          "text": "$\\mathrm{BF_3}$, because it accepts an electron pair."
         },
         {
           "id": "chemistry-g12-u1-t4-q2-b",
-          "text": "$NH_{3}$, because it donates a lone pair."
+          "text": "$\\mathrm{NH_3}$, because it donates a lone pair."
         },
         {
           "id": "chemistry-g12-u1-t4-q2-c",
-          "text": "$H^{+}$, because it donates an electron pair."
+          "text": "$\\mathrm{H^+}$, because it donates an electron pair."
         },
         {
           "id": "chemistry-g12-u1-t4-q2-d",
-          "text": "$BeCl_{2}$, because it donates an electron pair."
+          "text": "$\\mathrm{BeCl_2}$, because it donates an electron pair."
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t4-q2-b",
-      "explanation": "A Lewis base donates an electron pair; the nitrogen lone pair in $NH_{3}$ does so, while $BF_{3}$, $H^{+}$ and $BeCl_{2}$ are acceptors (Lewis acids).",
+      "explanation": "A Lewis base donates an electron pair; the nitrogen lone pair in $\\mathrm{NH_3}$ does so, while $\\mathrm{BF_3}$, $\\mathrm{H^+}$, and $\\mathrm{BeCl_2}$ are acceptors (Lewis acids).",
       "difficulty": "easy",
       "marks": 1
     },

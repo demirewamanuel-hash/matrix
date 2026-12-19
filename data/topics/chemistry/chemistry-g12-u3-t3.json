@@ -1,7 +1,7 @@
 {
   "id": "chemistry-g12-u3-t3",
   "unitId": "chemistry-g12-u3",
-  "title": "Ammonia (NH3)",
+  "title": "Ammonia ($\\mathrm{NH_3}$)",
   "description": "Properties, uses, laboratory preparation and industrial manufacture of ammonia by the Haber–Bosch process.",
   "learningObjectives": [
     "Describe the physical and chemical properties and uses of ammonia.",
@@ -20,7 +20,16 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t3-p1",
-        "content": "Ammonia is a colourless gas with a sharp, irritating smell and is less dense than air. It is highly soluble in water and behaves as a weak base. In water it establishes the equilibrium $\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-}$. The textbook gives a melting point of $-77.7\\,\\mathrm{^\\circ C}$ and boiling point of $-33.35\\,\\mathrm{^\\circ C}$."
+        "content": "Ammonia ($\\mathrm{NH_3}$) is a colourless gas with a sharp, irritating smell and is less dense than air. It is highly soluble in water ($\\mathrm{H_2O}$) and behaves as a weak base. In water it establishes the equilibrium $$\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-}$$ The textbook gives a melting point of $-77.7\\,^{\\circ}\\mathrm{C}$ and boiling point of $-33.35\\,^{\\circ}\\mathrm{C}$.",
+        "figure": {
+          "id": "chemistry-g12-u3-t3-f4",
+          "src": "/figures/figure-3.6a-p16.png",
+          "alt": "Generation of ammonia.",
+          "caption": "Figure 3.6a. Generation of ammonia ($\\mathrm{NH_3}$).",
+          "figureNumber": "Figure 3.6a",
+          "sourcePage": 16,
+          "source": "Grade 12 Chemistry, Unit 3"
+        }
       },
       {
         "type": "heading",
@@ -31,7 +40,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t3-p2",
-        "content": "Ammonia is used as a cleaning and antimicrobial agent and as a raw material for nitrogen fertilizers. It is also used in the manufacture of soda ash and in the Ostwald process for nitric acid."
+        "content": "Ammonia ($\\mathrm{NH_3}$) is used as a cleaning and antimicrobial agent and as a raw material for nitrogen fertilizers. It is also used in the manufacture of soda ash ($\\mathrm{Na_2CO_3}$) and in the Ostwald process for nitric acid ($\\mathrm{HNO_3}$)."
       },
       {
         "type": "heading",
@@ -42,7 +51,16 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t3-p3",
-        "content": "Heating an ammonium salt with a strong alkali releases ammonia. One example is $\\mathrm{2NH_4Cl + Ca(OH)_2 \\rightarrow CaCl_2 + 2H_2O + 2NH_3(g)}$. The gas is less dense than air and can be collected by upward displacement of air. Ammonia is toxic and must not be inhaled; experiments require a fume cupboard or good ventilation."
+        "content": "Heating an ammonium salt with a strong alkali releases ammonia ($\\mathrm{NH_3}$). One example is $$\\mathrm{2NH_4Cl + Ca(OH)_2 \\rightarrow CaCl_2 + 2H_2O + 2NH_3(g)}$$ The gas is less dense than air and can be collected by upward displacement of air. Ammonia is toxic and must not be inhaled; experiments require a fume cupboard or good ventilation.",
+        "figure": {
+          "id": "chemistry-g12-u3-t3-f2",
+          "src": "/figures/figure-3.3-p13.png",
+          "alt": "The setup required for producing ammonia gas.",
+          "caption": "Figure 3.3. The setup required for producing ammonia ($\\mathrm{NH_3}$) gas.",
+          "figureNumber": "Figure 3.3",
+          "sourcePage": 13,
+          "source": "Grade 12 Chemistry, Unit 3"
+        }
       },
       {
         "type": "heading",
@@ -53,7 +71,16 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t3-p4",
-        "content": "Nitrogen is obtained by fractional distillation of air. Hydrogen may be produced from methane derived from natural gas. The gases react over an iron catalyst at approximately $15$–$25\\,\\mathrm{MPa}$ and $300$–$500\\,\\mathrm{^\\circ C}$: $\\mathrm{N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)}$. Ammonia is condensed and removed, while unreacted nitrogen and hydrogen are recycled."
+        "content": "Nitrogen ($\\mathrm{N_2}$) is obtained by fractional distillation of air. Hydrogen ($\\mathrm{H_2}$) may be produced from methane ($\\mathrm{CH_4}$) derived from natural gas. The gases react over an iron ($\\mathrm{Fe}$) catalyst at approximately $15$–$25\\,\\mathrm{MPa}$ and $300$–$500\\,^{\\circ}\\mathrm{C}$: $$\\mathrm{N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)}$$ Ammonia is condensed and removed, while unreacted nitrogen and hydrogen are recycled.",
+        "figure": {
+          "id": "chemistry-g12-u3-t3-f1",
+          "src": "/figures/figure-3.2-p11.png",
+          "alt": "Production of NH3 using the Haber–Bosch process.",
+          "caption": "Figure 3.2. Production of $\\mathrm{NH_3}$ using the Haber–Bosch process.",
+          "figureNumber": "Figure 3.2",
+          "sourcePage": 11,
+          "source": "Grade 12 Chemistry, Unit 3"
+        }
       },
       {
         "type": "heading",
@@ -64,7 +91,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t3-p5",
-        "content": "The reaction is reversible and exothermic. High pressure favours the side with fewer gas molecules, while lower temperature favours the exothermic forward reaction. An industrial compromise is used to obtain a useful rate and yield; the iron catalyst increases reaction rate."
+        "content": "The reaction is reversible and exothermic. High pressure favours the side with fewer gas molecules, while lower temperature favours the exothermic forward reaction. An industrial compromise is used to obtain a useful rate and yield; the iron ($\\mathrm{Fe}$) catalyst increases reaction rate."
       }
     ]
   },
@@ -72,62 +99,72 @@
     "sections": [
       {
         "heading": "Properties",
-        "body": "Ammonia is a colourless gas with a sharp, irritating smell and is less dense than air. It is highly soluble in water and behaves as a weak base. In water it establishes the equilibrium $\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-}$. The textbook gives a melting point of $-77.7\\,\\mathrm{^\\circ C}$ and boiling point of $-33.35\\,\\mathrm{^\\circ C}$."
+        "body": "Ammonia ($\\mathrm{NH_3}$) is a colourless gas with a sharp, irritating smell and is less dense than air. It is highly soluble in water ($\\mathrm{H_2O}$) and behaves as a weak base. In water it establishes the equilibrium $$\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-}$$ The textbook gives a melting point of $-77.7\\,^{\\circ}\\mathrm{C}$ and boiling point of $-33.35\\,^{\\circ}\\mathrm{C}$."
       },
       {
         "heading": "Uses",
-        "body": "Ammonia is used as a cleaning and antimicrobial agent and as a raw material for nitrogen fertilizers. It is also used in the manufacture of soda ash and in the Ostwald process for nitric acid."
+        "body": "Ammonia ($\\mathrm{NH_3}$) is used as a cleaning and antimicrobial agent and as a raw material for nitrogen fertilizers. It is also used in the manufacture of soda ash ($\\mathrm{Na_2CO_3}$) and in the Ostwald process for nitric acid ($\\mathrm{HNO_3}$)."
       },
       {
         "heading": "Laboratory preparation",
-        "body": "Heating an ammonium salt with a strong alkali releases ammonia. One example is $\\mathrm{2NH_4Cl + Ca(OH)_2 \\rightarrow CaCl_2 + 2H_2O + 2NH_3(g)}$. The gas is less dense than air and can be collected by upward displacement of air. Ammonia is toxic and must not be inhaled; experiments require a fume cupboard or good ventilation."
+        "body": "Heating an ammonium salt with a strong alkali releases ammonia ($\\mathrm{NH_3}$). One example is $$\\mathrm{2NH_4Cl + Ca(OH)_2 \\rightarrow CaCl_2 + 2H_2O + 2NH_3(g)}$$ The gas is less dense than air and can be collected by upward displacement of air. Ammonia is toxic and must not be inhaled; experiments require a fume cupboard or good ventilation."
       },
       {
         "heading": "Haber–Bosch process",
-        "body": "Nitrogen is obtained by fractional distillation of air. Hydrogen may be produced from methane derived from natural gas. The gases react over an iron catalyst at approximately $15$–$25\\,\\mathrm{MPa}$ and $300$–$500\\,\\mathrm{^\\circ C}$: $\\mathrm{N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)}$. Ammonia is condensed and removed, while unreacted nitrogen and hydrogen are recycled."
+        "body": "Nitrogen ($\\mathrm{N_2}$) is obtained by fractional distillation of air. Hydrogen ($\\mathrm{H_2}$) may be produced from methane ($\\mathrm{CH_4}$) derived from natural gas. The gases react over an iron ($\\mathrm{Fe}$) catalyst at approximately $15$–$25\\,\\mathrm{MPa}$ and $300$–$500\\,^{\\circ}\\mathrm{C}$: $$\\mathrm{N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)}$$ Ammonia is condensed and removed, while unreacted nitrogen and hydrogen are recycled."
       },
       {
         "heading": "Yield considerations",
-        "body": "The reaction is reversible and exothermic. High pressure favours the side with fewer gas molecules, while lower temperature favours the exothermic forward reaction. An industrial compromise is used to obtain a useful rate and yield; the iron catalyst increases reaction rate."
+        "body": "The reaction is reversible and exothermic. High pressure favours the side with fewer gas molecules, while lower temperature favours the exothermic forward reaction. An industrial compromise is used to obtain a useful rate and yield; the iron ($\\mathrm{Fe}$) catalyst increases reaction rate."
       }
     ],
     "figures": [
       {
-        "src": "assets/figure-3.2-p11.png",
+        "id": "chemistry-g12-u3-t3-f1",
+        "sectionId": "chemistry-g12-u3-t3-p4",
+        "src": "/figures/figure-3.2-p11.png",
         "alt": "Production of NH3 using the Haber–Bosch process.",
-        "caption": "Production of NH3 using the Haber–Bosch process.",
+        "caption": "Figure 3.2. Production of $\\mathrm{NH_3}$ using the Haber–Bosch process.",
         "figureNumber": "Figure 3.2",
         "sourcePage": 11,
         "source": "Grade 12 Chemistry, Unit 3"
       },
       {
-        "src": "assets/figure-3.3-p13.png",
+        "id": "chemistry-g12-u3-t3-f2",
+        "sectionId": "chemistry-g12-u3-t3-p3",
+        "src": "/figures/figure-3.3-p13.png",
         "alt": "The setup required for producing ammonia gas.",
-        "caption": "The setup required for producing ammonia gas.",
+        "caption": "Figure 3.3. The setup required for producing ammonia ($\\mathrm{NH_3}$) gas.",
         "figureNumber": "Figure 3.3",
         "sourcePage": 13,
         "source": "Grade 12 Chemistry, Unit 3"
       },
       {
-        "src": "assets/figures-3.4-3.5-p14.png",
+        "id": "chemistry-g12-u3-t3-f3",
+        "sectionId": "chemistry-g12-u3-t3-p3",
+        "src": "/figures/figures-3.4-3.5-p14.png",
         "alt": "Equipment setup for collecting ammonia gas and ammonia dissolved in water.",
-        "caption": "Equipment setup for collecting ammonia gas and ammonia dissolved in water.",
+        "caption": "Figures 3.4–3.5. Equipment setup for collecting ammonia ($\\mathrm{NH_3}$) gas and ammonia dissolved in water.",
         "figureNumber": "Figures 3.4–3.5",
         "sourcePage": 14,
         "source": "Grade 12 Chemistry, Unit 3"
       },
       {
-        "src": "assets/figure-3.6a-p16.png",
+        "id": "chemistry-g12-u3-t3-f4",
+        "sectionId": "chemistry-g12-u3-t3-p1",
+        "src": "/figures/figure-3.6a-p16.png",
         "alt": "Generation of ammonia.",
-        "caption": "Generation of ammonia.",
+        "caption": "Figure 3.6a. Generation of ammonia ($\\mathrm{NH_3}$).",
         "figureNumber": "Figure 3.6a",
         "sourcePage": 16,
         "source": "Grade 12 Chemistry, Unit 3"
       },
       {
-        "src": "assets/figure-3.6b-p17.png",
+        "id": "chemistry-g12-u3-t3-f5",
+        "sectionId": "chemistry-g12-u3-t3-p1",
+        "src": "/figures/figure-3.6b-p17.png",
         "alt": "Set-up of the ammonia fountain demonstration experiment.",
-        "caption": "Set-up of the ammonia fountain demonstration experiment.",
+        "caption": "Figure 3.6b. Set-up of the ammonia ($\\mathrm{NH_3}$) fountain demonstration experiment.",
         "figureNumber": "Figure 3.6b",
         "sourcePage": 17,
         "source": "Grade 12 Chemistry, Unit 3"
@@ -138,38 +175,38 @@
     {
       "id": "chemistry-g12-u3-t3-q1",
       "type": "single_choice",
-      "text": "Which equilibrium equation represents ammonia dissolving and behaving as a weak base in water?",
+      "text": "Which equilibrium equation represents ammonia ($\\mathrm{NH_3}$) dissolving and behaving as a weak base in water ($\\mathrm{H_2O}$)?",
       "options": [
         {
           "id": "chemistry-g12-u3-t3-q1-a",
-          "text": "$\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-}$"
+          "text": "$$\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-}$$"
         },
         {
           "id": "chemistry-g12-u3-t3-q1-b",
-          "text": "$\\mathrm{N_2 + 3H_2 \\rightleftharpoons 2NH_3}$"
+          "text": "$$\\mathrm{N_2 + 3H_2 \\rightleftharpoons 2NH_3}$$"
         },
         {
           "id": "chemistry-g12-u3-t3-q1-c",
-          "text": "$\\mathrm{2NH_4Cl + Ca(OH)_2 \\rightarrow CaCl_2 + 2H_2O + 2NH_3}$"
+          "text": "$$\\mathrm{2NH_4Cl + Ca(OH)_2 \\rightarrow CaCl_2 + 2H_2O + 2NH_3}$$"
         },
         {
           "id": "chemistry-g12-u3-t3-q1-d",
-          "text": "$\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_2^- + H_3O^+}$"
+          "text": "$$\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_2^- + H_3O^+}$$"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t3-q1-a",
-      "explanation": "In water, ammonia accepts a proton to establish $\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-}$, producing hydroxide ions.",
+      "explanation": "In water, ammonia accepts a proton to establish $$\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-}$$ producing hydroxide ions ($\\mathrm{OH^-}$).",
       "difficulty": "easy",
       "marks": 1
     },
     {
       "id": "chemistry-g12-u3-t3-q2",
       "type": "single_choice",
-      "text": "Why can ammonia gas be collected by upward displacement of air in the laboratory?",
+      "text": "Why can ammonia ($\\mathrm{NH_3}$) gas be collected by upward displacement of air in the laboratory?",
       "options": [
         {
           "id": "chemistry-g12-u3-t3-q2-a",
-          "text": "It is insoluble in water"
+          "text": "It is insoluble in water ($\\mathrm{H_2O}$)"
         },
         {
           "id": "chemistry-g12-u3-t3-q2-b",
@@ -185,7 +222,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t3-q2-b",
-      "explanation": "Because ammonia is less dense than air, it rises and can be collected by upward displacement of air.",
+      "explanation": "Because ammonia ($\\mathrm{NH_3}$) is less dense than air, it rises and can be collected by upward displacement of air.",
       "difficulty": "easy",
       "marks": 1
     },
@@ -204,7 +241,7 @@
         },
         {
           "id": "chemistry-g12-u3-t3-q3-c",
-          "text": "Nitrogen cannot be separated from air at low temperatures"
+          "text": "Nitrogen ($\\mathrm{N_2}$) cannot be separated from air at low temperatures"
         },
         {
           "id": "chemistry-g12-u3-t3-q3-d",
@@ -212,7 +249,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t3-q3-a",
-      "explanation": "Although lower temperature favours the exothermic forward reaction at equilibrium, the reaction rate would be too slow without a moderate industrial temperature ($300$–$500\\,\\mathrm{^\\circ C}$) and an iron catalyst.",
+      "explanation": "Although lower temperature favours the exothermic forward reaction at equilibrium, the reaction rate would be too slow without a moderate industrial temperature ($300$–$500\\,^{\\circ}\\mathrm{C}$) and an iron ($\\mathrm{Fe}$) catalyst.",
       "difficulty": "medium",
       "marks": 1
     }

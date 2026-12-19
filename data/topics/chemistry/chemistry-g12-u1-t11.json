@@ -5,7 +5,7 @@
   "description": "Grade 12 Chemistry, Unit 1. Covers buffer solutions and buffer calculations. Based on the supplied Chemistry Grade 12 textbook, printed pp. 34–38.",
   "learningObjectives": [
     "Define a buffer solution and identify its conjugate acid–base components.",
-    "Explain how buffers consume added $H^{+}$ and $OH^{-}$ ions.",
+    "Explain how buffers consume added $\\mathrm{H^+}$ and $\\mathrm{OH^-}$ ions.",
     "Describe the importance of buffering in chemical and biological systems.",
     "Use the Henderson–Hasselbalch equations for acid and base buffers."
   ],
@@ -26,27 +26,31 @@
       {
         "type": "paragraph",
         "id": "ab-u1-p032",
-        "content": "A buffer is a mixture of a weak acid and its conjugate base, or a weak base and its conjugate acid. The components must be present in appreciable amounts so that the acid component can react with added $OH^{-}$ and the base component can react with added $H^{+}$. The conjugate pair does not consume itself rapidly in a neutralization reaction. (Printed pp. 34–35.)"
+        "content": "A buffer is a mixture of a weak acid and its conjugate base, or a weak base and its conjugate acid. The components must be present in appreciable amounts so that the acid component can react with added $\\mathrm{OH^-}$ and the base component can react with added $\\mathrm{H^+}$. The conjugate pair does not consume itself rapidly in a neutralization reaction. (Printed pp. 34–35.)"
       },
       {
         "type": "paragraph",
         "id": "ab-u1-p033",
-        "content": "A common acid buffer is prepared from acetic acid, $CH_{3}COOH$, and sodium acetate, $CH_{3}COONa$. Sodium acetate is a strong electrolyte and dissociates completely in water to give $CH_{3}COO^{-}$ and $Na^{+}$. The textbook explains that the extent of acetate hydrolysis is very small and that the common-ion effect suppresses acetic-acid ionization. (Printed p. 35.)"
+        "content": "A common acid buffer is prepared from acetic acid, $\\mathrm{CH_3COOH}$, and sodium acetate, $\\mathrm{CH_3COONa}$. Sodium acetate is a strong electrolyte and dissociates completely in water to give $\\mathrm{CH_3COO^-}$ and $\\mathrm{Na^+}$. The textbook explains that the extent of acetate hydrolysis is very small and that the common-ion effect suppresses acetic-acid ionization. (Printed p. 35.)"
       },
       {
         "type": "paragraph",
         "id": "ab-u1-p034",
-        "content": "When acid is added, acetate consumes it: $CH_{3}COO^{-}(aq) + H^{+}(aq) \\rightarrow CH_{3}COOH(aq)$. When base is added, acetic acid consumes it: $CH_{3}COOH(aq) + OH^{-}(aq) \\rightarrow CH_{3}COO^{-}(aq) + H_{2}O(l)$. This conversion of one buffer component into the other limits the $\\mathrm{pH}$ change. (Printed p. 36.)",
+        "content": "When acid is added, acetate consumes it: $$\\mathrm{CH_3COO^-(aq) + H^+(aq) \\rightarrow CH_3COOH(aq)}$$ When base is added, acetic acid consumes it: $$\\mathrm{CH_3COOH(aq) + OH^-(aq) \\rightarrow CH_3COO^-(aq) + H_2O(l)}$$ This conversion of one buffer component into the other limits the $\\mathrm{pH}$ change. (Printed p. 36.)",
         "figure": {
+          "id": "chemistry-g12-u1-t11-f1",
           "src": "/figures/fig-1-3-buffer-action.png",
           "alt": "Acetic acid and acetate are shown as a conjugate buffer pair; acetate consumes added H+ and acetic acid consumes added OH−.",
-          "caption": "Figure 1.3. Buffer action against added acid and added base."
+          "caption": "Figure 1.3. Buffer action against added acid and added base.",
+          "figureNumber": "Figure 1.3",
+          "sourcePage": 36,
+          "source": "Grade 12 Chemistry, Unit 1"
         }
       },
       {
         "type": "paragraph",
         "id": "ab-u1-p035",
-        "content": "Table 1.4 on printed p. 35 compares an unbuffered solution and an acetic-acid/acetate buffer. Both begin at $\\mathrm{pH} = 4.8$. After adding $0.010\\,\\mathrm{mol}$ $NaOH$, the unbuffered sample reaches $\\mathrm{pH} = 12.0$ while the buffered sample remains at $\\mathrm{pH} = 4.8$. After adding $0.010\\,\\mathrm{mol}$ $HCl$, the unbuffered sample reaches $\\mathrm{pH} = 2.0$ while the buffered sample changes to $\\mathrm{pH} = 4.7$. The table illustrates the smaller $\\mathrm{pH}$ change in the buffer."
+        "content": "Table 1.4 on printed p. 35 compares an unbuffered solution and an acetic-acid/acetate buffer. Both begin at $\\mathrm{pH} = 4.8$. After adding $0.010\\,\\mathrm{mol}$ $\\mathrm{NaOH}$, the unbuffered sample reaches $\\mathrm{pH} = 12.0$ while the buffered sample remains at $\\mathrm{pH} = 4.8$. After adding $0.010\\,\\mathrm{mol}$ $\\mathrm{HCl}$, the unbuffered sample reaches $\\mathrm{pH} = 2.0$ while the buffered sample changes to $\\mathrm{pH} = 4.7$. The table illustrates the smaller $\\mathrm{pH}$ change in the buffer."
       },
       {
         "type": "paragraph",
@@ -62,19 +66,47 @@
       {
         "type": "paragraph",
         "id": "ab-u1-p037",
-        "content": "Starting from $K_{a} = \\frac{[H_{3}O^{+}][A^{-}]}{[HA]}$, rearranging and taking negative logarithms gives the Henderson–Hasselbalch equation for a weak-acid/conjugate-base buffer: $\\mathrm{pH} = pK_{a} + \\log(\\frac{[conjugate base]}{[weak acid]})$. The textbook gives the analogous weak-base form: $\\mathrm{pOH} = pK_{b} + \\log(\\frac{[conjugate acid]}{[weak base]})$. (Printed pp. 36–37.)"
+        "content": "Starting from $$\\mathrm{K_a = \\frac{[H_3O^+][A^-]}{[HA]}}$$ rearranging and taking negative logarithms gives the Henderson–Hasselbalch equation for a weak-acid/conjugate-base buffer: $$\\mathrm{pH = pK_a + \\log\\left(\\frac{[conjugate\\ base]}{[weak\\ acid]}\\right)}$$ The textbook gives the analogous weak-base form: $$\\mathrm{pOH = pK_b + \\log\\left(\\frac{[conjugate\\ acid]}{[weak\\ base]}\\right)}$$ (Printed pp. 36–37.)"
       },
       {
         "type": "example",
         "id": "ab-u1-ex16",
         "title": "Textbook Example 1.8: ammonia/ammonium buffer",
-        "content": "For $0.035\\,\\mathrm{M}$ $NH_{3}$ and $0.050\\,\\mathrm{M}$ $NH_{4}^{+}$, with $K_{a}$ for $NH_{4}^{+}$ = $5.6 \\times 10^{-10}$, $pK_{a} = 9.23$. $\\mathrm{pH} = 9.23 + \\log(0.035/0.050) = 9.095$. (Printed p. 37.)"
+        "content": "For $0.035\\,\\mathrm{M}$ $\\mathrm{NH_3}$ and $0.050\\,\\mathrm{M}$ $\\mathrm{NH_4^+}$, with $K_a$ for $\\mathrm{NH_4^+}$ equal to $5.6 \\times 10^{-10}$, $\\mathrm{pK_a} = 9.23$: $$\\mathrm{pH = 9.23 + \\log\\left(\\frac{0.035}{0.050}\\right) = 9.095}$$ (Printed p. 37.)"
       },
       {
         "type": "example",
         "id": "ab-u1-ex17",
         "title": "Textbook Example 1.8: a second ammonia buffer",
-        "content": "For $0.060\\,\\mathrm{M}$ $NH_{3}$ and $0.040\\,\\mathrm{M}$ $NH_{4}Cl$, with $K_{b} = 1.8 \\times 10^{-5}$, use $\\mathrm{pOH} = pK_{b} + \\log(\\frac{[NH_{4}^{+}]}{[NH_{3}]}) = 4.745 + \\log(0.040/0.060) = 4.5689$. Then $\\mathrm{pH} = 14 - 4.5689 = 9.4311$ at $25 \\,^\\circ\\mathrm{C}$. (Printed p. 38.)"
+        "content": "For $0.060\\,\\mathrm{M}$ $\\mathrm{NH_3}$ and $0.040\\,\\mathrm{M}$ $\\mathrm{NH_4Cl}$, with $K_b = 1.8 \\times 10^{-5}$: $$\\mathrm{pOH = pK_b + \\log\\left(\\frac{[NH_4^+]}{[NH_3]}\\right) = 4.745 + \\log\\left(\\frac{0.040}{0.060}\\right) = 4.5689}$$ Then at $25\\,^\\circ\\mathrm{C}$: $$\\mathrm{pH = 14 - 4.5689 = 9.4311}$$ (Printed p. 38.)"
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "heading": "Buffer Solutions and Mechanism",
+        "body": "Buffers resist $\\mathrm{pH}$ changes using appreciable amounts of a conjugate acid–base pair such as $\\mathrm{CH_3COOH}$ and $\\mathrm{CH_3COONa}$. Added $\\mathrm{H^+}$ reacts with $\\mathrm{CH_3COO^-}$, and added $\\mathrm{OH^-}$ reacts with $\\mathrm{CH_3COOH}$."
+      },
+      {
+        "heading": "Henderson–Hasselbalch Equations",
+        "body": "For acid buffers: $$\\mathrm{pH = pK_a + \\log\\left(\\frac{[conjugate\\ base]}{[weak\\ acid]}\\right)}$$ For base buffers: $$\\mathrm{pOH = pK_b + \\log\\left(\\frac{[conjugate\\ acid]}{[weak\\ base]}\\right)}$$"
+      },
+      {
+        "heading": "Worked Buffer Examples",
+        "body": "An $\\mathrm{NH_3}$/$\\mathrm{NH_4^+}$ buffer ($0.035\\,\\mathrm{M}$ / $0.050\\,\\mathrm{M}$) yields $\\mathrm{pH} = 9.095$; an $\\mathrm{NH_3}$/$\\mathrm{NH_4Cl}$ buffer ($0.060\\,\\mathrm{M}$ / $0.040\\,\\mathrm{M}$) yields $\\mathrm{pOH} = 4.5689$ and $\\mathrm{pH} = 9.4311$ at $25\\,^\\circ\\mathrm{C}$."
+      }
+    ],
+    "figures": [
+      {
+        "id": "chemistry-g12-u1-t11-f1",
+        "sectionId": "ab-u1-p034",
+        "src": "/figures/fig-1-3-buffer-action.png",
+        "alt": "Acetic acid and acetate are shown as a conjugate buffer pair; acetate consumes added H+ and acetic acid consumes added OH−.",
+        "caption": "Figure 1.3. Buffer action against added acid and added base.",
+        "figureNumber": "Figure 1.3",
+        "sourcePage": 36,
+        "source": "Grade 12 Chemistry, Unit 1"
       }
     ]
   },
@@ -86,50 +118,50 @@
       "options": [
         {
           "id": "chemistry-g12-u1-t11-q1-a",
-          "text": "$HCl$ and $NaCl$"
+          "text": "$\\mathrm{HCl}$ and $\\mathrm{NaCl}$"
         },
         {
           "id": "chemistry-g12-u1-t11-q1-b",
-          "text": "$CH_{3}COOH$ and $CH_{3}COONa$"
+          "text": "$\\mathrm{CH_3COOH}$ and $\\mathrm{CH_3COONa}$"
         },
         {
           "id": "chemistry-g12-u1-t11-q1-c",
-          "text": "$NaOH$ and $NaCl$"
+          "text": "$\\mathrm{NaOH}$ and $\\mathrm{NaCl}$"
         },
         {
           "id": "chemistry-g12-u1-t11-q1-d",
-          "text": "$HNO_{3}$ and $KNO_{3}$"
+          "text": "$\\mathrm{HNO_3}$ and $\\mathrm{KNO_3}$"
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t11-q1-b",
-      "explanation": "An acid buffer contains a weak acid and its conjugate base; acetic acid and sodium acetate provide this pair.",
+      "explanation": "An acid buffer contains a weak acid and its conjugate base; acetic acid ($\\mathrm{CH_3COOH}$) and sodium acetate ($\\mathrm{CH_3COONa}$) provide this pair.",
       "difficulty": "easy",
       "marks": 1
     },
     {
       "id": "chemistry-g12-u1-t11-q2",
       "type": "single_choice",
-      "text": "When a small amount of $HCl$ is added to an acetic-acid/acetate buffer, which reaction consumes the added $H^{+}$?",
+      "text": "When a small amount of $\\mathrm{HCl}$ is added to an acetic-acid/acetate buffer, which reaction consumes the added $\\mathrm{H^+}$?",
       "options": [
         {
           "id": "chemistry-g12-u1-t11-q2-a",
-          "text": "$CH_{3}COOH + OH^{-} \\rightarrow CH_{3}COO^{-} + H_{2}O$"
+          "text": "$$\\mathrm{CH_3COOH + OH^- \\rightarrow CH_3COO^- + H_2O}$$"
         },
         {
           "id": "chemistry-g12-u1-t11-q2-b",
-          "text": "$CH_{3}COO^{-} + H^{+} \\rightarrow CH_{3}COOH$"
+          "text": "$$\\mathrm{CH_3COO^- + H^+ \\rightarrow CH_3COOH}$$"
         },
         {
           "id": "chemistry-g12-u1-t11-q2-c",
-          "text": "$Na^{+} + H^{+} \\rightarrow NaH$"
+          "text": "$$\\mathrm{Na^+ + H^+ \\rightarrow NaH}$$"
         },
         {
           "id": "chemistry-g12-u1-t11-q2-d",
-          "text": "$H_{2}O + H^{+} \\rightarrow OH^{-}$"
+          "text": "$$\\mathrm{H_2O + H^+ \\rightarrow OH^-}$$"
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t11-q2-b",
-      "explanation": "The conjugate base acetate accepts added $H^{+}$ and is converted into acetic acid.",
+      "explanation": "The conjugate base acetate ($\\mathrm{CH_3COO^-}$) accepts added $\\mathrm{H^+}$ and is converted into acetic acid ($\\mathrm{CH_3COOH}$).",
       "difficulty": "medium",
       "marks": 1
     },
@@ -144,19 +176,19 @@
         },
         {
           "id": "chemistry-g12-u1-t11-q3-b",
-          "text": "$\\mathrm{pH} = pK_{a}$"
+          "text": "$\\mathrm{pH} = \\mathrm{pK_a}$"
         },
         {
           "id": "chemistry-g12-u1-t11-q3-c",
-          "text": "$\\mathrm{pH} = 14 - pK_{a}$"
+          "text": "$\\mathrm{pH} = 14 - \\mathrm{pK_a}$"
         },
         {
           "id": "chemistry-g12-u1-t11-q3-d",
-          "text": "$\\mathrm{pH} = 2pK_{a}$"
+          "text": "$\\mathrm{pH} = 2\\mathrm{pK_a}$"
         }
       ],
       "correctOptionId": "chemistry-g12-u1-t11-q3-b",
-      "explanation": "When the ratio $\\frac{[conjugate base]}{[weak acid]}$ is 1, log(1) = 0, so $\\mathrm{pH} = pK_{a}$.",
+      "explanation": "When the ratio $\\mathrm{[conjugate\\ base]/[weak\\ acid]}$ is $1$, $\\log(1) = 0$, so $\\mathrm{pH = pK_a}$.",
       "difficulty": "medium",
       "marks": 1
     }

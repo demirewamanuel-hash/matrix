@@ -1,7 +1,7 @@
 {
   "id": "chemistry-g12-u3-t4",
   "unitId": "chemistry-g12-u3",
-  "title": "Nitric Acid (HNO3)",
+  "title": "Nitric Acid ($\\mathrm{HNO_3}$)",
   "description": "Properties, applications, laboratory preparation and industrial production of nitric acid by the Ostwald process.",
   "learningObjectives": [
     "Describe the physical and chemical properties of nitric acid.",
@@ -20,7 +20,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t4-p1",
-        "content": "Pure nitric acid is a colourless, pungent liquid and a highly corrosive mineral acid. Exposure to light can cause decomposition and brown nitrogen dioxide formation: 4HNO3(l) -> 4NO2(g) + O2(g) + 2H2O(l). It is a strong acid and forms nitrate salts."
+        "content": "Pure nitric acid ($\\mathrm{HNO_3}$) is a colourless, pungent liquid and a highly corrosive mineral acid. Exposure to light can cause decomposition and brown nitrogen dioxide ($\\mathrm{NO_2}$) formation: $$\\mathrm{4HNO_3(l) \\rightarrow 4NO_2(g) + O_2(g) + 2H_2O(l)}$$ It is a strong acid and forms nitrate salts."
       },
       {
         "type": "heading",
@@ -31,7 +31,16 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t4-p2",
-        "content": "Nitric acid is used to manufacture ammonium nitrate fertilizer and organic nitrogen compounds. Other applications described in the textbook include dyes, lacquers, pharmaceuticals, fungicides, metal cleaning and etching, precious-metal refining and some household cleaning products."
+        "content": "Nitric acid ($\\mathrm{HNO_3}$) is used to manufacture ammonium nitrate ($\\mathrm{NH_4NO_3}$) fertilizer and organic nitrogen compounds. Other applications described in the textbook include dyes, lacquers, pharmaceuticals, fungicides, metal cleaning and etching, precious-metal refining, and some household cleaning products.",
+        "figure": {
+          "id": "chemistry-g12-u3-t4-f3",
+          "src": "/figures/figure-3.9-p23.png",
+          "alt": "Set-up for reaction of nitric acid with copper.",
+          "caption": "Figure 3.9. Set-up for reaction of nitric acid with copper ($\\mathrm{Cu}$).",
+          "figureNumber": "Figure 3.9",
+          "sourcePage": 23,
+          "source": "Grade 12 Chemistry, Unit 3"
+        }
       },
       {
         "type": "heading",
@@ -42,7 +51,16 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t4-p3",
-        "content": "A less volatile acid displaces a more volatile acid from its salt. Potassium nitrate reacts with concentrated sulphuric acid: 2KNO3 + H2SO4 -> K2SO4 + 2HNO3. The textbook describes heating the mixture and condensing nitric acid vapour."
+        "content": "A less volatile acid displaces a more volatile acid from its salt. Potassium nitrate ($\\mathrm{KNO_3}$) reacts with concentrated sulphuric acid ($\\mathrm{H_2SO_4}$): $$\\mathrm{2KNO_3 + H_2SO_4 \\rightarrow K_2SO_4 + 2HNO_3}$$ The textbook describes heating the mixture and condensing nitric acid vapour.",
+        "figure": {
+          "id": "chemistry-g12-u3-t4-f2",
+          "src": "/figures/figure-3.8-p21.png",
+          "alt": "Set-up of laboratory preparation of nitric acid.",
+          "caption": "Figure 3.8. Set-up of laboratory preparation of nitric acid ($\\mathrm{HNO_3}$).",
+          "figureNumber": "Figure 3.8",
+          "sourcePage": 21,
+          "source": "Grade 12 Chemistry, Unit 3"
+        }
       },
       {
         "type": "heading",
@@ -53,7 +71,16 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t4-p4",
-        "content": "Ammonia is oxidized in excess oxygen over a platinum catalyst to form nitric oxide and water: 4NH3(g) + 5O2(g) -> 4NO(g) + 6H2O(g). The textbook gives about 850°C and 5 atm for this stage."
+        "content": "Ammonia ($\\mathrm{NH_3}$) is oxidized in excess oxygen ($\\mathrm{O_2}$) over a platinum ($\\mathrm{Pt}$) catalyst to form nitric oxide ($\\mathrm{NO}$) and water ($\\mathrm{H_2O}$): $$\\mathrm{4NH_3(g) + 5O_2(g) \\rightarrow 4NO(g) + 6H_2O(g)}$$ The textbook gives about $850\\,^{\\circ}\\mathrm{C}$ and $5\\,\\mathrm{atm}$ for this stage.",
+        "figure": {
+          "id": "chemistry-g12-u3-t4-f1",
+          "src": "/figures/figure-3.7-p20.png",
+          "alt": "Simplified diagrams showing the nitric acid manufacturing process.",
+          "caption": "Figure 3.7. Simplified diagrams showing the nitric acid manufacturing process.",
+          "figureNumber": "Figure 3.7",
+          "sourcePage": 20,
+          "source": "Grade 12 Chemistry, Unit 3"
+        }
       },
       {
         "type": "heading",
@@ -64,7 +91,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t4-p5",
-        "content": "Nitric oxide is oxidized: 2NO(g) + O2(g) -> 2NO2(g). Nitrogen dioxide is absorbed in warm water: 3NO2(g) + H2O(l) -> 2HNO3(aq) + NO(g). The nitric oxide is recycled."
+        "content": "Nitric oxide ($\\mathrm{NO}$) is oxidized: $$\\mathrm{2NO(g) + O_2(g) \\rightarrow 2NO_2(g)}$$ Nitrogen dioxide ($\\mathrm{NO_2}$) is absorbed in warm water ($\\mathrm{H_2O}$): $$\\mathrm{3NO_2(g) + H_2O(l) \\rightarrow 2HNO_3(aq) + NO(g)}$$ The nitric oxide ($\\mathrm{NO}$) is recycled."
       }
     ]
   },
@@ -72,46 +99,52 @@
     "sections": [
       {
         "heading": "Properties",
-        "body": "Pure nitric acid is a colourless, pungent liquid and a highly corrosive mineral acid. Exposure to light can cause decomposition and brown nitrogen dioxide formation: $\\mathrm{4HNO_3(l) \\rightarrow 4NO_2(g) + O_2(g) + 2H_2O(l)}$. It is a strong acid and forms nitrate salts."
+        "body": "Pure nitric acid ($\\mathrm{HNO_3}$) is a colourless, pungent liquid and a highly corrosive mineral acid. Exposure to light can cause decomposition and brown nitrogen dioxide ($\\mathrm{NO_2}$) formation: $$\\mathrm{4HNO_3(l) \\rightarrow 4NO_2(g) + O_2(g) + 2H_2O(l)}$$ It is a strong acid and forms nitrate salts."
       },
       {
         "heading": "Uses",
-        "body": "Nitric acid is used to manufacture ammonium nitrate fertilizer and organic nitrogen compounds. Other applications described in the textbook include dyes, lacquers, pharmaceuticals, fungicides, metal cleaning and etching, precious-metal refining and some household cleaning products."
+        "body": "Nitric acid ($\\mathrm{HNO_3}$) is used to manufacture ammonium nitrate ($\\mathrm{NH_4NO_3}$) fertilizer and organic nitrogen compounds. Other applications described in the textbook include dyes, lacquers, pharmaceuticals, fungicides, metal cleaning and etching, precious-metal refining, and some household cleaning products."
       },
       {
         "heading": "Laboratory preparation",
-        "body": "A less volatile acid displaces a more volatile acid from its salt. Potassium nitrate reacts with concentrated sulphuric acid: $\\mathrm{2KNO_3 + H_2SO_4 \\rightarrow K_2SO_4 + 2HNO_3}$. The textbook describes heating the mixture and condensing nitric acid vapour."
+        "body": "A less volatile acid displaces a more volatile acid from its salt. Potassium nitrate ($\\mathrm{KNO_3}$) reacts with concentrated sulphuric acid ($\\mathrm{H_2SO_4}$): $$\\mathrm{2KNO_3 + H_2SO_4 \\rightarrow K_2SO_4 + 2HNO_3}$$ The textbook describes heating the mixture and condensing nitric acid vapour."
       },
       {
         "heading": "Ostwald process: oxidation of ammonia",
-        "body": "Ammonia is oxidized in excess oxygen over a platinum catalyst to form nitric oxide and water: $\\mathrm{4NH_3(g) + 5O_2(g) \\rightarrow 4NO(g) + 6H_2O(g)}$. The textbook gives about $850\\,\\mathrm{^\\circ C}$ and $5\\,\\mathrm{atm}$ for this stage."
+        "body": "Ammonia ($\\mathrm{NH_3}$) is oxidized in excess oxygen ($\\mathrm{O_2}$) over a platinum ($\\mathrm{Pt}$) catalyst to form nitric oxide ($\\mathrm{NO}$) and water ($\\mathrm{H_2O}$): $$\\mathrm{4NH_3(g) + 5O_2(g) \\rightarrow 4NO(g) + 6H_2O(g)}$$ The textbook gives about $850\\,^{\\circ}\\mathrm{C}$ and $5\\,\\mathrm{atm}$ for this stage."
       },
       {
         "heading": "Ostwald process: oxidation and absorption",
-        "body": "Nitric oxide is oxidized: $\\mathrm{2NO(g) + O_2(g) \\rightarrow 2NO_2(g)}$. Nitrogen dioxide is absorbed in warm water: $\\mathrm{3NO_2(g) + H_2O(l) \\rightarrow 2HNO_3(aq) + NO(g)}$. The nitric oxide is recycled."
+        "body": "Nitric oxide ($\\mathrm{NO}$) is oxidized: $$\\mathrm{2NO(g) + O_2(g) \\rightarrow 2NO_2(g)}$$ Nitrogen dioxide ($\\mathrm{NO_2}$) is absorbed in warm water ($\\mathrm{H_2O}$): $$\\mathrm{3NO_2(g) + H_2O(l) \\rightarrow 2HNO_3(aq) + NO(g)}$$ The nitric oxide ($\\mathrm{NO}$) is recycled."
       }
     ],
     "figures": [
       {
-        "src": "assets/figure-3.7-p20.png",
+        "id": "chemistry-g12-u3-t4-f1",
+        "sectionId": "chemistry-g12-u3-t4-p4",
+        "src": "/figures/figure-3.7-p20.png",
         "alt": "Simplified diagrams showing the nitric acid manufacturing process.",
-        "caption": "Simplified diagrams showing the nitric acid manufacturing process.",
+        "caption": "Figure 3.7. Simplified diagrams showing the nitric acid manufacturing process.",
         "figureNumber": "Figure 3.7",
         "sourcePage": 20,
         "source": "Grade 12 Chemistry, Unit 3"
       },
       {
-        "src": "assets/figure-3.8-p21.png",
+        "id": "chemistry-g12-u3-t4-f2",
+        "sectionId": "chemistry-g12-u3-t4-p3",
+        "src": "/figures/figure-3.8-p21.png",
         "alt": "Set-up of laboratory preparation of nitric acid.",
-        "caption": "Set-up of laboratory preparation of nitric acid.",
+        "caption": "Figure 3.8. Set-up of laboratory preparation of nitric acid ($\\mathrm{HNO_3}$).",
         "figureNumber": "Figure 3.8",
         "sourcePage": 21,
         "source": "Grade 12 Chemistry, Unit 3"
       },
       {
-        "src": "assets/figure-3.9-p23.png",
+        "id": "chemistry-g12-u3-t4-f3",
+        "sectionId": "chemistry-g12-u3-t4-p2",
+        "src": "/figures/figure-3.9-p23.png",
         "alt": "Set-up for reaction of nitric acid with copper.",
-        "caption": "Set-up for reaction of nitric acid with copper.",
+        "caption": "Figure 3.9. Set-up for reaction of nitric acid with copper ($\\mathrm{Cu}$).",
         "figureNumber": "Figure 3.9",
         "sourcePage": 23,
         "source": "Grade 12 Chemistry, Unit 3"
@@ -122,7 +155,7 @@
     {
       "id": "chemistry-g12-u3-t4-q1",
       "type": "single_choice",
-      "text": "What happens when nitric acid is exposed to light?",
+      "text": "What happens when nitric acid ($\\mathrm{HNO_3}$) is exposed to light?",
       "options": [
         {
           "id": "chemistry-g12-u3-t4-q1-a",
@@ -130,7 +163,7 @@
         },
         {
           "id": "chemistry-g12-u3-t4-q1-b",
-          "text": "It solidifies into potassium nitrate crystals"
+          "text": "It solidifies into potassium nitrate ($\\mathrm{KNO_3}$) crystals"
         },
         {
           "id": "chemistry-g12-u3-t4-q1-c",
@@ -138,45 +171,45 @@
         },
         {
           "id": "chemistry-g12-u3-t4-q1-d",
-          "text": "It reacts with light to form ammonia"
+          "text": "It reacts with light to form ammonia ($\\mathrm{NH_3}$)"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t4-q1-a",
-      "explanation": "Light causes nitric acid to decompose according to $\\mathrm{4HNO_3(l) \\rightarrow 4NO_2(g) + O_2(g) + 2H_2O(l)}$, giving a brown colour from nitrogen dioxide.",
+      "explanation": "Light causes nitric acid ($\\mathrm{HNO_3}$) to decompose according to $$\\mathrm{4HNO_3(l) \\rightarrow 4NO_2(g) + O_2(g) + 2H_2O(l)}$$ giving a brown colour from nitrogen dioxide ($\\mathrm{NO_2}$).",
       "difficulty": "easy",
       "marks": 1
     },
     {
       "id": "chemistry-g12-u3-t4-q2",
       "type": "single_choice",
-      "text": "Which reaction represents the laboratory preparation of nitric acid from potassium nitrate and concentrated sulphuric acid?",
+      "text": "Which reaction represents the laboratory preparation of nitric acid ($\\mathrm{HNO_3}$) from potassium nitrate ($\\mathrm{KNO_3}$) and concentrated sulphuric acid ($\\mathrm{H_2SO_4}$)?",
       "options": [
         {
           "id": "chemistry-g12-u3-t4-q2-a",
-          "text": "$\\mathrm{2KNO_3 + H_2SO_4 \\rightarrow K_2SO_4 + 2HNO_3}$"
+          "text": "$$\\mathrm{2KNO_3 + H_2SO_4 \\rightarrow K_2SO_4 + 2HNO_3}$$"
         },
         {
           "id": "chemistry-g12-u3-t4-q2-b",
-          "text": "$\\mathrm{4NH_3(g) + 5O_2(g) \\rightarrow 4NO(g) + 6H_2O(g)}$"
+          "text": "$$\\mathrm{4NH_3(g) + 5O_2(g) \\rightarrow 4NO(g) + 6H_2O(g)}$$"
         },
         {
           "id": "chemistry-g12-u3-t4-q2-c",
-          "text": "$\\mathrm{3NO_2(g) + H_2O(l) \\rightarrow 2HNO_3(aq) + NO(g)}$"
+          "text": "$$\\mathrm{3NO_2(g) + H_2O(l) \\rightarrow 2HNO_3(aq) + NO(g)}$$"
         },
         {
           "id": "chemistry-g12-u3-t4-q2-d",
-          "text": "$\\mathrm{N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)}$"
+          "text": "$$\\mathrm{N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)}$$"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t4-q2-a",
-      "explanation": "Concentrated sulphuric acid (less volatile) displaces volatile nitric acid from potassium nitrate: $\\mathrm{2KNO_3 + H_2SO_4 \\rightarrow K_2SO_4 + 2HNO_3}$.",
+      "explanation": "Concentrated sulphuric acid ($\\mathrm{H_2SO_4}$, less volatile) displaces volatile nitric acid ($\\mathrm{HNO_3}$) from potassium nitrate ($\\mathrm{KNO_3}$): $$\\mathrm{2KNO_3 + H_2SO_4 \\rightarrow K_2SO_4 + 2HNO_3}$$",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "chemistry-g12-u3-t4-q3",
       "type": "single_choice",
-      "text": "In the Ostwald process, what happens to the nitric oxide ($\\mathrm{NO}$) produced during the absorption of $\\mathrm{NO_2}$ in water?",
+      "text": "In the Ostwald process, what happens to the nitric oxide ($\\mathrm{NO}$) produced during the absorption of $\\mathrm{NO_2}$ in water ($\\mathrm{H_2O}$)?",
       "options": [
         {
           "id": "chemistry-g12-u3-t4-q3-a",
@@ -192,11 +225,11 @@
         },
         {
           "id": "chemistry-g12-u3-t4-q3-d",
-          "text": "It is used as the platinum catalyst"
+          "text": "It is used as the platinum ($\\mathrm{Pt}$) catalyst"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t4-q3-a",
-      "explanation": "In the absorption step $\\mathrm{3NO_2(g) + H_2O(l) \\rightarrow 2HNO_3(aq) + NO(g)}$, the formed $\\mathrm{NO}$ is recycled to maximize yield.",
+      "explanation": "In the absorption step $$\\mathrm{3NO_2(g) + H_2O(l) \\rightarrow 2HNO_3(aq) + NO(g)}$$ the formed $\\mathrm{NO}$ is recycled to maximize yield.",
       "difficulty": "medium",
       "marks": 1
     }

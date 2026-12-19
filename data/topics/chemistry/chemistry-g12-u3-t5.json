@@ -20,7 +20,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t5-p1",
-        "content": "The textbook discusses anhydrous ammonia, urea, urea-ammonium nitrate (UAN) solutions and diammonium monohydrogen phosphate (DAP), (NH4)2HPO4."
+        "content": "The textbook discusses anhydrous ammonia ($\\mathrm{NH_3}$), urea ($\\mathrm{(NH_2)_2CO}$), urea-ammonium nitrate (UAN) solutions, and diammonium monohydrogen phosphate (DAP), $\\mathrm{(NH_4)_2HPO_4}$."
       },
       {
         "type": "heading",
@@ -31,7 +31,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t5-p2",
-        "content": "Ammonia is compressed to a liquid for transport and injected about 6-8 inches below the soil surface to reduce loss to air. In soil it reacts with water to form ammonium ions, which can bind to negatively charged soil constituents."
+        "content": "Ammonia ($\\mathrm{NH_3}$) is compressed to a liquid for transport and injected about $6$–$8$ inches below the soil surface to reduce loss to air. In soil it reacts with water ($\\mathrm{H_2O}$) to form ammonium ions ($\\mathrm{NH_4^+}$), which can bind to negatively charged soil constituents."
       },
       {
         "type": "heading",
@@ -42,7 +42,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t5-p3",
-        "content": "Soil bacteria convert ammonium to nitrite and then nitrate. The textbook identifies Nitrosomonas in the conversion of NH4+ to NO2-, and Nitrobacter/Nitrosolobus in the conversion of NO2- to NO3-."
+        "content": "Soil bacteria convert ammonium to nitrite and then nitrate. The textbook identifies Nitrosomonas in the conversion of $\\mathrm{NH_4^+}$ to $\\mathrm{NO_2^-}$, and Nitrobacter/Nitrosolobus in the conversion of $\\mathrm{NO_2^-}$ to $\\mathrm{NO_3^-}$."
       },
       {
         "type": "heading",
@@ -53,7 +53,29 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t5-p4",
-        "content": "Urea is a solid fertilizer containing about 46% nitrogen. It is manufactured in two steps: 2NH3 + CO2 -> NH2COONH4, followed by NH2COONH4 -> (NH2)2CO + H2O. Surface-applied urea may hydrolyse and lose ammonia: (NH2)2CO + H2O -> CO2 + 2NH3."
+        "content": "Urea is a solid fertilizer containing about $46\\%$ nitrogen ($\\mathrm{N}$). It is manufactured in two steps: $$\\mathrm{2NH_3 + CO_2 \\rightarrow NH_2COONH_4}$$ followed by $$\\mathrm{NH_2COONH_4 \\rightarrow (NH_2)_2CO + H_2O}$$ Surface-applied urea may hydrolyse and lose ammonia: $$\\mathrm{(NH_2)_2CO + H_2O \\rightarrow CO_2 + 2NH_3}$$"
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t5-h5",
+        "level": 2,
+        "content": "UAN solutions"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t5-p5",
+        "content": "UAN solutions are made by mixing urea and ammonium nitrate in water ($\\mathrm{H_2O}$). The textbook gives a typical composition of $35\\%$ urea, $45\\%$ ammonium nitrate, and $20\\%$ water. Nitrogen is supplied in amide, ammonium, and nitrate forms."
+      },
+      {
+        "type": "heading",
+        "id": "chemistry-g12-u3-t5-h6",
+        "level": 2,
+        "content": "DAP"
+      },
+      {
+        "type": "paragraph",
+        "id": "chemistry-g12-u3-t5-p6",
+        "content": "DAP is produced by reacting ammonia ($\\mathrm{NH_3}$) with phosphoric acid ($\\mathrm{H_3PO_4}$). The textbook gives: $$\\mathrm{3NH_3(g) + 2H_3PO_4(l) \\rightarrow NH_4H_2PO_4(s) + (NH_4)_2HPO_4(s)}$$ and $$\\mathrm{NH_4H_2PO_4(s) + NH_3(g) \\rightarrow (NH_4)_2HPO_4(s)}$$ DAP supplies nitrogen and phosphorus and is also used as a fire retardant and yeast nutrient."
       }
     ]
   },
@@ -61,11 +83,11 @@
     "sections": [
       {
         "heading": "Common forms",
-        "body": "The textbook discusses anhydrous ammonia, urea, urea-ammonium nitrate (UAN) solutions and diammonium monohydrogen phosphate (DAP), $\\mathrm{(NH_4)_2HPO_4}$."
+        "body": "The textbook discusses anhydrous ammonia ($\\mathrm{NH_3}$), urea ($\\mathrm{(NH_2)_2CO}$), urea-ammonium nitrate (UAN) solutions, and diammonium monohydrogen phosphate (DAP), $\\mathrm{(NH_4)_2HPO_4}$."
       },
       {
         "heading": "Anhydrous ammonia",
-        "body": "Ammonia is compressed to a liquid for transport and injected about $6$–$8$ inches below the soil surface to reduce loss to air. In soil it reacts with water to form ammonium ions, which can bind to negatively charged soil constituents."
+        "body": "Ammonia ($\\mathrm{NH_3}$) is compressed to a liquid for transport and injected about $6$–$8$ inches below the soil surface to reduce loss to air. In soil it reacts with water ($\\mathrm{H_2O}$) to form ammonium ions ($\\mathrm{NH_4^+}$), which can bind to negatively charged soil constituents."
       },
       {
         "heading": "Nitrification",
@@ -73,15 +95,15 @@
       },
       {
         "heading": "Urea",
-        "body": "Urea is a solid fertilizer containing about $46\\%$ nitrogen. It is manufactured in two steps: $\\mathrm{2NH_3 + CO_2 \\rightarrow NH_2COONH_4}$, followed by $\\mathrm{NH_2COONH_4 \\rightarrow (NH_2)_2CO + H_2O}$. Surface-applied urea may hydrolyse and lose ammonia: $\\mathrm{(NH_2)_2CO + H_2O \\rightarrow CO_2 + 2NH_3}$."
+        "body": "Urea is a solid fertilizer containing about $46\\%$ nitrogen ($\\mathrm{N}$). It is manufactured in two steps: $$\\mathrm{2NH_3 + CO_2 \\rightarrow NH_2COONH_4}$$, followed by $$\\mathrm{NH_2COONH_4 \\rightarrow (NH_2)_2CO + H_2O}$$. Surface-applied urea may hydrolyse and lose ammonia: $$\\mathrm{(NH_2)_2CO + H_2O \\rightarrow CO_2 + 2NH_3}$$."
       },
       {
         "heading": "UAN solutions",
-        "body": "UAN solutions are made by mixing urea and ammonium nitrate in water. The textbook gives a typical composition of $35\\%$ urea, $45\\%$ ammonium nitrate and $20\\%$ water. Nitrogen is supplied in amide, ammonium and nitrate forms."
+        "body": "UAN solutions are made by mixing urea and ammonium nitrate in water ($\\mathrm{H_2O}$). The textbook gives a typical composition of $35\\%$ urea, $45\\%$ ammonium nitrate, and $20\\%$ water. Nitrogen is supplied in amide, ammonium, and nitrate forms."
       },
       {
         "heading": "DAP",
-        "body": "DAP is produced by reacting ammonia with phosphoric acid. The textbook gives: $\\mathrm{3NH_3(g) + 2H_3PO_4(l) \\rightarrow NH_4H_2PO_4(s) + (NH_4)_2HPO_4(s)}$ and $\\mathrm{NH_4H_2PO_4(s) + NH_3(g) \\rightarrow (NH_4)_2HPO_4(s)}$. DAP supplies nitrogen and phosphorus and is also used as a fire retardant and yeast nutrient."
+        "body": "DAP is produced by reacting ammonia ($\\mathrm{NH_3}$) with phosphoric acid ($\\mathrm{H_3PO_4}$). The textbook gives: $$\\mathrm{3NH_3(g) + 2H_3PO_4(l) \\rightarrow NH_4H_2PO_4(s) + (NH_4)_2HPO_4(s)}$$ and $$\\mathrm{NH_4H_2PO_4(s) + NH_3(g) \\rightarrow (NH_4)_2HPO_4(s)}$$. DAP supplies nitrogen and phosphorus and is also used as a fire retardant and yeast nutrient."
       }
     ],
     "figures": []
@@ -125,11 +147,11 @@
         },
         {
           "id": "chemistry-g12-u3-t5-q2-b",
-          "text": "About $15\\%$ nitrogen; via oxidation over platinum at $850\\,\\mathrm{^\\circ C}$"
+          "text": "About $15\\%$ nitrogen; via oxidation over platinum ($\\mathrm{Pt}$) at $850\\,^{\\circ}\\mathrm{C}$"
         },
         {
           "id": "chemistry-g12-u3-t5-q2-c",
-          "text": "About $82\\%$ nitrogen; via reaction with phosphoric acid"
+          "text": "About $82\\%$ nitrogen; via reaction with phosphoric acid ($\\mathrm{H_3PO_4}$)"
         },
         {
           "id": "chemistry-g12-u3-t5-q2-d",
@@ -152,15 +174,15 @@
         },
         {
           "id": "chemistry-g12-u3-t5-q3-b",
-          "text": "UAN is $100\\%$ liquid ammonia; DAP supplies only potassium"
+          "text": "UAN is $100\\%$ liquid ammonia; DAP supplies only potassium ($\\mathrm{K}$)"
         },
         {
           "id": "chemistry-g12-u3-t5-q3-c",
-          "text": "UAN is $50\\%$ phosphoric acid and $50\\%$ water; DAP supplies only sulfur"
+          "text": "UAN is $50\\%$ phosphoric acid and $50\\%$ water; DAP supplies only sulfur ($\\mathrm{S}$)"
         },
         {
           "id": "chemistry-g12-u3-t5-q3-d",
-          "text": "UAN is $20\\%$ urea and $80\\%$ nitric acid; DAP supplies only calcium"
+          "text": "UAN is $20\\%$ urea and $80\\%$ nitric acid; DAP supplies only calcium ($\\mathrm{Ca}$)"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t5-q3-a",

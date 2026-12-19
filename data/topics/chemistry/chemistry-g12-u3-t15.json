@@ -29,7 +29,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t15-p2",
-        "content": "Hides and skins are cleaned and soaked. Liming with slaked lime helps loosen hair and remove unwanted materials; subsequent operations prepare the hide for tanning."
+        "content": "Hides and skins are cleaned and soaked. Liming with slaked lime ($\\mathrm{Ca(OH)_2}$) helps loosen hair and remove unwanted materials; subsequent operations prepare the hide for tanning."
       },
       {
         "type": "heading",
@@ -40,7 +40,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t15-p3",
-        "content": "The prepared skin is treated with tanning agents. The textbook describes chrome-tanned leather as greenish-blue due to chromium compounds."
+        "content": "The prepared skin is treated with tanning agents. The textbook describes chrome-tanned leather as greenish-blue due to chromium ($\\mathrm{Cr}$) compounds."
       },
       {
         "type": "heading",
@@ -63,11 +63,11 @@
       },
       {
         "heading": "Preparation of hides",
-        "body": "Hides and skins are cleaned and soaked. Liming with slaked lime helps loosen hair and remove unwanted materials; subsequent operations prepare the hide for tanning."
+        "body": "Hides and skins are cleaned and soaked. Liming with slaked lime ($\\mathrm{Ca(OH)_2}$) helps loosen hair and remove unwanted materials; subsequent operations prepare the hide for tanning."
       },
       {
         "heading": "Tanning",
-        "body": "The prepared skin is treated with tanning agents. The textbook describes chrome-tanned leather as greenish-blue due to chromium compounds."
+        "body": "The prepared skin is treated with tanning agents. The textbook describes chrome-tanned leather as greenish-blue due to chromium ($\\mathrm{Cr}$) compounds."
       },
       {
         "heading": "Finishing",
@@ -88,15 +88,15 @@
         },
         {
           "id": "chemistry-g12-u3-t15-q1-b",
-          "text": "To melt silica and lime into glass sheets"
+          "text": "To melt silica ($\\mathrm{SiO_2}$) and lime into glass sheets"
         },
         {
           "id": "chemistry-g12-u3-t15-q1-c",
-          "text": "To ferment sucrose into ethanol"
+          "text": "To ferment sucrose ($\\mathrm{C_{12}H_{22}O_{11}}$) into ethanol ($\\mathrm{C_2H_5OH}$)"
         },
         {
           "id": "chemistry-g12-u3-t15-q1-d",
-          "text": "To oxidize ammonia into nitric acid"
+          "text": "To oxidize ammonia ($\\mathrm{NH_3}$) into nitric acid ($\\mathrm{HNO_3}$)"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t15-q1-a",
@@ -107,7 +107,7 @@
     {
       "id": "chemistry-g12-u3-t15-q2",
       "type": "single_choice",
-      "text": "What role does liming with slaked lime play during hide preparation?",
+      "text": "What role does liming with slaked lime ($\\mathrm{Ca(OH)_2}$) play during hide preparation?",
       "options": [
         {
           "id": "chemistry-g12-u3-t15-q2-a",
@@ -119,7 +119,7 @@
         },
         {
           "id": "chemistry-g12-u3-t15-q2-c",
-          "text": "It converts chromium compounds into sodium carbonate"
+          "text": "It converts chromium compounds into sodium carbonate ($\\mathrm{Na_2CO_3}$)"
         },
         {
           "id": "chemistry-g12-u3-t15-q2-d",
@@ -127,14 +127,14 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t15-q2-a",
-      "explanation": "After cleaning and soaking, liming with slaked lime helps loosen hair and clear unwanted material ahead of tanning.",
+      "explanation": "After cleaning and soaking, liming with slaked lime ($\\mathrm{Ca(OH)_2}$) helps loosen hair and clear unwanted material ahead of tanning.",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "chemistry-g12-u3-t15-q3",
       "type": "single_choice",
-      "text": "What colour does the textbook associate with chrome-tanned leather due to chromium compounds?",
+      "text": "What colour does the textbook associate with chrome-tanned leather due to chromium ($\\mathrm{Cr}$) compounds?",
       "options": [
         {
           "id": "chemistry-g12-u3-t15-q3-a",
@@ -154,7 +154,7 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t15-q3-a",
-      "explanation": "The textbook notes that chrome-tanned leather has a greenish-blue appearance from chromium compounds.",
+      "explanation": "The textbook notes that chrome-tanned leather has a greenish-blue appearance from chromium ($\\mathrm{Cr}$) compounds.",
       "difficulty": "easy",
       "marks": 1
     }

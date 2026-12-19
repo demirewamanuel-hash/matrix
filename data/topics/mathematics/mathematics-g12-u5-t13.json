@@ -39,19 +39,19 @@
       {
         "type": "formula",
         "id": "u5t13-5",
-        "content": "VAT amount = VAT-exclusive price × VAT rate. VAT-inclusive price = VAT-exclusive price × (1 + VAT rate). VAT amount included in a VAT-inclusive total = total × rate/(1 + rate)."
+        "content": "$$\\text{VAT amount} = \\text{VAT-exclusive price} \\times r$$ $$\\text{VAT-inclusive price} = \\text{VAT-exclusive price} \\times (1 + r)$$ $$\\text{VAT in total} = \\text{total} \\times \\frac{r}{1 + r}$$"
       },
       {
         "type": "example",
         "id": "u5t13-6",
         "title": "VAT included in a Birr 7,500 price",
-        "content": "At 15% VAT inclusive, the pre-VAT price is 7,500/1.15 = Birr 6,521.74. VAT included is 7,500 − 6,521.74 = Birr 978.26."
+        "content": "At $15\\%$ VAT inclusive, the pre-VAT price is $\\frac{7{,}500}{1.15} = \\text{Birr } 6{,}521.74$. VAT included is $7{,}500 - 6{,}521.74 = \\text{Birr } 978.26$."
       },
       {
         "type": "example",
         "id": "u5t13-7",
         "title": "VAT collected by a reseller",
-        "content": "The textbook example uses a supplier price of Birr 100, VAT of 15%, and a resale price before VAT of Birr 120 after a 20% markup. Output VAT is Birr 18 and input VAT is Birr 15, so the reseller's VAT liability is Birr 3."
+        "content": "The textbook example uses a supplier price of Birr $100$, VAT of $15\\%$, and a resale price before VAT of Birr $120$ after a $20\\%$ markup. Output VAT is Birr $18$ and input VAT is Birr $15$, so the reseller's VAT liability is $18 - 15 = \\text{Birr } 3$."
       },
       {
         "type": "heading",
@@ -104,27 +104,27 @@
     {
       "id": "mathematics-g12-u5-t13-q2",
       "type": "single_choice",
-      "text": "A product costs Birr 7,500 including 15% VAT. What is the VAT amount included in the total?",
+      "text": "A product costs Birr $7{,}500$ including $15\\%$ VAT. What is the VAT amount included in the total?",
       "options": [
         {
           "id": "mathematics-g12-u5-t13-q2-a",
-          "text": "Birr 750.00"
+          "text": "Birr $750.00$"
         },
         {
           "id": "mathematics-g12-u5-t13-q2-b",
-          "text": "Birr 978.26"
+          "text": "Birr $978.26$"
         },
         {
           "id": "mathematics-g12-u5-t13-q2-c",
-          "text": "Birr 1,125.00"
+          "text": "Birr $1{,}125.00$"
         },
         {
           "id": "mathematics-g12-u5-t13-q2-d",
-          "text": "Birr 1,304.35"
+          "text": "Birr $1{,}304.35$"
         }
       ],
       "correctOptionId": "mathematics-g12-u5-t13-q2-b",
-      "explanation": "Pre-VAT price = 7,500/1.15 = 6,521.74. VAT = 7,500 − 6,521.74 = Birr 978.26.",
+      "explanation": "Pre-VAT price $= \\frac{7{,}500}{1.15} = 6{,}521.74$. VAT $= 7{,}500 - 6{,}521.74 = \\text{Birr } 978.26$.",
       "difficulty": "medium",
       "marks": 1
     },
@@ -135,50 +135,50 @@
       "options": [
         {
           "id": "mathematics-g12-u5-t13-q3-a",
-          "text": "2%"
+          "text": "$2\\%$"
         },
         {
           "id": "mathematics-g12-u5-t13-q3-b",
-          "text": "10%"
+          "text": "$10\\%$"
         },
         {
           "id": "mathematics-g12-u5-t13-q3-c",
-          "text": "15%"
+          "text": "$15\\%$"
         },
         {
           "id": "mathematics-g12-u5-t13-q3-d",
-          "text": "35%"
+          "text": "$35\\%$"
         }
       ],
       "correctOptionId": "mathematics-g12-u5-t13-q3-c",
-      "explanation": "The textbook states a standard VAT rate of 15%.",
+      "explanation": "The textbook states a standard VAT rate of $15\\%$.",
       "difficulty": "easy",
       "marks": 1
     },
     {
       "id": "mathematics-g12-u5-t13-q4",
       "type": "single_choice",
-      "text": "A reseller pays Birr 15 input VAT and collects Birr 18 output VAT. What is the reseller's VAT liability in the textbook's example?",
+      "text": "A reseller pays Birr $15$ input VAT and collects Birr $18$ output VAT. What is the reseller's VAT liability in the textbook's example?",
       "options": [
         {
           "id": "mathematics-g12-u5-t13-q4-a",
-          "text": "Birr 3"
+          "text": "Birr $3$"
         },
         {
           "id": "mathematics-g12-u5-t13-q4-b",
-          "text": "Birr 15"
+          "text": "Birr $15$"
         },
         {
           "id": "mathematics-g12-u5-t13-q4-c",
-          "text": "Birr 18"
+          "text": "Birr $18$"
         },
         {
           "id": "mathematics-g12-u5-t13-q4-d",
-          "text": "Birr 33"
+          "text": "Birr $33$"
         }
       ],
       "correctOptionId": "mathematics-g12-u5-t13-q4-a",
-      "explanation": "VAT liability is output VAT minus input VAT: 18 − 15 = Birr 3.",
+      "explanation": "VAT liability is output VAT minus input VAT: $18 - 15 = \\text{Birr } 3$.",
       "difficulty": "medium",
       "marks": 1
     }

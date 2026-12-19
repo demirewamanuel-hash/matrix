@@ -1,7 +1,7 @@
 {
   "id": "chemistry-g12-u3-t9",
   "unitId": "chemistry-g12-u3",
-  "title": "Sodium Hydroxide (NaOH)",
+  "title": "Sodium Hydroxide ($\\mathrm{NaOH}$)",
   "description": "Properties, uses and industrial production of sodium hydroxide from brine by electrolysis.",
   "learningObjectives": [
     "Describe the properties and hazards of sodium hydroxide.",
@@ -19,7 +19,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t9-p1",
-        "content": "Sodium hydroxide is a white solid strongly alkaline. It is highly corrosive and can cause severe burns. It readily absorbs carbon dioxide from the air to form sodium carbonate."
+        "content": "Sodium hydroxide ($\\mathrm{NaOH}$) is a white solid that is strongly alkaline. It is highly corrosive and can cause severe burns. It readily absorbs carbon dioxide ($\\mathrm{CO_2}$) from the air to form sodium carbonate ($\\mathrm{Na_2CO_3}$)."
       },
       {
         "type": "heading",
@@ -30,7 +30,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t9-p2",
-        "content": "Sodium hydroxide solutions are highly corrosive and can cause severe chemical burns. Contact with moisture or water generates heat. Always wear appropriate protective equipment when handling."
+        "content": "Sodium hydroxide ($\\mathrm{NaOH}$) solutions are highly corrosive and can cause severe chemical burns. Contact with moisture or water ($\\mathrm{H_2O}$) generates heat. Always wear appropriate protective equipment when handling."
       },
       {
         "type": "heading",
@@ -41,7 +41,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t9-p3",
-        "content": "The principal raw materials for sodium hydroxide manufacture are brine ( concentrated sodium chloride solution), water, and electricity for the electrolysis process."
+        "content": "The principal raw materials for sodium hydroxide ($\\mathrm{NaOH}$) manufacture are brine (concentrated sodium chloride solution, $\\mathrm{NaCl(aq)}$), water ($\\mathrm{H_2O}$), and electricity for the electrolysis process."
       },
       {
         "type": "heading",
@@ -52,7 +52,7 @@
       {
         "type": "paragraph",
         "id": "chemistry-g12-u3-t9-p4",
-        "content": "Sodium hydroxide is produced by the electrolysis of brine. At the cathode, Na+ ions are reduced to sodium metal which immediately reacts with water. At the anode, Cl- ions are oxidized to chlorine gas. The overall process produces NaOH, Cl2, and H2."
+        "content": "Sodium hydroxide ($\\mathrm{NaOH}$) is produced by the electrolysis of brine. At the cathode, $\\mathrm{Na^+}$ ions are reduced to sodium metal ($\\mathrm{Na}$), which immediately reacts with water ($\\mathrm{H_2O}$). At the anode, $\\mathrm{Cl^-}$ ions are oxidized to chlorine gas ($\\mathrm{Cl_2}$). The overall process produces $$\\mathrm{2NaCl(aq) + 2H_2O(l) \\xrightarrow{\\text{electrolysis}} 2NaOH(aq) + Cl_2(g) + H_2(g)}$$"
       },
       {
         "type": "heading",
@@ -71,19 +71,19 @@
     "sections": [
       {
         "heading": "Properties",
-        "body": "Sodium hydroxide is a white, translucent crystalline solid, commonly called caustic soda. It is strongly alkaline, dissolves readily in water and is highly corrosive. Contact can cause serious chemical burns."
+        "body": "Sodium hydroxide ($\\mathrm{NaOH}$) is a white, translucent crystalline solid, commonly called caustic soda. It is strongly alkaline, dissolves readily in water ($\\mathrm{H_2O}$), and is highly corrosive. Contact can cause serious chemical burns."
       },
       {
         "heading": "Raw materials and principle",
-        "body": "Sodium hydroxide is manufactured from sodium chloride solution (brine) and water by electrolysis. Chlorine and hydrogen are also produced in the electrolytic process."
+        "body": "Sodium hydroxide ($\\mathrm{NaOH}$) is manufactured from sodium chloride solution (brine, $\\mathrm{NaCl(aq)}$) and water ($\\mathrm{H_2O}$) by electrolysis. Chlorine ($\\mathrm{Cl_2}$) and hydrogen ($\\mathrm{H_2}$) are also produced in the electrolytic process."
       },
       {
         "heading": "Industrial methods",
-        "body": "The textbook names the Castner–Kellner process, Nelson diaphragm cell and Loewig process. The Castner–Kellner process electrolyses brine in a cell to produce sodium hydroxide."
+        "body": "The textbook names the Castner–Kellner process, Nelson diaphragm cell, and Loewig process. The Castner–Kellner process electrolyses brine in a cell to produce sodium hydroxide ($\\mathrm{NaOH}$)."
       },
       {
         "heading": "Safety",
-        "body": "Because sodium hydroxide is corrosive, protective equipment and careful handling are essential in laboratory and industrial operations."
+        "body": "Because sodium hydroxide ($\\mathrm{NaOH}$) is corrosive, protective equipment and careful handling are essential in laboratory and industrial operations."
       }
     ],
     "figures": []
@@ -92,7 +92,7 @@
     {
       "id": "chemistry-g12-u3-t9-q1",
       "type": "single_choice",
-      "text": "Which co-products are formed alongside sodium hydroxide during the electrolysis of brine?",
+      "text": "Which co-products are formed alongside sodium hydroxide ($\\mathrm{NaOH}$) during the electrolysis of brine?",
       "options": [
         {
           "id": "chemistry-g12-u3-t9-q1-a",
@@ -119,15 +119,15 @@
     {
       "id": "chemistry-g12-u3-t9-q2",
       "type": "single_choice",
-      "text": "What happens when solid or concentrated sodium hydroxide is left exposed to air?",
+      "text": "What happens when solid or concentrated sodium hydroxide ($\\mathrm{NaOH}$) is left exposed to air?",
       "options": [
         {
           "id": "chemistry-g12-u3-t9-q2-a",
-          "text": "It readily absorbs carbon dioxide from the air to form sodium carbonate"
+          "text": "It readily absorbs carbon dioxide ($\\mathrm{CO_2}$) from the air to form sodium carbonate ($\\mathrm{Na_2CO_3}$)"
         },
         {
           "id": "chemistry-g12-u3-t9-q2-b",
-          "text": "It sublimes into pure sodium metal vapour"
+          "text": "It sublimes into pure sodium metal ($\\mathrm{Na}$) vapour"
         },
         {
           "id": "chemistry-g12-u3-t9-q2-c",
@@ -139,14 +139,14 @@
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t9-q2-a",
-      "explanation": "Sodium hydroxide is strongly alkaline and readily absorbs atmospheric $\\mathrm{CO_2}$ to form sodium carbonate.",
+      "explanation": "Sodium hydroxide ($\\mathrm{NaOH}$) is strongly alkaline and readily absorbs atmospheric $\\mathrm{CO_2}$ to form sodium carbonate ($\\mathrm{Na_2CO_3}$).",
       "difficulty": "medium",
       "marks": 1
     },
     {
       "id": "chemistry-g12-u3-t9-q3",
       "type": "single_choice",
-      "text": "Which industrial cell/process types are associated with manufacturing sodium hydroxide in the unit?",
+      "text": "Which industrial cell/process types are associated with manufacturing sodium hydroxide ($\\mathrm{NaOH}$) in the unit?",
       "options": [
         {
           "id": "chemistry-g12-u3-t9-q3-a",
@@ -162,7 +162,7 @@
         },
         {
           "id": "chemistry-g12-u3-t9-q3-d",
-          "text": "Contact vanadium(V) oxide converter beds"
+          "text": "Contact vanadium(V) oxide ($\\mathrm{V_2O_5}$) converter beds"
         }
       ],
       "correctOptionId": "chemistry-g12-u3-t9-q3-a",
