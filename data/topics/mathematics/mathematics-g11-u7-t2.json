@@ -1,0 +1,181 @@
+{
+  "id": "mathematics-g11-u7-t2",
+  "unitId": "mathematics-g11-u7",
+  "title": "Grouped Discrete Data",
+  "description": "Explains how discrete observations are organized into grouped frequency distributions.",
+  "learningObjectives": [
+    "Construct a grouped frequency table for discrete data.",
+    "Identify class intervals, frequencies and cumulative frequencies.",
+    "Interpret a grouped discrete distribution."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "content": "Grouped frequency distributions",
+        "id": "mathematics-g11-u7-t2-s1",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "content": "A frequency distribution organizes raw observations into values or classes and records how often each occurs. Grouping is useful when a data set contains many distinct values and needs to be summarized.",
+        "id": "mathematics-g11-u7-t2-s2"
+      },
+      {
+        "type": "definition",
+        "content": "The frequency ($f$) of a value or class is the number of observations belonging to it. A grouped frequency distribution displays classes and their corresponding frequencies.",
+        "id": "mathematics-g11-u7-t2-s3",
+        "title": "The frequency ($f$) of a value or class is the number of obs"
+      },
+      {
+        "type": "heading",
+        "content": "Class interval and class width",
+        "id": "mathematics-g11-u7-t2-s4",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "content": "A class interval is a group of values. For discrete data, classes may be written using inclusive integer limits, such as $10\\text{--}14$, $15\\text{--}19$, and $20\\text{--}24$. The class width is the number of integer values in a class, or the difference between successive lower limits for equal-width classes.",
+        "id": "mathematics-g11-u7-t2-s5"
+      },
+      {
+        "type": "heading",
+        "content": "Cumulative frequency",
+        "id": "mathematics-g11-u7-t2-s6",
+        "level": 2
+      },
+      {
+        "type": "formula",
+        "content": "Cumulative frequency at a class is the sum of the frequencies in that class and all preceding classes: $CF_k = f_1 + f_2 + \\cdots + f_k$.",
+        "id": "mathematics-g11-u7-t2-s7"
+      },
+      {
+        "type": "list",
+        "id": "mathematics-g11-u7-t2-s8",
+        "ordered": false,
+        "items": [
+          "To construct a grouped discrete frequency distribution: determine the range; choose a suitable number of classes and class width; set non-overlapping class limits; tally observations; count frequencies; and calculate cumulative frequencies."
+        ]
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "type": "paragraph",
+        "body": "Explains how discrete observations are organized into grouped frequency distributions."
+      }
+    ],
+    "figures": []
+  },
+  "questions": [
+    {
+      "id": "mathematics-g11-u7-t2-q1",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t2-q1-o1",
+          "text": "The largest observation"
+        },
+        {
+          "id": "mathematics-g11-u7-t2-q1-o2",
+          "text": "The number of observations in a class"
+        },
+        {
+          "id": "mathematics-g11-u7-t2-q1-o3",
+          "text": "The class midpoint"
+        },
+        {
+          "id": "mathematics-g11-u7-t2-q1-o4",
+          "text": "The difference between limits"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t2-q1-o2",
+      "explanation": "Frequency counts the observations belonging to a value or class.",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "What does frequency ($f$) represent?"
+    },
+    {
+      "id": "mathematics-g11-u7-t2-q2",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t2-q2-o1",
+          "text": "$3$"
+        },
+        {
+          "id": "mathematics-g11-u7-t2-q2-o2",
+          "text": "$4$"
+        },
+        {
+          "id": "mathematics-g11-u7-t2-q2-o3",
+          "text": "$5$"
+        },
+        {
+          "id": "mathematics-g11-u7-t2-q2-o4",
+          "text": "$9$"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t2-q2-o3",
+      "explanation": "The difference between successive lower limits is $10 - 5 = 5$; each class contains five integers.",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "For classes $5\\text{--}9$, $10\\text{--}14$, $15\\text{--}19$, the class width is:"
+    },
+    {
+      "id": "mathematics-g11-u7-t2-q3",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t2-q3-o1",
+          "text": "$3$"
+        },
+        {
+          "id": "mathematics-g11-u7-t2-q3-o2",
+          "text": "$5$"
+        },
+        {
+          "id": "mathematics-g11-u7-t2-q3-o3",
+          "text": "$8$"
+        },
+        {
+          "id": "mathematics-g11-u7-t2-q3-o4",
+          "text": "$12$"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t2-q3-o3",
+      "explanation": "Cumulative frequency is $CF_2 = 3 + 5 = 8$.",
+      "difficulty": "medium",
+      "marks": 1,
+      "text": "Frequencies are $3$, $5$, $4$. The cumulative frequency through the second class is:"
+    },
+    {
+      "id": "mathematics-g11-u7-t2-q4",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t2-q4-o1",
+          "text": "$10$"
+        },
+        {
+          "id": "mathematics-g11-u7-t2-q4-o2",
+          "text": "$20$"
+        },
+        {
+          "id": "mathematics-g11-u7-t2-q4-o3",
+          "text": "$40$"
+        },
+        {
+          "id": "mathematics-g11-u7-t2-q4-o4",
+          "text": "More than $40$"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t2-q4-o3",
+      "explanation": "The final cumulative frequency equals the total number of observations ($CF_k = N = 40$).",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "If the total number of observations is $N = 40$, the final cumulative frequency must be:"
+    }
+  ]
+}

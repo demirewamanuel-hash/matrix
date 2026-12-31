@@ -1,0 +1,199 @@
+{
+  "id": "mathematics-g11-u7-t6",
+  "unitId": "mathematics-g11-u7",
+  "title": "Mean of Ungrouped and Grouped Data",
+  "description": "Develops the arithmetic mean for raw observations and grouped frequency distributions.",
+  "learningObjectives": [
+    "Calculate the mean of ungrouped data.",
+    "Calculate the mean from a frequency table.",
+    "Estimate the mean of grouped data using class midpoints."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "content": "Mean of ungrouped data",
+        "id": "mathematics-g11-u7-t6-s1",
+        "level": 2
+      },
+      {
+        "type": "definition",
+        "content": "The arithmetic mean is the sum of all observations divided by the number of observations.",
+        "id": "mathematics-g11-u7-t6-s2",
+        "title": "The arithmetic mean is the sum of all observations divided b"
+      },
+      {
+        "type": "formula",
+        "content": "$\\bar{x} = \\frac{\\sum x}{n}$, where $x$ represents an observation and $n$ is the number of observations.",
+        "id": "mathematics-g11-u7-t6-s3"
+      },
+      {
+        "type": "example",
+        "content": "For $4$, $6$, $8$, $10$: $\\sum x = 28$, $n = 4$, so $\\bar{x} = \\frac{28}{4} = 7$.",
+        "id": "mathematics-g11-u7-t6-s4",
+        "title": "For $4$, $6$, $8$, $10$: $\\sum x = 28$, $n = 4$, so $\\bar{x}"
+      },
+      {
+        "type": "heading",
+        "content": "Mean from a frequency distribution",
+        "id": "mathematics-g11-u7-t6-s5",
+        "level": 2
+      },
+      {
+        "type": "formula",
+        "content": "For discrete values with frequencies, $\\bar{x} = \\frac{\\sum fx}{\\sum f}$.",
+        "id": "mathematics-g11-u7-t6-s6"
+      },
+      {
+        "type": "heading",
+        "content": "Estimated mean of grouped data",
+        "id": "mathematics-g11-u7-t6-s7",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "content": "For grouped continuous data, the individual observations are not known. Use each class midpoint $m$ as a representative value.",
+        "id": "mathematics-g11-u7-t6-s8"
+      },
+      {
+        "type": "formula",
+        "content": "$\\bar{x} \\approx \\frac{\\sum fm}{\\sum f}$, where $f$ is class frequency and $m$ is class midpoint.",
+        "id": "mathematics-g11-u7-t6-s9"
+      },
+      {
+        "type": "list",
+        "id": "mathematics-g11-u7-t6-s10",
+        "ordered": false,
+        "items": [
+          "Multiply each value or midpoint by its frequency; add the products; add the frequencies; divide the sum of products by the total frequency."
+        ]
+      },
+      {
+        "type": "callout",
+        "content": "The mean of grouped data is an estimate because all observations in a class are represented by its midpoint.",
+        "id": "mathematics-g11-u7-t6-s11",
+        "title": "Note",
+        "variant": "info"
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "type": "paragraph",
+        "body": "Develops the arithmetic mean for raw observations and grouped frequency distributions."
+      }
+    ],
+    "figures": []
+  },
+  "questions": [
+    {
+      "id": "mathematics-g11-u7-t6-q1",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t6-q1-o1",
+          "text": "$4$"
+        },
+        {
+          "id": "mathematics-g11-u7-t6-q1-o2",
+          "text": "$5$"
+        },
+        {
+          "id": "mathematics-g11-u7-t6-q1-o3",
+          "text": "$6$"
+        },
+        {
+          "id": "mathematics-g11-u7-t6-q1-o4",
+          "text": "$20$"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t6-q1-o2",
+      "explanation": "$\\bar{x} = \\frac{2 + 4 + 6 + 8}{4} = \\frac{20}{4} = 5$.",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "Find the mean of $2$, $4$, $6$, $8$."
+    },
+    {
+      "id": "mathematics-g11-u7-t6-q2",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t6-q2-o1",
+          "text": "$\\frac{\\sum x}{\\sum f}$"
+        },
+        {
+          "id": "mathematics-g11-u7-t6-q2-o2",
+          "text": "$\\frac{\\sum fx}{\\sum f}$"
+        },
+        {
+          "id": "mathematics-g11-u7-t6-q2-o3",
+          "text": "$\\frac{\\sum f}{\\sum x}$"
+        },
+        {
+          "id": "mathematics-g11-u7-t6-q2-o4",
+          "text": "$\\frac{\\sum f}{\\sum fx}$"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t6-q2-o2",
+      "explanation": "The weighted mean is the sum of $fx$ divided by total frequency ($\\sum f$).",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "For values $x$ with frequencies $f$, the mean is:"
+    },
+    {
+      "id": "mathematics-g11-u7-t6-q3",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t6-q3-o1",
+          "text": "$8$"
+        },
+        {
+          "id": "mathematics-g11-u7-t6-q3-o2",
+          "text": "$9$"
+        },
+        {
+          "id": "mathematics-g11-u7-t6-q3-o3",
+          "text": "$11$"
+        },
+        {
+          "id": "mathematics-g11-u7-t6-q3-o4",
+          "text": "$12$"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t6-q3-o3",
+      "explanation": "$\\sum fm = 2(5) + 3(15) = 55$; $\\sum f = 2 + 3 = 5$; $\\bar{x} = \\frac{55}{5} = 11$.",
+      "difficulty": "medium",
+      "marks": 1,
+      "text": "Midpoints are $5$ and $15$ with frequencies $2$ and $3$. The grouped mean is:"
+    },
+    {
+      "id": "mathematics-g11-u7-t6-q4",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t6-q4-o1",
+          "text": "Frequencies are always unknown"
+        },
+        {
+          "id": "mathematics-g11-u7-t6-q4-o2",
+          "text": "Midpoints stand in for individual observations"
+        },
+        {
+          "id": "mathematics-g11-u7-t6-q4-o3",
+          "text": "Class widths are zero"
+        },
+        {
+          "id": "mathematics-g11-u7-t6-q4-o4",
+          "text": "The data are qualitative"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t6-q4-o2",
+      "explanation": "Grouped data do not provide the exact individual observations.",
+      "difficulty": "medium",
+      "marks": 1,
+      "text": "Why is the mean from grouped continuous data an estimate?"
+    }
+  ]
+}

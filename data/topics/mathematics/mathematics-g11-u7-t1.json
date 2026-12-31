@@ -1,0 +1,175 @@
+{
+  "id": "mathematics-g11-u7-t1",
+  "unitId": "mathematics-g11-u7",
+  "title": "Types of Data and Variables",
+  "description": "Introduces qualitative and quantitative data, discrete and continuous data, and variables.",
+  "learningObjectives": [
+    "Distinguish qualitative from quantitative data.",
+    "Classify quantitative data as discrete or continuous.",
+    "Identify variables in statistical investigations."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "content": "Qualitative and quantitative data",
+        "id": "mathematics-g11-u7-t1-s1",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "content": "Data are observations or measurements collected for a purpose. Qualitative data describe attributes or categories and are not numerical measurements, such as eye colour, religion, or type of vehicle. Quantitative data are numerical values obtained by counting or measuring, such as height, income, distance, or number of students ($n \\in \\mathbb{Z}_{\\ge 0}$).",
+        "id": "mathematics-g11-u7-t1-s2"
+      },
+      {
+        "type": "definition",
+        "content": "Quantitative data are numerical data whose values represent counts or measurements. Qualitative data are non-numerical data that describe attributes or categories.",
+        "id": "mathematics-g11-u7-t1-s3",
+        "title": "Quantitative data are numerical data whose values represent "
+      },
+      {
+        "type": "heading",
+        "content": "Discrete and continuous data",
+        "id": "mathematics-g11-u7-t1-s4",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "content": "Discrete data take separate, countable values, commonly whole numbers ($\\mathbb{Z}$ or $\\mathbb{Z}_{\\ge 0}$): number of household members, defective components, or chairs. Continuous data can take any value within an interval ($[a, b] \\subset \\mathbb{R}$) and are obtained by measurement: mass, height, time, temperature, and distance.",
+        "id": "mathematics-g11-u7-t1-s5"
+      },
+      {
+        "type": "definition",
+        "content": "A variable is a characteristic of an observed unit that can assume different values or categories.",
+        "id": "mathematics-g11-u7-t1-s6",
+        "title": "A variable is a characteristic of an observed unit that can "
+      },
+      {
+        "type": "callout",
+        "content": "A ranking such as $1\\text{st}$, $2\\text{nd}$, or $3\\text{rd}$ is categorical/ordinal, even when represented by numbers; the numbers indicate order rather than measured quantity.",
+        "id": "mathematics-g11-u7-t1-s7",
+        "title": "Note",
+        "variant": "info"
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "type": "paragraph",
+        "body": "Introduces qualitative and quantitative data, discrete and continuous data, and variables."
+      }
+    ],
+    "figures": []
+  },
+  "questions": [
+    {
+      "id": "mathematics-g11-u7-t1-q1",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t1-q1-o1",
+          "text": "Height of a student"
+        },
+        {
+          "id": "mathematics-g11-u7-t1-q1-o2",
+          "text": "Eye colour"
+        },
+        {
+          "id": "mathematics-g11-u7-t1-q1-o3",
+          "text": "Mass of a package"
+        },
+        {
+          "id": "mathematics-g11-u7-t1-q1-o4",
+          "text": "Travel time"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t1-q1-o2",
+      "explanation": "Eye colour describes a category, not a numerical measurement.",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "Which is qualitative data?"
+    },
+    {
+      "id": "mathematics-g11-u7-t1-q2",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t1-q2-o1",
+          "text": "Temperature"
+        },
+        {
+          "id": "mathematics-g11-u7-t1-q2-o2",
+          "text": "Length of a road"
+        },
+        {
+          "id": "mathematics-g11-u7-t1-q2-o3",
+          "text": "Number of chairs ($n \\in \\mathbb{Z}_{\\ge 0}$)"
+        },
+        {
+          "id": "mathematics-g11-u7-t1-q2-o4",
+          "text": "Time to travel"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t1-q2-o3",
+      "explanation": "Chairs are counted and take whole-number values ($\\mathbb{Z}_{\\ge 0}$).",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "Which is discrete quantitative data?"
+    },
+    {
+      "id": "mathematics-g11-u7-t1-q3",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t1-q3-o1",
+          "text": "Number of books"
+        },
+        {
+          "id": "mathematics-g11-u7-t1-q3-o2",
+          "text": "Number of teachers"
+        },
+        {
+          "id": "mathematics-g11-u7-t1-q3-o3",
+          "text": "Weight of coffee ($w \\in \\mathbb{R}_{>0}$)"
+        },
+        {
+          "id": "mathematics-g11-u7-t1-q3-o4",
+          "text": "Number of defects"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t1-q3-o3",
+      "explanation": "Weight is measured and can take real/fractional values ($\\mathbb{R}_{>0}$).",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "Which is continuous data?"
+    },
+    {
+      "id": "mathematics-g11-u7-t1-q4",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t1-q4-o1",
+          "text": "Continuous data"
+        },
+        {
+          "id": "mathematics-g11-u7-t1-q4-o2",
+          "text": "Qualitative ordinal data"
+        },
+        {
+          "id": "mathematics-g11-u7-t1-q4-o3",
+          "text": "A measured mass"
+        },
+        {
+          "id": "mathematics-g11-u7-t1-q4-o4",
+          "text": "A count with any fraction"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t1-q4-o2",
+      "explanation": "Ranks express ordered categories rather than measured quantities.",
+      "difficulty": "medium",
+      "marks": 1,
+      "text": "A student rank in a class is best treated as:"
+    }
+  ]
+}

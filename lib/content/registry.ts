@@ -7,6 +7,17 @@ import catalogData from "@/data/catalog.json";
 // MATHEMATICS TOPICS
 // ============================================
 
+// Mathematics Grade 11 - Unit 7
+import mathematicsG11U7T1 from "@/data/topics/mathematics/mathematics-g11-u7-t1.json";
+import mathematicsG11U7T2 from "@/data/topics/mathematics/mathematics-g11-u7-t2.json";
+import mathematicsG11U7T3 from "@/data/topics/mathematics/mathematics-g11-u7-t3.json";
+import mathematicsG11U7T4 from "@/data/topics/mathematics/mathematics-g11-u7-t4.json";
+import mathematicsG11U7T5 from "@/data/topics/mathematics/mathematics-g11-u7-t5.json";
+import mathematicsG11U7T6 from "@/data/topics/mathematics/mathematics-g11-u7-t6.json";
+import mathematicsG11U7T7 from "@/data/topics/mathematics/mathematics-g11-u7-t7.json";
+import mathematicsG11U7T8 from "@/data/topics/mathematics/mathematics-g11-u7-t8.json";
+import mathematicsG11U7T9 from "@/data/topics/mathematics/mathematics-g11-u7-t9.json";
+import mathematicsG11U7T10 from "@/data/topics/mathematics/mathematics-g11-u7-t10.json";
 
 import mathematicsG12U1T1 from "@/data/topics/mathematics/mathematics-g12-u1-t1.json";
 import mathematicsG12U1T2 from "@/data/topics/mathematics/mathematics-g12-u1-t2.json";
@@ -280,6 +291,18 @@ const topicSources: unknown[] = [
   // Mathematics Grade 10
 
 
+
+  // Mathematics Grade 11 - Unit 7
+  mathematicsG11U7T1,
+  mathematicsG11U7T2,
+  mathematicsG11U7T3,
+  mathematicsG11U7T4,
+  mathematicsG11U7T5,
+  mathematicsG11U7T6,
+  mathematicsG11U7T7,
+  mathematicsG11U7T8,
+  mathematicsG11U7T9,
+  mathematicsG11U7T10,
 
   // Mathematics Grade 12 - Unit 1
   mathematicsG12U1T1,

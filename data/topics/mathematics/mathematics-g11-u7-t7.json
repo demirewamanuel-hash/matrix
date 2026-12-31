@@ -1,0 +1,183 @@
+{
+  "id": "mathematics-g11-u7-t7",
+  "unitId": "mathematics-g11-u7",
+  "title": "Median of Ungrouped and Grouped Data",
+  "description": "Explains the median for ordered raw data and grouped frequency distributions.",
+  "learningObjectives": [
+    "Find the median of an odd- and even-sized data set.",
+    "Locate the median class using cumulative frequency.",
+    "Apply the grouped median formula."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "content": "Median of ungrouped data",
+        "id": "mathematics-g11-u7-t7-s1",
+        "level": 2
+      },
+      {
+        "type": "definition",
+        "content": "The median is the middle value of a data set after the observations have been arranged in ascending or descending order.",
+        "id": "mathematics-g11-u7-t7-s2",
+        "title": "The median is the middle value of a data set after the obser"
+      },
+      {
+        "type": "list",
+        "id": "mathematics-g11-u7-t7-s3",
+        "ordered": false,
+        "items": [
+          "For odd $n$, the median is the value at position $\\frac{n+1}{2}$. For even $n$, it is the average of the values at positions $\\frac{n}{2}$ and $\\frac{n}{2} + 1$."
+        ]
+      },
+      {
+        "type": "example",
+        "content": "For $3, 5, 7, 9, 11$, the middle observation is $7$. For $3, 5, 7, 9$, the median is $\\frac{5 + 7}{2} = 6$.",
+        "id": "mathematics-g11-u7-t7-s4",
+        "title": "For $3, 5, 7, 9, 11$, the middle observation is $7$. For $3,"
+      },
+      {
+        "type": "heading",
+        "content": "Median of grouped data",
+        "id": "mathematics-g11-u7-t7-s5",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "content": "First construct cumulative frequencies. The median class is the class containing the $\\frac{N}{2}\\text{th}$ observation, where $N = \\sum f$. Use the lower boundary of that class and the cumulative frequency before it.",
+        "id": "mathematics-g11-u7-t7-s6"
+      },
+      {
+        "type": "formula",
+        "content": "$\\text{Median} = L + \\left(\\frac{\\frac{N}{2} - CF}{f_m}\\right)h$, where $L$ is the lower boundary of the median class, $CF$ is the cumulative frequency before it, $f_m$ is the median-class frequency, and $h$ is class width.",
+        "id": "mathematics-g11-u7-t7-s7"
+      },
+      {
+        "type": "callout",
+        "content": "The grouped median is an estimate based on the assumption that observations are distributed uniformly within the median class.",
+        "id": "mathematics-g11-u7-t7-s8",
+        "title": "Note",
+        "variant": "info"
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "type": "paragraph",
+        "body": "Explains the median for ordered raw data and grouped frequency distributions."
+      }
+    ],
+    "figures": []
+  },
+  "questions": [
+    {
+      "id": "mathematics-g11-u7-t7-q1",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t7-q1-o1",
+          "text": "$2$"
+        },
+        {
+          "id": "mathematics-g11-u7-t7-q1-o2",
+          "text": "$4$"
+        },
+        {
+          "id": "mathematics-g11-u7-t7-q1-o3",
+          "text": "$5$"
+        },
+        {
+          "id": "mathematics-g11-u7-t7-q1-o4",
+          "text": "$9$"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t7-q1-o2",
+      "explanation": "The ordered middle value is $4$.",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "Find the median of $2, 4, 9$."
+    },
+    {
+      "id": "mathematics-g11-u7-t7-q2",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t7-q2-o1",
+          "text": "$4$"
+        },
+        {
+          "id": "mathematics-g11-u7-t7-q2-o2",
+          "text": "$5$"
+        },
+        {
+          "id": "mathematics-g11-u7-t7-q2-o3",
+          "text": "$6$"
+        },
+        {
+          "id": "mathematics-g11-u7-t7-q2-o4",
+          "text": "$8$"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t7-q2-o3",
+      "explanation": "The median is $\\frac{4 + 8}{2} = 6$.",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "Find the median of $2, 4, 8, 10$."
+    },
+    {
+      "id": "mathematics-g11-u7-t7-q3",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t7-q3-o1",
+          "text": "$10$"
+        },
+        {
+          "id": "mathematics-g11-u7-t7-q3-o2",
+          "text": "$20$"
+        },
+        {
+          "id": "mathematics-g11-u7-t7-q3-o3",
+          "text": "$25$"
+        },
+        {
+          "id": "mathematics-g11-u7-t7-q3-o4",
+          "text": "$50$"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t7-q3-o3",
+      "explanation": "The median position is $\\frac{N}{2} = \\frac{50}{2} = 25$.",
+      "difficulty": "medium",
+      "marks": 1,
+      "text": "A grouped distribution has $N = 50$. The median position is:"
+    },
+    {
+      "id": "mathematics-g11-u7-t7-q4",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t7-q4-o1",
+          "text": "Class frequency"
+        },
+        {
+          "id": "mathematics-g11-u7-t7-q4-o2",
+          "text": "Cumulative frequency before the median class"
+        },
+        {
+          "id": "mathematics-g11-u7-t7-q4-o3",
+          "text": "Total class width"
+        },
+        {
+          "id": "mathematics-g11-u7-t7-q4-o4",
+          "text": "Class midpoint"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t7-q4-o2",
+      "explanation": "$CF$ is the cumulative frequency preceding the median class.",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "In the grouped median formula, $CF$ means:"
+    }
+  ]
+}

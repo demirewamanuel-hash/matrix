@@ -1,0 +1,171 @@
+{
+  "id": "mathematics-g11-u7-t4",
+  "unitId": "mathematics-g11-u7",
+  "title": "Histograms",
+  "description": "Explains the construction and interpretation of histograms for grouped continuous data.",
+  "learningObjectives": [
+    "Describe a histogram.",
+    "Construct a histogram using class boundaries and frequencies.",
+    "Interpret the distribution shown by a histogram."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "content": "Histogram",
+        "id": "mathematics-g11-u7-t4-s1",
+        "level": 2
+      },
+      {
+        "type": "definition",
+        "content": "A histogram is a graph of a grouped frequency distribution using adjacent rectangles. Each rectangle represents a class interval; its horizontal span is the class interval and its area represents the class frequency.",
+        "id": "mathematics-g11-u7-t4-s2",
+        "title": "A histogram is a graph of a grouped frequency distribution u"
+      },
+      {
+        "type": "list",
+        "id": "mathematics-g11-u7-t4-s3",
+        "ordered": false,
+        "items": [
+          "To draw a histogram: mark class boundaries on the horizontal axis; mark frequency (or frequency density when widths differ) on the vertical axis; draw adjacent rectangles over each interval; label axes and provide a suitable scale."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "For equal class widths, rectangle heights may be proportional to frequencies. For unequal class widths, use frequency density $= \\frac{f}{h}$ so that rectangle area remains proportional to frequency.",
+        "id": "mathematics-g11-u7-t4-s4"
+      },
+      {
+        "type": "formula",
+        "content": "Frequency density: $\\text{frequency density} = \\frac{\\text{frequency}}{\\text{class width}}$.",
+        "id": "mathematics-g11-u7-t4-s5"
+      },
+      {
+        "type": "callout",
+        "content": "Unlike a bar chart for categories, histogram rectangles touch because the intervals represent a continuous numerical scale.",
+        "id": "mathematics-g11-u7-t4-s6",
+        "title": "Note",
+        "variant": "info"
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "type": "paragraph",
+        "body": "Explains the construction and interpretation of histograms for grouped continuous data."
+      }
+    ],
+    "figures": []
+  },
+  "questions": [
+    {
+      "id": "mathematics-g11-u7-t4-q1",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t4-q1-o1",
+          "text": "Have gaps"
+        },
+        {
+          "id": "mathematics-g11-u7-t4-q1-o2",
+          "text": "Touch each other"
+        },
+        {
+          "id": "mathematics-g11-u7-t4-q1-o3",
+          "text": "Represent categories only"
+        },
+        {
+          "id": "mathematics-g11-u7-t4-q1-o4",
+          "text": "Have equal heights"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t4-q1-o2",
+      "explanation": "Adjacent class intervals are represented by touching rectangles.",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "In a histogram, the rectangles normally:"
+    },
+    {
+      "id": "mathematics-g11-u7-t4-q2",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t4-q2-o1",
+          "text": "Frequency"
+        },
+        {
+          "id": "mathematics-g11-u7-t4-q2-o2",
+          "text": "Class midpoint"
+        },
+        {
+          "id": "mathematics-g11-u7-t4-q2-o3",
+          "text": "Cumulative percentage only"
+        },
+        {
+          "id": "mathematics-g11-u7-t4-q2-o4",
+          "text": "Lower boundary"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t4-q2-o1",
+      "explanation": "With equal widths, frequency can be represented by rectangle height.",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "For equal class widths, histogram height is proportional to:"
+    },
+    {
+      "id": "mathematics-g11-u7-t4-q3",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t4-q3-o1",
+          "text": "$3$"
+        },
+        {
+          "id": "mathematics-g11-u7-t4-q3-o2",
+          "text": "$6$"
+        },
+        {
+          "id": "mathematics-g11-u7-t4-q3-o3",
+          "text": "$12$"
+        },
+        {
+          "id": "mathematics-g11-u7-t4-q3-o4",
+          "text": "$108$"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t4-q3-o1",
+      "explanation": "Frequency density $= \\frac{18}{6} = 3$.",
+      "difficulty": "medium",
+      "marks": 1,
+      "text": "A class has frequency $18$ and width $6$. Its frequency density is:"
+    },
+    {
+      "id": "mathematics-g11-u7-t4-q4",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t4-q4-o1",
+          "text": "To make every class equally frequent"
+        },
+        {
+          "id": "mathematics-g11-u7-t4-q4-o2",
+          "text": "To make rectangle area represent frequency"
+        },
+        {
+          "id": "mathematics-g11-u7-t4-q4-o3",
+          "text": "To remove the class boundaries"
+        },
+        {
+          "id": "mathematics-g11-u7-t4-q4-o4",
+          "text": "To change continuous data into categories"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t4-q4-o2",
+      "explanation": "Frequency density multiplied by width gives frequency ($\\text{frequency density} \\times h = f$).",
+      "difficulty": "medium",
+      "marks": 1,
+      "text": "Why use frequency density for unequal class widths?"
+    }
+  ]
+}

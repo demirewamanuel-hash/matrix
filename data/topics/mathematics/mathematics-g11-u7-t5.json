@@ -1,0 +1,164 @@
+{
+  "id": "mathematics-g11-u7-t5",
+  "unitId": "mathematics-g11-u7",
+  "title": "Frequency Polygons",
+  "description": "Introduces frequency polygons and their construction from grouped frequency distributions.",
+  "learningObjectives": [
+    "Calculate class midpoints.",
+    "Construct a frequency polygon.",
+    "Compare the shape of a frequency polygon with a histogram."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "content": "Frequency polygon",
+        "id": "mathematics-g11-u7-t5-s1",
+        "level": 2
+      },
+      {
+        "type": "definition",
+        "content": "A frequency polygon is a line graph formed by plotting class midpoints ($m$) against their corresponding frequencies ($f$) and joining consecutive points with straight line segments.",
+        "id": "mathematics-g11-u7-t5-s2",
+        "title": "A frequency polygon is a line graph formed by plotting class"
+      },
+      {
+        "type": "list",
+        "id": "mathematics-g11-u7-t5-s3",
+        "ordered": false,
+        "items": [
+          "Construction: calculate each class midpoint ($m$); plot midpoint on the horizontal axis and frequency ($f$) on the vertical axis; plot each midpoint-frequency pair $(m, f)$; join adjacent points; and add zero-frequency endpoints when closing the polygon."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "A frequency polygon displays the overall shape of a distribution and can be drawn over a histogram. It is useful for comparing two or more distributions when the class intervals are comparable.",
+        "id": "mathematics-g11-u7-t5-s4"
+      },
+      {
+        "type": "formula",
+        "content": "Class midpoint: $m = \\frac{\\text{lower class boundary} + \\text{upper class boundary}}{2}$.",
+        "id": "mathematics-g11-u7-t5-s5"
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "type": "paragraph",
+        "body": "Introduces frequency polygons and their construction from grouped frequency distributions."
+      }
+    ],
+    "figures": []
+  },
+  "questions": [
+    {
+      "id": "mathematics-g11-u7-t5-q1",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t5-q1-o1",
+          "text": "Class frequency ($f$)"
+        },
+        {
+          "id": "mathematics-g11-u7-t5-q1-o2",
+          "text": "Class midpoint ($m$)"
+        },
+        {
+          "id": "mathematics-g11-u7-t5-q1-o3",
+          "text": "Cumulative frequency ($CF$)"
+        },
+        {
+          "id": "mathematics-g11-u7-t5-q1-o4",
+          "text": "Frequency density only"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t5-q1-o2",
+      "explanation": "The class midpoint ($m$) is plotted against frequency ($f$).",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "Which value is plotted on the horizontal axis of a frequency polygon?"
+    },
+    {
+      "id": "mathematics-g11-u7-t5-q2",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t5-q2-o1",
+          "text": "$10$"
+        },
+        {
+          "id": "mathematics-g11-u7-t5-q2-o2",
+          "text": "$20$"
+        },
+        {
+          "id": "mathematics-g11-u7-t5-q2-o3",
+          "text": "$25$"
+        },
+        {
+          "id": "mathematics-g11-u7-t5-q2-o4",
+          "text": "$30$"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t5-q2-o3",
+      "explanation": "$m = \\frac{20 + 30}{2} = 25$.",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "A class has boundaries $20$ and $30$. Its midpoint is:"
+    },
+    {
+      "id": "mathematics-g11-u7-t5-q3",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t5-q3-o1",
+          "text": "Curved areas"
+        },
+        {
+          "id": "mathematics-g11-u7-t5-q3-o2",
+          "text": "Straight line segments"
+        },
+        {
+          "id": "mathematics-g11-u7-t5-q3-o3",
+          "text": "Adjacent rectangles"
+        },
+        {
+          "id": "mathematics-g11-u7-t5-q3-o4",
+          "text": "Pie sectors"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t5-q3-o2",
+      "explanation": "A frequency polygon joins plotted points with straight segments.",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "The points in a frequency polygon are joined using:"
+    },
+    {
+      "id": "mathematics-g11-u7-t5-q4",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t5-q4-o1",
+          "text": "Showing only qualitative categories"
+        },
+        {
+          "id": "mathematics-g11-u7-t5-q4-o2",
+          "text": "Comparing distribution shapes"
+        },
+        {
+          "id": "mathematics-g11-u7-t5-q4-o3",
+          "text": "Finding exact raw observations"
+        },
+        {
+          "id": "mathematics-g11-u7-t5-q4-o4",
+          "text": "Replacing all data collection"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t5-q4-o2",
+      "explanation": "Overlaid polygons make distribution shapes easier to compare.",
+      "difficulty": "medium",
+      "marks": 1,
+      "text": "A frequency polygon is particularly useful for:"
+    }
+  ]
+}

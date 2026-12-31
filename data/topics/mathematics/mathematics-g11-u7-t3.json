@@ -1,0 +1,176 @@
+{
+  "id": "mathematics-g11-u7-t3",
+  "unitId": "mathematics-g11-u7",
+  "title": "Grouped Continuous Data",
+  "description": "Covers class construction for continuous measurements, class boundaries, midpoints and cumulative frequencies.",
+  "learningObjectives": [
+    "Construct grouped frequency distributions for continuous data.",
+    "Determine class limits, boundaries, widths and midpoints.",
+    "Calculate and interpret cumulative frequencies."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "content": "Grouping continuous measurements",
+        "id": "mathematics-g11-u7-t3-s1",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "content": "Continuous observations such as heights, weights, time and income may have many possible values. They are summarized in contiguous class intervals. The classes should cover the full data range without gaps or overlap.",
+        "id": "mathematics-g11-u7-t3-s2"
+      },
+      {
+        "type": "definition",
+        "content": "Class limits are the stated smallest and largest values that may be assigned to a class. Class boundaries are the actual dividing points between adjacent classes.",
+        "id": "mathematics-g11-u7-t3-s3",
+        "title": "Class limits are the stated smallest and largest values that"
+      },
+      {
+        "type": "formula",
+        "content": "For a class with lower boundary $L$ and upper boundary $U$, class width is $h = U - L$ and class midpoint (class mark) is $m = \\frac{L + U}{2}$.",
+        "id": "mathematics-g11-u7-t3-s4"
+      },
+      {
+        "type": "paragraph",
+        "content": "For measurements recorded to the nearest whole unit, a class such as $20\\text{--}24$ has boundaries $19.5$ and $24.5$. Its width is $h = 24.5 - 19.5 = 5$ and midpoint is $m = \\frac{19.5 + 24.5}{2} = 22$. The boundary adjustment depends on the precision with which observations were recorded.",
+        "id": "mathematics-g11-u7-t3-s5"
+      },
+      {
+        "type": "list",
+        "id": "mathematics-g11-u7-t3-s6",
+        "ordered": false,
+        "items": [
+          "Construction: find the range; choose a reasonable number of classes; calculate a convenient class width; set continuous non-overlapping intervals; tally observations; record frequencies; then calculate cumulative frequencies."
+        ]
+      },
+      {
+        "type": "callout",
+        "content": "Use class boundaries, not inclusive class limits, when drawing a continuous histogram.",
+        "id": "mathematics-g11-u7-t3-s7",
+        "title": "Note",
+        "variant": "info"
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "type": "paragraph",
+        "body": "Covers class construction for continuous measurements, class boundaries, midpoints and cumulative frequencies."
+      }
+    ],
+    "figures": []
+  },
+  "questions": [
+    {
+      "id": "mathematics-g11-u7-t3-q1",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t3-q1-o1",
+          "text": "$5$"
+        },
+        {
+          "id": "mathematics-g11-u7-t3-q1-o2",
+          "text": "$10$"
+        },
+        {
+          "id": "mathematics-g11-u7-t3-q1-o3",
+          "text": "$30$"
+        },
+        {
+          "id": "mathematics-g11-u7-t3-q1-o4",
+          "text": "$35$"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t3-q1-o4",
+      "explanation": "The midpoint is $m = \\frac{30 + 40}{2} = 35$.",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "The midpoint of the class $30\\text{--}40$ is:"
+    },
+    {
+      "id": "mathematics-g11-u7-t3-q2",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t3-q2-o1",
+          "text": "$4$"
+        },
+        {
+          "id": "mathematics-g11-u7-t3-q2-o2",
+          "text": "$5$"
+        },
+        {
+          "id": "mathematics-g11-u7-t3-q2-o3",
+          "text": "$9.5$"
+        },
+        {
+          "id": "mathematics-g11-u7-t3-q2-o4",
+          "text": "$24$"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t3-q2-o2",
+      "explanation": "Width is $h = 14.5 - 9.5 = 5$.",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "If class boundaries are $9.5$ and $14.5$, the class width is:"
+    },
+    {
+      "id": "mathematics-g11-u7-t3-q3",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t3-q3-o1",
+          "text": "$15$ and $19$"
+        },
+        {
+          "id": "mathematics-g11-u7-t3-q3-o2",
+          "text": "$14.5$ and $19.5$"
+        },
+        {
+          "id": "mathematics-g11-u7-t3-q3-o3",
+          "text": "$15.5$ and $18.5$"
+        },
+        {
+          "id": "mathematics-g11-u7-t3-q3-o4",
+          "text": "$14$ and $20$"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t3-q3-o2",
+      "explanation": "Subtract and add $0.5$ to the stated limits: $15 - 0.5 = 14.5$ and $19 + 0.5 = 19.5$.",
+      "difficulty": "medium",
+      "marks": 1,
+      "text": "For observations recorded to the nearest whole number, the boundaries of $15\\text{--}19$ are:"
+    },
+    {
+      "id": "mathematics-g11-u7-t3-q4",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t3-q4-o1",
+          "text": "Overlap"
+        },
+        {
+          "id": "mathematics-g11-u7-t3-q4-o2",
+          "text": "Leave gaps"
+        },
+        {
+          "id": "mathematics-g11-u7-t3-q4-o3",
+          "text": "Cover the data range without overlap"
+        },
+        {
+          "id": "mathematics-g11-u7-t3-q4-o4",
+          "text": "Have unequal boundaries within a class"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t3-q4-o3",
+      "explanation": "Every observation must belong to exactly one class.",
+      "difficulty": "medium",
+      "marks": 1,
+      "text": "A suitable continuous grouped distribution should have classes that:"
+    }
+  ]
+}

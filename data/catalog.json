@@ -57,7 +57,7 @@
       "subjectId": "mathematics",
       "gradeNumber": 11,
       "title": "Grade 11",
-      "unitIds": ["mathematics-g11-u1"]
+      "unitIds": ["mathematics-g11-u1", "mathematics-g11-u7"]
     },
     {
       "id": "mathematics-g12",
@@ -211,6 +211,25 @@
       "description": "Polynomial expressions and their operations.",
       "topicIds": ["mathematics-g11-u1-t1"],
       "order": 1
+    },
+    {
+      "id": "mathematics-g11-u7",
+      "gradeId": "mathematics-g11",
+      "title": "Statistics: Data, Variables, and Measures of Location",
+      "description": "Qualitative and quantitative data, discrete and continuous variables, frequency distributions, measures of central tendency (mean, median, mode), quartiles, deciles, percentiles, and their real-life applications.",
+      "topicIds": [
+        "mathematics-g11-u7-t1",
+        "mathematics-g11-u7-t2",
+        "mathematics-g11-u7-t3",
+        "mathematics-g11-u7-t4",
+        "mathematics-g11-u7-t5",
+        "mathematics-g11-u7-t6",
+        "mathematics-g11-u7-t7",
+        "mathematics-g11-u7-t8",
+        "mathematics-g11-u7-t9",
+        "mathematics-g11-u7-t10"
+      ],
+      "order": 7
     },
     {
       "id": "mathematics-g12-u1",

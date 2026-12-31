@@ -1,0 +1,196 @@
+{
+  "id": "mathematics-g11-u7-t9",
+  "unitId": "mathematics-g11-u7",
+  "title": "Deciles and Percentiles",
+  "description": "Explains the location measures deciles and percentiles for ungrouped and grouped data.",
+  "learningObjectives": [
+    "Explain deciles and percentiles.",
+    "Calculate selected deciles and percentiles for ordered data.",
+    "Interpret percentile ranks and distinguish percentiles from percentages."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "content": "Deciles",
+        "id": "mathematics-g11-u7-t9-s1",
+        "level": 2
+      },
+      {
+        "type": "definition",
+        "content": "Deciles divide an ordered data set into ten equal parts. There are nine decile cut points, $D_1$ through $D_9$. The $k\\text{th}$ decile has approximately $10k\\%$ of observations below it.",
+        "id": "mathematics-g11-u7-t9-s2",
+        "title": "Deciles divide an ordered data set into ten equal parts. The"
+      },
+      {
+        "type": "formula",
+        "content": "For ungrouped data, the textbook position rule is $D_k$ at position $\\frac{k(n+1)}{10}$, with interpolation when required.",
+        "id": "mathematics-g11-u7-t9-s3"
+      },
+      {
+        "type": "heading",
+        "content": "Percentiles",
+        "id": "mathematics-g11-u7-t9-s4",
+        "level": 2
+      },
+      {
+        "type": "definition",
+        "content": "Percentiles divide an ordered data set into one hundred equal parts. There are $99$ percentile cut points, $P_1$ through $P_{99}$. A value at the $64\\text{th}$ percentile is greater than or equal to approximately $64\\%$ of the observations.",
+        "id": "mathematics-g11-u7-t9-s5",
+        "title": "Percentiles divide an ordered data set into one hundred equa"
+      },
+      {
+        "type": "formula",
+        "content": "For ungrouped data, $P_k$ is located at position $\\frac{k(n+1)}{100}$, with interpolation where necessary.",
+        "id": "mathematics-g11-u7-t9-s6"
+      },
+      {
+        "type": "paragraph",
+        "content": "A percentage is a proportion expressed per hundred. A percentile is a position in an ordered distribution. A score of $72\\%$ does not by itself indicate the student’s percentile rank.",
+        "id": "mathematics-g11-u7-t9-s7"
+      },
+      {
+        "type": "heading",
+        "content": "Grouped-data location measures",
+        "id": "mathematics-g11-u7-t9-s8",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "content": "For grouped data, first identify the class containing the required location using cumulative frequency. Then interpolate within that class.",
+        "id": "mathematics-g11-u7-t9-s9"
+      },
+      {
+        "type": "formula",
+        "content": "$P_k = L + \\left(\\frac{\\frac{kN}{100} - CF}{f}\\right)h$. For deciles, replace $\\frac{kN}{100}$ by $\\frac{kN}{10}$. Quartiles can similarly use $\\frac{kN}{4}$. Here $L$ is the lower class boundary, $CF$ is cumulative frequency before the class, $f$ is class frequency and $h$ is class width.",
+        "id": "mathematics-g11-u7-t9-s10"
+      },
+      {
+        "type": "callout",
+        "content": "The median is equivalent to $D_5$ and $P_{50}$; the quartiles correspond to $P_{25}$, $P_{50}$ and $P_{75}$.",
+        "id": "mathematics-g11-u7-t9-s11",
+        "title": "Note",
+        "variant": "info"
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "type": "paragraph",
+        "body": "Explains the location measures deciles and percentiles for ungrouped and grouped data."
+      }
+    ],
+    "figures": []
+  },
+  "questions": [
+    {
+      "id": "mathematics-g11-u7-t9-q1",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t9-q1-o1",
+          "text": "$4$"
+        },
+        {
+          "id": "mathematics-g11-u7-t9-q1-o2",
+          "text": "$9$"
+        },
+        {
+          "id": "mathematics-g11-u7-t9-q1-o3",
+          "text": "$10$"
+        },
+        {
+          "id": "mathematics-g11-u7-t9-q1-o4",
+          "text": "$99$"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t9-q1-o2",
+      "explanation": "Ten parts require nine internal cut points ($D_1$ through $D_9$).",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "How many decile cut points are there?"
+    },
+    {
+      "id": "mathematics-g11-u7-t9-q2",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t9-q2-o1",
+          "text": "$10\\text{th}$ percentile"
+        },
+        {
+          "id": "mathematics-g11-u7-t9-q2-o2",
+          "text": "$25\\text{th}$ percentile"
+        },
+        {
+          "id": "mathematics-g11-u7-t9-q2-o3",
+          "text": "$50\\text{th}$ percentile"
+        },
+        {
+          "id": "mathematics-g11-u7-t9-q2-o4",
+          "text": "$90\\text{th}$ percentile"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t9-q2-o3",
+      "explanation": "$D_5$ marks $50\\%$ of the ordered observations and is the median ($P_{50}$).",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "The $5\\text{th}$ decile corresponds to:"
+    },
+    {
+      "id": "mathematics-g11-u7-t9-q3",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t9-q3-o1",
+          "text": "$80\\%$ correct answers"
+        },
+        {
+          "id": "mathematics-g11-u7-t9-q3-o2",
+          "text": "$80\\%$ of observations are at or below the score"
+        },
+        {
+          "id": "mathematics-g11-u7-t9-q3-o3",
+          "text": "The score is $80$"
+        },
+        {
+          "id": "mathematics-g11-u7-t9-q3-o4",
+          "text": "$20\\%$ are below the score"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t9-q3-o2",
+      "explanation": "Percentile rank describes relative position in a distribution.",
+      "difficulty": "medium",
+      "marks": 1,
+      "text": "A score at the $80\\text{th}$ percentile means approximately:"
+    },
+    {
+      "id": "mathematics-g11-u7-t9-q4",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t9-q4-o1",
+          "text": "They are identical"
+        },
+        {
+          "id": "mathematics-g11-u7-t9-q4-o2",
+          "text": "Percentage is proportion per hundred; percentile is a distribution position"
+        },
+        {
+          "id": "mathematics-g11-u7-t9-q4-o3",
+          "text": "Percentile is always a test score"
+        },
+        {
+          "id": "mathematics-g11-u7-t9-q4-o4",
+          "text": "Percentage ranks a data set"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t9-q4-o2",
+      "explanation": "A percentage describes a proportion; a percentile describes relative standing.",
+      "difficulty": "medium",
+      "marks": 1,
+      "text": "Which statement distinguishes percentage from percentile?"
+    }
+  ]
+}

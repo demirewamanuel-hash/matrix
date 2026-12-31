@@ -1,0 +1,186 @@
+{
+  "id": "mathematics-g11-u7-t10",
+  "unitId": "mathematics-g11-u7",
+  "title": "Mode and Real-life Applications of Statistics",
+  "description": "Covers mode for grouped data and the use of statistical measures to interpret real-life information.",
+  "learningObjectives": [
+    "Identify the mode and modal class.",
+    "Estimate the mode of grouped data.",
+    "Apply statistical measures to interpret practical data.",
+    "Compare mean, median and measures of location."
+  ],
+  "notes": {
+    "sections": [
+      {
+        "type": "heading",
+        "content": "Mode",
+        "id": "mathematics-g11-u7-t10-s1",
+        "level": 2
+      },
+      {
+        "type": "definition",
+        "content": "The mode is the value that occurs most frequently in a data set. For grouped data, the class with the greatest frequency is called the modal class.",
+        "id": "mathematics-g11-u7-t10-s2",
+        "title": "The mode is the value that occurs most frequently in a data "
+      },
+      {
+        "type": "heading",
+        "content": "Mode for grouped data",
+        "id": "mathematics-g11-u7-t10-s3",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "content": "The mode of a grouped continuous distribution is estimated from the modal class and the frequencies of the classes before and after it.",
+        "id": "mathematics-g11-u7-t10-s4"
+      },
+      {
+        "type": "formula",
+        "content": "$\\text{Mode} = L + \\left(\\frac{f_1 - f_0}{2f_1 - f_0 - f_2}\\right)h$, where $L$ is the lower boundary of the modal class, $f_1$ is its frequency, $f_0$ is the preceding class frequency, $f_2$ is the following class frequency, and $h$ is class width.",
+        "id": "mathematics-g11-u7-t10-s5"
+      },
+      {
+        "type": "callout",
+        "content": "The modal class has the highest frequency. The grouped mode formula assumes a smooth distribution within and around the modal class.",
+        "id": "mathematics-g11-u7-t10-s6",
+        "title": "Note",
+        "variant": "info"
+      },
+      {
+        "type": "heading",
+        "content": "Real-life application",
+        "id": "mathematics-g11-u7-t10-s7",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "content": "Statistics supports decisions by organizing observations and describing their centre and position. For example, records of daily tax payments can be summarized with mean, median, quartiles, deciles or percentiles to compare typical values and the distribution of activity.",
+        "id": "mathematics-g11-u7-t10-s8"
+      },
+      {
+        "type": "paragraph",
+        "content": "Choose a measure according to the question. The mean uses every observation but can be affected by extreme values; the median is resistant to extreme values; the mode identifies the most common value or class; quartiles and percentiles describe relative position.",
+        "id": "mathematics-g11-u7-t10-s9"
+      }
+    ]
+  },
+  "content": {
+    "sections": [
+      {
+        "type": "paragraph",
+        "body": "Covers mode for grouped data and the use of statistical measures to interpret real-life information."
+      }
+    ],
+    "figures": []
+  },
+  "questions": [
+    {
+      "id": "mathematics-g11-u7-t10-q1",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t10-q1-o1",
+          "text": "$2$"
+        },
+        {
+          "id": "mathematics-g11-u7-t10-q1-o2",
+          "text": "$3$"
+        },
+        {
+          "id": "mathematics-g11-u7-t10-q1-o3",
+          "text": "$4$"
+        },
+        {
+          "id": "mathematics-g11-u7-t10-q1-o4",
+          "text": "$5$"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t10-q1-o2",
+      "explanation": "$3$ occurs more often than any other value.",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "The mode of $2, 3, 3, 4, 5$ is:"
+    },
+    {
+      "id": "mathematics-g11-u7-t10-q2",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t10-q2-o1",
+          "text": "Lowest boundary"
+        },
+        {
+          "id": "mathematics-g11-u7-t10-q2-o2",
+          "text": "Highest frequency"
+        },
+        {
+          "id": "mathematics-g11-u7-t10-q2-o3",
+          "text": "Largest midpoint"
+        },
+        {
+          "id": "mathematics-g11-u7-t10-q2-o4",
+          "text": "Smallest width"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t10-q2-o2",
+      "explanation": "The modal class has the greatest frequency.",
+      "difficulty": "easy",
+      "marks": 1,
+      "text": "The modal class is the class with:"
+    },
+    {
+      "id": "mathematics-g11-u7-t10-q3",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t10-q3-o1",
+          "text": "Frequency before modal class"
+        },
+        {
+          "id": "mathematics-g11-u7-t10-q3-o2",
+          "text": "Frequency of modal class"
+        },
+        {
+          "id": "mathematics-g11-u7-t10-q3-o3",
+          "text": "Frequency after modal class"
+        },
+        {
+          "id": "mathematics-g11-u7-t10-q3-o4",
+          "text": "Total frequency"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t10-q3-o2",
+      "explanation": "$f_1$ is the modal-class frequency.",
+      "difficulty": "medium",
+      "marks": 1,
+      "text": "For grouped mode, $f_1$ represents:"
+    },
+    {
+      "id": "mathematics-g11-u7-t10-q4",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "mathematics-g11-u7-t10-q4-o1",
+          "text": "Mean"
+        },
+        {
+          "id": "mathematics-g11-u7-t10-q4-o2",
+          "text": "Median"
+        },
+        {
+          "id": "mathematics-g11-u7-t10-q4-o3",
+          "text": "Sum"
+        },
+        {
+          "id": "mathematics-g11-u7-t10-q4-o4",
+          "text": "Maximum"
+        }
+      ],
+      "correctOptionId": "mathematics-g11-u7-t10-q4-o2",
+      "explanation": "The median depends on order and is resistant to extreme observations.",
+      "difficulty": "medium",
+      "marks": 1,
+      "text": "Which measure is generally less affected by extreme values?"
+    }
+  ]
+}
