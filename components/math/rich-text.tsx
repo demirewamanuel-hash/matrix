@@ -1,57 +1,96 @@
+import { Fragment } from "react";
 import { MathText } from "@/components/math/math-text";
-
-/*
- * Splitting on a capturing group places math segments at odd indexes:
- * $$display$$ for block formulas and $inline$ for in-line expressions.
- */
-const MATH_SEGMENT = /(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/;
-
-/*
- * Splitting on a capturing group places bold segments at odd indexes:
- * **bold text**
- */
-const BOLD_SEGMENT = /(\*\*[^*]+?\*\*)/;
+import { cn } from "@/lib/utils/cn";
 
 type RichTextProps = {
   text: string;
   className?: string;
 };
 
+type Segment =
+  | { type: "text"; value: string }
+  | { type: "math"; value: string; display: boolean };
+
+const MATH_PATTERN = /\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g;
+const BOLD_PATTERN = /\*\*([^*]+?)\*\*/g;
+
+function parseMath(text: string): Segment[] {
+  const segments: Segment[] = [];
+  let lastIndex = 0;
+
+  for (const match of text.matchAll(MATH_PATTERN)) {
+    const index = match.index ?? 0;
+
+    if (index > lastIndex) {
+      segments.push({
+        type: "text",
+        value: text.slice(lastIndex, index),
+      });
+    }
+
+    if (match[1] !== undefined) {
+      segments.push({
+        type: "math",
+        value: match[1].trim(),
+        display: true,
+      });
+    } else if (match[2] !== undefined) {
+      segments.push({
+        type: "math",
+        value: match[2].trim(),
+        display: false,
+      });
+    }
+
+    lastIndex = index + match[0].length;
+  }
+
+  if (lastIndex < text.length) {
+    segments.push({
+      type: "text",
+      value: text.slice(lastIndex),
+    });
+  }
+
+  return segments;
+}
+
+function renderBold(text: string) {
+  const parts = text.split(BOLD_PATTERN);
+
+  return parts.map((part, index) => {
+    if (index % 2 === 1) {
+      return (
+        <strong key={index} className="font-semibold">
+          {part}
+        </strong>
+      );
+    }
+
+    return <Fragment key={index}>{part}</Fragment>;
+  });
+}
+
 export function RichText({ text, className }: RichTextProps) {
-  const mathSegments = text.split(MATH_SEGMENT);
+  const segments = parseMath(text);
 
   return (
-    <span className={className}>
-      {mathSegments.map((segment, index) => {
-        // Odd indexes are math segments.
-        if (index % 2 === 1) {
-          const isDisplay = segment.startsWith("$$");
-          const tex = isDisplay ? segment.slice(2, -2) : segment.slice(1, -1);
-          return (
-            <MathText key={index} tex={tex.trim()} display={isDisplay} />
-          );
+    <div className={cn("min-w-0", className)}>
+      {segments.map((segment, index) => {
+        if (segment.type === "math") {
+          if (segment.display) {
+            return (
+              <div key={index} className="my-3 min-w-0">
+                <MathText tex={segment.value} display />
+              </div>
+            );
+          }
+
+          return <MathText key={index} tex={segment.value} />;
         }
 
-        // Even indexes are plain text. Parse **bold** within them.
-        const boldSegments = segment.split(BOLD_SEGMENT);
-        if (boldSegments.length === 1) return segment;
-
-        return (
-          <span key={index}>
-            {boldSegments.map((boldSegment, boldIndex) => {
-              if (boldIndex % 2 === 1) {
-                // Strip the leading/trailing ** and render in bold weight.
-                return (
-                  <span key={boldIndex} className="font-bold">
-                    {boldSegment.slice(2, -2)}
-                  </span>
-                );
-              }
-              return boldSegment;
-            })}
-          </span>
-        );
+        return <Fragment key={index}>{renderBold(segment.value)}</Fragment>;
       })}
-    </span>
+    </div>
   );
 }

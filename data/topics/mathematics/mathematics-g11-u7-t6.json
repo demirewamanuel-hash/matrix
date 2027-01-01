@@ -29,9 +29,9 @@
       },
       {
         "type": "example",
-        "content": "For $4$, $6$, $8$, $10$: $\\sum x = 28$, $n = 4$, so $\\bar{x} = \\frac{28}{4} = 7$.",
+        "content": " $\\sum x = 28$, $n = 4$, so $\\bar{x} = \\frac{28}{4} = 7$.",
         "id": "mathematics-g11-u7-t6-s4",
-        "title": "For $4$, $6$, $8$, $10$: $\\sum x = 28$, $n = 4$, so $\\bar{x}"
+        "title": "For $4$, $6$, $8$, $10$:"
       },
       {
         "type": "heading",

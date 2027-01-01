@@ -1,7 +1,7 @@
 "use client";
 
-import { useRouter } from "next/navigation";
 import { useMemo, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
 import { persistAttempt } from "@/hooks/use-attempts";
 import { QuestionCard } from "@/components/quiz/question-card";
 import { QuestionNavigator } from "@/components/quiz/question-navigator";
@@ -9,7 +9,11 @@ import { QuizTimer } from "@/components/quiz/quiz-timer";
 import { SubmitConfirmation } from "@/components/quiz/submit-confirmation";
 import { buttonClasses } from "@/components/ui/button";
 import { ProgressBar } from "@/components/ui/progress-bar";
-import type { AnswerFeedback, AttemptResult, QuizAttempt } from "@/types/attempt";
+import type {
+  AnswerFeedback,
+  AttemptResult,
+  QuizAttempt,
+} from "@/types/attempt";
 import type { PublicQuestion } from "@/types/question";
 
 type QuizEngineProps = {
@@ -23,24 +27,44 @@ async function postJson<T>(url: string, body: unknown): Promise<T> {
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(body),
   });
+
   const payload: unknown = await response.json().catch(() => null);
+
   if (!response.ok) {
     const message =
-      typeof payload === "object" && payload !== null && "error" in payload && typeof payload.error === "string"
+      typeof payload === "object" &&
+      payload !== null &&
+      "error" in payload &&
+      typeof payload.error === "string"
         ? payload.error
         : "The request could not be completed.";
+
     throw new Error(message);
   }
+
   return payload as T;
 }
 
-export function QuizEngine({ attempt, questions }: QuizEngineProps) {
+export function QuizEngine({
+  attempt: initialAttempt,
+  questions,
+}: QuizEngineProps) {
   const router = useRouter();
+
+  const [attempt, setAttempt] = useState(initialAttempt);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [isChecking, setIsChecking] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [showConfirm, setShowConfirm] = useState(false);
+
+  // Keep the latest attempt available to asynchronous operations.
+  const attemptRef = useRef<QuizAttempt>(initialAttempt);
+
+  // Serialize writes to avoid older updates overwriting newer ones.
+  const saveQueue = useRef<Promise<void>>(Promise.resolve());
+
   const submittingRef = useRef(false);
+  const checkingRef = useRef(false);
 
   const questionById = useMemo(
     () => new Map(questions.map((question) => [question.id, question])),
@@ -48,133 +72,256 @@ export function QuizEngine({ attempt, questions }: QuizEngineProps) {
   );
 
   const total = attempt.questionOrder.length;
-  const currentIndex = Math.min(Math.max(attempt.currentQuestionIndex, 0), Math.max(total - 1, 0));
+
+  const currentIndex = Math.min(
+    Math.max(attempt.currentQuestionIndex, 0),
+    Math.max(total - 1, 0),
+  );
+
   const entry = attempt.questionOrder[currentIndex];
   const question = entry ? questionById.get(entry.questionId) : undefined;
+
   const isStudy = attempt.mode === "study";
-  const answeredCount = Object.values(attempt.answers).filter((value) => value !== null).length;
+
+  const answeredCount = attempt.questionOrder.filter(
+    (item) => attempt.answers[item.questionId] != null,
+  ).length;
+
   const unansweredCount = total - answeredCount;
   const markedCount = attempt.markedQuestions.length;
-  const currentFeedback = entry ? attempt.feedback[entry.questionId] ?? null : null;
+
+  const currentFeedback = entry
+    ? (attempt.feedback[entry.questionId] ?? null)
+    : null;
+
+  const isLast = currentIndex === total - 1;
 
   const navigatorItems = attempt.questionOrder.map((item) => ({
     questionId: item.questionId,
-    answered: attempt.answers[item.questionId] !== null && attempt.answers[item.questionId] !== undefined,
+    answered: attempt.answers[item.questionId] != null,
     marked: attempt.markedQuestions.includes(item.questionId),
   }));
 
-  function saveChanges(changes: Partial<QuizAttempt>) {
+  /**
+   * Updates the local attempt immediately, then saves it.
+   * Storage writes are queued to preserve update order.
+   */
+  function saveChanges(changes: Partial<QuizAttempt>): Promise<void> {
+    if (submittingRef.current) {
+      return Promise.resolve();
+    }
+
+    const nextAttempt: QuizAttempt = {
+      ...attemptRef.current,
+      ...changes,
+    };
+
+    attemptRef.current = nextAttempt;
+    setAttempt(nextAttempt);
     setErrorMessage(null);
-    persistAttempt({ ...attempt, ...changes }).catch(() => {
-      setErrorMessage("Your progress could not be saved. Check that browser storage is available.");
+
+    const save = saveQueue.current
+      .catch(() => undefined)
+      .then(() => persistAttempt(nextAttempt));
+
+    saveQueue.current = save;
+
+    return save.catch((error: unknown) => {
+      setErrorMessage(
+        error instanceof Error
+          ? error.message
+          : "Your progress could not be saved. Check that browser storage is available.",
+      );
+
+      throw error;
     });
   }
 
   function jumpTo(index: number) {
-    const target = attempt.questionOrder[index];
+    if (submittingRef.current) return;
+
+    const current = attemptRef.current;
+    const target = current.questionOrder[index];
+
     if (!target) return;
-    saveChanges({
+
+    void saveChanges({
       currentQuestionIndex: index,
-      visitedQuestions: Array.from(new Set([...attempt.visitedQuestions, target.questionId])),
-    });
+      visitedQuestions: Array.from(
+        new Set([...current.visitedQuestions, target.questionId]),
+      ),
+    }).catch(() => undefined);
   }
 
   function selectOption(optionId: string) {
-    if (!entry) return;
-    const feedback = { ...attempt.feedback };
-    delete feedback[entry.questionId];
-    saveChanges({
-      answers: { ...attempt.answers, [entry.questionId]: optionId },
+    if (submittingRef.current) return;
+
+    const current = attemptRef.current;
+    const currentEntry = current.questionOrder[current.currentQuestionIndex];
+
+    if (!currentEntry) return;
+
+    const feedback = { ...current.feedback };
+    delete feedback[currentEntry.questionId];
+
+    void saveChanges({
+      answers: {
+        ...current.answers,
+        [currentEntry.questionId]: optionId,
+      },
       feedback,
-    });
+    }).catch(() => undefined);
   }
 
   function toggleMark() {
-    if (!entry) return;
-    const isMarked = attempt.markedQuestions.includes(entry.questionId);
-    saveChanges({
+    if (submittingRef.current) return;
+
+    const current = attemptRef.current;
+    const currentEntry = current.questionOrder[current.currentQuestionIndex];
+
+    if (!currentEntry) return;
+
+    const isMarked = current.markedQuestions.includes(currentEntry.questionId);
+
+    void saveChanges({
       markedQuestions: isMarked
-        ? attempt.markedQuestions.filter((id) => id !== entry.questionId)
-        : [...attempt.markedQuestions, entry.questionId],
-    });
+        ? current.markedQuestions.filter((id) => id !== currentEntry.questionId)
+        : [...current.markedQuestions, currentEntry.questionId],
+    }).catch(() => undefined);
   }
 
   async function checkCurrentAnswer() {
-    if (!entry) return;
-    const selectedOptionId = attempt.answers[entry.questionId];
+    if (checkingRef.current || submittingRef.current) return;
+
+    const current = attemptRef.current;
+    const currentEntry = current.questionOrder[current.currentQuestionIndex];
+
+    if (!currentEntry) return;
+
+    const selectedOptionId = current.answers[currentEntry.questionId];
+
     if (!selectedOptionId) {
       setErrorMessage("Select an answer before checking it.");
       return;
     }
 
+    checkingRef.current = true;
     setIsChecking(true);
     setErrorMessage(null);
+
     try {
       const feedback = await postJson<AnswerFeedback>("/api/practice/check", {
-        topicId: attempt.contentId,
-        questionId: entry.questionId,
+        topicId: current.contentId,
+        questionId: currentEntry.questionId,
         selectedOptionId,
       });
-      saveChanges({ feedback: { ...attempt.feedback, [entry.questionId]: feedback } });
+
+      const latest = attemptRef.current;
+
+      await saveChanges({
+        feedback: {
+          ...latest.feedback,
+          [currentEntry.questionId]: feedback,
+        },
+      });
     } catch (error) {
-      setErrorMessage(error instanceof Error ? error.message : "The answer could not be checked.");
+      setErrorMessage(
+        error instanceof Error
+          ? error.message
+          : "The answer could not be checked.",
+      );
     } finally {
+      checkingRef.current = false;
       setIsChecking(false);
     }
   }
 
   async function submit() {
     if (submittingRef.current) return;
+
     submittingRef.current = true;
     setIsSubmitting(true);
     setErrorMessage(null);
 
     try {
+      // Finish all pending answer and navigation saves first.
+      await saveQueue.current;
+
+      const current = attemptRef.current;
       const submittedAt = new Date().toISOString();
+
       const result = await postJson<AttemptResult>("/api/attempts/grade", {
-        contentId: attempt.contentId,
-        mode: attempt.mode,
-        questionOrder: attempt.questionOrder,
-        answers: attempt.answers,
-        startedAt: attempt.startedAt,
+        contentId: current.contentId,
+        mode: current.mode,
+        questionOrder: current.questionOrder,
+        answers: current.answers,
+        startedAt: current.startedAt,
         submittedAt,
       });
-      await persistAttempt({ ...attempt, status: "completed", submittedAt, result });
-      router.replace(`/results/${attempt.id}`);
+
+      const completedAttempt: QuizAttempt = {
+        ...current,
+        status: "completed",
+        submittedAt,
+        result,
+      };
+
+      await persistAttempt(completedAttempt);
+
+      attemptRef.current = completedAttempt;
+      setAttempt(completedAttempt);
+
+      router.replace(`/results/${current.id}`);
     } catch (error) {
       submittingRef.current = false;
       setIsSubmitting(false);
       setShowConfirm(false);
-      setErrorMessage(error instanceof Error ? error.message : "Your attempt could not be submitted.");
+
+      setErrorMessage(
+        error instanceof Error
+          ? error.message
+          : "Your attempt could not be submitted. Please try again.",
+      );
     }
   }
 
-  const handleExpire = () => {
+  function handleExpire() {
     void submit();
-  };
+  }
 
   if (!question || !entry) {
     return (
-      <p role="alert" className="rounded-xl border border-danger/40 bg-danger-soft p-4 text-danger">
-        This attempt contains a question that is no longer available. Start a new attempt.
+      <p
+        role="alert"
+        className="rounded-xl border border-danger/40 bg-danger-soft p-4 text-danger"
+      >
+        This attempt contains a question that is no longer available. Start a
+        new attempt.
       </p>
     );
   }
 
-  const isLast = currentIndex === total - 1;
-
   return (
     <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_17rem]">
       <div className="min-w-0 space-y-6">
+        {/* Progress and timer */}
         <div className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-border bg-surface p-4">
           <div className="min-w-48 flex-1">
-            <ProgressBar value={(answeredCount / Math.max(total, 1)) * 100} label={`${answeredCount} of ${total} answered`} />
+            <ProgressBar
+              value={(answeredCount / Math.max(total, 1)) * 100}
+              label={`${answeredCount} of ${total} answered`}
+            />
           </div>
+
           {attempt.mode === "exam" && attempt.deadlineAt ? (
-            <QuizTimer deadlineAt={attempt.deadlineAt} onExpire={handleExpire} />
+            <QuizTimer
+              deadlineAt={attempt.deadlineAt}
+              onExpire={handleExpire}
+            />
           ) : null}
         </div>
 
+        {/* Current question */}
         <QuestionCard
           position={currentIndex + 1}
           total={total}
@@ -186,32 +333,47 @@ export function QuizEngine({ attempt, questions }: QuizEngineProps) {
           onSelect={selectOption}
         />
 
+        {/* Error feedback */}
         {errorMessage ? (
-          <p role="alert" className="rounded-xl border border-danger/40 bg-danger-soft p-4 text-sm text-danger">
+          <p
+            role="alert"
+            className="rounded-xl border border-danger/40 bg-danger-soft p-4 text-sm text-danger"
+          >
             {errorMessage}
           </p>
         ) : null}
 
+        {/* Question controls */}
         <div className="flex flex-wrap items-center gap-3">
           <button
             type="button"
             className={buttonClasses("secondary")}
             onClick={() => jumpTo(currentIndex - 1)}
-            disabled={currentIndex === 0}
+            disabled={currentIndex === 0 || isSubmitting}
           >
             Previous
           </button>
+
           <button
             type="button"
             className={buttonClasses("secondary")}
             onClick={() => jumpTo(currentIndex + 1)}
-            disabled={isLast}
+            disabled={isLast || isSubmitting}
           >
             Next
           </button>
-          <button type="button" className={buttonClasses("ghost")} onClick={toggleMark}>
-            {attempt.markedQuestions.includes(entry.questionId) ? "Remove review mark" : "Mark for review"}
+
+          <button
+            type="button"
+            className={buttonClasses("ghost")}
+            onClick={toggleMark}
+            disabled={isSubmitting}
+          >
+            {attempt.markedQuestions.includes(entry.questionId)
+              ? "Remove review mark"
+              : "Mark for review"}
           </button>
+
           {isStudy ? (
             <button
               type="button"
@@ -222,31 +384,53 @@ export function QuizEngine({ attempt, questions }: QuizEngineProps) {
               {isChecking ? "Checking..." : "Check answer"}
             </button>
           ) : null}
+
           <button
             type="button"
             className={buttonClasses("primary", "sm:ml-auto")}
             onClick={() => setShowConfirm(true)}
             disabled={isSubmitting}
           >
-            {isStudy ? "Complete quiz" : "Submit exam"}
+            {isSubmitting
+              ? "Submitting..."
+              : isStudy
+                ? "Complete quiz"
+                : "Submit exam"}
           </button>
         </div>
       </div>
 
+      {/* Desktop question navigator */}
       <aside className="hidden lg:block">
         <div className="sticky top-6 rounded-xl border border-border bg-surface p-4">
-          <h2 className="mb-3 text-sm font-semibold text-foreground">Question navigator</h2>
-          <QuestionNavigator items={navigatorItems} currentIndex={currentIndex} onJump={jumpTo} />
+          <h2 className="mb-3 text-sm font-semibold text-foreground">
+            Question navigator
+          </h2>
+
+          <QuestionNavigator
+            items={navigatorItems}
+            currentIndex={currentIndex}
+            onJump={jumpTo}
+          />
         </div>
       </aside>
 
+      {/* Mobile question navigator */}
       <details className="rounded-xl border border-border bg-surface p-4 lg:hidden">
-        <summary className="cursor-pointer text-sm font-semibold text-foreground">Question navigator</summary>
+        <summary className="cursor-pointer text-sm font-semibold text-foreground">
+          Question navigator
+        </summary>
+
         <div className="mt-4">
-          <QuestionNavigator items={navigatorItems} currentIndex={currentIndex} onJump={jumpTo} />
+          <QuestionNavigator
+            items={navigatorItems}
+            currentIndex={currentIndex}
+            onJump={jumpTo}
+          />
         </div>
       </details>
 
+      {/* Submission confirmation */}
       {showConfirm ? (
         <SubmitConfirmation
           mode={attempt.mode}

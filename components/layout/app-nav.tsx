@@ -2,8 +2,19 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Fragment, useState } from "react";
-import { BookOpen, ClipboardList, GraduationCap, History, LayoutDashboard, Menu, Settings, TrendingUp, X } from "lucide-react";
+import { Fragment, useEffect, useRef, useState } from "react";
+import {
+  BookOpen,
+  ClipboardList,
+  GraduationCap,
+  History,
+  LayoutDashboard,
+  Menu,
+  Settings,
+  TrendingUp,
+  X,
+} from "lucide-react";
+
 import { cn } from "@/lib/utils/cn";
 
 const navItems = [
@@ -19,38 +30,75 @@ function isActivePath(pathname: string, href: string): boolean {
   return pathname === href || pathname.startsWith(`${href}/`);
 }
 
-function Brand() {
+function Brand({ onClick }: { onClick?: () => void }) {
   return (
-    <Link href="/" className="flex items-center gap-2 rounded-lg font-semibold text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
-      <span className="flex size-9 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-        <GraduationCap aria-hidden className="size-5" />
+    <Link
+      href="/dashboard"
+      onClick={onClick}
+      className="inline-flex w-fit items-center gap-2.5 rounded-lg text-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+    >
+      <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary text-primary-foreground">
+        <GraduationCap aria-hidden="true" className="size-5" />
       </span>
-      <span>Matric Prep</span>
+
+      <span className="text-base font-semibold tracking-tight">
+        Matric Prep
+      </span>
     </Link>
   );
 }
 
-function NavList({ pathname, onNavigate }: { pathname: string; onNavigate?: () => void }) {
+function NavList({
+  pathname,
+  onNavigate,
+}: {
+  pathname: string;
+  onNavigate?: () => void;
+}) {
   return (
     <ul className="space-y-1">
       {navItems.map((item) => {
         const Icon = item.icon;
         const active = isActivePath(pathname, item.href);
+
         return (
           <Fragment key={item.href}>
-            {item.href === "/settings" ? <li aria-hidden="true" className="my-3 border-t border-border" /> : null}
+            {item.href === "/settings" && (
+              <li aria-hidden="true" className="my-3 border-t border-border" />
+            )}
+
             <li>
               <Link
                 href={item.href}
                 onClick={onNavigate}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
-                  active ? "bg-primary/10 text-primary" : "text-muted hover:bg-background hover:text-foreground",
+                  "group relative flex min-h-11 items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium",
+                  "transition-colors duration-150",
+                  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
+                  active
+                    ? "bg-primary/10 text-primary"
+                    : "text-muted hover:bg-background hover:text-foreground",
                 )}
               >
-                <Icon aria-hidden className="size-4 shrink-0" />
-                {item.label}
+                {active && (
+                  <span
+                    aria-hidden="true"
+                    className="absolute inset-y-2 left-0 w-0.5 rounded-full bg-primary"
+                  />
+                )}
+
+                <Icon
+                  aria-hidden="true"
+                  className={cn(
+                    "size-[18px] shrink-0 transition-colors",
+                    active
+                      ? "text-primary"
+                      : "text-muted group-hover:text-foreground",
+                  )}
+                />
+
+                <span>{item.label}</span>
               </Link>
             </li>
           </Fragment>
@@ -63,32 +111,86 @@ function NavList({ pathname, onNavigate }: { pathname: string; onNavigate?: () =
 export function AppNav() {
   const pathname = usePathname();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
+
+  function closeMenu() {
+    setIsMenuOpen(false);
+  }
+
+  useEffect(() => {
+    closeMenu();
+  }, [pathname]);
+
+  useEffect(() => {
+    if (!isMenuOpen) return;
+
+    function handleKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        closeMenu();
+        menuButtonRef.current?.focus();
+      }
+    }
+
+    window.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [isMenuOpen]);
 
   return (
     <>
-      <div className="flex items-center justify-between border-b border-border bg-surface px-4 py-3 lg:hidden">
-        <Brand />
+      {/* Mobile header */}
+      <header className="flex h-16 shrink-0 items-center justify-between border-b border-border bg-surface px-4 lg:hidden">
+        <Brand onClick={closeMenu} />
+
         <button
+          ref={menuButtonRef}
           type="button"
           onClick={() => setIsMenuOpen((open) => !open)}
           aria-expanded={isMenuOpen}
           aria-controls="mobile-navigation"
-          className="inline-flex size-10 items-center justify-center rounded-lg border border-border text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          aria-label={
+            isMenuOpen ? "Close navigation menu" : "Open navigation menu"
+          }
+          className={cn(
+            "inline-flex size-10 shrink-0 items-center justify-center rounded-lg",
+            "border border-border bg-surface text-foreground",
+            "transition-colors hover:bg-background",
+            "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
+          )}
         >
-          <span className="sr-only">{isMenuOpen ? "Close menu" : "Open menu"}</span>
-          {isMenuOpen ? <X aria-hidden className="size-5" /> : <Menu aria-hidden className="size-5" />}
+          {isMenuOpen ? (
+            <X aria-hidden="true" className="size-5" />
+          ) : (
+            <Menu aria-hidden="true" className="size-5" />
+          )}
         </button>
-      </div>
+      </header>
 
-      {isMenuOpen ? (
-        <nav id="mobile-navigation" aria-label="Main" className="border-b border-border bg-surface p-3 lg:hidden">
-          <NavList pathname={pathname} onNavigate={() => setIsMenuOpen(false)} />
-        </nav>
-      ) : null}
+      {/* Mobile navigation */}
+      <nav
+        id="mobile-navigation"
+        aria-label="Main navigation"
+        hidden={!isMenuOpen}
+        className="border-b border-border bg-surface p-4 lg:hidden"
+      >
+        <p className="mb-3 px-3 text-xs font-semibold uppercase tracking-wider text-muted">
+          Navigation
+        </p>
 
-      <aside className="hidden w-64 shrink-0 flex-col gap-8 border-r border-border bg-surface p-5 lg:sticky lg:top-0 lg:flex lg:h-dvh">
+        <NavList pathname={pathname} onNavigate={closeMenu} />
+      </nav>
+
+      {/* Desktop sidebar */}
+      <aside className="hidden w-64 shrink-0 flex-col gap-8 border-r border-border bg-surface p-5 lg:sticky lg:top-0 lg:flex lg:h-dvh lg:overflow-y-auto">
         <Brand />
-        <nav aria-label="Main">
+
+        <nav aria-label="Main navigation">
+          <p className="mb-3 px-3 text-xs font-semibold uppercase tracking-wider text-muted">
+            Navigation
+          </p>
+
           <NavList pathname={pathname} />
         </nav>
       </aside>
