@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useSWRConfig } from "swr";
 import { clearAttempts } from "@/lib/attempts/attempt-repository";
+import { clearActivity } from "@/lib/gamification/activity-repository";
 import { buttonClasses } from "@/components/ui/button";
 
 export function ClearDataPanel() {
@@ -13,8 +14,9 @@ export function ClearDataPanel() {
   function handleClear() {
     try {
       clearAttempts();
+      clearActivity();
       void mutate(() => true);
-      setMessage("All attempts on this device have been removed.");
+      setMessage("All attempts and activity history on this device have been removed.");
     } catch {
       setMessage("Attempts could not be removed. Check that browser storage is available.");
     } finally {

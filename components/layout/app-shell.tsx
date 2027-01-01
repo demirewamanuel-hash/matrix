@@ -91,7 +91,7 @@ function GlobalToolbar() {
 
 export function AppShell({ children }: AppShellProps) {
   return (
-    <div className="flex min-h-dvh flex-col lg:flex-row">
+    <div className="flex min-h-dvh flex-col desktop-rail:lg:flex-row">
       {/* Skip navigation */}
       <a
         href="#main"
