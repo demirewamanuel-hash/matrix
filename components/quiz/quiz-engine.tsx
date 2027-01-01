@@ -4,6 +4,11 @@ import { useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { persistAttempt } from "@/hooks/use-attempts";
 import { recordQuestionAnswers } from "@/hooks/use-activity";
+import {
+  announceXpAward,
+  createXpAwardNotice,
+  readCurrentXpSnapshot,
+} from "@/lib/gamification/xp-award";
 import { QuestionCard } from "@/components/quiz/question-card";
 import { QuestionNavigator } from "@/components/quiz/question-navigator";
 import { QuizTimer } from "@/components/quiz/quiz-timer";
@@ -217,6 +222,8 @@ export function QuizEngine({
         selectedOptionId,
       });
 
+      await saveQueue.current.catch(() => undefined);
+      const xpBefore = readCurrentXpSnapshot();
       const latest = attemptRef.current;
 
       await saveChanges({
@@ -236,6 +243,13 @@ export function QuizEngine({
           correct: feedback.isCorrect,
         },
       ]).catch(() => undefined);
+
+      const award = createXpAwardNotice(xpBefore, readCurrentXpSnapshot(), {
+        title: feedback.isCorrect ? "Correct answer" : "Answer checked",
+        context: latest.contentTitle,
+      });
+
+      if (award) announceXpAward(award);
     } catch (error) {
       setErrorMessage(
         error instanceof Error
@@ -278,6 +292,8 @@ export function QuizEngine({
         result,
       };
 
+      const xpBefore = readCurrentXpSnapshot();
+
       await persistAttempt(completedAttempt);
 
       const answeredQuestions = result.review.flatMap((item) =>
@@ -296,6 +312,13 @@ export function QuizEngine({
       );
 
       await recordQuestionAnswers(answeredQuestions).catch(() => undefined);
+
+      const award = createXpAwardNotice(xpBefore, readCurrentXpSnapshot(), {
+        title: current.mode === "exam" ? "Exam submitted" : "Quiz completed",
+        context: current.contentTitle,
+      });
+
+      if (award) announceXpAward(award);
 
       attemptRef.current = completedAttempt;
       setAttempt(completedAttempt);

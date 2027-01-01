@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { AppShell } from "@/components/layout/app-shell";
+import { XpNotificationProvider } from "@/components/notifications/xp-notification-provider";
 import { ThemeProvider } from "@/components/theme-provider";
 import "katex/dist/katex.min.css";
 import "./globals.css";
@@ -24,7 +25,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en" className="bg-background" suppressHydrationWarning>
       <body className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased`}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
-          <AppShell>{children}</AppShell>
+          <XpNotificationProvider>
+            <AppShell>{children}</AppShell>
+          </XpNotificationProvider>
         </ThemeProvider>
       </body>
     </html>
