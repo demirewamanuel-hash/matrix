@@ -111,15 +111,17 @@ function NavList({
 export function AppNav() {
   const pathname = usePathname();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [menuPathname, setMenuPathname] = useState(pathname);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
+
+  if (menuPathname !== pathname) {
+    setMenuPathname(pathname);
+    setIsMenuOpen(false);
+  }
 
   function closeMenu() {
     setIsMenuOpen(false);
   }
-
-  useEffect(() => {
-    closeMenu();
-  }, [pathname]);
 
   useEffect(() => {
     if (!isMenuOpen) return;
@@ -140,59 +142,72 @@ export function AppNav() {
 
   return (
     <>
-      {/* Mobile header */}
-      <header className="flex h-16 shrink-0 items-center justify-between border-b border-border bg-surface px-4 lg:hidden">
-        <Brand onClick={closeMenu} />
-
-        <button
-          ref={menuButtonRef}
-          type="button"
-          onClick={() => setIsMenuOpen((open) => !open)}
-          aria-expanded={isMenuOpen}
-          aria-controls="mobile-navigation"
-          aria-label={
-            isMenuOpen ? "Close navigation menu" : "Open navigation menu"
-          }
-          className={cn(
-            "inline-flex size-10 shrink-0 items-center justify-center rounded-lg",
-            "border border-border bg-surface text-foreground",
-            "transition-colors hover:bg-background",
-            "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
-          )}
-        >
-          {isMenuOpen ? (
-            <X aria-hidden="true" className="size-5" />
-          ) : (
-            <Menu aria-hidden="true" className="size-5" />
-          )}
-        </button>
-      </header>
-
       {/* Mobile navigation */}
-      <nav
-        id="mobile-navigation"
-        aria-label="Main navigation"
-        hidden={!isMenuOpen}
-        className="border-b border-border bg-surface p-4 lg:hidden"
-      >
-        <p className="mb-3 px-3 text-xs font-semibold uppercase tracking-wider text-muted">
-          Navigation
-        </p>
+      <div className="relative z-30 lg:hidden">
+        <header className="flex h-16 shrink-0 items-center justify-between border-b border-border bg-surface px-4">
+          <Brand onClick={closeMenu} />
 
-        <NavList pathname={pathname} onNavigate={closeMenu} />
-      </nav>
+          <button
+            ref={menuButtonRef}
+            type="button"
+            onClick={() => setIsMenuOpen((open) => !open)}
+            aria-expanded={isMenuOpen}
+            aria-controls="mobile-navigation"
+            aria-label={
+              isMenuOpen ? "Close navigation menu" : "Open navigation menu"
+            }
+            className={cn(
+              "inline-flex size-11 shrink-0 items-center justify-center rounded-lg",
+              "border border-border bg-surface text-foreground",
+              "transition-colors hover:bg-background",
+              "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
+            )}
+          >
+            {isMenuOpen ? (
+              <X aria-hidden="true" className="size-5" />
+            ) : (
+              <Menu aria-hidden="true" className="size-5" />
+            )}
+          </button>
+        </header>
 
-      {/* Desktop sidebar */}
-      <aside className="hidden w-64 shrink-0 flex-col gap-8 border-r border-border bg-surface p-5 lg:sticky lg:top-0 lg:flex lg:h-dvh lg:overflow-y-auto">
-        <Brand />
+        {isMenuOpen ? (
+          <button
+            type="button"
+            tabIndex={-1}
+            aria-hidden="true"
+            onClick={closeMenu}
+            className="fixed inset-0 top-16 z-0 cursor-default bg-foreground/30"
+          />
+        ) : null}
 
-        <nav aria-label="Main navigation">
+        <nav
+          id="mobile-navigation"
+          aria-label="Main navigation"
+          hidden={!isMenuOpen}
+          className="absolute inset-x-0 top-full z-10 max-h-[calc(100dvh-4rem)] overflow-y-auto border-b border-border bg-surface p-4 shadow-lg"
+        >
           <p className="mb-3 px-3 text-xs font-semibold uppercase tracking-wider text-muted">
             Navigation
           </p>
 
-          <NavList pathname={pathname} />
+          <NavList pathname={pathname} onNavigate={closeMenu} />
         </nav>
+      </div>
+
+      {/* Desktop sidebar: the column fills the full page height while its content sticks to the viewport */}
+      <aside className="hidden w-64 shrink-0 border-r border-border bg-surface lg:block">
+        <div className="sticky top-0 flex h-dvh flex-col gap-8 overflow-y-auto p-5">
+          <Brand />
+
+          <nav aria-label="Main navigation">
+            <p className="mb-3 px-3 text-xs font-semibold uppercase tracking-wider text-muted">
+              Navigation
+            </p>
+
+            <NavList pathname={pathname} />
+          </nav>
+        </div>
       </aside>
     </>
   );

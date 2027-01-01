@@ -5,6 +5,11 @@ import { useMemo } from "react";
 import { useAttempts } from "@/hooks/use-attempts";
 import { useActivityEvents } from "@/hooks/use-activity";
 import {
+  persistGoalTargets,
+  useGoalTargets,
+} from "@/hooks/use-goal-targets";
+import { DEFAULT_DAILY_GOAL_TARGETS } from "@/lib/gamification/daily-goals";
+import {
   buildDashboardSummary,
   type DashboardSubject,
   type DashboardTotals,
@@ -19,6 +24,7 @@ import { OverviewStats } from "@/components/dashboard/overview-stats";
 import { RecentActivity } from "@/components/dashboard/recent-activity";
 import { StreakCard } from "@/components/dashboard/streak-card";
 import { SubjectProgressCard } from "@/components/dashboard/subject-progress-card";
+import { WeeklyXpCard } from "@/components/dashboard/weekly-xp-card";
 
 type DashboardViewProps = {
   totals: DashboardTotals;
@@ -28,6 +34,8 @@ type DashboardViewProps = {
 export function DashboardView({ totals, subjects }: DashboardViewProps) {
   const { data: attempts, error: attemptsError } = useAttempts();
   const { data: events, error: activityError } = useActivityEvents();
+  const { data: goalTargets } = useGoalTargets();
+  const activeTargets = goalTargets ?? DEFAULT_DAILY_GOAL_TARGETS;
 
   const snapshot = useMemo(() => {
     if (!attempts || !events) return null;
@@ -35,9 +43,16 @@ export function DashboardView({ totals, subjects }: DashboardViewProps) {
     const now = new Date();
     return {
       now,
-      summary: buildDashboardSummary({ attempts, events, totals, subjects, now }),
+      summary: buildDashboardSummary({
+        attempts,
+        events,
+        totals,
+        subjects,
+        now,
+        goalTargets: activeTargets,
+      }),
     };
-  }, [attempts, events, totals, subjects]);
+  }, [attempts, events, totals, subjects, activeTargets]);
 
   if (attemptsError || activityError) {
     return (
@@ -76,10 +91,17 @@ export function DashboardView({ totals, subjects }: DashboardViewProps) {
 
       <OverviewStats stats={summary.stats} />
 
-      <div className="grid gap-4 md:grid-cols-2">
+      <div className="grid gap-4 lg:grid-cols-3">
         <StreakCard streak={summary.streak} />
-        <DailyGoalsCard goals={summary.dailyGoals} />
+        <div className="lg:col-span-2">
+          <DailyGoalsCard
+            goals={summary.dailyGoals}
+            onSaveTargets={persistGoalTargets}
+          />
+        </div>
       </div>
+
+      <WeeklyXpCard weeklyXp={summary.weeklyXp} />
 
       <AchievementsCard
         achievements={summary.achievements}

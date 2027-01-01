@@ -6,6 +6,7 @@ import {
 import {
   summarizeDailyGoals,
   type DailyGoalSummary,
+  type DailyGoalTargets,
 } from "@/lib/gamification/daily-goals";
 import {
   attemptActivityTime,
@@ -18,6 +19,10 @@ import {
   type TopicCompletion,
 } from "@/lib/gamification/learning-activity";
 import { summarizeStreak, type StreakSummary } from "@/lib/gamification/streak";
+import {
+  summarizeWeeklyXp,
+  type WeeklyXpSummary,
+} from "@/lib/gamification/weekly-xp";
 import {
   calculateXpBreakdown,
   summarizeLevel,
@@ -82,6 +87,7 @@ export type DashboardSummary = {
   level: LevelSummary;
   streak: StreakSummary;
   dailyGoals: DailyGoalSummary;
+  weeklyXp: WeeklyXpSummary;
   achievements: AchievementProgress[];
   earnedAchievementCount: number;
   continueSession: ContinueSession | null;
@@ -95,6 +101,7 @@ type BuildSummaryInput = {
   totals: DashboardTotals;
   subjects: readonly DashboardSubject[];
   now?: Date;
+  goalTargets?: DailyGoalTargets;
 };
 
 function percentage(part: number, whole: number): number {
@@ -259,6 +266,7 @@ export function buildDashboardSummary({
   totals,
   subjects,
   now = new Date(),
+  goalTargets,
 }: BuildSummaryInput): DashboardSummary {
   const gradedAnswers = collectGradedAnswers(attempts, events);
   const topicCompletions = collectTopicCompletions(attempts);
@@ -272,7 +280,13 @@ export function buildDashboardSummary({
   );
   const level = summarizeLevel(xp.total);
   const streak = summarizeStreak(attempts, gradedAnswers, now);
-  const dailyGoals = summarizeDailyGoals(attempts, gradedAnswers, now);
+  const dailyGoals = summarizeDailyGoals(
+    attempts,
+    gradedAnswers,
+    now,
+    goalTargets,
+  );
+  const weeklyXp = summarizeWeeklyXp(attempts, events, now);
   const achievements = buildAchievements({
     topicCompletions,
     gradedAnswers,
@@ -318,6 +332,7 @@ export function buildDashboardSummary({
     level,
     streak,
     dailyGoals,
+    weeklyXp,
     achievements,
     earnedAchievementCount: achievements.filter(
       (achievement) => achievement.earned,

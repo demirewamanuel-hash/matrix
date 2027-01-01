@@ -5,10 +5,20 @@ import {
 import { isoToLocalDayKey, localDayKey } from "@/lib/gamification/time";
 import type { QuizAttempt } from "@/types/attempt";
 
-export const DAILY_GOAL_TARGETS = {
+export type DailyGoalTargets = {
+  questions: number;
+  topics: number;
+};
+
+export const DAILY_GOAL_LIMITS = {
+  questions: { min: 1, max: 100 },
+  topics: { min: 1, max: 10 },
+} as const;
+
+export const DEFAULT_DAILY_GOAL_TARGETS: DailyGoalTargets = {
   questions: 10,
   topics: 1,
-} as const;
+};
 
 export type GoalProgress = {
   completed: number;
@@ -40,6 +50,7 @@ export function summarizeDailyGoals(
   attempts: readonly QuizAttempt[],
   gradedAnswers: readonly GradedAnswer[],
   now: Date = new Date(),
+  targets: DailyGoalTargets = DEFAULT_DAILY_GOAL_TARGETS,
 ): DailyGoalSummary {
   const todayKey = localDayKey(now);
 
@@ -58,11 +69,8 @@ export function summarizeDailyGoals(
       .map((attempt) => attempt.contentId),
   );
 
-  const questions = toGoalProgress(questionsToday, DAILY_GOAL_TARGETS.questions);
-  const topics = toGoalProgress(
-    completedTopicsToday.size,
-    DAILY_GOAL_TARGETS.topics,
-  );
+  const questions = toGoalProgress(questionsToday, targets.questions);
+  const topics = toGoalProgress(completedTopicsToday.size, targets.topics);
 
   return { questions, topics, allMet: questions.met && topics.met };
 }

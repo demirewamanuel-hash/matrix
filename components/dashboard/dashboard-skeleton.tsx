@@ -32,10 +32,12 @@ export function DashboardSkeleton() {
 
       <SkeletonBlock className="h-20" />
 
-      <div className="grid gap-4 md:grid-cols-2">
-        <SkeletonBlock className="h-48" />
-        <SkeletonBlock className="h-48" />
+      <div className="grid gap-4 lg:grid-cols-3">
+        <SkeletonBlock className="h-52" />
+        <SkeletonBlock className="h-52 lg:col-span-2" />
       </div>
+
+      <SkeletonBlock className="h-64" />
 
       <div className="space-y-4">
         <SkeletonBlock className="h-6 w-40 rounded-md" />

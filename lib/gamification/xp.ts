@@ -3,6 +3,7 @@ import type {
   GradedAnswer,
   TopicCompletion,
 } from "@/lib/gamification/learning-activity";
+import { isoToLocalDayKey } from "@/lib/gamification/time";
 
 /*
  * XP is always derived from graded learning activity, never stored as a
@@ -28,45 +29,114 @@ export type XpBreakdown = {
   gradedAnswers: number;
 };
 
-export function calculateXpBreakdown(
+type XpContribution = {
+  kind: "topic" | "exam" | "question";
+  at: string;
+  amount: number;
+};
+
+/*
+ * Inputs are expected in chronological order (as produced by the activity
+ * collectors) so the first graded answer and first completion receive the XP.
+ */
+function collectXpContributions(
   topicCompletions: readonly TopicCompletion[],
   examCompletions: readonly ExamCompletion[],
   gradedAnswers: readonly GradedAnswer[],
-): XpBreakdown {
-  const seenQuestions = new Set<string>();
-  let questionsXp = 0;
+): XpContribution[] {
+  const contributions: XpContribution[] = [];
 
+  const seenQuestions = new Set<string>();
   for (const answer of gradedAnswers) {
     const questionKey = `${answer.contentId}:${answer.questionId}`;
     const isFirstGradedAttempt = !seenQuestions.has(questionKey);
     seenQuestions.add(questionKey);
 
-    if (isFirstGradedAttempt) {
-      questionsXp += answer.correct
+    const amount = isFirstGradedAttempt
+      ? answer.correct
         ? XP_RULES.firstCorrectAnswer
-        : XP_RULES.firstIncorrectAnswer;
-    } else {
-      questionsXp += answer.correct
+        : XP_RULES.firstIncorrectAnswer
+      : answer.correct
         ? XP_RULES.repeatCorrectAnswer
         : XP_RULES.repeatIncorrectAnswer;
-    }
+
+    contributions.push({ kind: "question", at: answer.at, amount });
   }
 
-  const uniqueExams = new Set(examCompletions.map((exam) => exam.examId));
-  const uniqueTopics = new Set(topicCompletions.map((topic) => topic.contentId));
+  const seenTopics = new Set<string>();
+  for (const topic of topicCompletions) {
+    if (seenTopics.has(topic.contentId)) continue;
+    seenTopics.add(topic.contentId);
+    contributions.push({
+      kind: "topic",
+      at: topic.completedAt,
+      amount: XP_RULES.topicCompleted,
+    });
+  }
 
-  const topics = uniqueTopics.size * XP_RULES.topicCompleted;
-  const exams = uniqueExams.size * XP_RULES.examCompleted;
+  const seenExams = new Set<string>();
+  for (const exam of examCompletions) {
+    if (seenExams.has(exam.examId)) continue;
+    seenExams.add(exam.examId);
+    contributions.push({
+      kind: "exam",
+      at: exam.completedAt,
+      amount: XP_RULES.examCompleted,
+    });
+  }
+
+  return contributions;
+}
+
+export function calculateXpBreakdown(
+  topicCompletions: readonly TopicCompletion[],
+  examCompletions: readonly ExamCompletion[],
+  gradedAnswers: readonly GradedAnswer[],
+): XpBreakdown {
+  const totals = { topic: 0, exam: 0, question: 0 };
+  for (const contribution of collectXpContributions(
+    topicCompletions,
+    examCompletions,
+    gradedAnswers,
+  )) {
+    totals[contribution.kind] += contribution.amount;
+  }
 
   return {
-    total: topics + questionsXp + exams,
-    topics,
-    questions: questionsXp,
-    exams,
-    topicsCompleted: uniqueTopics.size,
-    examsCompleted: uniqueExams.size,
+    total: totals.topic + totals.question + totals.exam,
+    topics: totals.topic,
+    questions: totals.question,
+    exams: totals.exam,
+    topicsCompleted: new Set(topicCompletions.map((topic) => topic.contentId))
+      .size,
+    examsCompleted: new Set(examCompletions.map((exam) => exam.examId)).size,
     gradedAnswers: gradedAnswers.length,
   };
+}
+
+/*
+ * Same XP rules as calculateXpBreakdown, bucketed by local calendar day so
+ * weekly charts always add up to the total XP shown on the level card.
+ */
+export function calculateXpByDay(
+  topicCompletions: readonly TopicCompletion[],
+  examCompletions: readonly ExamCompletion[],
+  gradedAnswers: readonly GradedAnswer[],
+): Map<string, number> {
+  const xpByDay = new Map<string, number>();
+
+  for (const contribution of collectXpContributions(
+    topicCompletions,
+    examCompletions,
+    gradedAnswers,
+  )) {
+    const dayKey = isoToLocalDayKey(contribution.at);
+    if (!dayKey) continue;
+
+    xpByDay.set(dayKey, (xpByDay.get(dayKey) ?? 0) + contribution.amount);
+  }
+
+  return xpByDay;
 }
 
 const LEVEL_TITLES = [

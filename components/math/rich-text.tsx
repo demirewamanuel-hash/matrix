@@ -74,15 +74,16 @@ function renderBold(text: string) {
 export function RichText({ text, className }: RichTextProps) {
   const segments = parseMath(text);
 
+  /* Rendered with phrasing elements so RichText stays valid inside <p> and headings */
   return (
-    <div className={cn("min-w-0", className)}>
+    <span className={cn("min-w-0", className)}>
       {segments.map((segment, index) => {
         if (segment.type === "math") {
           if (segment.display) {
             return (
-              <div key={index} className="my-3 min-w-0">
+              <span key={index} className="my-3 block min-w-0">
                 <MathText tex={segment.value} display />
-              </div>
+              </span>
             );
           }
 
@@ -91,6 +92,6 @@ export function RichText({ text, className }: RichTextProps) {
 
         return <Fragment key={index}>{renderBold(segment.value)}</Fragment>;
       })}
-    </div>
+    </span>
   );
 }
