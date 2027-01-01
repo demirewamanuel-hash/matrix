@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Desktops (anything that is not a coarse pointer) get the icon rail; touch devices keep the drawer. */
+@custom-variant desktop-rail (@media not (pointer: coarse));
+
 :root {
   --background: #f6f7f4;
   --foreground: #1a2624;
