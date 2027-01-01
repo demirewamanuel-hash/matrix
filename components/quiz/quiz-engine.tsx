@@ -3,6 +3,7 @@
 import { useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { persistAttempt } from "@/hooks/use-attempts";
+import { recordQuestionAnswers } from "@/hooks/use-activity";
 import { QuestionCard } from "@/components/quiz/question-card";
 import { QuestionNavigator } from "@/components/quiz/question-navigator";
 import { QuizTimer } from "@/components/quiz/quiz-timer";
@@ -224,6 +225,17 @@ export function QuizEngine({
           [currentEntry.questionId]: feedback,
         },
       });
+
+      await recordQuestionAnswers([
+        {
+          attemptId: latest.id,
+          questionId: currentEntry.questionId,
+          subjectId: latest.subjectId,
+          contentId: latest.contentId,
+          mode: latest.mode,
+          correct: feedback.isCorrect,
+        },
+      ]).catch(() => undefined);
     } catch (error) {
       setErrorMessage(
         error instanceof Error
@@ -267,6 +279,23 @@ export function QuizEngine({
       };
 
       await persistAttempt(completedAttempt);
+
+      const answeredQuestions = result.review.flatMap((item) =>
+        item.isCorrect === null
+          ? []
+          : [
+              {
+                attemptId: current.id,
+                questionId: item.questionId,
+                subjectId: current.subjectId,
+                contentId: current.contentId,
+                mode: current.mode,
+                correct: item.isCorrect,
+              },
+            ],
+      );
+
+      await recordQuestionAnswers(answeredQuestions).catch(() => undefined);
 
       attemptRef.current = completedAttempt;
       setAttempt(completedAttempt);
