@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useRef } from "react";
+import { useEffect, useId, useRef, type CSSProperties } from "react";
 import { Award, X, Zap } from "lucide-react";
 
 import { Meter } from "@/components/dashboard/meter";
@@ -14,6 +14,93 @@ type XpRewardDialogProps = {
 
 function formatXp(value: number): string {
   return value.toLocaleString("en-GB");
+}
+
+const CELEBRATION_COLORS = [
+  "var(--accent)",
+  "var(--primary)",
+  "var(--success)",
+  "var(--accent)",
+] as const;
+
+const CELEBRATION_PARTICLES = Array.from({ length: 18 }, (_, index) => {
+  const angle = (index / 18) * Math.PI * 2;
+  const reach = index % 2 === 0 ? 108 : 68;
+
+  return {
+    id: index,
+    dx: Math.round(Math.cos(angle) * reach),
+    dy: Math.round(Math.sin(angle) * reach * 0.5),
+    rotation: (index % 2 === 0 ? 1 : -1) * (140 + index * 12),
+    delay: (index % 3) * 40,
+    color: CELEBRATION_COLORS[index % CELEBRATION_COLORS.length],
+    round: index % 3 === 0,
+  };
+});
+
+function LevelUpCelebration({ level, title }: { level: number; title: string }) {
+  return (
+    <div className="relative mt-5 overflow-hidden rounded-xl border border-accent/30 bg-accent/10">
+      <div
+        aria-hidden="true"
+        className="xp-confetti pointer-events-none absolute inset-0"
+      >
+        {CELEBRATION_PARTICLES.map((particle) => {
+          const width = particle.round ? 7 : 9;
+          const height = particle.round ? 7 : 5 + (particle.id % 3) * 2;
+
+          return (
+            <span
+              key={particle.id}
+              className={`xp-confetti-piece absolute left-1/2 top-1/2 ${
+                particle.round ? "rounded-full" : "rounded-[2px]"
+              }`}
+              style={
+                {
+                  width,
+                  height,
+                  marginLeft: -width / 2,
+                  marginTop: -height / 2,
+                  backgroundColor: particle.color,
+                  "--xp-dx": `${particle.dx}px`,
+                  "--xp-dy": `${particle.dy}px`,
+                  "--xp-rotation": `${particle.rotation}deg`,
+                  "--xp-delay": `${particle.delay}ms`,
+                } as CSSProperties
+              }
+            />
+          );
+        })}
+      </div>
+
+      <div className="relative flex items-center gap-3.5 p-4">
+        <span className="relative flex size-11 shrink-0 items-center justify-center">
+          <span
+            aria-hidden="true"
+            className="xp-level-halo pointer-events-none absolute inset-0 rounded-full border-2 border-accent"
+          />
+          <span
+            aria-hidden="true"
+            className="xp-level-halo pointer-events-none absolute inset-0 rounded-full border-2 border-primary"
+            style={{ animationDelay: "280ms" }}
+          />
+          <span className="xp-level-badge flex size-11 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-lg shadow-primary/25">
+            <Award aria-hidden="true" className="size-6" />
+          </span>
+        </span>
+
+        <div className="min-w-0 space-y-0.5">
+          <p className="text-xs font-semibold uppercase tracking-wider text-muted">
+            Level up
+          </p>
+          <p className="text-base font-semibold leading-6 text-foreground">
+            Level {level}
+            <span className="font-normal text-muted"> · {title}</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  );
 }
 
 export function XpRewardDialog({ notice, onDismiss }: XpRewardDialogProps) {
@@ -54,7 +141,7 @@ export function XpRewardDialog({ notice, onDismiss }: XpRewardDialogProps) {
       }}
       className="m-auto max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-sm overflow-y-auto rounded-2xl border border-border bg-surface p-0 text-foreground shadow-2xl backdrop:bg-foreground/40 backdrop:backdrop-blur-sm"
     >
-      <div className="relative p-5 sm:p-6">
+      <div className="xp-dialog-content relative p-5 sm:p-6">
         <button
           type="button"
           onClick={onDismiss}
@@ -113,18 +200,12 @@ export function XpRewardDialog({ notice, onDismiss }: XpRewardDialogProps) {
           </ul>
         ) : null}
 
-        {/* Level up notice */}
+        {/* Level up celebration */}
         {notice.leveledUp ? (
-          <div className="mt-5 flex items-center gap-3 rounded-xl border border-accent/30 bg-accent/10 p-3.5">
-            <Award aria-hidden="true" className="size-5 shrink-0 text-accent" />
-            <p className="text-sm font-semibold leading-5 text-foreground">
-              Level up! You reached Level {notice.level.level}
-              <span className="font-normal text-muted">
-                {" "}
-                · {notice.level.title}
-              </span>
-            </p>
-          </div>
+          <LevelUpCelebration
+            level={notice.level.level}
+            title={notice.level.title}
+          />
         ) : null}
 
         {/* Level progress */}

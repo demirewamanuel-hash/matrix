@@ -65,3 +65,85 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans);
 }
+
+/* XP reward dialog motion: a quiet entrance, then a level-up burst. */
+@keyframes xp-dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes xp-level-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.5) rotate(-16deg);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(1.16) rotate(5deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes xp-level-halo {
+  0% {
+    opacity: 0.55;
+    transform: scale(0.7);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.6);
+  }
+}
+
+@keyframes xp-confetti-burst {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(0deg) scale(0.4);
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--xp-dx, 0), var(--xp-dy, 0))
+      rotate(var(--xp-rotation, 90deg)) scale(1);
+  }
+}
+
+.xp-dialog-content {
+  animation: xp-dialog-in 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.xp-level-badge {
+  animation: xp-level-pop 560ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.xp-level-halo {
+  animation: xp-level-halo 1100ms ease-out both;
+}
+
+.xp-confetti-piece {
+  animation: xp-confetti-burst 950ms cubic-bezier(0.16, 0.75, 0.32, 1) both;
+  animation-delay: var(--xp-delay, 0ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xp-dialog-content,
+  .xp-level-badge,
+  .xp-level-halo {
+    animation: none;
+  }
+
+  .xp-confetti {
+    display: none;
+  }
+}
