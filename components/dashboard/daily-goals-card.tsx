@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import {
   CheckCircle2,
@@ -17,6 +18,7 @@ import {
   type DailyGoalTargets,
   type GoalProgress,
 } from "@/lib/gamification/daily-goals";
+import { RuleHint } from "@/components/gamification/rule-hint";
 import { Meter } from "@/components/dashboard/meter";
 
 const actionButtonBase =
@@ -172,7 +174,7 @@ export function DailyGoalsCard({ goals, onSaveTargets }: DailyGoalsCardProps) {
     goals.questions.target === 1 ? "question" : "questions"
   } and ${goals.topics.target} ${
     goals.topics.target === 1 ? "topic" : "topics"
-  } today. Checked practice and submitted work count.`;
+  } today. Each question counts once per day, and a topic counts when you submit every question.`;
 
   return (
     <section
@@ -182,10 +184,30 @@ export function DailyGoalsCard({ goals, onSaveTargets }: DailyGoalsCardProps) {
       <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
         <h2
           id="goals-heading"
-          className="flex items-center gap-2 text-sm font-medium text-muted"
+          className="flex items-center gap-1.5 text-sm font-medium text-muted"
         >
           <Target aria-hidden="true" className="size-4" />
           Today&apos;s goals
+          <RuleHint label="How daily goals are counted">
+            <p>
+              Questions counts each different question graded today once, even
+              if you answer it again in another attempt. Checked practice
+              answers and answers in submitted quizzes or exams all count.
+            </p>
+            <p className="mt-2">
+              Topics counts topics submitted today with every question answered.
+              Both goals use your device&apos;s local calendar day and reset at
+              midnight. Meeting them does not award XP.
+            </p>
+            <p className="mt-2 text-muted">
+              <Link
+                href="/gamification"
+                className="font-semibold text-primary underline-offset-2 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              >
+                How it works
+              </Link>
+            </p>
+          </RuleHint>
         </h2>
 
         {isEditing ? null : (

@@ -2,22 +2,19 @@ import {
   attemptActivityTime,
   type GradedAnswer,
 } from "@/lib/gamification/learning-activity";
+import {
+  DAILY_GOAL_LIMITS,
+  DEFAULT_DAILY_GOAL_TARGETS,
+  isTopicCompleted,
+} from "@/lib/gamification/rules";
 import { isoToLocalDayKey, localDayKey } from "@/lib/gamification/time";
 import type { QuizAttempt } from "@/types/attempt";
+
+export { DAILY_GOAL_LIMITS, DEFAULT_DAILY_GOAL_TARGETS };
 
 export type DailyGoalTargets = {
   questions: number;
   topics: number;
-};
-
-export const DAILY_GOAL_LIMITS = {
-  questions: { min: 1, max: 100 },
-  topics: { min: 1, max: 10 },
-} as const;
-
-export const DEFAULT_DAILY_GOAL_TARGETS: DailyGoalTargets = {
-  questions: 10,
-  topics: 1,
 };
 
 export type GoalProgress = {
@@ -54,16 +51,18 @@ export function summarizeDailyGoals(
 ): DailyGoalSummary {
   const todayKey = localDayKey(now);
 
-  const questionsToday = gradedAnswers.filter(
-    (answer) => isoToLocalDayKey(answer.at) === todayKey,
-  ).length;
+  /* Each distinct question counts once per local day, even if it is re-answered. */
+  const questionsToday = new Set(
+    gradedAnswers
+      .filter((answer) => isoToLocalDayKey(answer.at) === todayKey)
+      .map((answer) => `${answer.contentId}:${answer.questionId}`),
+  ).size;
 
   const completedTopicsToday = new Set(
     attempts
       .filter(
         (attempt) =>
-          attempt.mode === "study" &&
-          attempt.status === "completed" &&
+          isTopicCompleted(attempt) &&
           isoToLocalDayKey(attemptActivityTime(attempt)) === todayKey,
       )
       .map((attempt) => attempt.contentId),

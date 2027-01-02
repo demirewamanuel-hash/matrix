@@ -1,5 +1,7 @@
+import Link from "next/link";
 import { BarChart3, Zap } from "lucide-react";
 
+import { RuleHint } from "@/components/gamification/rule-hint";
 import { cn } from "@/lib/utils/cn";
 import type {
   WeeklyXpDay,
@@ -35,10 +37,29 @@ export function WeeklyXpCard({ weeklyXp }: WeeklyXpCardProps) {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h2
           id="weekly-xp-heading"
-          className="flex items-center gap-2 text-sm font-medium text-muted"
+          className="flex items-center gap-1.5 text-sm font-medium text-muted"
         >
           <BarChart3 aria-hidden="true" className="size-4" />
           Weekly XP
+          <RuleHint label="How weekly XP is counted">
+            <p>
+              XP is credited to the local day each answer was graded or each
+              qualifying quiz or exam was submitted. The week runs Monday to
+              Sunday and uses the same XP rules as your level card.
+            </p>
+            <p className="mt-2">
+              Opening a page, re-checking the same question in one attempt, or
+              revisiting results never adds XP.
+            </p>
+            <p className="mt-2 text-muted">
+              <Link
+                href="/gamification"
+                className="font-semibold text-primary underline-offset-2 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              >
+                How it works
+              </Link>
+            </p>
+          </RuleHint>
         </h2>
 
         <div className="flex flex-wrap items-center gap-3">

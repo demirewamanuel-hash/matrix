@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Flame } from "lucide-react";
+import { CircleHelp, Flame } from "lucide-react";
 
 import { buttonClasses } from "@/components/ui/button";
 import { formatLongDate } from "@/lib/utils/format";
@@ -78,6 +78,11 @@ export function DashboardHeader({ summary, now }: DashboardHeaderProps) {
 
         <Link href="/exam-practice" className={buttonClasses("secondary")}>
           Take an exam
+        </Link>
+
+        <Link href="/gamification" className={buttonClasses("ghost")}>
+          <CircleHelp aria-hidden="true" className="size-4" />
+          How it works
         </Link>
       </div>
     </header>
