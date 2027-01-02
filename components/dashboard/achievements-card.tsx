@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   Award,
   BookOpenCheck,
@@ -13,6 +14,7 @@ import {
 
 import { cn } from "@/lib/utils/cn";
 import { formatShortDate } from "@/lib/utils/format";
+import { RuleHint } from "@/components/gamification/rule-hint";
 import { Meter } from "@/components/dashboard/meter";
 import type {
   AchievementId,
@@ -113,10 +115,31 @@ export function AchievementsCard({
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h2
           id="achievements-heading"
-          className="flex items-center gap-2 text-lg font-semibold text-foreground"
+          className="flex items-center gap-1.5 text-lg font-semibold text-foreground"
         >
           <Award aria-hidden="true" className="size-5 text-muted" />
           Achievements
+          <RuleHint label="How achievements unlock">
+            <p>
+              Achievements unlock automatically from your graded work and stay
+              earned once unlocked. Each checked practice answer and each answer
+              in a submitted quiz or exam counts as a graded answer, so repeated
+              attempts count again for the question milestones.
+            </p>
+            <p className="mt-2">
+              Topic achievements count different topics completed with every
+              question answered. Perfect Score needs every question answered and
+              all of them correct. Achievements do not award XP.
+            </p>
+            <p className="mt-2 text-muted">
+              <Link
+                href="/gamification"
+                className="font-semibold text-primary underline-offset-2 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              >
+                How it works
+              </Link>
+            </p>
+          </RuleHint>
         </h2>
 
         <span className="text-sm tabular-nums text-muted">

@@ -1,7 +1,4 @@
-import {
-  attemptActivityTime,
-  type GradedAnswer,
-} from "@/lib/gamification/learning-activity";
+import type { GradedAnswer } from "@/lib/gamification/learning-activity";
 import {
   WEEKDAY_LONG,
   WEEKDAY_SHORT,
@@ -13,7 +10,6 @@ import {
   parseLocalDayKey,
   startOfLocalDay,
 } from "@/lib/gamification/time";
-import type { QuizAttempt } from "@/types/attempt";
 
 export type StreakRun = {
   length: number;
@@ -40,11 +36,12 @@ export type StreakSummary = {
 };
 
 /*
- * A study day is any local calendar day with real learning activity:
- * a graded answer, a completed attempt, or a practice attempt with answers.
+ * A study day is a local calendar day with at least one question graded:
+ * a checked practice answer, or an answer included in a submitted attempt.
+ * Selecting options without checking them, opening notes, and submitting
+ * with no answers do not count.
  */
 export function collectStudyDayKeys(
-  attempts: readonly QuizAttempt[],
   gradedAnswers: readonly GradedAnswer[],
 ): Set<string> {
   const dayKeys = new Set<string>();
@@ -54,27 +51,10 @@ export function collectStudyDayKeys(
     if (key) dayKeys.add(key);
   }
 
-  for (const attempt of attempts) {
-    if (attempt.status === "completed") {
-      const key = isoToLocalDayKey(attemptActivityTime(attempt));
-      if (key) dayKeys.add(key);
-      continue;
-    }
-
-    const hasAnsweredQuestion = Object.values(attempt.answers).some(
-      (value) => value !== null,
-    );
-    if (!hasAnsweredQuestion) continue;
-
-    const key = isoToLocalDayKey(attempt.startedAt);
-    if (key) dayKeys.add(key);
-  }
-
   return dayKeys;
 }
 
 export function summarizeStreak(
-  attempts: readonly QuizAttempt[],
   gradedAnswers: readonly GradedAnswer[],
   now: Date = new Date(),
 ): StreakSummary {
@@ -82,9 +62,7 @@ export function summarizeStreak(
   const todayKey = localDayKey(today);
 
   const activeDayKeys = new Set(
-    [...collectStudyDayKeys(attempts, gradedAnswers)].filter(
-      (key) => key <= todayKey,
-    ),
+    [...collectStudyDayKeys(gradedAnswers)].filter((key) => key <= todayKey),
   );
 
   const studiedToday = activeDayKeys.has(todayKey);

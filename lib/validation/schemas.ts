@@ -249,6 +249,7 @@ export const quizAttemptSchema = z.object({
   contentTitle: nonEmptyText,
   subjectId: contentIdSchema,
   status: z.enum(["in_progress", "completed"]),
+  rulesVersion: z.number().int().min(1).optional(),
   questionOrder: z
     .array(
       z.object({

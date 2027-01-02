@@ -4,6 +4,7 @@ import { useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { persistAttempt } from "@/hooks/use-attempts";
 import { recordQuestionAnswers } from "@/hooks/use-activity";
+import { GAMIFICATION_RULES_VERSION } from "@/lib/gamification/rules";
 import {
   announceXpAward,
   createXpAwardNotice,
@@ -288,6 +289,7 @@ export function QuizEngine({
       const completedAttempt: QuizAttempt = {
         ...current,
         status: "completed",
+        rulesVersion: GAMIFICATION_RULES_VERSION,
         submittedAt,
         result,
       };
@@ -486,6 +488,7 @@ export function QuizEngine({
       {showConfirm ? (
         <SubmitConfirmation
           mode={attempt.mode}
+          totalQuestions={total}
           unansweredCount={unansweredCount}
           markedCount={markedCount}
           isPending={isSubmitting}

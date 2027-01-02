@@ -1,3 +1,4 @@
+import { GAMIFICATION_RULES_VERSION } from "@/lib/gamification/rules";
 import { buildQuestionOrder } from "@/lib/quiz/randomize";
 import type { ExamSettings, QuizAttempt } from "@/types/attempt";
 import type { PublicQuestion } from "@/types/question";
@@ -27,6 +28,7 @@ export function createAttempt(input: CreateAttemptInput, now: Date = new Date())
     contentTitle: input.contentTitle,
     subjectId: input.subjectId,
     status: "in_progress",
+    rulesVersion: GAMIFICATION_RULES_VERSION,
     questionOrder,
     answers: Object.fromEntries(questionOrder.map((entry) => [entry.questionId, null])),
     feedback: {},

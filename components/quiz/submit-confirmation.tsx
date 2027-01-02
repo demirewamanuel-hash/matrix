@@ -8,6 +8,7 @@ import type { QuizAttempt } from "@/types/attempt";
 
 type SubmitConfirmationProps = {
   mode: QuizAttempt["mode"];
+  totalQuestions: number;
   unansweredCount: number;
   markedCount: number;
   isPending: boolean;
@@ -17,6 +18,7 @@ type SubmitConfirmationProps = {
 
 export function SubmitConfirmation({
   mode,
+  totalQuestions,
   unansweredCount,
   markedCount,
   isPending,
@@ -29,6 +31,15 @@ export function SubmitConfirmation({
   const isExam = mode === "exam";
   const hasUnanswered = unansweredCount > 0;
   const hasMarked = markedCount > 0;
+  const isBlankSubmission = totalQuestions > 0 && unansweredCount === totalQuestions;
+
+  const ruleNote = isExam
+    ? isBlankSubmission
+      ? "This exam has no answers, so it will be recorded but will not count as a completed exam and will earn no XP."
+      : "Submitting counts as completing this exam the first time, plus XP for each answered question."
+    : hasUnanswered
+      ? "Unanswered questions mean this quiz will not complete the topic or earn the topic XP."
+      : "Every question is answered, so submitting completes the topic and earns the topic XP the first time.";
 
   return (
     <div
@@ -104,12 +115,16 @@ export function SubmitConfirmation({
         </div>
 
         {/* Submission warning */}
-        <p className="text-sm leading-6 text-muted">
-          {hasUnanswered
-            ? "You still have unanswered questions. You can return and complete them before submitting."
-            : "All questions have been answered."}{" "}
-          Your answers will be locked after submission.
-        </p>
+        <div className="space-y-2">
+          <p className="text-sm leading-6 text-muted">
+            {hasUnanswered
+              ? "You still have unanswered questions. You can return and complete them before submitting."
+              : "All questions have been answered."}{" "}
+            Your answers will be locked after submission.
+          </p>
+
+          <p className="text-sm leading-6 text-foreground">{ruleNote}</p>
+        </div>
 
         {/* Actions */}
         <div className="flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">

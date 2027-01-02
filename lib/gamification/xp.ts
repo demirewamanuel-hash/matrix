@@ -3,6 +3,11 @@ import type {
   GradedAnswer,
   TopicCompletion,
 } from "@/lib/gamification/learning-activity";
+import {
+  LEVEL_TITLES,
+  XP_RULES,
+  xpThresholdForLevel,
+} from "@/lib/gamification/rules";
 import { isoToLocalDayKey } from "@/lib/gamification/time";
 
 /*
@@ -10,14 +15,7 @@ import { isoToLocalDayKey } from "@/lib/gamification/time";
  * separate counter. First-time answers are worth more than repeats so
  * redoing the same easy question cannot inflate progress.
  */
-export const XP_RULES = {
-  topicCompleted: 50,
-  examCompleted: 40,
-  firstCorrectAnswer: 10,
-  firstIncorrectAnswer: 3,
-  repeatCorrectAnswer: 3,
-  repeatIncorrectAnswer: 1,
-} as const;
+export { XP_RULES, xpThresholdForLevel };
 
 export type XpBreakdown = {
   total: number;
@@ -137,25 +135,6 @@ export function calculateXpByDay(
   }
 
   return xpByDay;
-}
-
-const LEVEL_TITLES = [
-  "Beginner",
-  "Learner",
-  "Practitioner",
-  "Achiever",
-  "Scholar",
-  "Strategist",
-  "Specialist",
-  "Master",
-  "Expert",
-  "Grandmaster",
-] as const;
-
-/* Level 1 starts at 0 XP and each level costs 100 XP more than the previous. */
-export function xpThresholdForLevel(level: number): number {
-  const index = Math.max(1, level) - 1;
-  return (100 * index * (index + 1)) / 2;
 }
 
 export type LevelSummary = {

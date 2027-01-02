@@ -279,7 +279,7 @@ export function buildDashboardSummary({
     gradedAnswers,
   );
   const level = summarizeLevel(xp.total);
-  const streak = summarizeStreak(attempts, gradedAnswers, now);
+  const streak = summarizeStreak(gradedAnswers, now);
   const dailyGoals = summarizeDailyGoals(
     attempts,
     gradedAnswers,

@@ -2,6 +2,11 @@ import {
   questionActivityKey,
   type QuestionAnsweredEvent,
 } from "@/lib/gamification/activity-log";
+import {
+  isExamCompleted,
+  isPerfectAttempt,
+  isTopicCompleted,
+} from "@/lib/gamification/rules";
 import type { QuizAttempt } from "@/types/attempt";
 
 export type GradedAnswer = {
@@ -63,12 +68,11 @@ export function collectGradedAnswers(
   attempts: readonly QuizAttempt[],
   events: readonly QuestionAnsweredEvent[],
 ): GradedAnswer[] {
-  const answeredAtByKey = new Map(
-    events.map((event) => [
-      questionActivityKey(event.attemptId, event.questionId),
-      event.answeredAt,
-    ]),
-  );
+  const answeredAtByKey = new Map<string, string>();
+  for (const event of events) {
+    const key = questionActivityKey(event.attemptId, event.questionId);
+    if (!answeredAtByKey.has(key)) answeredAtByKey.set(key, event.answeredAt);
+  }
   const collected = new Map<string, GradedAnswer>();
 
   function record(attempt: QuizAttempt, questionId: string, correct: boolean) {
@@ -108,9 +112,7 @@ export function collectTopicCompletions(
   attempts: readonly QuizAttempt[],
 ): TopicCompletion[] {
   const completed = sortByTimeAsc(
-    attempts.filter(
-      (attempt) => attempt.mode === "study" && attempt.status === "completed",
-    ),
+    attempts.filter((attempt) => isTopicCompleted(attempt)),
     attemptActivityTime,
   );
 
@@ -135,8 +137,10 @@ export function collectExamCompletions(
   const completions: ExamCompletion[] = [];
 
   for (const attempt of attempts) {
-    if (attempt.mode !== "exam" || attempt.status !== "completed") continue;
-    if (!attempt.result) continue;
+    if (!isExamCompleted(attempt)) continue;
+
+    const result = attempt.result;
+    if (!result) continue;
 
     completions.push({
       attemptId: attempt.id,
@@ -144,10 +148,10 @@ export function collectExamCompletions(
       title: attempt.contentTitle,
       subjectId: attempt.subjectId,
       completedAt: attemptActivityTime(attempt),
-      percentage: attempt.result.percentage,
-      totalQuestions: attempt.result.totalQuestions,
-      correctCount: attempt.result.correctCount,
-      unansweredCount: attempt.result.unansweredCount,
+      percentage: result.percentage,
+      totalQuestions: result.totalQuestions,
+      correctCount: result.correctCount,
+      unansweredCount: result.unansweredCount,
     });
   }
 
@@ -160,9 +164,7 @@ export function collectPerfectCompletions(
   const perfect: PerfectCompletion[] = [];
 
   for (const attempt of attempts) {
-    if (attempt.status !== "completed" || !attempt.result) continue;
-    if (attempt.result.unansweredCount > 0) continue;
-    if (attempt.result.percentage !== 100) continue;
+    if (!isPerfectAttempt(attempt)) continue;
 
     perfect.push({
       attemptId: attempt.id,

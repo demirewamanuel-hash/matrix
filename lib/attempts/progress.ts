@@ -1,3 +1,4 @@
+import { isTopicCompleted } from "@/lib/gamification/rules";
 import type { QuizAttempt } from "@/types/attempt";
 
 export type SubjectProgress = {
@@ -43,7 +44,9 @@ export function summarizeProgress(attempts: QuizAttempt[], totals: ProgressTotal
   const examAttempts = attempts.filter((attempt) => attempt.mode === "exam");
 
   const startedTopicIds = new Set(studyAttempts.map((attempt) => attempt.contentId));
-  const completedTopicAttempts = studyAttempts.filter((attempt) => attempt.status === "completed");
+  const completedTopicAttempts = studyAttempts.filter((attempt) =>
+    isTopicCompleted(attempt),
+  );
   const completedTopicIds = new Set(completedTopicAttempts.map((attempt) => attempt.contentId));
 
   const completedBySubject = new Map<string, Set<string>>();
